@@ -1,0 +1,28 @@
+name: Minecraft offline tests
+on:
+  pull_request:
+    paths:
+      - 'minecraft/**'
+      - '.github/workflows/minecraft-tests.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  preview:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: minecraft
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: minecraft
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install -r requirements-preview.txt httpx
+      - run: python -m pytest -q
+        env:
+          MODEL_MODE: local
+          STORE_MODE: sqlite
+          ALLOW_EXTERNAL_DATA: 'false'
