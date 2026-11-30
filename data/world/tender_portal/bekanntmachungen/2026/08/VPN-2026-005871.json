@@ -1,0 +1,122 @@
+{
+ "notice_id": "VPN-2026-005871",
+ "notice_uuid": "55e08ea2-98a7-41d6-9a13-cd30abe60001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "16",
+ "legal_basis": {
+  "code": "32014L0024",
+  "national": "VgV"
+ },
+ "publication_date": "2026-08-17",
+ "dispatch_date": "2026-08-15",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-081",
+  "name": "Stadt Fahrstadt",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Rathausplatz 104",
+   "postal_code": "65925",
+   "city": "Fahrstadt",
+   "nuts": "DE71",
+   "country": "DEU"
+  },
+  "contact_point": "Zentrale Vergabestelle",
+  "contact_name": "Ernst-August Harloff",
+  "email": "e.harloff@fahrstadt.example",
+  "phone": "+49 3277 657479",
+  "url": "https://www.fahrstadt.example"
+ },
+ "procedure": {
+  "id": "55e08ea2-98a7-41d6-9a13-cd30abe6b9b2",
+  "internal_id": "ZV26259",
+  "type": "neg-w-call",
+  "type_label": "Verhandlungsverfahren mit Teilnahmewettbewerb",
+  "regime": "VgV",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Softwarelizenz – Dokumentenmanagement – Los 5 – Ausschreibung 2026/102 – Gartenweg – Fahrstadt",
+  "description": "Erweiterung des bestehenden DMS um KI-gestützte Texterkennung. Lizenz für 100 Nutzer, Support bis Ende 2026+2.",
+  "nature": "services",
+  "main_cpv": {
+   "code": "48000000",
+   "label": "Softwarepaket und Informationssysteme"
+  },
+  "additional_cpv": [
+   {
+    "code": "72268000",
+    "label": "Software-Lieferung"
+   }
+  ],
+  "estimated_value": null,
+  "place_of_performance": {
+   "town": "Fahrstadt",
+   "postal_code": "65925",
+   "nuts": "DE71",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": null,
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 80
+    },
+    {
+     "type": "quality",
+     "name": "Qualifikation des eingesetzten Personals",
+     "weight": 20
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Fahrstadt",
+    "postal_code": "65925",
+    "nuts": "DE71",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false,
+   "candidates": {
+    "min": 3,
+    "max": 5
+   }
+  }
+ ],
+ "deadlines": {
+  "receipt_requests": "2026-09-24T14:30",
+  "questions": "2026-09-15",
+  "tender_validity_days": 90
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/55e08ea2-98a7-41d6-9a13-cd30abe6b9b2",
+  "languages": [
+   "DEU"
+  ],
+  "form": "elektronisch über die Vergabeplattform"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2026-005871",
+  "restricted": false
+ },
+ "review": {
+  "body": "Vergabekammer des Landes Hessen, Darmstadt"
+ },
+ "additional_information": "Es gelten die vergaberechtlichen Vorschriften in der Fassung des Vergabebeschleunigungsgesetzes (in Kraft seit 01.07.2026). Zur Eignung sind zunächst Eigenerklärungen vorzulegen; Nachweise werden nur von dem Bieter angefordert, der für den Zuschlag vorgesehen ist."
+}

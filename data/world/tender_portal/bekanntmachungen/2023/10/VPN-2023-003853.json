@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2023-003853",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "E4",
+ "publication_date": "2023-10-09",
+ "language": "DEU",
+ "related_notice": "VPN-2023-002492",
+ "buyer": {
+  "org_id": "ORG-M-117",
+  "name": "Gemeinde Brethof",
+  "email": "diethelm.gotthard@brethof.example"
+ },
+ "procedure": {
+  "id": "85bf4dd2-f1ae-4bd3-a6b5-a62918676c38",
+  "internal_id": "ZV23215",
+  "type": "oeff",
+  "type_label": "Öffentliche Ausschreibung"
+ },
+ "contract": {
+  "title": "HOAI 2023 – Sanierung Grundschule Brethof – Los 2, Vergabenummer 2023-02",
+  "main_cpv": {
+   "code": "71221000",
+   "label": "Dienstleistungen von Architekturbüros für Gebäude"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2023-09-22",
+  "tenders_received": 10,
+  "winner": {
+   "org_id": "ORG-C_OPS-F-T207",
+   "name": "Gerdes Architekten AG",
+   "city": "Brethof",
+   "sme": true
+  },
+  "contract_value": {
+   "amount": 144000,
+   "currency": "EUR"
+  }
+ }
+}

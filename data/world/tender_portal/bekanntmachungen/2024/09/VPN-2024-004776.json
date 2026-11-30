@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2024-004776",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "29",
+ "publication_date": "2024-09-27",
+ "language": "DEU",
+ "related_notice": "VPN-2024-002957",
+ "buyer": {
+  "org_id": "ORG-M-003",
+  "name": "Stadt Wendelstedt",
+  "email": "erica.kambs@wendelstedt.example"
+ },
+ "procedure": {
+  "id": "a9ff22aa-1b28-4cb1-9d9f-b7135fabdbb3",
+  "internal_id": "Az. 60-176/2024",
+  "type": "neg-w-call",
+  "type_label": "Verhandlungsverfahren mit Teilnahmewettbewerb"
+ },
+ "contract": {
+  "title": "Fremdwassersanierungskonzept für die Ortsteile der Stadt Wendelstedt",
+  "main_cpv": {
+   "code": "71800000",
+   "label": "Beratung im Bereich Wasserversorgung und Abfallentsorgung"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2024-09-18",
+  "tenders_received": 3,
+  "winner": {
+   "org_id": "ORG-CC-02",
+   "name": "Aquaplan Nord Ingenieure GmbH",
+   "city": "Dernlage",
+   "sme": true
+  },
+  "contract_value": {
+   "amount": 248000,
+   "currency": "EUR"
+  }
+ }
+}

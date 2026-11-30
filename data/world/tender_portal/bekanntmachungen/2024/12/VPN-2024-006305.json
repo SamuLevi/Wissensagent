@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2024-006305",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "29",
+ "publication_date": "2024-12-23",
+ "language": "DEU",
+ "related_notice": "VPN-2024-004394",
+ "buyer": {
+  "org_id": "ORG-U-054",
+  "name": "Stadtwerke Eckmühlen GmbH",
+  "email": "lambert.buchholz@stadtwerke-eckmuehlen.example"
+ },
+ "procedure": {
+  "id": "f2ca24f7-38be-45b6-f63f-597ee91a1b3c",
+  "internal_id": "VgSt-2024-171",
+  "type": "neg-w-call",
+  "type_label": "Verhandlungsverfahren mit Teilnahmewettbewerb"
+ },
+ "contract": {
+  "title": "Vergabenr. 2024-10 – Liegenschaftsvermessung – Schulgelände Eckmühlen – Los 5",
+  "main_cpv": {
+   "code": "71355000",
+   "label": "Vermessungsarbeiten"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2024-12-03",
+  "tenders_received": 7,
+  "winner": {
+   "org_id": "ORG-C_OPS-F-T640",
+   "name": "Janssen Vermessung e.K.",
+   "city": "Eckmühlen",
+   "sme": true
+  },
+  "contract_value": {
+   "amount": 189000,
+   "currency": "EUR"
+  }
+ }
+}

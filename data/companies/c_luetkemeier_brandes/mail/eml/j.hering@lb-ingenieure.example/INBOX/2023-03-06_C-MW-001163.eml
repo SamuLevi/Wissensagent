@@ -1,0 +1,55 @@
+Message-ID: <b131eb3a1d64e021.c-mw-001163@lb-ingenieure.example>
+Date: Mon, 06 Mar 2023 09:26:00 +0100
+From: Sven Oltrogge <s.oltrogge@lb-ingenieure.example>
+To: Jonathan Hering <j.hering@lb-ingenieure.example>
+Subject: AW: Bestellung =?utf-8?q?B=C3=BCromaterial_=E2=80=93?= Details
+In-Reply-To: <ece66b3535150a1e.c-mw-001162@lb-ingenieure.example>
+References: <ece66b3535150a1e.c-mw-001162@lb-ingenieure.example>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+```markdown
+**Betreff:** Re: Bestellung B=C3=BCromaterial =E2=80=93 Details
+
+```
+POST /api/einkauf/bestellung HTTP/1.1
+Host: lb-ingenieure.example
+Content-Type: application/json
+
+{
+  "items": [
+    {"sku":"PAPER_A4_80","qty":10},
+    {"sku":"PAPER_A3_120","qty":5},
+    {"sku":"COPIES_A4_70","qty":20},
+    {"sku":"INK_HP58_BLACK","qty":3},
+    {"sku":"USB32GB","qty":2}
+  ]
+}
+```
+Response: 201 Created, orderId=3D20230306-001
+```
+
+-----Urspr=C3=BCngliche Nachricht-----
+Von: Jonathan Hering
+Gesendet: 06.03.2023
+Betreff: Bestellung B=C3=BCromaterial =E2=80=93 Details
+
+Sehr geehrter Herr Oltrogge,
+
+f=C3=BCr die anstehenden Projektphasen ben=C3=B6tigen wir folgende Materialie=
+n (gem=C3=A4=C3=9F DIN EN  ISO 9001):
+- 10 x A4-Druckerpapier, 80 g/m=C2=B2
+- 5 x DIN-A3-Plotterpapier, 120 g/m=C2=B2
+- 20 x DIN-A4-Kopierbl=C3=A4tter, 70 g/m=C2=B2
+- 3 x Tintenpatronen, Schwarz, 10 ml (HP 58)
+- 2 x USB-Sticks, 32 GB, USB-3.0
+Bitte veranlassen Sie die Bestellung =C3=BCber den zentralen Einkauf bis 2023=
+-03-08.
+
+Mit freundlichen Gr=C3=BC=C3=9Fen
+Jonathan Hering
+Verfahrenstechniker
+L=C3=BCtkemeier + Brandes Ingenieurgesellschaft mbH
+Telefon: +49 511 338620-50
+E-Mail: j.hering@lb-ingenieure.example

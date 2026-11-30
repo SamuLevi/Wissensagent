@@ -1,0 +1,122 @@
+{
+ "notice_id": "VPN-2023-004177",
+ "notice_uuid": "f230d605-9e24-405e-e7dd-c782bb6c0001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "VOB/A"
+ },
+ "publication_date": "2023-10-26",
+ "dispatch_date": "2023-10-25",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-034",
+  "name": "Stadt Eschhorst",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Uferstraße 66a",
+   "postal_code": "29614",
+   "city": "Eschhorst",
+   "nuts": "DE93",
+   "country": "DEU"
+  },
+  "contact_point": "Bauamt, Sachgebiet Tiefbau",
+  "contact_name": "Yasmin Hethur",
+  "email": "yasmin.hethur@eschhorst.example",
+  "phone": "+49 9225 326037",
+  "url": "https://www.eschhorst.example"
+ },
+ "procedure": {
+  "id": "f230d605-9e24-405e-e7dd-c782bb6c8a82",
+  "internal_id": "VgSt-2023-045",
+  "type": "beschr-tw",
+  "type_label": "Beschränkte Ausschreibung mit Teilnahmewettbewerb",
+  "regime": "VOB/A",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Bauauftrag 2024-06 – Offene Kanalbauarbeiten Eschhorst",
+  "description": "Erstellung von 2 200 m offenen Kanälen, inkl. Rückverlegung von Versorgungsleitungen, Laufzeit 6 Monate.",
+  "nature": "works",
+  "main_cpv": {
+   "code": "45232410",
+   "label": "Kanalisationsarbeiten"
+  },
+  "additional_cpv": [
+   {
+    "code": "45232411",
+    "label": "Abwasserleitungsbau"
+   }
+  ],
+  "estimated_value": {
+   "amount": 685000,
+   "currency": "EUR"
+  },
+  "place_of_performance": {
+   "town": "Eschhorst",
+   "postal_code": "29614",
+   "nuts": "DE93",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": {
+    "amount": 685000,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 100
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Eschhorst",
+    "postal_code": "29614",
+    "nuts": "DE93",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false,
+   "candidates": {
+    "min": 3,
+    "max": 4
+   }
+  }
+ ],
+ "deadlines": {
+  "receipt_requests": "2023-11-07T12:00",
+  "questions": "2023-10-30",
+  "tender_validity_days": 30
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/f230d605-9e24-405e-e7dd-c782bb6c8a82",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2023-004177",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

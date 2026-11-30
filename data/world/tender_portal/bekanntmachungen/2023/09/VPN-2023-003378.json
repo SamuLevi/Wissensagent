@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2023-003378",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "E4",
+ "publication_date": "2023-09-08",
+ "language": "DEU",
+ "related_notice": "VPN-2023-001584",
+ "buyer": {
+  "org_id": "ORG-U-021",
+  "name": "Stadtwerke Lütfeld GmbH",
+  "email": "alfred.ebert@stadtwerke-luetfeld.example"
+ },
+ "procedure": {
+  "id": "bc765ecf-834e-44db-de55-b2ddc7a517b7",
+  "internal_id": "66.2-2023-0169",
+  "type": "oeff",
+  "type_label": "Öffentliche Ausschreibung"
+ },
+ "contract": {
+  "title": "Vergabe 2024/001 – Lieferung Streusalz für Winterbetrieb Lütfeld",
+  "main_cpv": {
+   "code": "34927100",
+   "label": "Streusalz"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2023-08-25",
+  "tenders_received": 5,
+  "winner": {
+   "org_id": "ORG-C_OPS-F-T135",
+   "name": "Hagedorn Handel und Service GmbH",
+   "city": "Lütfeld",
+   "sme": true
+  },
+  "contract_value": {
+   "amount": 27100,
+   "currency": "EUR"
+  }
+ }
+}

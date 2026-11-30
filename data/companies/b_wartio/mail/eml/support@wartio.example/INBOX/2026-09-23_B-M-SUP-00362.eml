@@ -1,0 +1,49 @@
+Message-ID:
+ <2d0f734a347ab157.b-m-sup-00362@schaefer-facility-services.example>
+Date: Wed, 23 Sep 2026 08:33:04 +0200
+From: Witold =?utf-8?q?D=C3=B6rschner?=
+ <witold.doerschner@schaefer-facility-services.example>
+To: Wartio Support <support@wartio.example>
+Subject: Urgent: API 500/503 Errors on schaefer-fs.app.wartio.example
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hi Wartio,
+
+kurz und schmerzhaft: Wir haben Probleme.
+
+**Titel:** Intermittente API-Fehler (500/503) seit gestern Nachmittag.
+
+**Ziel-Instanz:** `schaefer-fs.app.wartio.example`
+
+**Reproduktions-Schritte:**
+1. =C3=96ffne die Web-App oder rufe die REST-API auf.
+2. F=C3=BChre eine `GET`-Anfrage gegen `/api/v1/assets` durch.
+3. Warte 2-3 Sekunden.
+4. Beobachte den Response-Code.
+
+**Erwartete Verhalten:**
+Status `200 OK` mit JSON-Payload.
+
+**Tats=C3=A4chliches Verhalten:**
+Willk=C3=BCrliche Mischung aus `500 Internal Server Error` und `503 Service U=
+navailable`. Im UI erscheint teils die generische Fehlermeldung "Something we=
+nt wrong".
+
+Log-Auszug aus unserem Proxy:
+
+```
+2026-09-23 14:22:01 INFO API Request: GET /api/v1/assets
+2026-09-23 14:22:02 ERROR Response: 503 Service Unavailable
+2026-09-23 14:25:15 INFO API Request: GET /api/v1/assets
+2026-09-23 14:25:16 ERROR Response: 500 Internal Server Error
+```
+
+Bitte pr=C3=BCfen. Wir schreiben gerade Reports und das l=C3=A4uft.
+
+Gr=C3=BC=C3=9Fe,
+Witold D=C3=B6rschner
+Wartio-Administrator
+Sch=C3=A4fer Facility Services GmbH
+phone +49 8566 278434

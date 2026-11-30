@@ -1,0 +1,123 @@
+{
+ "notice_id": "VPN-2026-000798",
+ "notice_uuid": "649cbd36-50be-41fa-8b98-2026200a0001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "16",
+ "legal_basis": {
+  "code": "32014L0024",
+  "national": "VgV"
+ },
+ "publication_date": "2026-02-06",
+ "dispatch_date": "2026-02-05",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-U-105",
+  "name": "Stadtwerke Tiesen GmbH",
+  "legal_type": "pub-undert",
+  "activity": "env",
+  "address": {
+   "street": "Kanalstraße 96",
+   "postal_code": "39217",
+   "city": "Tiesen",
+   "nuts": "DEE0",
+   "country": "DEU"
+  },
+  "contact_point": "Einkauf",
+  "contact_name": "Nico Wieloch",
+  "email": "nico.wieloch@stadtwerke-tiesen.example",
+  "phone": "+49 2194 533483",
+  "url": "https://www.stadtwerke-tiesen.example"
+ },
+ "procedure": {
+  "id": "649cbd36-50be-41fa-8b98-2026200a6ab8",
+  "internal_id": "V 239/2026",
+  "type": "open",
+  "type_label": "Offenes Verfahren",
+  "regime": "VgV",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Los 2 – Rechenzentrumsbetrieb – Cloud-Integration Tiesen",
+  "description": "Betrieb und Migration von On-Premise-Systemen zu einer hybriden Cloud-Umgebung für die Stadt Tiesen über 2 Jahre.",
+  "nature": "services",
+  "main_cpv": {
+   "code": "72000000",
+   "label": "IT-Dienste"
+  },
+  "additional_cpv": [
+   {
+    "code": "72611000",
+    "label": "Technische Computerunterstützung"
+   }
+  ],
+  "estimated_value": {
+   "amount": 596000,
+   "currency": "EUR"
+  },
+  "place_of_performance": {
+   "town": "Tiesen",
+   "postal_code": "39217",
+   "nuts": "DEE0",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": {
+    "amount": 596000,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 80
+    },
+    {
+     "type": "quality",
+     "name": "Qualität des Konzepts",
+     "weight": 20
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Tiesen",
+    "postal_code": "39217",
+    "nuts": "DEE0",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false
+  }
+ ],
+ "deadlines": {
+  "receipt_tenders": "2026-03-20T10:00",
+  "questions": "2026-03-10",
+  "tender_validity_days": 45
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/649cbd36-50be-41fa-8b98-2026200a6ab8",
+  "languages": [
+   "DEU"
+  ],
+  "form": "elektronisch über die Vergabeplattform"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2026-000798",
+  "restricted": false
+ },
+ "review": {
+  "body": "Vergabekammer des Landes Sachsen-Anhalt, Halle (Saale)"
+ }
+}

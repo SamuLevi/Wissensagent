@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2023-001294",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "29",
+ "publication_date": "2023-04-19",
+ "language": "DEU",
+ "related_notice": "VPN-2023-000076",
+ "buyer": {
+  "org_id": "ORG-U-007",
+  "name": "Stadtwerke Brunstadt GmbH",
+  "email": "a.mielcarek@stadtwerke-brunstadt.example"
+ },
+ "procedure": {
+  "id": "8e659740-82ec-4e2e-de4e-61939547e996",
+  "internal_id": "Az. 60-054/2023",
+  "type": "neg-w-call",
+  "type_label": "Verhandlungsverfahren mit Teilnahmewettbewerb"
+ },
+ "contract": {
+  "title": "Ingenieurleistungen Kläranlage Erweiterung Brunstadt",
+  "main_cpv": {
+   "code": "71322000",
+   "label": "Planung von Ingenieurbauwerken (Tiefbau)"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2023-04-06",
+  "tenders_received": 3,
+  "winner": {
+   "org_id": "ORG-C",
+   "name": "Lütkemeier + Brandes Ingenieurgesellschaft mbH",
+   "city": "Hannover",
+   "sme": true
+  },
+  "contract_value": {
+   "amount": 499500.0,
+   "currency": "EUR"
+  }
+ }
+}

@@ -1,0 +1,112 @@
+{
+ "notice_id": "VPN-2023-002389",
+ "notice_uuid": "585d5956-01bb-439f-821d-4d1004760001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "VOB/A"
+ },
+ "publication_date": "2023-06-29",
+ "dispatch_date": "2023-06-26",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-U-106",
+  "name": "Stadtwerke Nieingen GmbH",
+  "legal_type": "pub-undert",
+  "activity": "env",
+  "address": {
+   "street": "Gewerbering 78b",
+   "postal_code": "06537",
+   "city": "Nieingen",
+   "nuts": "DEE0",
+   "country": "DEU"
+  },
+  "contact_point": "Einkauf",
+  "contact_name": "Sönke Karge",
+  "email": "soenke.karge@stadtwerke-nieingen.example",
+  "phone": "+49 7506 952519",
+  "url": "https://www.stadtwerke-nieingen.example"
+ },
+ "procedure": {
+  "id": "585d5956-01bb-439f-821d-4d100476e3e2",
+  "internal_id": "2023/238-V",
+  "type": "oeff",
+  "type_label": "Öffentliche Ausschreibung",
+  "regime": "VOB/A",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Auftrag 2023-201 – Dachsanierung Grundschule Nieingen – Photovoltaik-Integration",
+  "description": "Integration einer PV-Anlage (30 kW) in die neue Dacheindeckung, Ausführung 02/2025–04/2025.",
+  "nature": "works",
+  "main_cpv": {
+   "code": "45210000",
+   "label": "Bauleistungen im Hochbau"
+  },
+  "additional_cpv": [
+   {
+    "code": "45421000",
+    "label": "Bautischlerarbeiten"
+   }
+  ],
+  "estimated_value": null,
+  "place_of_performance": {
+   "town": "Nieingen",
+   "postal_code": "06537",
+   "nuts": "DEE0",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": null,
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 100
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Nieingen",
+    "postal_code": "06537",
+    "nuts": "DEE0",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false
+  }
+ ],
+ "deadlines": {
+  "receipt_tenders": "2023-07-21T11:00",
+  "questions": "2023-07-12",
+  "tender_validity_days": 90
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/585d5956-01bb-439f-821d-4d100476e3e2",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2023-002389",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

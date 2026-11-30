@@ -1,0 +1,38 @@
+Message-ID: <2f6db99c55fd5392.c-mw-001405@lb-ingenieure.example>
+Date: Fri, 05 Apr 2024 11:44:00 +0200
+From: Matthias Tegeler <m.tegeler@lb-ingenieure.example>
+To: Klaus-Werner Hornig <k.hornig@lb-ingenieure.example>
+Subject: Neuer Auftrag LB-24-017: =?utf-8?q?Enth=C3=A4rtung?= Elsrode
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hallo Klaus-Werner,
+
+```markdown
+# Project Summary
+- **Project ID:** LB-24-017
+- **Client:** Abwasserzweckverband Elsrode
+- **Project Lead:** Karl-Wilhelm Scholz
+- **Scope:** Aufbereitung und Enth=C3=A4rtung f=C3=BCr die lokale Nutzung.
+```
+
+Wir starten mit der Phase 1, der Voruntersuchung der Rohwasserparameter. Bitt=
+e bereite die notwendigen Pr=C3=BCfprotokolle vor. Ich habe die ersten Unterl=
+agen angeh=C3=A4ngt und ein kleines Skript, das die Daten in das zentrale Sys=
+tem importiert.
+
+```python
+import pandas as pd
+
+def load_data(file_path):
+    df =3D pd.read_csv(file_path)
+    # basic QC
+    assert df['pH'].between(6.5, 8.5).all(), "pH out of range"
+    return df
+```
+
+Falls du noch Fragen hast, melde dich. Wir planen das Meeting am 10.04.2024.
+
+Beste Gr=C3=BC=C3=9Fe,
+Matthias

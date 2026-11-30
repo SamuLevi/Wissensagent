@@ -1,0 +1,124 @@
+{
+ "notice_id": "VPN-2026-006280",
+ "notice_uuid": "af62bca1-a2df-4ba7-d8cc-d74630d10001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "UVgO"
+ },
+ "publication_date": "2026-09-04",
+ "dispatch_date": "2026-09-01",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-041",
+  "name": "Stadt Zellholz",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Bahnhofstraße 84",
+   "postal_code": "34112",
+   "city": "Zellholz",
+   "nuts": "DE73",
+   "country": "DEU"
+  },
+  "contact_point": "Bauamt, Sachgebiet Tiefbau",
+  "contact_name": "Gertrud Neureuther",
+  "email": "gertrud.neureuther@zellholz.example",
+  "phone": "+49 6015 418643",
+  "url": "https://www.zellholz.example"
+ },
+ "procedure": {
+  "id": "af62bca1-a2df-4ba7-d8cc-d74630d17a09",
+  "internal_id": "66.2-2026-0174",
+  "type": "oeff",
+  "type_label": "Öffentliche Ausschreibung",
+  "regime": "UVgO",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Los 4 – Arbeitskleidung für kommunale Reinigung, Zellholz",
+  "description": "500 Sets aus wasserabweisendem Material, Lieferungen monatlich ab Januar 2026.",
+  "nature": "supplies",
+  "main_cpv": {
+   "code": "18100000",
+   "label": "Berufskleidung"
+  },
+  "additional_cpv": [
+   {
+    "code": "35113400",
+    "label": "Schutzkleidung"
+   }
+  ],
+  "estimated_value": {
+   "amount": 98000,
+   "currency": "EUR"
+  },
+  "place_of_performance": {
+   "town": "Zellholz",
+   "postal_code": "34112",
+   "nuts": "DE73",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": {
+    "amount": 98000,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 50
+    },
+    {
+     "type": "quality",
+     "name": "Lieferzeit und Service",
+     "weight": 50
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Zellholz",
+    "postal_code": "34112",
+    "nuts": "DE73",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false
+  }
+ ],
+ "deadlines": {
+  "receipt_tenders": "2026-09-24T14:00",
+  "questions": "2026-09-14",
+  "tender_validity_days": 60
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/af62bca1-a2df-4ba7-d8cc-d74630d17a09",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2026-006280",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ },
+ "additional_information": "Es gelten die vergaberechtlichen Vorschriften in der Fassung des Vergabebeschleunigungsgesetzes (in Kraft seit 01.07.2026). Zur Eignung sind zunächst Eigenerklärungen vorzulegen; Nachweise werden nur von dem Bieter angefordert, der für den Zuschlag vorgesehen ist."
+}

@@ -1,0 +1,116 @@
+{
+ "notice_id": "VPN-2026-003462",
+ "notice_uuid": "3806301d-05a2-4292-832c-6d52d8730001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "UVgO"
+ },
+ "publication_date": "2026-05-18",
+ "dispatch_date": "2026-05-17",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-078",
+  "name": "Stadt Schwarzdorf",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Kirchstraße 118",
+   "postal_code": "64385",
+   "city": "Schwarzdorf",
+   "nuts": "DE71",
+   "country": "DEU"
+  },
+  "contact_point": "Zentrale Vergabestelle",
+  "contact_name": "Michaela van der Dussen",
+  "email": "michaela.van-der-dussen@schwarzdorf.example",
+  "phone": "+49 9937 666375",
+  "url": "https://www.schwarzdorf.example"
+ },
+ "procedure": {
+  "id": "3806301d-05a2-4292-832c-6d52d873bfc6",
+  "internal_id": "Az. 60-112/2026",
+  "type": "verh-tw",
+  "type_label": "Verhandlungsvergabe mit Teilnahmewettbewerb",
+  "regime": "UVgO",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Friedhofspflege – Teilbereich West Schwarzdorf – Los 4 – 2026-04",
+  "description": "Unterhaltung von Grünflächen, Pflege von Grabplatten und Bepflanzung, zweimalige Durchführung im Frühjahr und Herbst 2026.",
+  "nature": "services",
+  "main_cpv": {
+   "code": "77310000",
+   "label": "Pflanz- und Pflegearbeiten an Grünflächen"
+  },
+  "additional_cpv": [
+   {
+    "code": "77211500",
+    "label": "Baumpflege"
+   }
+  ],
+  "estimated_value": null,
+  "place_of_performance": {
+   "town": "Schwarzdorf",
+   "postal_code": "64385",
+   "nuts": "DE71",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": null,
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 100
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Schwarzdorf",
+    "postal_code": "64385",
+    "nuts": "DE71",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false,
+   "candidates": {
+    "min": 3,
+    "max": 6
+   }
+  }
+ ],
+ "deadlines": {
+  "receipt_requests": "2026-06-01T12:00",
+  "questions": "2026-05-22",
+  "tender_validity_days": 45
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/3806301d-05a2-4292-832c-6d52d873bfc6",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2026-003462",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

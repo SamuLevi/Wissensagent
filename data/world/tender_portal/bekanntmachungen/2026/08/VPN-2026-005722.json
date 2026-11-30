@@ -1,0 +1,123 @@
+{
+ "notice_id": "VPN-2026-005722",
+ "notice_uuid": "23ffe02f-6b19-4e80-eb59-a5f781c30001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "16",
+ "legal_basis": {
+  "code": "32014L0024",
+  "national": "VgV"
+ },
+ "publication_date": "2026-08-11",
+ "dispatch_date": "2026-08-10",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-149",
+  "name": "Stadt Dernrode",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "An der Pumpstation 134",
+   "postal_code": "65388",
+   "city": "Dernrode",
+   "nuts": "DE71",
+   "country": "DEU"
+  },
+  "contact_point": "Zentrale Vergabestelle",
+  "contact_name": "Laila Trub",
+  "email": "l.trub@dernrode.example",
+  "phone": "+49 7104 336556",
+  "url": "https://www.dernrode.example"
+ },
+ "procedure": {
+  "id": "23ffe02f-6b19-4e80-eb59-a5f781c3edcc",
+  "internal_id": "V 86/2026",
+  "type": "neg-w-call",
+  "type_label": "Verhandlungsverfahren mit Teilnahmewettbewerb",
+  "regime": "VgV",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Auftrag 2026-02 – Unterhaltsreinigung Grundschule Dernrode – Los A",
+  "description": "Unterhaltsreinigung von Klassenräumen, Fluren und Mensa der Grundschule Dernrode für das Schuljahr 2026/2027, ca. 1.800 m², 5-mal wöchentlich.",
+  "nature": "services",
+  "main_cpv": {
+   "code": "90911200",
+   "label": "Gebäudereinigung"
+  },
+  "additional_cpv": [],
+  "estimated_value": {
+   "amount": 1030000,
+   "currency": "EUR"
+  },
+  "place_of_performance": {
+   "town": "Dernrode",
+   "postal_code": "65388",
+   "nuts": "DE71",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": {
+    "amount": 1030000,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 80
+    },
+    {
+     "type": "quality",
+     "name": "Lieferzeit und Service",
+     "weight": 20
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Dernrode",
+    "postal_code": "65388",
+    "nuts": "DE71",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false,
+   "candidates": {
+    "min": 3,
+    "max": 4
+   }
+  }
+ ],
+ "deadlines": {
+  "receipt_requests": "2026-09-16T10:30",
+  "questions": "2026-09-08",
+  "tender_validity_days": 90
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/23ffe02f-6b19-4e80-eb59-a5f781c3edcc",
+  "languages": [
+   "DEU"
+  ],
+  "form": "elektronisch über die Vergabeplattform"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2026-005722",
+  "restricted": false
+ },
+ "review": {
+  "body": "Vergabekammer des Landes Hessen, Darmstadt"
+ },
+ "additional_information": "Es gelten die vergaberechtlichen Vorschriften in der Fassung des Vergabebeschleunigungsgesetzes (in Kraft seit 01.07.2026). Zur Eignung sind zunächst Eigenerklärungen vorzulegen; Nachweise werden nur von dem Bieter angefordert, der für den Zuschlag vorgesehen ist."
+}

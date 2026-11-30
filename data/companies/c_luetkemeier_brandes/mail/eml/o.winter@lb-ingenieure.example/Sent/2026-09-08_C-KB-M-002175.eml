@@ -1,0 +1,28 @@
+Message-ID: <8e3d86102a7722cf.c-kb-m-002175@lb-ingenieure.example>
+Date: Tue, 08 Sep 2026 14:27:00 +0200
+From: Oliver Winter <o.winter@lb-ingenieure.example>
+To: Nick Krein <n.krein@lb-ingenieure.example>
+Subject: Docuvault Suche findet nichts
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hallo Nick,
+
+bei der aktuellen Volltextsuche in Docuvault werden ausschlie=C3=9Flich Dokum=
+ente ber=C3=BCcksichtigt, die nach dem letzten Migrationszyklus importiert wu=
+rden. Folgende Punkte sind relevant:
+
+- Volltextindex: nur f=C3=BCr migrierte Dokumente (seit 01.03.2025)
+- Nicht-indizierte Dateien bleiben ausschlie=C3=9Flich im Dateisystem (Laufwe=
+rk H:)
+- Alte Memos, Zeichnungen und Pr=C3=BCfberichte liegen noch auf H: und werden=
+ nicht in den Index aufgenommen
+- Suchparameter: keine Wildcards, nur exakte Treffer laut ISO 9001-5.3
+
+Ergebnis: Die gesuchten Memos werden nicht gefunden, weil sie nicht migriert =
+sind. Bitte pr=C3=BCfe, ob ein nachtr=C3=A4glicher Import der betroffenen Ord=
+ner m=C3=B6glich ist, oder greife direkt auf H: zu.
+
+Gru=C3=9F,
+Oliver

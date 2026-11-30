@@ -1,0 +1,60 @@
+Message-ID: <501e8ff2e55d4fb0.c-kb-m-002616@lb-ingenieure.example>
+Date: Fri, 10 Apr 2026 15:46:00 +0200
+From: Birgit Sander <b.sander@lb-ingenieure.example>
+To: Matthias Tegeler <m.tegeler@lb-ingenieure.example>
+Subject: AW: Telemetrie im Betriebskonzept (Wartio Connect)
+In-Reply-To: <e1a1ecd2233cd2d7.c-kb-m-002615@lb-ingenieure.example>
+References: <e1a1ecd2233cd2d7.c-kb-m-002615@lb-ingenieure.example>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hallo Matthias,
+
+danke f=C3=BCr den schnellen =C3=9Cberblick und den Log-Auszug. Ich habe die =
+Cloud-Kosten-Forecasts im System gecheckt =E2=80=93 bei einem angenommenen Da=
+tenvolumen von 2 GB/Monat entstehen ca. **15 =E2=82=AC** monatlich, was im Ra=
+hmen unserer Reisekosten-Budgetierung liegt.
+
+```log
+2026-04-09 12:00:00 INFO  Telemetry init =E2=80=93 target: Azure Monitor
+2026-04-09 12:00:01 DEBUG Sent 150 metrics batch (size: 1.2 MB)
+```
+
+Bitte achte darauf, dass das Skript nur w=C3=A4hrend der Betriebszeiten (08:0=
+0=E2=80=9318:00) Daten sendet, um unn=C3=B6tige Spitzen zu vermeiden. Sobald =
+du das Deployment-Playbook fertig hast, schick es mir bitte zur finalen Freig=
+abe.
+
+Beste Gr=C3=BC=C3=9Fe
+Birgit
+
+-----Urspr=C3=BCngliche Nachricht-----
+Von: Matthias Tegeler <m.tegeler@lb-ingenieure.example>
+Gesendet: 10.04.2026 11:32
+
+> Hi Birgit,
+>=20
+> wie besprochen pr=C3=BCfe ich gerade das neue Betriebskonzept f=C3=BCr **Wa=
+rtio Connect**. Das BG-AW-01 Dokument empfiehlt, Telemetrie mit Cloud-Alarmie=
+rung zu integrieren. Im Anhang findest du den Auszug aus dem Log-Report, der =
+die aktuelle Netzwerk-Latency (avg =3D 34 ms) und CPU-Auslastung (max =3D 78 =
+%) zeigt.
+>=20
+> ```json
+> {
+>   "latency_avg_ms": 34,
+>   "cpu_max_percent": 78,
+>   "alerts": []
+> }
+> ```
+>=20
+> Ich plane, ein Skript zu deployen, das die Metriken per REST-API an unser A=
+zure-Monitor-Dashboard sendet. Bitte pr=C3=BCfe, ob das aus buchhalterischer =
+Sicht mit den Reisekosten-Richtlinien kompatibel ist =E2=80=93 insbesondere d=
+ie Cloud-Kosten-Forecasts.
+>=20
+> Lass mich wissen, ob du noch weitere Daten brauchst.
+>=20
+> Viele Gr=C3=BC=C3=9Fe
+> Matthias

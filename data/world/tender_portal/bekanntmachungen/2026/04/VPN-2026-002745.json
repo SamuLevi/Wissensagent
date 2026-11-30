@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2026-002745",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "29",
+ "publication_date": "2026-04-22",
+ "language": "DEU",
+ "related_notice": "VPN-2026-000693",
+ "buyer": {
+  "org_id": "ORG-U-044",
+  "name": "Gemeindewerke Hammstedt AöR",
+  "email": "kordula.scholz@gemeindewerke-hammstedt-aoer.example"
+ },
+ "procedure": {
+  "id": "0c970a42-45e6-44ac-d9ed-235c52f9254f",
+  "internal_id": "V 149/2026",
+  "type": "neg-w-call",
+  "type_label": "Verhandlungsverfahren mit Teilnahmewettbewerb"
+ },
+ "contract": {
+  "title": "Vergabe 2026-19 – Support – Digitale Klassenräume Hammstedt",
+  "main_cpv": {
+   "code": "72000000",
+   "label": "IT-Dienste"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2026-03-30",
+  "tenders_received": 9,
+  "winner": {
+   "org_id": "ORG-C_OPS-F-T1196",
+   "name": "Wittkopp IT-Service e.K.",
+   "city": "Hammstedt",
+   "sme": true
+  },
+  "contract_value": {
+   "amount": 264000,
+   "currency": "EUR"
+  }
+ }
+}

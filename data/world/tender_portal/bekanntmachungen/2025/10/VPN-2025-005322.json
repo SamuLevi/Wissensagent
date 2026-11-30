@@ -1,0 +1,123 @@
+{
+ "notice_id": "VPN-2025-005322",
+ "notice_uuid": "6026d274-3901-4e45-fcef-c1c81e700001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "UVgO"
+ },
+ "publication_date": "2025-10-01",
+ "dispatch_date": "2025-09-28",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-U-044",
+  "name": "Gemeindewerke Hammstedt AöR",
+  "legal_type": "pub-undert",
+  "activity": "env",
+  "address": {
+   "street": "Robert-Bosch-Straße 71b",
+   "postal_code": "31629",
+   "city": "Hammstedt",
+   "nuts": "DE92",
+   "country": "DEU"
+  },
+  "contact_point": "Einkauf",
+  "contact_name": "Kordula Scholz",
+  "email": "kordula.scholz@gemeindewerke-hammstedt-aoer.example",
+  "phone": "+49 8561 981131",
+  "url": "https://www.gemeindewerke-hammstedt-aoer.example"
+ },
+ "procedure": {
+  "id": "6026d274-3901-4e45-fcef-c1c81e70cce6",
+  "internal_id": "V 12/2025",
+  "type": "oeff",
+  "type_label": "Öffentliche Ausschreibung",
+  "regime": "UVgO",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Vergabe Nr. 2025-15 – Unterhaltsreinigung Verwaltungsgebäude Hammstedt – Los D",
+  "description": "Unterhaltsreinigung von Büroräumen, Empfang und Sanitär des Verwaltungsgebäudes Hammstedt für das Jahr 2025, ca. 3.000 m², tägliche Reinigung.",
+  "nature": "services",
+  "main_cpv": {
+   "code": "90911200",
+   "label": "Gebäudereinigung"
+  },
+  "additional_cpv": [
+   {
+    "code": "90911300",
+    "label": "Fensterreinigung"
+   }
+  ],
+  "estimated_value": {
+   "amount": 67200,
+   "currency": "EUR"
+  },
+  "place_of_performance": {
+   "town": "Hammstedt",
+   "postal_code": "31629",
+   "nuts": "DE92",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": {
+    "amount": 67200,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 80
+    },
+    {
+     "type": "quality",
+     "name": "Lieferzeit und Service",
+     "weight": 20
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Hammstedt",
+    "postal_code": "31629",
+    "nuts": "DE92",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false
+  }
+ ],
+ "deadlines": {
+  "receipt_tenders": "2025-10-23T10:00",
+  "questions": "2025-10-15",
+  "tender_validity_days": 30
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/6026d274-3901-4e45-fcef-c1c81e70cce6",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2025-005322",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

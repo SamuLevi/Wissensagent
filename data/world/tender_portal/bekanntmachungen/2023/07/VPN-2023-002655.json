@@ -1,0 +1,138 @@
+{
+ "notice_id": "VPN-2023-002655",
+ "notice_uuid": "8a5aa02a-b782-412d-eda1-93885c6f0001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "UVgO"
+ },
+ "publication_date": "2023-07-17",
+ "dispatch_date": "2023-07-15",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-V-105",
+  "name": "Trink- und Abwasserverband Tiesen",
+  "legal_type": "pub-undert",
+  "activity": "env",
+  "address": {
+   "street": "Kanalstraße 65",
+   "postal_code": "39217",
+   "city": "Tiesen",
+   "nuts": "DEE0",
+   "country": "DEU"
+  },
+  "contact_point": "Betriebsleiter/in",
+  "contact_name": "Agnieszka Benthin",
+  "email": "a.benthin@trink--und-abwasserverband-tiesen.example",
+  "phone": "+49 2255 548580",
+  "url": "https://www.trink--und-abwasserverband-tiesen.example"
+ },
+ "procedure": {
+  "id": "8a5aa02a-b782-412d-eda1-93885c6f335f",
+  "internal_id": "VgSt-2023-025",
+  "type": "verh-tw",
+  "type_label": "Verhandlungsvergabe mit Teilnahmewettbewerb",
+  "regime": "UVgO",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Kanalsanierung Konzept Tiesen (Objektplanung)",
+  "description": "Gegenstand: Bestandsaufnahme, hydrodynamische Kanalnetzberechnung, Zustandsbewertung und Sanierungs-/Maßnahmenkonzept. Geplanter Leistungsbeginn: 10/2023.",
+  "nature": "services",
+  "main_cpv": {
+   "code": "71800000",
+   "label": "Beratung im Bereich Wasserversorgung und Abfallentsorgung"
+  },
+  "additional_cpv": [],
+  "estimated_value": {
+   "amount": 106000,
+   "currency": "EUR"
+  },
+  "place_of_performance": {
+   "town": "Tiesen",
+   "postal_code": "39217",
+   "nuts": "DEE0",
+   "country": "DEU"
+  },
+  "duration": {
+   "start": "2023-10-21",
+   "months": 36
+  }
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": {
+    "amount": 106000,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Honorar",
+     "weight": 30
+    },
+    {
+     "type": "quality",
+     "name": "Projektorganisation und Methodik der Auftragsdurchführung",
+     "weight": 50
+    },
+    {
+     "type": "quality",
+     "name": "Erreichbarkeit und Präsenz vor Ort",
+     "weight": 20
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eintragung in das Berufs- oder Handelsregister bzw. Nachweis der Berufszulassung; Eigenerklärung zu Ausschlussgründen nach §§ 123, 124 GWB."
+    },
+    {
+     "type": "ef-stand",
+     "description": "Berufshaftpflichtversicherung mit Deckungssummen von mindestens 3.000.000 € für Personenschäden und 1.000.000 € für sonstige Schäden (Sach- und Vermögensschäden), mindestens zweifach maximiert pro Versicherungsjahr. Liegt die Deckung derzeit niedriger, genügt die Erklärung eines Versicherers, im Auftragsfall eine entsprechende Versicherung abzuschließen."
+    },
+    {
+     "type": "tp-abil",
+     "description": "Technische Leistungsfähigkeit: mindestens 1 vergleichbare Referenz(en) „Generalentwässerungsplanung / Kanalsanierungskonzepte“, deren Leistungen innerhalb der letzten 10 Jahre vor Ablauf der Bewerbungsfrist abgeschlossen wurden (Referenzblatt mit Ansprechpartner des Auftraggebers)."
+    }
+   ],
+   "place_of_performance": {
+    "town": "Tiesen",
+    "postal_code": "39217",
+    "nuts": "DEE0",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false,
+   "candidates": {
+    "min": 3,
+    "max": 5
+   }
+  }
+ ],
+ "deadlines": {
+  "receipt_requests": "2023-08-10T12:30",
+  "questions": "2023-08-01",
+  "tender_validity_days": 30
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/8a5aa02a-b782-412d-eda1-93885c6f335f",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2023-002655",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

@@ -1,0 +1,112 @@
+{
+ "notice_id": "VPN-2023-004407",
+ "notice_uuid": "c3d552f5-5af6-4dd4-d022-7611d4bd0001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "UVgO"
+ },
+ "publication_date": "2023-11-10",
+ "dispatch_date": "2023-11-08",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-U-146",
+  "name": "Gemeindewerke Tieheide AöR",
+  "legal_type": "pub-undert",
+  "activity": "env",
+  "address": {
+   "street": "Am Wasserwerk 32b",
+   "postal_code": "54597",
+   "city": "Tieheide",
+   "nuts": "DEB2",
+   "country": "DEU"
+  },
+  "contact_point": "Einkauf",
+  "contact_name": "Walther Mende",
+  "email": "walther.mende@gemeindewerke-tieheide-aoer.example",
+  "phone": "+49 8134 56336",
+  "url": "https://www.gemeindewerke-tieheide-aoer.example"
+ },
+ "procedure": {
+  "id": "c3d552f5-5af6-4dd4-d022-7611d4bdbf3c",
+  "internal_id": "2023/174-V",
+  "type": "oeff",
+  "type_label": "Öffentliche Ausschreibung",
+  "regime": "UVgO",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Los 3 – Kopierpapier, Ausschreibung 2024-D-020 – Gerichtshof – Tieheide",
+  "description": "Lieferung von hochwertigem Kopierpapier (A4, 80 g/m², 1000-Blatt-Packungen) für den Gerichtshof Tieheide von Januar bis Dezember 2023.",
+  "nature": "supplies",
+  "main_cpv": {
+   "code": "30192000",
+   "label": "Büroartikel"
+  },
+  "additional_cpv": [
+   {
+    "code": "30197630",
+    "label": "Druckpapier"
+   }
+  ],
+  "estimated_value": null,
+  "place_of_performance": {
+   "town": "Tieheide",
+   "postal_code": "54597",
+   "nuts": "DEB2",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": null,
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 100
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Tieheide",
+    "postal_code": "54597",
+    "nuts": "DEB2",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false
+  }
+ ],
+ "deadlines": {
+  "receipt_tenders": "2023-12-05T14:30",
+  "questions": "2023-11-28",
+  "tender_validity_days": 45
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/c3d552f5-5af6-4dd4-d022-7611d4bdbf3c",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2023-004407",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

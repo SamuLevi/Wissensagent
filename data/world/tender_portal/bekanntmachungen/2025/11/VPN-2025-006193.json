@@ -1,0 +1,107 @@
+{
+ "notice_id": "VPN-2025-006193",
+ "notice_uuid": "f1c1597c-9347-4495-adf1-a368504d0001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "VOB/A"
+ },
+ "publication_date": "2025-11-17",
+ "dispatch_date": "2025-11-16",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-035",
+  "name": "Gemeinde Ilmholz",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Kanalstraße 76",
+   "postal_code": "06268",
+   "city": "Ilmholz",
+   "nuts": "DEE0",
+   "country": "DEU"
+  },
+  "contact_point": "Zentrale Vergabestelle",
+  "contact_name": "Cosimo Nette",
+  "email": "cosimo.nette@ilmholz.example",
+  "phone": "+49 5448 956194",
+  "url": "https://www.ilmholz.example"
+ },
+ "procedure": {
+  "id": "f1c1597c-9347-4495-adf1-a368504d44f2",
+  "internal_id": "2025/242-V",
+  "type": "oeff",
+  "type_label": "Öffentliche Ausschreibung",
+  "regime": "VOB/A",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Vergabe 2025/02 – Los 4: Schachtsanierung West Ilmholz",
+  "description": "Sanierung von 8 Schachtanlagen, inkl. Dichtheits- und Belastungsprüfung, Frist 9 Wochen.",
+  "nature": "works",
+  "main_cpv": {
+   "code": "45232410",
+   "label": "Kanalisationsarbeiten"
+  },
+  "additional_cpv": [],
+  "estimated_value": null,
+  "place_of_performance": {
+   "town": "Ilmholz",
+   "postal_code": "06268",
+   "nuts": "DEE0",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": null,
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 100
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Ilmholz",
+    "postal_code": "06268",
+    "nuts": "DEE0",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false
+  }
+ ],
+ "deadlines": {
+  "receipt_tenders": "2025-12-08T12:00",
+  "questions": "2025-11-28",
+  "tender_validity_days": 45
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/f1c1597c-9347-4495-adf1-a368504d44f2",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2025-006193",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

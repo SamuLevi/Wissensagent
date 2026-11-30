@@ -1,0 +1,154 @@
+{
+ "notice_id": "VPN-2023-002607",
+ "notice_uuid": "7523ee04-c42c-4e50-b883-959e56290001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "UVgO"
+ },
+ "publication_date": "2023-07-14",
+ "dispatch_date": "2023-07-13",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-U-080",
+  "name": "Stadtwerke Hollfurt GmbH",
+  "legal_type": "pub-undert",
+  "activity": "env",
+  "address": {
+   "street": "Feldweg 132",
+   "postal_code": "15868",
+   "city": "Hollfurt",
+   "nuts": "DE40",
+   "country": "DEU"
+  },
+  "contact_point": "Einkauf",
+  "contact_name": "Hajo Schleich",
+  "email": "hajo.schleich@stadtwerke-hollfurt.example",
+  "phone": "+49 7722 292222",
+  "url": "https://www.stadtwerke-hollfurt.example"
+ },
+ "procedure": {
+  "id": "7523ee04-c42c-4e50-b883-959e56297d52",
+  "internal_id": "ZV23227",
+  "type": "verh-tw",
+  "type_label": "Verhandlungsvergabe mit Teilnahmewettbewerb",
+  "regime": "UVgO",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Fortschreibung des Generalentwässerungsplans Hollfurt",
+  "description": "Gegenstand: Bestandsaufnahme, hydrodynamische Kanalnetzberechnung, Zustandsbewertung und Sanierungs-/Maßnahmenkonzept. Geplanter Leistungsbeginn: 11/2023.",
+  "nature": "services",
+  "main_cpv": {
+   "code": "71800000",
+   "label": "Beratung im Bereich Wasserversorgung und Abfallentsorgung"
+  },
+  "additional_cpv": [
+   {
+    "code": "90712000",
+    "label": "Umweltplanung"
+   }
+  ],
+  "estimated_value": null,
+  "place_of_performance": {
+   "town": "Hollfurt",
+   "postal_code": "15868",
+   "nuts": "DE40",
+   "country": "DEU"
+  },
+  "duration": {
+   "start": "2023-11-02",
+   "months": 48
+  }
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": null,
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Honorar",
+     "weight": 60
+    },
+    {
+     "type": "quality",
+     "name": "Konzept zur Termin- und Kostensicherheit",
+     "weight": 5
+    },
+    {
+     "type": "quality",
+     "name": "Qualifikation und Erfahrung des Projektteams",
+     "weight": 30
+    },
+    {
+     "type": "quality",
+     "name": "Qualifikation und Erfahrung des Projektleiters",
+     "weight": 5
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eintragung in das Berufs- oder Handelsregister bzw. Nachweis der Berufszulassung; Eigenerklärung zu Ausschlussgründen nach §§ 123, 124 GWB."
+    },
+    {
+     "type": "ef-stand",
+     "description": "Wirtschaftliche Leistungsfähigkeit: Gesamtumsatz (netto) in jedem der letzten drei abgeschlossenen Geschäftsjahre mindestens 1.000.000 €."
+    },
+    {
+     "type": "ef-stand",
+     "description": "Berufshaftpflichtversicherung mit Deckungssummen von mindestens 3.000.000 € für Personenschäden und 1.500.000 € für sonstige Schäden (Sach- und Vermögensschäden), mindestens zweifach maximiert pro Versicherungsjahr. Liegt die Deckung derzeit niedriger, genügt die Erklärung eines Versicherers, im Auftragsfall eine entsprechende Versicherung abzuschließen."
+    },
+    {
+     "type": "tp-abil",
+     "description": "Technische Leistungsfähigkeit: mindestens 2 vergleichbare Referenz(en) „Generalentwässerungsplanung / Kanalsanierungskonzepte“ mit mindestens 150 km, deren Leistungen innerhalb der letzten 5 Jahre vor Ablauf der Bewerbungsfrist abgeschlossen wurden (Referenzblatt mit Ansprechpartner des Auftraggebers)."
+    },
+    {
+     "type": "tp-abil",
+     "description": "Projektleitung mit mindestens 8 Jahren Berufserfahrung im Bereich der Siedlungswasserwirtschaft (Abwasser) (Lebenslauf)."
+    },
+    {
+     "type": "tp-abil",
+     "description": "Zertifikat „Geprüfte/r Kanalsanierungsberater/in“ (oder gleichwertig) für die Projektleitung."
+    }
+   ],
+   "place_of_performance": {
+    "town": "Hollfurt",
+    "postal_code": "15868",
+    "nuts": "DE40",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false,
+   "candidates": {
+    "min": 3,
+    "max": 5
+   }
+  }
+ ],
+ "deadlines": {
+  "receipt_requests": "2023-08-07T12:00",
+  "questions": "2023-07-28",
+  "tender_validity_days": 30
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/7523ee04-c42c-4e50-b883-959e56297d52",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2023-002607",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

@@ -1,0 +1,43 @@
+Message-ID: <3d3cd17fb7a04ed8.b-m-sup-00362-r@wartio.example>
+Date: Thu, 24 Sep 2026 09:00:01 +0200
+From: Wartio Support <support@wartio.example>
+To: Witold =?utf-8?q?D=C3=B6rschner?=
+ <witold.doerschner@schaefer-facility-services.example>
+Subject: AW: Urgent: API 500/503 Errors on schaefer-fs.app.wartio.example
+In-Reply-To:
+ <2d0f734a347ab157.b-m-sup-00362@schaefer-facility-services.example>
+References:
+ <2d0f734a347ab157.b-m-sup-00362@schaefer-facility-services.example>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hallo Witold,
+
+vielen Dank f=C3=BCr Ihre Nachricht. Wir haben dazu ein Ticket angelegt: http=
+s://support.wartio.example/wartio/support/issues/2408
+
+Viele Gr=C3=BC=C3=9Fe
+Hannah
+Wartio Support
+
+> Hi Wartio,
+>=20
+> kurz und schmerzhaft: Wir haben Probleme.
+>=20
+> **Titel:** Intermittente API-Fehler (500/503) seit gestern Nachmittag.
+>=20
+> **Ziel-Instanz:** `schaefer-fs.app.wartio.example`
+>=20
+> **Reproduktions-Schritte:**
+> 1. =C3=96ffne die Web-App oder rufe die REST-API auf.
+> 2. F=C3=BChre eine `GET`-Anfrage gegen `/api/v1/assets` durch.
+> 3. Warte 2-3 Sekunden.
+> 4. Beobachte den Response-Code.
+>=20
+> **Erwartete Verhalten:**
+> Status `200 OK` mit JSON-Payload.
+>=20
+> **Tats=C3=A4chliches Verhalten:**
+> Willk=C3=BCrliche Mischung aus `500 Internal Server Error` und `503 Service=
+ Unavailable`. Im UI erscheint teils die generische Fehlermeldung "Some

@@ -1,0 +1,118 @@
+{
+ "notice_id": "VPN-2025-003946",
+ "notice_uuid": "ba247b2e-ff49-4f12-ec5b-14e7e4ba0001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "VOB/A"
+ },
+ "publication_date": "2025-07-17",
+ "dispatch_date": "2025-07-15",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-U-109",
+  "name": "Gemeindewerke Kettkamp AöR",
+  "legal_type": "pub-undert",
+  "activity": "env",
+  "address": {
+   "street": "Lindenallee 28a",
+   "postal_code": "31867",
+   "city": "Kettkamp",
+   "nuts": "DE92",
+   "country": "DEU"
+  },
+  "contact_point": "Einkauf",
+  "contact_name": "Irmtraud Söding",
+  "email": "irmtraud.soeding@gemeindewerke-kettkamp-aoer.example",
+  "phone": "+49 7949 779032",
+  "url": "https://www.gemeindewerke-kettkamp-aoer.example"
+ },
+ "procedure": {
+  "id": "ba247b2e-ff49-4f12-ec5b-14e7e4bacd1c",
+  "internal_id": "WV-2025-33",
+  "type": "oeff",
+  "type_label": "Öffentliche Ausschreibung",
+  "regime": "VOB/A",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Hausanschlüsse – Neubaugebiet Kettkamp – Los 5 – 2025-018",
+  "description": "Anschluss von 40 Hausanschlüssen (DWV), Ausführung vom 01. Apr. bis 31. Jul. 2025.",
+  "nature": "works",
+  "main_cpv": {
+   "code": "45232410",
+   "label": "Kanalisationsarbeiten"
+  },
+  "additional_cpv": [
+   {
+    "code": "45232411",
+    "label": "Abwasserleitungsbau"
+   }
+  ],
+  "estimated_value": {
+   "amount": 1660000,
+   "currency": "EUR"
+  },
+  "place_of_performance": {
+   "town": "Kettkamp",
+   "postal_code": "31867",
+   "nuts": "DE92",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": {
+    "amount": 1660000,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 100
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Kettkamp",
+    "postal_code": "31867",
+    "nuts": "DE92",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false
+  }
+ ],
+ "deadlines": {
+  "receipt_tenders": "2025-08-11T10:00",
+  "questions": "2025-08-01",
+  "tender_validity_days": 45
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/ba247b2e-ff49-4f12-ec5b-14e7e4bacd1c",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2025-003946",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

@@ -1,0 +1,123 @@
+{
+ "notice_id": "VPN-2024-002572",
+ "notice_uuid": "12ab4e5c-ff4a-4025-b58e-7f52360e0001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "16",
+ "legal_basis": {
+  "code": "32014L0024",
+  "national": "VgV"
+ },
+ "publication_date": "2024-05-24",
+ "dispatch_date": "2024-05-22",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-078",
+  "name": "Stadt Schwarzdorf",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Kirchstraße 118",
+   "postal_code": "64385",
+   "city": "Schwarzdorf",
+   "nuts": "DE71",
+   "country": "DEU"
+  },
+  "contact_point": "Zentrale Vergabestelle",
+  "contact_name": "Michaela van der Dussen",
+  "email": "michaela.van-der-dussen@schwarzdorf.example",
+  "phone": "+49 9937 666375",
+  "url": "https://www.schwarzdorf.example"
+ },
+ "procedure": {
+  "id": "12ab4e5c-ff4a-4025-b58e-7f52360e5d5a",
+  "internal_id": "Az. 60-206/2024",
+  "type": "open",
+  "type_label": "Offenes Verfahren",
+  "regime": "VgV",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Catering – Los S – Elternabend-Catering – Schwarzdorf – 2024/25",
+  "description": "Bereitstellung von Fingerfood- und Getränke-Paketen für Elternabende, max. 12 Veranstaltungen pro Jahr, inkl. Auf- und Abbau.",
+  "nature": "services",
+  "main_cpv": {
+   "code": "55524000",
+   "label": "Verpflegung von Schulen"
+  },
+  "additional_cpv": [
+   {
+    "code": "55523100",
+    "label": "Verpflegung von Schulen und Kitas"
+   }
+  ],
+  "estimated_value": {
+   "amount": 880000,
+   "currency": "EUR"
+  },
+  "place_of_performance": {
+   "town": "Schwarzdorf",
+   "postal_code": "64385",
+   "nuts": "DE71",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": {
+    "amount": 880000,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 80
+    },
+    {
+     "type": "quality",
+     "name": "Lieferzeit und Service",
+     "weight": 20
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Schwarzdorf",
+    "postal_code": "64385",
+    "nuts": "DE71",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false
+  }
+ ],
+ "deadlines": {
+  "receipt_tenders": "2024-07-01T12:00",
+  "questions": "2024-06-21",
+  "tender_validity_days": 90
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/12ab4e5c-ff4a-4025-b58e-7f52360e5d5a",
+  "languages": [
+   "DEU"
+  ],
+  "form": "elektronisch über die Vergabeplattform"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2024-002572",
+  "restricted": false
+ },
+ "review": {
+  "body": "Vergabekammer des Landes Hessen, Darmstadt"
+ }
+}

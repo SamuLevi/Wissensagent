@@ -1,0 +1,126 @@
+{
+ "notice_id": "VPN-2024-004057",
+ "notice_uuid": "46548ac0-a029-469f-9dff-3267fcb30001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "VOB/A"
+ },
+ "publication_date": "2024-08-16",
+ "dispatch_date": "2024-08-13",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-093",
+  "name": "Gemeinde Falkstadt",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Hauptstraße 69",
+   "postal_code": "65582",
+   "city": "Falkstadt",
+   "nuts": "DE71",
+   "country": "DEU"
+  },
+  "contact_point": "Bauamt, Sachgebiet Tiefbau",
+  "contact_name": "Irina Bloch",
+  "email": "i.bloch@falkstadt.example",
+  "phone": "+49 9440 555798",
+  "url": "https://www.falkstadt.example"
+ },
+ "procedure": {
+  "id": "46548ac0-a029-469f-9dff-3267fcb33767",
+  "internal_id": "ZV24230",
+  "type": "beschr-tw",
+  "type_label": "Beschränkte Ausschreibung mit Teilnahmewettbewerb",
+  "regime": "VOB/A",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Auftrag 2024-113 – Trockenbau Kita Falkstadt – Sanitärräume",
+  "description": "Installation von Trockenbauwänden und Deckenabhängungen in den Sanitärbereichen der Kita Falkstadt, Ausführungszeitraum 02/2024–04/2024.",
+  "nature": "works",
+  "main_cpv": {
+   "code": "45210000",
+   "label": "Bauleistungen im Hochbau"
+  },
+  "additional_cpv": [
+   {
+    "code": "45421000",
+    "label": "Bautischlerarbeiten"
+   },
+   {
+    "code": "45442100",
+    "label": "Anstricharbeiten"
+   }
+  ],
+  "estimated_value": {
+   "amount": 2290000,
+   "currency": "EUR"
+  },
+  "place_of_performance": {
+   "town": "Falkstadt",
+   "postal_code": "65582",
+   "nuts": "DE71",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": {
+    "amount": 2290000,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 100
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Falkstadt",
+    "postal_code": "65582",
+    "nuts": "DE71",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false,
+   "candidates": {
+    "min": 3,
+    "max": 6
+   }
+  }
+ ],
+ "deadlines": {
+  "receipt_requests": "2024-08-28T14:00",
+  "questions": "2024-08-21",
+  "tender_validity_days": 30
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/46548ac0-a029-469f-9dff-3267fcb33767",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2024-004057",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

@@ -1,0 +1,63 @@
+Message-ID: <2012993d11396313.b-m-sup-00690@dobes-anlagenbau.example>
+Date: Mon, 16 Oct 2023 10:00:58 +0200
+From: Fred =?utf-8?q?L=C3=B6chel?= <fred.loechel@dobes-anlagenbau.example>
+To: Wartio Support <support@wartio.example>
+Subject: Custom-Feldwerte verschwinden nach Asset-Bearbeitung
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Sehr geehrtes Wartio-Support-Team,
+
+ich habe ein problematisches Verhalten in unserer Wartio-Instanz festgestellt=
+, das dringend gekl=C3=A4rt werden muss. Bitte pr=C3=BCfen Sie den folgenden =
+Fall:
+
+Instanz-URL / Tenant: dobes-ab.app.wartio.example
+Version: Wartio 3.4.2
+Betroffene Anzahl: 1 Asset (ID: A-102938)
+
+Schritte zur Reproduktion:
+1. Im Web-Portal anmelden und zum Men=C3=BC "Assets" navigieren.
+2. Das Asset mit der ID A-102938 ausw=C3=A4hlen.
+3. Im Reiter "Details" das benutzerdefinierte Feld "Betriebsstunden" auf "150=
+0" setzen und speichern.
+4. Das Asset erneut =C3=B6ffnen und das Feld "Letzte Wartung" bearbeiten.
+5. =C3=84nderungen speichern und das Asset erneut =C3=B6ffnen.
+6. Das Feld "Betriebsstunden" pr=C3=BCfen =E2=80=93 der zuvor eingegebene Wer=
+t ist verschwunden und wird wieder leer angezeigt.
+
+Erwartetes Verhalten:
+- Nach dem Speichern der =C3=84nderungen sollten alle zuvor eingetragenen ben=
+utzerdefinierten Feldwerte erhalten bleiben.
+
+Tats=C3=A4chliches Verhalten:
+- Das benutzerdefinierte Feld "Betriebsstunden" wird nach dem zweiten Speiche=
+rvorgang geleert, obwohl keine Fehlermeldung angezeigt wird.
+
+Log-Auszug (aus dem Ticket-Datum 2023-10-16):
+```
+2023-10-16T11:42:07.123Z INFO  AssetService - UpdateAsset: ID=3DA-102938, fie=
+lds=3D{Betriebsstunden=3D1500}
+2023-10-16T11:42:08.456Z INFO  AssetService - SaveSuccess: ID=3DA-102938
+2023-10-16T11:45:12.789Z INFO  AssetService - UpdateAsset: ID=3DA-102938, fie=
+lds=3D{LetzteWartung=3D2023-09-30}
+2023-10-16T11:45:13.012Z WARN  AssetService - FieldReset: ID=3DA-102938, fiel=
+d=3DBetriebsstunden
+2023-10-16T11:45:13.015Z INFO  AssetService - SaveSuccess: ID=3DA-102938
+2023-10-16T11:45:14.300Z DEBUG DB - Query executed: SELECT * FROM assets WHER=
+E id=3D'A-102938'
+```
+
+Bitte pr=C3=BCfen Sie, ob es sich um einen Bug im Backend handelt oder ob ein=
+ Konfigurationsfehler vorliegt. Wir ben=C3=B6tigen eine schnelle R=C3=BCckmel=
+dung, da das betroffene Asset regelm=C3=A4=C3=9Fig f=C3=BCr Wartungsplanung v=
+erwendet wird.
+
+Vielen Dank f=C3=BCr Ihre Unterst=C3=BCtzung.
+
+Mit freundlichen Gr=C3=BC=C3=9Fen,
+Fred L=C3=B6chel
+Leitung Service
+Dobes Anlagenbau e.K.
+Telefon: +49 5631 886312

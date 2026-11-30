@@ -1,0 +1,117 @@
+{
+ "notice_id": "VPN-2023-003509",
+ "notice_uuid": "826762fe-fba6-4624-f9aa-175b9a990001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "UVgO"
+ },
+ "publication_date": "2023-09-15",
+ "dispatch_date": "2023-09-14",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-087",
+  "name": "Stadt Osterrode",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Gewerbering 129",
+   "postal_code": "49163",
+   "city": "Osterrode",
+   "nuts": "DE94",
+   "country": "DEU"
+  },
+  "contact_point": "Zentrale Vergabestelle",
+  "contact_name": "Konstanze Gertz",
+  "email": "konstanze.gertz@osterrode.example",
+  "phone": "+49 3832 945616",
+  "url": "https://www.osterrode.example"
+ },
+ "procedure": {
+  "id": "826762fe-fba6-4624-f9aa-175b9a99c3c9",
+  "internal_id": "VgSt-2023-214",
+  "type": "oeff",
+  "type_label": "Öffentliche Ausschreibung",
+  "regime": "UVgO",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Vg.-Nr. 2024/10 – Steuerberatung für kommunale Sondervermögen, Los E, Rosenstraße",
+  "description": "Prüfung und Beratung der Sondervermögen der Stadt Osterrode für das Jahr 2023. Bericht bis 31.10.2023.",
+  "nature": "services",
+  "main_cpv": {
+   "code": "79100000",
+   "label": "Rechtsberatung"
+  },
+  "additional_cpv": [
+   {
+    "code": "79411000",
+    "label": "Allgemeine Managementberatung"
+   }
+  ],
+  "estimated_value": null,
+  "place_of_performance": {
+   "town": "Osterrode",
+   "postal_code": "49163",
+   "nuts": "DE94",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": null,
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 50
+    },
+    {
+     "type": "quality",
+     "name": "Qualifikation des eingesetzten Personals",
+     "weight": 50
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Osterrode",
+    "postal_code": "49163",
+    "nuts": "DE94",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false
+  }
+ ],
+ "deadlines": {
+  "receipt_tenders": "2023-10-09T10:00",
+  "questions": "2023-09-29",
+  "tender_validity_days": 90
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/826762fe-fba6-4624-f9aa-175b9a99c3c9",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2023-003509",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

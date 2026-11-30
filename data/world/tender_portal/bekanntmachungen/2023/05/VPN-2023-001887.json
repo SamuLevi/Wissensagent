@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2023-001887",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "29",
+ "publication_date": "2023-05-30",
+ "language": "DEU",
+ "related_notice": "VPN-2023-000826",
+ "buyer": {
+  "org_id": "ORG-U-032",
+  "name": "Stadtwerke Brunhorst GmbH",
+  "email": "jasmina.scheibe@stadtwerke-brunhorst.example"
+ },
+ "procedure": {
+  "id": "f8a6c875-3daa-435e-ad0f-257d75992b97",
+  "internal_id": "ZV23063",
+  "type": "neg-w-call",
+  "type_label": "Verhandlungsverfahren mit Teilnahmewettbewerb"
+ },
+ "contract": {
+  "title": "HOAI 2023 – Objektplanung Feuerwehrhaus Brunhorst – Los 3, VN 2023-03",
+  "main_cpv": {
+   "code": "71221000",
+   "label": "Dienstleistungen von Architekturbüros für Gebäude"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2023-05-06",
+  "tenders_received": 2,
+  "winner": {
+   "org_id": "ORG-C_OPS-F-T075",
+   "name": "Rüter Architekten KG",
+   "city": "Brunhorst",
+   "sme": true
+  },
+  "contract_value": {
+   "amount": 297000,
+   "currency": "EUR"
+  }
+ }
+}

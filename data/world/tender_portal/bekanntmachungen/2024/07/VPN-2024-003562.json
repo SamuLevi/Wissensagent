@@ -1,0 +1,123 @@
+{
+ "notice_id": "VPN-2024-003562",
+ "notice_uuid": "80e182ae-9616-4062-f1a0-fc0c10380001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "16",
+ "legal_basis": {
+  "code": "32014L0024",
+  "national": "VgV"
+ },
+ "publication_date": "2024-07-17",
+ "dispatch_date": "2024-07-16",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-U-007",
+  "name": "Stadtwerke Brunstadt GmbH",
+  "legal_type": "pub-undert",
+  "activity": "env",
+  "address": {
+   "street": "Gewerbering 120",
+   "postal_code": "45475",
+   "city": "Brunstadt",
+   "nuts": "DEA1",
+   "country": "DEU"
+  },
+  "contact_point": "Einkauf",
+  "contact_name": "Arndt Mielcarek",
+  "email": "a.mielcarek@stadtwerke-brunstadt.example",
+  "phone": "+49 8798 820284",
+  "url": "https://www.stadtwerke-brunstadt.example"
+ },
+ "procedure": {
+  "id": "80e182ae-9616-4062-f1a0-fc0c10383909",
+  "internal_id": "Az. 60-097/2024",
+  "type": "open",
+  "type_label": "Offenes Verfahren",
+  "regime": "VgV",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Los 6 – Toner-Nachschub für Multifunktionsgeräte, Objekt Südgebäude Brunstadt",
+  "description": "Je 1 500 Stück Schwarz- und Farbtoner, Lieferungen halbjährlich bis Ende 2024.",
+  "nature": "supplies",
+  "main_cpv": {
+   "code": "30192000",
+   "label": "Büroartikel"
+  },
+  "additional_cpv": [
+   {
+    "code": "30197630",
+    "label": "Druckpapier"
+   }
+  ],
+  "estimated_value": {
+   "amount": 232000,
+   "currency": "EUR"
+  },
+  "place_of_performance": {
+   "town": "Brunstadt",
+   "postal_code": "45475",
+   "nuts": "DEA1",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": {
+    "amount": 232000,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 70
+    },
+    {
+     "type": "quality",
+     "name": "Nachhaltigkeit",
+     "weight": 30
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Brunstadt",
+    "postal_code": "45475",
+    "nuts": "DEA1",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false
+  }
+ ],
+ "deadlines": {
+  "receipt_tenders": "2024-08-27T12:00",
+  "questions": "2024-08-20",
+  "tender_validity_days": 90
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/80e182ae-9616-4062-f1a0-fc0c10383909",
+  "languages": [
+   "DEU"
+  ],
+  "form": "elektronisch über die Vergabeplattform"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2024-003562",
+  "restricted": false
+ },
+ "review": {
+  "body": "Vergabekammer Westfalen, Münster"
+ }
+}

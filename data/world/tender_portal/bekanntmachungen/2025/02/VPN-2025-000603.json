@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2025-000603",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "29",
+ "publication_date": "2025-02-06",
+ "language": "DEU",
+ "related_notice": "VPN-2024-004795",
+ "buyer": {
+  "org_id": "ORG-M-006",
+  "name": "Stadt Schwarzborn",
+  "email": "p.preiss@schwarzborn.example"
+ },
+ "procedure": {
+  "id": "0af3f922-a0b8-44dc-92d5-6c3d3620909b",
+  "internal_id": "2024/214-V",
+  "type": "neg-w-call",
+  "type_label": "Verhandlungsverfahren mit Teilnahmewettbewerb"
+ },
+ "contract": {
+  "title": "Neubau Trinkwasserbehälter Schwarzborn (4.000 m³)",
+  "main_cpv": {
+   "code": "71322000",
+   "label": "Planung von Ingenieurbauwerken (Tiefbau)"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2025-01-27",
+  "tenders_received": 9,
+  "winner": {
+   "org_id": "ORG-CC-04",
+   "name": "Kessel + Rohlfing Beratende Ingenieure PartGmbB",
+   "city": "Wesfeld",
+   "sme": false
+  },
+  "contract_value": {
+   "amount": 254000,
+   "currency": "EUR"
+  }
+ }
+}

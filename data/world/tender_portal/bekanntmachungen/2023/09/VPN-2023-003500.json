@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2023-003500",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "29",
+ "publication_date": "2023-09-15",
+ "language": "DEU",
+ "related_notice": "VPN-2023-002074",
+ "buyer": {
+  "org_id": "ORG-M-017",
+  "name": "Gemeinde Elsborn",
+  "email": "h.kobelt@elsborn.example"
+ },
+ "procedure": {
+  "id": "651243c2-b25e-45c4-926a-ed6e153d0485",
+  "internal_id": "VgSt-2023-086",
+  "type": "neg-w-call",
+  "type_label": "Verhandlungsverfahren mit Teilnahmewettbewerb"
+ },
+ "contract": {
+  "title": "Vg-2023/215 – Ökostrom für kommunale Abnahmestellen, Objekt Schulzentrum Elsborn",
+  "main_cpv": {
+   "code": "09310000",
+   "label": "Elektrizität"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2023-09-07",
+  "tenders_received": 5,
+  "winner": {
+   "org_id": "ORG-C_OPS-F-T184",
+   "name": "Hilmer Handel und Service KG",
+   "city": "Elsborn",
+   "sme": true
+  },
+  "contract_value": {
+   "amount": 566000,
+   "currency": "EUR"
+  }
+ }
+}

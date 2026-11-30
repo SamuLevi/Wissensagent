@@ -1,0 +1,127 @@
+{
+ "notice_id": "VPN-2023-002767",
+ "notice_uuid": "913bc559-c7aa-4c99-9d5d-55bed17d0001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "16",
+ "legal_basis": {
+  "code": "32014L0024",
+  "national": "VgV"
+ },
+ "publication_date": "2023-07-24",
+ "dispatch_date": "2023-07-23",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-121",
+  "name": "Stadt Dernborn",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Schulstraße 129",
+   "postal_code": "38489",
+   "city": "Dernborn",
+   "nuts": "DE91",
+   "country": "DEU"
+  },
+  "contact_point": "Bauamt, Sachgebiet Tiefbau",
+  "contact_name": "Andrzej Reuter",
+  "email": "andrzej.reuter@dernborn.example",
+  "phone": "+49 8102 499369",
+  "url": "https://www.dernborn.example"
+ },
+ "procedure": {
+  "id": "913bc559-c7aa-4c99-9d5d-55bed17d5d29",
+  "internal_id": "VgSt-2023-050",
+  "type": "open",
+  "type_label": "Offenes Verfahren",
+  "regime": "VgV",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Los 2 – Serverhardware für Rechenzentrum Dernborn – Auftragsnummer 2023-02",
+  "description": "Bereitstellung von 12 Rack-Servern inkl. Installation und Grundwartung für die Dauer von fünf Jahren.",
+  "nature": "supplies",
+  "main_cpv": {
+   "code": "30213000",
+   "label": "Personalcomputer"
+  },
+  "additional_cpv": [
+   {
+    "code": "32420000",
+    "label": "Netzwerkausrüstung"
+   },
+   {
+    "code": "30213200",
+    "label": "Tablet-Computer"
+   }
+  ],
+  "estimated_value": {
+   "amount": 491000,
+   "currency": "EUR"
+  },
+  "place_of_performance": {
+   "town": "Dernborn",
+   "postal_code": "38489",
+   "nuts": "DE91",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": {
+    "amount": 491000,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 60
+    },
+    {
+     "type": "quality",
+     "name": "Qualität des Konzepts",
+     "weight": 40
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Dernborn",
+    "postal_code": "38489",
+    "nuts": "DE91",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false
+  }
+ ],
+ "deadlines": {
+  "receipt_tenders": "2023-08-29T14:00",
+  "questions": "2023-08-18",
+  "tender_validity_days": 45
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/913bc559-c7aa-4c99-9d5d-55bed17d5d29",
+  "languages": [
+   "DEU"
+  ],
+  "form": "elektronisch über die Vergabeplattform"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2023-002767",
+  "restricted": false
+ },
+ "review": {
+  "body": "Vergabekammer Niedersachsen, Lüneburg"
+ }
+}

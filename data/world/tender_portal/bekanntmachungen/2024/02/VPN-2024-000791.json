@@ -1,0 +1,147 @@
+{
+ "notice_id": "VPN-2024-000791",
+ "notice_uuid": "740f4846-0aa5-48b1-8da5-c89bbd260001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "Sektorenauftraggeber (unterschwellig)"
+ },
+ "publication_date": "2024-02-16",
+ "dispatch_date": "2024-02-14",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-U-096",
+  "name": "Gemeindewerke Gersloh AöR",
+  "legal_type": "pub-undert",
+  "activity": "water",
+  "address": {
+   "street": "Schulstraße 68",
+   "postal_code": "15345",
+   "city": "Gersloh",
+   "nuts": "DE40",
+   "country": "DEU"
+  },
+  "contact_point": "Einkauf",
+  "contact_name": "Gesine Römer",
+  "email": "gesine.roemer@gemeindewerke-gersloh-aoer.example",
+  "phone": "+49 7811 47572",
+  "url": "https://www.gemeindewerke-gersloh-aoer.example"
+ },
+ "procedure": {
+  "id": "740f4846-0aa5-48b1-8da5-c89bbd263f1e",
+  "internal_id": "ZV24102",
+  "type": "sekt-neg",
+  "type_label": "Verhandlungsverfahren mit Teilnahmewettbewerb (Sektorenauftraggeber, unterhalb EU-Schwellenwert)",
+  "regime": "Sektorenauftraggeber (unterschwellig)",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Ertüchtigung Wasserwerk Gersloh – Objektplanung und Technische Ausrüstung",
+  "description": "Gegenstand: Objektplanung Ingenieurbauwerke und Technische Ausrüstung (Anlagengruppe 7 verfahrenstechnische Anlagen). Leistungsphasen 1-9 HOAI; beauftragt werden zunächst die LPH 1-4, weitere Leistungsphasen stufenweise. Geplanter Leistungsbeginn: 05/2024.",
+  "nature": "services",
+  "main_cpv": {
+   "code": "71322000",
+   "label": "Planung von Ingenieurbauwerken (Tiefbau)"
+  },
+  "additional_cpv": [
+   {
+    "code": "71320000",
+    "label": "Planungsleistungen im Bauwesen"
+   },
+   {
+    "code": "71800000",
+    "label": "Beratung im Bereich Wasserversorgung und Abfallentsorgung"
+   }
+  ],
+  "estimated_value": {
+   "amount": 421000,
+   "currency": "EUR"
+  },
+  "place_of_performance": {
+   "town": "Gersloh",
+   "postal_code": "15345",
+   "nuts": "DE40",
+   "country": "DEU"
+  },
+  "duration": {
+   "start": "2024-05-24",
+   "months": 12
+  }
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": {
+    "amount": 421000,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Honorar",
+     "weight": 50
+    },
+    {
+     "type": "quality",
+     "name": "Konzept zur Termin- und Kostensicherheit",
+     "weight": 10
+    },
+    {
+     "type": "quality",
+     "name": "Qualifikation und Erfahrung des Projektleiters",
+     "weight": 40
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eintragung in das Berufs- oder Handelsregister bzw. Nachweis der Berufszulassung; Eigenerklärung zu Ausschlussgründen nach §§ 123, 124 GWB."
+    },
+    {
+     "type": "ef-stand",
+     "description": "Berufshaftpflichtversicherung mit Deckungssummen von mindestens 2.000.000 € für Personenschäden und 1.500.000 € für sonstige Schäden (Sach- und Vermögensschäden), mindestens zweifach maximiert pro Versicherungsjahr. Liegt die Deckung derzeit niedriger, genügt die Erklärung eines Versicherers, im Auftragsfall eine entsprechende Versicherung abzuschließen."
+    },
+    {
+     "type": "tp-abil",
+     "description": "Technische Leistungsfähigkeit: mindestens 3 vergleichbare Referenz(en) „Planung Wasserwerke/Aufbereitungsanlagen“ mit mindestens 5000 m³/d, deren Leistungen innerhalb der letzten 10 Jahre vor Ablauf der Bewerbungsfrist abgeschlossen wurden (Referenzblatt mit Ansprechpartner des Auftraggebers)."
+    }
+   ],
+   "place_of_performance": {
+    "town": "Gersloh",
+    "postal_code": "15345",
+    "nuts": "DE40",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false,
+   "candidates": {
+    "min": 3,
+    "max": 5
+   }
+  }
+ ],
+ "deadlines": {
+  "receipt_requests": "2024-03-12T10:00",
+  "questions": "2024-03-01",
+  "tender_validity_days": 60
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/740f4846-0aa5-48b1-8da5-c89bbd263f1e",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2024-000791",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

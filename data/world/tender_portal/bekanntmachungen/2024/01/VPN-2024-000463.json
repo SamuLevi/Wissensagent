@@ -1,0 +1,112 @@
+{
+ "notice_id": "VPN-2024-000463",
+ "notice_uuid": "dc31eec5-1e83-4972-a740-0d4e42ca0001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "UVgO"
+ },
+ "publication_date": "2024-01-31",
+ "dispatch_date": "2024-01-28",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-U-120",
+  "name": "Gemeindewerke Oldenborn AöR",
+  "legal_type": "pub-undert",
+  "activity": "env",
+  "address": {
+   "street": "Lindenallee 11b",
+   "postal_code": "06925",
+   "city": "Oldenborn",
+   "nuts": "DEE0",
+   "country": "DEU"
+  },
+  "contact_point": "Leitung Wasserversorgung",
+  "contact_name": "Anne Karz",
+  "email": "a.karz@gemeindewerke-oldenborn-aoer.example",
+  "phone": "+49 3224 348940",
+  "url": "https://www.gemeindewerke-oldenborn-aoer.example"
+ },
+ "procedure": {
+  "id": "dc31eec5-1e83-4972-a740-0d4e42ca19f9",
+  "internal_id": "VgSt-2024-147",
+  "type": "oeff",
+  "type_label": "Öffentliche Ausschreibung",
+  "regime": "UVgO",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Softwarelizenz – Dokumentenmanagement – Los 4 – Ausschreibung 2024/190 – Stadtpark",
+  "description": "Lizenz für ein Dokumentenmanagementsystem mit Versionierung und rechtssicherer Archivierung. 200 Nutzer, Support bis Ende 2024+1.",
+  "nature": "services",
+  "main_cpv": {
+   "code": "48000000",
+   "label": "Softwarepaket und Informationssysteme"
+  },
+  "additional_cpv": [
+   {
+    "code": "48311000",
+    "label": "Dokumentenverwaltungssoftware"
+   }
+  ],
+  "estimated_value": null,
+  "place_of_performance": {
+   "town": "Oldenborn",
+   "postal_code": "06925",
+   "nuts": "DEE0",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": null,
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 100
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Oldenborn",
+    "postal_code": "06925",
+    "nuts": "DEE0",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false
+  }
+ ],
+ "deadlines": {
+  "receipt_tenders": "2024-02-15T10:00",
+  "questions": "2024-02-07",
+  "tender_validity_days": 30
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/dc31eec5-1e83-4972-a740-0d4e42ca19f9",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2024-000463",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

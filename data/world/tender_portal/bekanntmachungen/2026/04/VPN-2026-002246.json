@@ -1,0 +1,116 @@
+{
+ "notice_id": "VPN-2026-002246",
+ "notice_uuid": "d89f14fd-7d14-4ae9-de89-36aea5db0001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "UVgO"
+ },
+ "publication_date": "2026-04-01",
+ "dispatch_date": "2026-03-30",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-V-114",
+  "name": "Trink- und Abwasserverband Varnstedt",
+  "legal_type": "pub-undert",
+  "activity": "env",
+  "address": {
+   "street": "Kirchstraße 137",
+   "postal_code": "94227",
+   "city": "Varnstedt",
+   "nuts": "DE22",
+   "country": "DEU"
+  },
+  "contact_point": "Betriebsleiter/in",
+  "contact_name": "Rudi Gröttner",
+  "email": "r.groettner@trink--und-abwasserverband-varnstedt.example",
+  "phone": "+49 3931 98587",
+  "url": "https://www.trink--und-abwasserverband-varnstedt.example"
+ },
+ "procedure": {
+  "id": "d89f14fd-7d14-4ae9-de89-36aea5db5e23",
+  "internal_id": "Az. 60-129/2026",
+  "type": "beschr-tw",
+  "type_label": "Beschränkte Ausschreibung mit Teilnahmewettbewerb",
+  "regime": "UVgO",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Vergabe 2026/0456 – Lieferung von Tauchmotorpumpen, Los 1, Hauptstraße – Varnstedt",
+  "description": "Beschaffung von 12 Tauchmotorpumpen für den Einsatz in der Wasseraufbereitung, Lieferfrist bis 30.06.2026.",
+  "nature": "supplies",
+  "main_cpv": {
+   "code": "42122000",
+   "label": "Pumpen"
+  },
+  "additional_cpv": [],
+  "estimated_value": null,
+  "place_of_performance": {
+   "town": "Varnstedt",
+   "postal_code": "94227",
+   "nuts": "DE22",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": null,
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 50
+    },
+    {
+     "type": "quality",
+     "name": "Qualität des Konzepts",
+     "weight": 50
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Varnstedt",
+    "postal_code": "94227",
+    "nuts": "DE22",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false,
+   "candidates": {
+    "min": 3,
+    "max": 5
+   }
+  }
+ ],
+ "deadlines": {
+  "receipt_requests": "2026-04-13T10:30",
+  "questions": "2026-04-02",
+  "tender_validity_days": 90
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/d89f14fd-7d14-4ae9-de89-36aea5db5e23",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2026-002246",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

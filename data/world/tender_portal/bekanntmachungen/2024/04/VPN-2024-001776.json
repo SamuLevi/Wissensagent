@@ -1,0 +1,122 @@
+{
+ "notice_id": "VPN-2024-001776",
+ "notice_uuid": "a033b3d1-d34b-4aa9-fd95-d035be2e0001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "16",
+ "legal_basis": {
+  "code": "32014L0024",
+  "national": "VgV"
+ },
+ "publication_date": "2024-04-10",
+ "dispatch_date": "2024-04-07",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-104",
+  "name": "Gemeinde Lemholz",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "An der Pumpstation 130",
+   "postal_code": "53719",
+   "city": "Lemholz",
+   "nuts": "DEA2",
+   "country": "DEU"
+  },
+  "contact_point": "Bauamt, Sachgebiet Tiefbau",
+  "contact_name": "Malte Metz",
+  "email": "malte.metz@lemholz.example",
+  "phone": "+49 6263 562241",
+  "url": "https://www.lemholz.example"
+ },
+ "procedure": {
+  "id": "a033b3d1-d34b-4aa9-fd95-d035be2e1835",
+  "internal_id": "ZV24041",
+  "type": "neg-w-call",
+  "type_label": "Verhandlungsverfahren mit Teilnahmewettbewerb",
+  "regime": "VgV",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Finanzsoftware – Vg 2024-140, Los 4, Hafenweg",
+  "description": "Anschaffung von 40 Nutzerlizenzen mit Servicevertrag für das Jahr 2024.",
+  "nature": "services",
+  "main_cpv": {
+   "code": "48000000",
+   "label": "Softwarepaket und Informationssysteme"
+  },
+  "additional_cpv": [],
+  "estimated_value": {
+   "amount": 510000,
+   "currency": "EUR"
+  },
+  "place_of_performance": {
+   "town": "Lemholz",
+   "postal_code": "53719",
+   "nuts": "DEA2",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": {
+    "amount": 510000,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 70
+    },
+    {
+     "type": "quality",
+     "name": "Nachhaltigkeit",
+     "weight": 30
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Lemholz",
+    "postal_code": "53719",
+    "nuts": "DEA2",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false,
+   "candidates": {
+    "min": 3,
+    "max": 5
+   }
+  }
+ ],
+ "deadlines": {
+  "receipt_requests": "2024-04-29T12:30",
+  "questions": "2024-04-19",
+  "tender_validity_days": 60
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/a033b3d1-d34b-4aa9-fd95-d035be2e1835",
+  "languages": [
+   "DEU"
+  ],
+  "form": "elektronisch über die Vergabeplattform"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2024-001776",
+  "restricted": false
+ },
+ "review": {
+  "body": "Vergabekammer Westfalen, Münster"
+ }
+}

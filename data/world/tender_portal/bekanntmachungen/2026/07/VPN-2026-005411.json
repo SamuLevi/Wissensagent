@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2026-005411",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "29",
+ "publication_date": "2026-07-29",
+ "language": "DEU",
+ "related_notice": "VPN-2026-001704",
+ "buyer": {
+  "org_id": "ORG-U-105",
+  "name": "Stadtwerke Tiesen GmbH",
+  "email": "nico.wieloch@stadtwerke-tiesen.example"
+ },
+ "procedure": {
+  "id": "dbe0e56e-71f1-4fe7-9a6f-0fa1a6438fda",
+  "internal_id": "V 40/2026",
+  "type": "neg-w-call",
+  "type_label": "Verhandlungsverfahren mit Teilnahmewettbewerb"
+ },
+ "contract": {
+  "title": "Los 3 – Monitore für Klassenräume Tiesen – Ausschreibung 2026/06",
+  "main_cpv": {
+   "code": "30213000",
+   "label": "Personalcomputer"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2026-07-13",
+  "tenders_received": 8,
+  "winner": {
+   "org_id": "ORG-C_OPS-F-T1252",
+   "name": "Gerdes IT-Systemhaus KG",
+   "city": "Tiesen",
+   "sme": true
+  },
+  "contract_value": {
+   "amount": 705000,
+   "currency": "EUR"
+  }
+ }
+}

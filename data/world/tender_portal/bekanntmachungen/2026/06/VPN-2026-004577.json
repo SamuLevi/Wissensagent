@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2026-004577",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "29",
+ "publication_date": "2026-06-25",
+ "language": "DEU",
+ "related_notice": "VPN-2026-002542",
+ "buyer": {
+  "org_id": "ORG-U-148",
+  "name": "Stadtwerke Nieburg GmbH",
+  "email": "justina.tlustek@stadtwerke-nieburg.example"
+ },
+ "procedure": {
+  "id": "abc9923e-1203-42f1-a132-61ca816903cc",
+  "internal_id": "Az. 60-030/2026",
+  "type": "neg-w-call",
+  "type_label": "Verhandlungsverfahren mit Teilnahmewettbewerb"
+ },
+ "contract": {
+  "title": "Vg. 2026-017 – Objektplanung Neubau Kita „Waldlicht“, Los 4, Nieburg",
+  "main_cpv": {
+   "code": "71221000",
+   "label": "Dienstleistungen von Architekturbüros für Gebäude"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2026-06-10",
+  "tenders_received": 2,
+  "winner": {
+   "org_id": "ORG-C_OPS-F-T1218",
+   "name": "Dreyer Architekten GmbH",
+   "city": "Tierode",
+   "sme": true
+  },
+  "contract_value": {
+   "amount": 537000,
+   "currency": "EUR"
+  }
+ }
+}

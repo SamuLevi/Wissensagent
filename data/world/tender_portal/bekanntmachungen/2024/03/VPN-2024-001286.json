@@ -1,0 +1,121 @@
+{
+ "notice_id": "VPN-2024-001286",
+ "notice_uuid": "3a589d4c-c2d0-4e35-cf11-5d0334360001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "UVgO"
+ },
+ "publication_date": "2024-03-14",
+ "dispatch_date": "2024-03-12",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-117",
+  "name": "Gemeinde Brethof",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Schulstraße 140",
+   "postal_code": "49448",
+   "city": "Brethof",
+   "nuts": "DE94",
+   "country": "DEU"
+  },
+  "contact_point": "Zentrale Vergabestelle",
+  "contact_name": "Diethelm Gotthard",
+  "email": "diethelm.gotthard@brethof.example",
+  "phone": "+49 2032 898920",
+  "url": "https://www.brethof.example"
+ },
+ "procedure": {
+  "id": "3a589d4c-c2d0-4e35-cf11-5d033436912e",
+  "internal_id": "ZV24014",
+  "type": "verh-tw",
+  "type_label": "Verhandlungsvergabe mit Teilnahmewettbewerb",
+  "regime": "UVgO",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Los 3 – Energiemanagement-Audit für das kommunale Klinikum Brethof (2024-19)",
+  "description": "Durchführung eines Audits, Definition von Kennzahlen und Erstellung eines Maßnahmenplans zur Reduktion des Energieverbrauchs.",
+  "nature": "services",
+  "main_cpv": {
+   "code": "71314300",
+   "label": "Energieeffizienzberatung"
+  },
+  "additional_cpv": [
+   {
+    "code": "71314000",
+    "label": "Energie und zugehörige Leistungen"
+   }
+  ],
+  "estimated_value": null,
+  "place_of_performance": {
+   "town": "Brethof",
+   "postal_code": "49448",
+   "nuts": "DE94",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": null,
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 80
+    },
+    {
+     "type": "quality",
+     "name": "Lieferzeit und Service",
+     "weight": 20
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Brethof",
+    "postal_code": "49448",
+    "nuts": "DE94",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false,
+   "candidates": {
+    "min": 3,
+    "max": 5
+   }
+  }
+ ],
+ "deadlines": {
+  "receipt_requests": "2024-04-08T10:30",
+  "questions": "2024-03-28",
+  "tender_validity_days": 90
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/3a589d4c-c2d0-4e35-cf11-5d033436912e",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2024-001286",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

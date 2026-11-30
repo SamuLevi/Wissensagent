@@ -1,0 +1,122 @@
+{
+ "notice_id": "VPN-2025-004745",
+ "notice_uuid": "7e89456e-1bfe-4887-e085-52d6589b0001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "UVgO"
+ },
+ "publication_date": "2025-09-03",
+ "dispatch_date": "2025-08-31",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-020",
+  "name": "Gemeinde Bretdorf",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Mühlenweg 75",
+   "postal_code": "19399",
+   "city": "Bretdorf",
+   "nuts": "DE40",
+   "country": "DEU"
+  },
+  "contact_point": "Bauamt, Sachgebiet Tiefbau",
+  "contact_name": "Flora Trommler",
+  "email": "flora.trommler@bretdorf.example",
+  "phone": "+49 2328 880926",
+  "url": "https://www.bretdorf.example"
+ },
+ "procedure": {
+  "id": "7e89456e-1bfe-4887-e085-52d6589bf2e4",
+  "internal_id": "2025/182-V",
+  "type": "beschr-tw",
+  "type_label": "Beschränkte Ausschreibung mit Teilnahmewettbewerb",
+  "regime": "UVgO",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Dichtheitsprüfung 2025/013 – Sportkomplex Bretdorf – Los H",
+  "description": "Dichtheitsprüfung der Abwasseranlagen des Sportkomplexes, 10 Messpunkte, Ergebnis bis 10.08.2025.",
+  "nature": "services",
+  "main_cpv": {
+   "code": "90491000",
+   "label": "Inspektion von Abwasserkanälen"
+  },
+  "additional_cpv": [],
+  "estimated_value": {
+   "amount": 206000,
+   "currency": "EUR"
+  },
+  "place_of_performance": {
+   "town": "Bretdorf",
+   "postal_code": "19399",
+   "nuts": "DE40",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": {
+    "amount": 206000,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 70
+    },
+    {
+     "type": "quality",
+     "name": "Nachhaltigkeit",
+     "weight": 30
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Bretdorf",
+    "postal_code": "19399",
+    "nuts": "DE40",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false,
+   "candidates": {
+    "min": 3,
+    "max": 3
+   }
+  }
+ ],
+ "deadlines": {
+  "receipt_requests": "2025-09-09T11:30",
+  "questions": "2025-09-01",
+  "tender_validity_days": 45
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/7e89456e-1bfe-4887-e085-52d6589bf2e4",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2025-004745",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

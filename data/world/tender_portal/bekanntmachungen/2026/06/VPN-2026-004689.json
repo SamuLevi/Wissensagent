@@ -1,0 +1,121 @@
+{
+ "notice_id": "VPN-2026-004689",
+ "notice_uuid": "2bcf4bb4-8a3b-448c-a1ab-64fadae70001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "UVgO"
+ },
+ "publication_date": "2026-06-30",
+ "dispatch_date": "2026-06-29",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-U-105",
+  "name": "Stadtwerke Tiesen GmbH",
+  "legal_type": "pub-undert",
+  "activity": "env",
+  "address": {
+   "street": "Kanalstraße 96",
+   "postal_code": "39217",
+   "city": "Tiesen",
+   "nuts": "DEE0",
+   "country": "DEU"
+  },
+  "contact_point": "Einkauf",
+  "contact_name": "Nico Wieloch",
+  "email": "nico.wieloch@stadtwerke-tiesen.example",
+  "phone": "+49 2194 533483",
+  "url": "https://www.stadtwerke-tiesen.example"
+ },
+ "procedure": {
+  "id": "2bcf4bb4-8a3b-448c-a1ab-64fadae79584",
+  "internal_id": "V 31/2026",
+  "type": "interesse",
+  "type_label": "Verhandlungsvergabe – Aufforderung zur Interessenbekundung",
+  "regime": "UVgO",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Ausschreibung 2026-21/21 – Baugrunderkundung – Schulgebäude Neubau Tiesen",
+  "description": "Geotechnische Grunduntersuchung, 9 Bohrungen, Laborprüfungen, Fertigstellung bis 30.2026.",
+  "nature": "services",
+  "main_cpv": {
+   "code": "71351000",
+   "label": "Geologische Dienstleistungen"
+  },
+  "additional_cpv": [
+   {
+    "code": "90722200",
+    "label": "Umweltsanierungsmanagement"
+   }
+  ],
+  "estimated_value": null,
+  "place_of_performance": {
+   "town": "Tiesen",
+   "postal_code": "39217",
+   "nuts": "DEE0",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": null,
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 80
+    },
+    {
+     "type": "quality",
+     "name": "Nachhaltigkeit",
+     "weight": 20
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Tiesen",
+    "postal_code": "39217",
+    "nuts": "DEE0",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false,
+   "candidates": {
+    "min": 3,
+    "max": 5
+   }
+  }
+ ],
+ "deadlines": {
+  "receipt_requests": "2026-07-13T14:30",
+  "questions": "2026-07-03",
+  "tender_validity_days": 45
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/2bcf4bb4-8a3b-448c-a1ab-64fadae79584",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2026-004689",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

@@ -1,0 +1,27 @@
+Message-ID: <de72aa3316d50e3d.a-mw-003555@vosskamp-pumpen.example>
+Date: Thu, 20 Jul 2023 15:03:00 +0200
+From:
+ Nadine =?utf-8?q?W=C3=B6stmann?= <nadine.woestmann@vosskamp-pumpen.example>
+To: Christoph Striebitz <christoph.striebitz@vosskamp-pumpen.example>
+Subject: Wartio: Erfassung & Synchronisation
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hallo Christoph,
+
+bitte pr=C3=BCfe folgende Punkte im Wartio-System:
+
+=E2=80=A2 Doppelte Zeiterfassung: Synchronisiere die Lokaldaten mit dem Serve=
+r, um Konflikte bei der Aufl=C3=B6sung der Zeitstempel (ISO 8601) zu vermeide=
+n.
+=E2=80=A2 Offline-Synchronisation: Teste den Reconnect-Modus bei Signalverlus=
+t > 2 min. Die Daten=C3=BCbertragung muss atomar abgeschlossen werden, um Dat=
+enverlust zu verhindern.
+=E2=80=A2 Verifikation: Stelle sicher, dass die Projektcodes korrekt zugeordn=
+et sind.
+
+Bitte best=C3=A4tige die Erfolgsmeldung.
+
+Mit freundlichen Gr=C3=BC=C3=9Fen
+Nadine W=C3=B6stmann

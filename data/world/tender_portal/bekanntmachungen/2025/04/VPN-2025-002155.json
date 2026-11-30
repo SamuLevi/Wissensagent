@@ -1,0 +1,113 @@
+{
+ "notice_id": "VPN-2025-002155",
+ "notice_uuid": "0efae7e4-3c24-423c-99b8-5b2640900001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "UVgO"
+ },
+ "publication_date": "2025-04-22",
+ "dispatch_date": "2025-04-21",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-143",
+  "name": "Gemeinde Tannhorst",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Marktplatz 18",
+   "postal_code": "07616",
+   "city": "Tannhorst",
+   "nuts": "DEG0",
+   "country": "DEU"
+  },
+  "contact_point": "Bauamt, Sachgebiet Tiefbau",
+  "contact_name": "Birgitta Schlosser",
+  "email": "birgitta.schlosser@tannhorst.example",
+  "phone": "+49 4430 69489",
+  "url": "https://www.tannhorst.example"
+ },
+ "procedure": {
+  "id": "0efae7e4-3c24-423c-99b8-5b264090980c",
+  "internal_id": "VgSt-2025-007",
+  "type": "oeff",
+  "type_label": "Öffentliche Ausschreibung",
+  "regime": "UVgO",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Auftrag 2025-067 – PSA für Brandschutzteam, Objekt Westtor Tannhorst",
+  "description": "Bereitstellung von 200 kompletten Schutzausrüstungen, Lieferungen gestaffelt nach Bedarf.",
+  "nature": "supplies",
+  "main_cpv": {
+   "code": "18100000",
+   "label": "Berufskleidung"
+  },
+  "additional_cpv": [],
+  "estimated_value": {
+   "amount": 66500,
+   "currency": "EUR"
+  },
+  "place_of_performance": {
+   "town": "Tannhorst",
+   "postal_code": "07616",
+   "nuts": "DEG0",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": {
+    "amount": 66500,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 100
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Tannhorst",
+    "postal_code": "07616",
+    "nuts": "DEG0",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false
+  }
+ ],
+ "deadlines": {
+  "receipt_tenders": "2025-05-19T11:00",
+  "questions": "2025-05-09",
+  "tender_validity_days": 90
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/0efae7e4-3c24-423c-99b8-5b264090980c",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2025-002155",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

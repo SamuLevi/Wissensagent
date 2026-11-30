@@ -1,0 +1,29 @@
+{
+ "notice_id": "VPN-2023-003592",
+ "notice_type": "corr",
+ "form_type": "change",
+ "notice_subtype": "16",
+ "publication_date": "2023-09-20",
+ "language": "DEU",
+ "changed_notice": "VPN-2023-003179",
+ "buyer": {
+  "org_id": "ORG-M-117",
+  "name": "Gemeinde Brethof",
+  "email": "diethelm.gotthard@brethof.example"
+ },
+ "procedure": {
+  "id": "4a77c099-b86a-4cfc-9edb-e41c9a71715f",
+  "internal_id": "ZV23163"
+ },
+ "contract": {
+  "title": "Kanalsanierungskonzept Brethof auf Basis der TV-Inspektion"
+ },
+ "change_reason": "Änderung des geschätzten Auftragswerts",
+ "changes": [
+  {
+   "section": "contract.estimated_value",
+   "old": 225000,
+   "new": 275000
+  }
+ ]
+}

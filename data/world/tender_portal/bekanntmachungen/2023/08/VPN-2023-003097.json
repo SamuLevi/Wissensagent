@@ -1,0 +1,121 @@
+{
+ "notice_id": "VPN-2023-003097",
+ "notice_uuid": "7b40bf42-5ae0-406b-8e87-dab2d1760001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "UVgO"
+ },
+ "publication_date": "2023-08-17",
+ "dispatch_date": "2023-08-16",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-097",
+  "name": "Gemeinde Hagborn",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Bahnhofstraße 76b",
+   "postal_code": "27336",
+   "city": "Hagborn",
+   "nuts": "DE93",
+   "country": "DEU"
+  },
+  "contact_point": "Bauamt, Sachgebiet Tiefbau",
+  "contact_name": "Heinrich Schacht",
+  "email": "heinrich.schacht@hagborn.example",
+  "phone": "+49 9627 617316",
+  "url": "https://www.hagborn.example"
+ },
+ "procedure": {
+  "id": "7b40bf42-5ae0-406b-8e87-dab2d1766af0",
+  "internal_id": "Az. 60-096/2023",
+  "type": "oeff",
+  "type_label": "Öffentliche Ausschreibung",
+  "regime": "UVgO",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Kanalreinigung 2024/021 – Hauptwasserwerk Hagborn – Los P",
+  "description": "Reinigung von Hauptkanälen des Wasserwerks, 4 km, Einsatz von Rotationsschnecken, Fertigstellung bis 15.01.2023.",
+  "nature": "services",
+  "main_cpv": {
+   "code": "90491000",
+   "label": "Inspektion von Abwasserkanälen"
+  },
+  "additional_cpv": [
+   {
+    "code": "90480000",
+    "label": "Betrieb von Abwasseranlagen"
+   },
+   {
+    "code": "90470000",
+    "label": "Reinigung von Abwasserkanälen"
+   }
+  ],
+  "estimated_value": null,
+  "place_of_performance": {
+   "town": "Hagborn",
+   "postal_code": "27336",
+   "nuts": "DE93",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": null,
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 50
+    },
+    {
+     "type": "quality",
+     "name": "Lieferzeit und Service",
+     "weight": 50
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Hagborn",
+    "postal_code": "27336",
+    "nuts": "DE93",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false
+  }
+ ],
+ "deadlines": {
+  "receipt_tenders": "2023-08-30T12:00",
+  "questions": "2023-08-22",
+  "tender_validity_days": 30
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/7b40bf42-5ae0-406b-8e87-dab2d1766af0",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2023-003097",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

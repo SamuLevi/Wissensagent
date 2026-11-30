@@ -1,0 +1,121 @@
+{
+ "notice_id": "VPN-2023-003043",
+ "notice_uuid": "9fb94d64-6e4d-4d69-aa26-5af71fe70001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "UVgO"
+ },
+ "publication_date": "2023-08-11",
+ "dispatch_date": "2023-08-08",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-015",
+  "name": "Gemeinde Lohmingen",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Gewerbering 44a",
+   "postal_code": "25551",
+   "city": "Lohmingen",
+   "nuts": "DEF0",
+   "country": "DEU"
+  },
+  "contact_point": "Zentrale Vergabestelle",
+  "contact_name": "Hülya Zorbach",
+  "email": "huelya.zorbach@lohmingen.example",
+  "phone": "+49 7791 86492",
+  "url": "https://www.lohmingen.example"
+ },
+ "procedure": {
+  "id": "9fb94d64-6e4d-4d69-aa26-5af71fe76d10",
+  "internal_id": "66.1-2023-0211",
+  "type": "oeff",
+  "type_label": "Öffentliche Ausschreibung",
+  "regime": "UVgO",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Los 4 – Webseitenrelaunch – Tourismus Lohmingen",
+  "description": "Erstellung einer modernen, SEO-optimierten Tourismus-Website für Lohmingen inklusive multimedialer Inhalte bis zum 2023.",
+  "nature": "services",
+  "main_cpv": {
+   "code": "72000000",
+   "label": "IT-Dienste"
+  },
+  "additional_cpv": [
+   {
+    "code": "72222300",
+    "label": "IT-Dienstleistungen"
+   },
+   {
+    "code": "72611000",
+    "label": "Technische Computerunterstützung"
+   }
+  ],
+  "estimated_value": null,
+  "place_of_performance": {
+   "town": "Lohmingen",
+   "postal_code": "25551",
+   "nuts": "DEF0",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": null,
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 70
+    },
+    {
+     "type": "quality",
+     "name": "Qualität des Konzepts",
+     "weight": 30
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Lohmingen",
+    "postal_code": "25551",
+    "nuts": "DEF0",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false
+  }
+ ],
+ "deadlines": {
+  "receipt_tenders": "2023-08-29T11:00",
+  "questions": "2023-08-18",
+  "tender_validity_days": 60
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/9fb94d64-6e4d-4d69-aa26-5af71fe76d10",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2023-003043",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

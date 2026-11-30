@@ -1,0 +1,107 @@
+{
+ "notice_id": "VPN-2026-004022",
+ "notice_uuid": "2bc27d45-6a9a-46f1-e296-97cf9f240001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "VOB/A"
+ },
+ "publication_date": "2026-06-04",
+ "dispatch_date": "2026-06-02",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-089",
+  "name": "Stadt Grevstadt",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Hafenstraße 27b",
+   "postal_code": "30821",
+   "city": "Grevstadt",
+   "nuts": "DE92",
+   "country": "DEU"
+  },
+  "contact_point": "Zentrale Vergabestelle",
+  "contact_name": "Christel Binner",
+  "email": "christel.binner@grevstadt.example",
+  "phone": "+49 5365 810349",
+  "url": "https://www.grevstadt.example"
+ },
+ "procedure": {
+  "id": "2bc27d45-6a9a-46f1-e296-97cf9f24fbb9",
+  "internal_id": "VgSt-2026-073",
+  "type": "oeff",
+  "type_label": "Öffentliche Ausschreibung",
+  "regime": "VOB/A",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Trinkwasserinstallation KITA Grevstadt – Auftragswert 2026-05",
+  "description": "Verlegung neuer Trinkwasserleitungen in der Kindertagesstätte, Gesamtlänge 1,8 km, Fertigstellung bis 31.12.2026.",
+  "nature": "works",
+  "main_cpv": {
+   "code": "45330000",
+   "label": "Klempner- und Installationsarbeiten"
+  },
+  "additional_cpv": [],
+  "estimated_value": null,
+  "place_of_performance": {
+   "town": "Grevstadt",
+   "postal_code": "30821",
+   "nuts": "DE92",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": null,
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 100
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Grevstadt",
+    "postal_code": "30821",
+    "nuts": "DE92",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false
+  }
+ ],
+ "deadlines": {
+  "receipt_tenders": "2026-07-01T10:00",
+  "questions": "2026-06-23",
+  "tender_validity_days": 60
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/2bc27d45-6a9a-46f1-e296-97cf9f24fbb9",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2026-004022",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

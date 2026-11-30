@@ -1,0 +1,216 @@
+{
+ "notice_id": "VPN-2023-001800",
+ "notice_uuid": "bb446691-b012-443c-a82f-40c77d5d0001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "VOB/A"
+ },
+ "publication_date": "2023-05-23",
+ "dispatch_date": "2023-05-21",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-026",
+  "name": "Gemeinde Sonnsiek",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Brunnenweg 15a",
+   "postal_code": "51369",
+   "city": "Sonnsiek",
+   "nuts": "DEA2",
+   "country": "DEU"
+  },
+  "contact_point": "Bauamt, Sachgebiet Tiefbau",
+  "contact_name": "Miodrag Mans",
+  "email": "m.mans@sonnsiek.example",
+  "phone": "+49 6719 667959",
+  "url": "https://www.sonnsiek.example"
+ },
+ "procedure": {
+  "id": "bb446691-b012-443c-a82f-40c77d5d40e1",
+  "internal_id": "WV-2023-127",
+  "type": "beschr-tw",
+  "type_label": "Beschränkte Ausschreibung mit Teilnahmewettbewerb",
+  "regime": "VOB/A",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Wärmepumpen-Nachrüstungsprojekt Schule Sonnsiek – Vg-2023-06",
+  "description": "Nachrüstung einer Luft-Wasser-Wärmepumpe für die neue Sporthalle, Leistungsvolumen 250 kW, Installation bis 15.11.2023.",
+  "nature": "works",
+  "main_cpv": {
+   "code": "45330000",
+   "label": "Klempner- und Installationsarbeiten"
+  },
+  "additional_cpv": [],
+  "estimated_value": {
+   "amount": 222000,
+   "currency": "EUR"
+  },
+  "place_of_performance": {
+   "town": "Sonnsiek",
+   "postal_code": "51369",
+   "nuts": "DEA2",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Los 1",
+   "estimated_value": {
+    "amount": 67100,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 100
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Sonnsiek",
+    "postal_code": "51369",
+    "nuts": "DEA2",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false,
+   "candidates": {
+    "min": 3,
+    "max": 5
+   }
+  },
+  {
+   "lot_id": "LOT-0002",
+   "title": "Los 2",
+   "estimated_value": {
+    "amount": 51000,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 100
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Sonnsiek",
+    "postal_code": "51369",
+    "nuts": "DEA2",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false,
+   "candidates": {
+    "min": 3,
+    "max": 5
+   }
+  },
+  {
+   "lot_id": "LOT-0003",
+   "title": "Los 3",
+   "estimated_value": {
+    "amount": 41000,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 100
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Sonnsiek",
+    "postal_code": "51369",
+    "nuts": "DEA2",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false,
+   "candidates": {
+    "min": 3,
+    "max": 5
+   }
+  },
+  {
+   "lot_id": "LOT-0004",
+   "title": "Los 4",
+   "estimated_value": {
+    "amount": 62800,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 100
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Sonnsiek",
+    "postal_code": "51369",
+    "nuts": "DEA2",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false,
+   "candidates": {
+    "min": 3,
+    "max": 5
+   }
+  }
+ ],
+ "deadlines": {
+  "receipt_requests": "2023-06-15T10:00",
+  "questions": "2023-06-05",
+  "tender_validity_days": 45
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/bb446691-b012-443c-a82f-40c77d5d40e1",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2023-001800",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

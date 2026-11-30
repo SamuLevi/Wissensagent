@@ -1,0 +1,48 @@
+Message-ID: <e2882caec8cdd18a.b-mw-001463@wartio.example>
+Date: Thu, 17 Apr 2025 13:46:00 +0200
+From: Nigel Davies <nigel.davies@wartio.example>
+To: Michael Costa <michael.costa@wartio.example>
+Subject:
+ Re: Team offsite after the sync outage: reliability and support process
+In-Reply-To: <4b0f8d99d6b83856.b-mw-001462@wartio.example>
+References: <4b0f8d99d6b83856.b-mw-001462@wartio.example>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Dear Michael,
+
+Thank you for the outline. I will review the logs and prepare an update on th=
+e support ticket backlog. Wir sollten das Meeting auf 20.04 festlegen. Bitte =
+best=C3=A4tigen.
+
+Best regards,
+Nigel
+
+-----Original message-----
+Von: Michael Costa
+Gesendet: 17.04.2025
+Betreff: Team offsite after the sync outage: reliability and support process
+
+Hi Nigel,
+
+Following the sync outage on 16.04, we need to outline our reliability and su=
+pport process for the upcoming off-site.
+
+```markdown
+# Reliability & Support Plan
+- **Incident response**: auto-alert, triage, rollback
+- **Post-mortem**: root-cause doc, action items
+- **Support workflow**: ticket tags, SLA tracking
+```
+
+Logs excerpt:
+```
+2025-04-16T14:23:01Z ERROR sync_service: timeout after 120s
+2025-04-16T14:23:02Z INFO sync_service: retrying (attempt 1)
+```
+
+Can we schedule a 2-hour slot on 20.04 to discuss? asap.
+
+Thanks,
+Michael

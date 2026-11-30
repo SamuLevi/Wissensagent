@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2026-005561",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "E4",
+ "publication_date": "2026-08-04",
+ "language": "DEU",
+ "related_notice": "VPN-2026-003652",
+ "buyer": {
+  "org_id": "ORG-U-109",
+  "name": "Gemeindewerke Kettkamp AöR",
+  "email": "irmtraud.soeding@gemeindewerke-kettkamp-aoer.example"
+ },
+ "procedure": {
+  "id": "f8adf18d-c3ad-4437-e24e-7828630f46c4",
+  "internal_id": "WV-2026-186",
+  "type": "beschr-tw",
+  "type_label": "Beschränkte Ausschreibung mit Teilnahmewettbewerb"
+ },
+ "contract": {
+  "title": "Vergabe 2026-22 – Klärschlamm-Verwertung – Projekt Süd Kettkamp",
+  "main_cpv": {
+   "code": "90513000",
+   "label": "Behandlung und Beseitigung von ungefährlichen Abfällen"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2026-07-20",
+  "tenders_received": 3,
+  "winner": {
+   "org_id": "ORG-C_OPS-F-T1363",
+   "name": "Voigt Entsorgung GmbH",
+   "city": "Kettkamp",
+   "sme": true
+  },
+  "contract_value": {
+   "amount": 163000,
+   "currency": "EUR"
+  }
+ }
+}

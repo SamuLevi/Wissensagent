@@ -1,0 +1,127 @@
+{
+ "notice_id": "VPN-2024-003306",
+ "notice_uuid": "58902311-c56b-493e-c3f6-b7d2ed200001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "UVgO"
+ },
+ "publication_date": "2024-07-02",
+ "dispatch_date": "2024-07-01",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-020",
+  "name": "Gemeinde Bretdorf",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Mühlenweg 75",
+   "postal_code": "19399",
+   "city": "Bretdorf",
+   "nuts": "DE40",
+   "country": "DEU"
+  },
+  "contact_point": "Bauamt, Sachgebiet Tiefbau",
+  "contact_name": "Flora Trommler",
+  "email": "flora.trommler@bretdorf.example",
+  "phone": "+49 2328 880926",
+  "url": "https://www.bretdorf.example"
+ },
+ "procedure": {
+  "id": "58902311-c56b-493e-c3f6-b7d2ed20f425",
+  "internal_id": "2024/150-V",
+  "type": "verh-tw",
+  "type_label": "Verhandlungsvergabe mit Teilnahmewettbewerb",
+  "regime": "UVgO",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Los E 2024-018 – Sanierung Grundschule Süd, Hauptweg, Bretdorf",
+  "description": "Komplette Sanierungsplanung inkl. energetischer Sanierung und barrierefreier Zugang. Baubeginn geplant für Oktober 2024, Laufzeit 20 Monate.",
+  "nature": "services",
+  "main_cpv": {
+   "code": "71221000",
+   "label": "Dienstleistungen von Architekturbüros für Gebäude"
+  },
+  "additional_cpv": [
+   {
+    "code": "71220000",
+    "label": "Architekturentwurf"
+   }
+  ],
+  "estimated_value": {
+   "amount": 86700,
+   "currency": "EUR"
+  },
+  "place_of_performance": {
+   "town": "Bretdorf",
+   "postal_code": "19399",
+   "nuts": "DE40",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": {
+    "amount": 86700,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 70
+    },
+    {
+     "type": "quality",
+     "name": "Lieferzeit und Service",
+     "weight": 30
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Bretdorf",
+    "postal_code": "19399",
+    "nuts": "DE40",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false,
+   "candidates": {
+    "min": 3,
+    "max": 5
+   }
+  }
+ ],
+ "deadlines": {
+  "receipt_requests": "2024-07-25T12:30",
+  "questions": "2024-07-18",
+  "tender_validity_days": 90
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/58902311-c56b-493e-c3f6-b7d2ed20f425",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2024-003306",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

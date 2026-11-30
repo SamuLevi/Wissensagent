@@ -1,0 +1,123 @@
+{
+ "notice_id": "VPN-2025-006059",
+ "notice_uuid": "8bc1c44f-0616-4742-8158-6b48cf4c0001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "UVgO"
+ },
+ "publication_date": "2025-11-11",
+ "dispatch_date": "2025-11-10",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-064",
+  "name": "Stadt Grevborn",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Werkstraße 86",
+   "postal_code": "39221",
+   "city": "Grevborn",
+   "nuts": "DEE0",
+   "country": "DEU"
+  },
+  "contact_point": "Zentrale Vergabestelle",
+  "contact_name": "Ayten Mude",
+  "email": "ayten.mude@grevborn.example",
+  "phone": "+49 2921 108126",
+  "url": "https://www.grevborn.example"
+ },
+ "procedure": {
+  "id": "8bc1c44f-0616-4742-8158-6b48cf4cff0e",
+  "internal_id": "VgSt-2025-026",
+  "type": "oeff",
+  "type_label": "Öffentliche Ausschreibung",
+  "regime": "UVgO",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Vergabenummer 2025-078 – Lieferungen von Feuerwehrschutzkleidung, Objekt Westpark Grevborn",
+  "description": "Umfang: 180 Schutzwesten, 150 Handschuhe, Liefertermin: 15.09.2025.",
+  "nature": "supplies",
+  "main_cpv": {
+   "code": "18100000",
+   "label": "Berufskleidung"
+  },
+  "additional_cpv": [
+   {
+    "code": "35113400",
+    "label": "Schutzkleidung"
+   }
+  ],
+  "estimated_value": {
+   "amount": 75400,
+   "currency": "EUR"
+  },
+  "place_of_performance": {
+   "town": "Grevborn",
+   "postal_code": "39221",
+   "nuts": "DEE0",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": {
+    "amount": 75400,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 70
+    },
+    {
+     "type": "quality",
+     "name": "Nachhaltigkeit",
+     "weight": 30
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Grevborn",
+    "postal_code": "39221",
+    "nuts": "DEE0",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false
+  }
+ ],
+ "deadlines": {
+  "receipt_tenders": "2025-11-25T10:00",
+  "questions": "2025-11-19",
+  "tender_validity_days": 45
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/8bc1c44f-0616-4742-8158-6b48cf4cff0e",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2025-006059",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

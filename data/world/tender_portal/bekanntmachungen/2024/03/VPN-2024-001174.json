@@ -1,0 +1,122 @@
+{
+ "notice_id": "VPN-2024-001174",
+ "notice_uuid": "c5c3818d-2bc4-4c91-a626-3698d8c20001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "UVgO"
+ },
+ "publication_date": "2024-03-08",
+ "dispatch_date": "2024-03-05",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-117",
+  "name": "Gemeinde Brethof",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Schulstraße 140",
+   "postal_code": "49448",
+   "city": "Brethof",
+   "nuts": "DE94",
+   "country": "DEU"
+  },
+  "contact_point": "Zentrale Vergabestelle",
+  "contact_name": "Diethelm Gotthard",
+  "email": "diethelm.gotthard@brethof.example",
+  "phone": "+49 2032 898920",
+  "url": "https://www.brethof.example"
+ },
+ "procedure": {
+  "id": "c5c3818d-2bc4-4c91-a626-3698d8c20852",
+  "internal_id": "ZV24218",
+  "type": "verh-tw",
+  "type_label": "Verhandlungsvergabe mit Teilnahmewettbewerb",
+  "regime": "UVgO",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Los 5 – Gebäudereinigung KITA Brethof – Vg-2024-188",
+  "description": "Tägliche Unterhaltsreinigung inkl. Desinfektion von Sanitär- und Küchenbereichen in allen Kitas von Brethof für 2024.",
+  "nature": "services",
+  "main_cpv": {
+   "code": "90911200",
+   "label": "Gebäudereinigung"
+  },
+  "additional_cpv": [],
+  "estimated_value": {
+   "amount": 169000,
+   "currency": "EUR"
+  },
+  "place_of_performance": {
+   "town": "Brethof",
+   "postal_code": "49448",
+   "nuts": "DE94",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": {
+    "amount": 169000,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 60
+    },
+    {
+     "type": "quality",
+     "name": "Qualität des Konzepts",
+     "weight": 40
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Brethof",
+    "postal_code": "49448",
+    "nuts": "DE94",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false,
+   "candidates": {
+    "min": 3,
+    "max": 4
+   }
+  }
+ ],
+ "deadlines": {
+  "receipt_requests": "2024-03-25T11:00",
+  "questions": "2024-03-15",
+  "tender_validity_days": 90
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/c5c3818d-2bc4-4c91-a626-3698d8c20852",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2024-001174",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

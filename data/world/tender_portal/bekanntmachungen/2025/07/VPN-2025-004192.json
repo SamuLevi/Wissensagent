@@ -1,0 +1,117 @@
+{
+ "notice_id": "VPN-2025-004192",
+ "notice_uuid": "e90349af-b94b-414d-97d5-48c398070001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "16",
+ "legal_basis": {
+  "code": "32014L0024",
+  "national": "VgV"
+ },
+ "publication_date": "2025-07-31",
+ "dispatch_date": "2025-07-29",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-122",
+  "name": "Stadt Ahnloh",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Borsigstraße 134",
+   "postal_code": "98708",
+   "city": "Ahnloh",
+   "nuts": "DEG0",
+   "country": "DEU"
+  },
+  "contact_point": "Bauamt, Sachgebiet Tiefbau",
+  "contact_name": "Bernd-Dieter Kohl",
+  "email": "bernd-dieter.kohl@ahnloh.example",
+  "phone": "+49 8001 348524",
+  "url": "https://www.ahnloh.example"
+ },
+ "procedure": {
+  "id": "e90349af-b94b-414d-97d5-48c39807e771",
+  "internal_id": "WV-2025-49",
+  "type": "open",
+  "type_label": "Offenes Verfahren",
+  "regime": "VgV",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Vg-2025/383 – Ökostrom für Straßenbeleuchtung Ahnloh, Objekt Bahnhofsvorplatz",
+  "description": "Ökostrom für die Beleuchtung des Bahnhofsvorplatzes in Ahnloh im Jahr 2025, Menge 1 600 MWh.",
+  "nature": "supplies",
+  "main_cpv": {
+   "code": "09310000",
+   "label": "Elektrizität"
+  },
+  "additional_cpv": [
+   {
+    "code": "09123000",
+    "label": "Erdgas"
+   }
+  ],
+  "estimated_value": null,
+  "place_of_performance": {
+   "town": "Ahnloh",
+   "postal_code": "98708",
+   "nuts": "DEG0",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": null,
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 80
+    },
+    {
+     "type": "quality",
+     "name": "Qualität des Konzepts",
+     "weight": 20
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Ahnloh",
+    "postal_code": "98708",
+    "nuts": "DEG0",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false
+  }
+ ],
+ "deadlines": {
+  "receipt_tenders": "2025-09-10T10:00",
+  "questions": "2025-09-02",
+  "tender_validity_days": 45
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/e90349af-b94b-414d-97d5-48c39807e771",
+  "languages": [
+   "DEU"
+  ],
+  "form": "elektronisch über die Vergabeplattform"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2025-004192",
+  "restricted": false
+ },
+ "review": {
+  "body": "Vergabekammer Freistaat Thüringen, Weimar"
+ }
+}

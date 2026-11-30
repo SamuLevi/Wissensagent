@@ -1,0 +1,117 @@
+{
+ "notice_id": "VPN-2024-001841",
+ "notice_uuid": "9269fc88-d11e-4148-c7ce-6f0037880001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "16",
+ "legal_basis": {
+  "code": "32014L0024",
+  "national": "VgV"
+ },
+ "publication_date": "2024-04-12",
+ "dispatch_date": "2024-04-10",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-121",
+  "name": "Stadt Dernborn",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Schulstraße 129",
+   "postal_code": "38489",
+   "city": "Dernborn",
+   "nuts": "DE91",
+   "country": "DEU"
+  },
+  "contact_point": "Bauamt, Sachgebiet Tiefbau",
+  "contact_name": "Andrzej Reuter",
+  "email": "andrzej.reuter@dernborn.example",
+  "phone": "+49 8102 499369",
+  "url": "https://www.dernborn.example"
+ },
+ "procedure": {
+  "id": "9269fc88-d11e-4148-c7ce-6f00378803c6",
+  "internal_id": "VgSt-2024-012",
+  "type": "neg-w-call",
+  "type_label": "Verhandlungsverfahren mit Teilnahmewettbewerb",
+  "regime": "VgV",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Kantinenbewirtschaftung – Los P – Fachschule Dernborn – Auftrags-ID 2024-31",
+  "description": "Kompletter Betrieb der Mensa mit Fokus auf gesunder Ernährung, 400 Besucher täglich, 5-Tage-Woche, Vertragslaufzeit 4 Jahre.",
+  "nature": "services",
+  "main_cpv": {
+   "code": "55524000",
+   "label": "Verpflegung von Schulen"
+  },
+  "additional_cpv": [],
+  "estimated_value": {
+   "amount": 435000,
+   "currency": "EUR"
+  },
+  "place_of_performance": {
+   "town": "Dernborn",
+   "postal_code": "38489",
+   "nuts": "DE91",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": {
+    "amount": 435000,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 100
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Dernborn",
+    "postal_code": "38489",
+    "nuts": "DE91",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false,
+   "candidates": {
+    "min": 3,
+    "max": 5
+   }
+  }
+ ],
+ "deadlines": {
+  "receipt_requests": "2024-05-14T11:00",
+  "questions": "2024-05-06",
+  "tender_validity_days": 45
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/9269fc88-d11e-4148-c7ce-6f00378803c6",
+  "languages": [
+   "DEU"
+  ],
+  "form": "elektronisch über die Vergabeplattform"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2024-001841",
+  "restricted": false
+ },
+ "review": {
+  "body": "Vergabekammer Niedersachsen, Lüneburg"
+ }
+}

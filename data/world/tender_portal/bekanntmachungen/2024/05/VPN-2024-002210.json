@@ -1,0 +1,118 @@
+{
+ "notice_id": "VPN-2024-002210",
+ "notice_uuid": "3c8faceb-4b40-4ca2-8d7c-ad0ba42e0001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "VOB/A"
+ },
+ "publication_date": "2024-05-03",
+ "dispatch_date": "2024-04-30",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-127",
+  "name": "Stadt Lüthagen",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Lindenallee 112",
+   "postal_code": "44782",
+   "city": "Lüthagen",
+   "nuts": "DEA5",
+   "country": "DEU"
+  },
+  "contact_point": "Bauamt, Sachgebiet Tiefbau",
+  "contact_name": "Abbas Harloff",
+  "email": "abbas.harloff@luethagen.example",
+  "phone": "+49 8255 392016",
+  "url": "https://www.luethagen.example"
+ },
+ "procedure": {
+  "id": "3c8faceb-4b40-4ca2-8d7c-ad0ba42e83e0",
+  "internal_id": "VgSt-2024-039",
+  "type": "oeff",
+  "type_label": "Öffentliche Ausschreibung",
+  "regime": "VOB/A",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Vg-Nr. 2024/045 – Hausanschlüsse Trinkwasser, Lindenallee Lüthagen – Los B",
+  "description": "Planung und Bau von acht Hausanschlüssen, inkl. Tiefbaumaßnahmen, Prüfungen und Inbetriebnahme, Ausführungszeitraum: 01.05.–30.06.2024.",
+  "nature": "works",
+  "main_cpv": {
+   "code": "45231300",
+   "label": "Bauarbeiten für Wasser- und Abwasserrohrleitungen"
+  },
+  "additional_cpv": [
+   {
+    "code": "45232150",
+    "label": "Arbeiten an Wasserleitungen"
+   }
+  ],
+  "estimated_value": {
+   "amount": 2650000,
+   "currency": "EUR"
+  },
+  "place_of_performance": {
+   "town": "Lüthagen",
+   "postal_code": "44782",
+   "nuts": "DEA5",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": {
+    "amount": 2650000,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 100
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Lüthagen",
+    "postal_code": "44782",
+    "nuts": "DEA5",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false
+  }
+ ],
+ "deadlines": {
+  "receipt_tenders": "2024-05-30T10:00",
+  "questions": "2024-05-17",
+  "tender_validity_days": 60
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/3c8faceb-4b40-4ca2-8d7c-ad0ba42e83e0",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2024-002210",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

@@ -1,0 +1,142 @@
+{
+ "notice_id": "VPN-2024-002920",
+ "notice_uuid": "36b370a2-4ea9-4d6a-94b9-52cd13750001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "UVgO"
+ },
+ "publication_date": "2024-06-11",
+ "dispatch_date": "2024-06-08",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-122",
+  "name": "Stadt Ahnloh",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Borsigstraße 134",
+   "postal_code": "98708",
+   "city": "Ahnloh",
+   "nuts": "DEG0",
+   "country": "DEU"
+  },
+  "contact_point": "Bauamt, Sachgebiet Tiefbau",
+  "contact_name": "Bernd-Dieter Kohl",
+  "email": "bernd-dieter.kohl@ahnloh.example",
+  "phone": "+49 8001 348524",
+  "url": "https://www.ahnloh.example"
+ },
+ "procedure": {
+  "id": "36b370a2-4ea9-4d6a-94b9-52cd13757f61",
+  "internal_id": "WV-2024-100",
+  "type": "verh-tw",
+  "type_label": "Verhandlungsvergabe mit Teilnahmewettbewerb",
+  "regime": "UVgO",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Bauüberwachung (LPH 8) Kanalsanierung Ahnloh 2024",
+  "description": "Gegenstand: Örtliche Bauüberwachung (LPH 8 gemäß Anlage 12 HOAI) einschließlich Dokumentation und Abrechnung. Leistungsumfang: LPH 8 (Objektüberwachung) einschließlich örtlicher Bauüberwachung. Geplanter Leistungsbeginn: 10/2024.",
+  "nature": "services",
+  "main_cpv": {
+   "code": "71520000",
+   "label": "Bauaufsicht"
+  },
+  "additional_cpv": [],
+  "estimated_value": {
+   "amount": 82200,
+   "currency": "EUR"
+  },
+  "place_of_performance": {
+   "town": "Ahnloh",
+   "postal_code": "98708",
+   "nuts": "DEG0",
+   "country": "DEU"
+  },
+  "duration": {
+   "start": "2024-10-03",
+   "months": 24
+  }
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": {
+    "amount": 82200,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Honorar",
+     "weight": 40
+    },
+    {
+     "type": "quality",
+     "name": "Präsentation und Verhandlungsgespräch",
+     "weight": 55
+    },
+    {
+     "type": "quality",
+     "name": "Qualifikation und Erfahrung des Projektleiters",
+     "weight": 5
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eintragung in das Berufs- oder Handelsregister bzw. Nachweis der Berufszulassung; Eigenerklärung zu Ausschlussgründen nach §§ 123, 124 GWB."
+    },
+    {
+     "type": "ef-stand",
+     "description": "Berufshaftpflichtversicherung mit Deckungssummen von mindestens 2.000.000 € für Personenschäden und 500.000 € für sonstige Schäden (Sach- und Vermögensschäden), mindestens zweifach maximiert pro Versicherungsjahr. Liegt die Deckung derzeit niedriger, genügt die Erklärung eines Versicherers, im Auftragsfall eine entsprechende Versicherung abzuschließen."
+    },
+    {
+     "type": "tp-abil",
+     "description": "Technische Leistungsfähigkeit: mindestens 1 vergleichbare Referenz(en) „Bauüberwachung Kanal-/Leitungsbau“ mit anrechenbaren Kosten von mindestens 2.000.000 €, einschließlich Objektüberwachung (LPH 8), deren Leistungen innerhalb der letzten 10 Jahre vor Ablauf der Bewerbungsfrist abgeschlossen wurden (Referenzblatt mit Ansprechpartner des Auftraggebers)."
+    },
+    {
+     "type": "tp-abil",
+     "description": "Projektleitung mit mindestens 10 Jahren Berufserfahrung im Bereich der Bauüberwachung im Tiefbau (Lebenslauf)."
+    }
+   ],
+   "place_of_performance": {
+    "town": "Ahnloh",
+    "postal_code": "98708",
+    "nuts": "DEG0",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false,
+   "candidates": {
+    "min": 3,
+    "max": 5
+   }
+  }
+ ],
+ "deadlines": {
+  "receipt_requests": "2024-07-04T10:00",
+  "questions": "2024-06-24",
+  "tender_validity_days": 60
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/36b370a2-4ea9-4d6a-94b9-52cd13757f61",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2024-002920",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

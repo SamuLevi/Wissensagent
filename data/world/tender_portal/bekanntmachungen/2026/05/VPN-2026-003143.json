@@ -1,0 +1,118 @@
+{
+ "notice_id": "VPN-2026-003143",
+ "notice_uuid": "e5abc8cc-bc8f-4168-8f66-34e6c5540001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "16",
+ "legal_basis": {
+  "code": "32014L0024",
+  "national": "VgV"
+ },
+ "publication_date": "2026-05-06",
+ "dispatch_date": "2026-05-04",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-028",
+  "name": "Gemeinde Oldenbeck",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Schulstraße 115a",
+   "postal_code": "27386",
+   "city": "Oldenbeck",
+   "nuts": "DE93",
+   "country": "DEU"
+  },
+  "contact_point": "Zentrale Vergabestelle",
+  "contact_name": "Hans-Gerd Löffler",
+  "email": "hans-gerd.loeffler@oldenbeck.example",
+  "phone": "+49 2249 366064",
+  "url": "https://www.oldenbeck.example"
+ },
+ "procedure": {
+  "id": "e5abc8cc-bc8f-4168-8f66-34e6c554ef89",
+  "internal_id": "V 185/2026",
+  "type": "open",
+  "type_label": "Offenes Verfahren",
+  "regime": "VgV",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Auftrag 2026-14 – Glasreinigung Sporthalle Oldenbeck – Los 3B",
+  "description": "Glasreinigung der Tribünen- und Seitenfenster (ca. 420 m²) der Sporthalle Oldenbeck im Zeitraum 2026 bis 2027, jährlich zweimal.",
+  "nature": "services",
+  "main_cpv": {
+   "code": "90911200",
+   "label": "Gebäudereinigung"
+  },
+  "additional_cpv": [],
+  "estimated_value": {
+   "amount": 237000,
+   "currency": "EUR"
+  },
+  "place_of_performance": {
+   "town": "Oldenbeck",
+   "postal_code": "27386",
+   "nuts": "DE93",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": {
+    "amount": 237000,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 50
+    },
+    {
+     "type": "quality",
+     "name": "Nachhaltigkeit",
+     "weight": 50
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Oldenbeck",
+    "postal_code": "27386",
+    "nuts": "DE93",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false
+  }
+ ],
+ "deadlines": {
+  "receipt_tenders": "2026-06-15T10:00",
+  "questions": "2026-06-05",
+  "tender_validity_days": 45
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/e5abc8cc-bc8f-4168-8f66-34e6c554ef89",
+  "languages": [
+   "DEU"
+  ],
+  "form": "elektronisch über die Vergabeplattform"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2026-003143",
+  "restricted": false
+ },
+ "review": {
+  "body": "Vergabekammer Niedersachsen, Lüneburg"
+ }
+}

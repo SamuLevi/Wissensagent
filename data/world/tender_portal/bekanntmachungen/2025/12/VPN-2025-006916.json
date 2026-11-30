@@ -1,0 +1,123 @@
+{
+ "notice_id": "VPN-2025-006916",
+ "notice_uuid": "35511836-09ac-4c87-bbd2-f8395a4e0001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "UVgO"
+ },
+ "publication_date": "2025-12-23",
+ "dispatch_date": "2025-12-22",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-U-094",
+  "name": "Stadtwerke Holllage GmbH",
+  "legal_type": "pub-undert",
+  "activity": "env",
+  "address": {
+   "street": "Kirchstraße 18a",
+   "postal_code": "38379",
+   "city": "Holllage",
+   "nuts": "DE91",
+   "country": "DEU"
+  },
+  "contact_point": "Einkauf",
+  "contact_name": "Gotthard Hentschel",
+  "email": "gotthard.hentschel@stadtwerke-holllage.example",
+  "phone": "+49 8603 496752",
+  "url": "https://www.stadtwerke-holllage.example"
+ },
+ "procedure": {
+  "id": "35511836-09ac-4c87-bbd2-f8395a4e8c60",
+  "internal_id": "WV-2025-14",
+  "type": "oeff",
+  "type_label": "Öffentliche Ausschreibung",
+  "regime": "UVgO",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Auftrag 2025-159: Unterhaltsreinigung kommunale Einrichtungen Holllage",
+  "description": "Umfangreiche Unterhaltsreinigung von Rathaus, Schulen, Kitas und Sporthallen in Holllage mit monatlichen Reportings für 2025.",
+  "nature": "services",
+  "main_cpv": {
+   "code": "90911200",
+   "label": "Gebäudereinigung"
+  },
+  "additional_cpv": [
+   {
+    "code": "90911300",
+    "label": "Fensterreinigung"
+   }
+  ],
+  "estimated_value": {
+   "amount": 195000,
+   "currency": "EUR"
+  },
+  "place_of_performance": {
+   "town": "Holllage",
+   "postal_code": "38379",
+   "nuts": "DE91",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": {
+    "amount": 195000,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 60
+    },
+    {
+     "type": "quality",
+     "name": "Qualität des Konzepts",
+     "weight": 40
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Holllage",
+    "postal_code": "38379",
+    "nuts": "DE91",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false
+  }
+ ],
+ "deadlines": {
+  "receipt_tenders": "2026-01-12T10:00",
+  "questions": "2026-01-06",
+  "tender_validity_days": 30
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/35511836-09ac-4c87-bbd2-f8395a4e8c60",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2025-006916",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

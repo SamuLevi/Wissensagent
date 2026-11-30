@@ -1,0 +1,49 @@
+Message-ID: <84138712577d72b6.b-m-sup-00585@rust-gebaeudetechnik.example>
+Date: Mon, 10 Jul 2023 20:29:08 +0200
+From: Frank Hethur <frank.hethur@rust-gebaeudetechnik.example>
+To: Wartio Support <support@wartio.example>
+Subject: Fehler beim Synchronisieren von Wartio Connect Daten
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Sehr geehrtes Wartio-Support-Team,
+
+1. Im Rahmen unseres Service-Managements bei Rust Geb=C3=A4udetechnik GmbH nu=
+tzen wir Ihre Wartio-Software seit =C3=BCber drei Jahren. Bei der Integration=
+ des Telemetrie-Add-ons Wartio Connect, welches in VOSS-Control 3 Pumpensteue=
+rungen von Vo=C3=9Fkamp eingebettet ist, traten seit heute Morgen unerwartete=
+ Probleme auf.
+
+2. Die Gateway-Ger=C3=A4te WG-200, die wir als Retrofit-Boxen installiert hab=
+en, melden in der Wartio-App einen Synchronisationsstatus von =E2=80=9EFehler=
+: Timeout=E2=80=9C. Obwohl die Internetverbindung (LTE) stabil zu sein schein=
+t, wird die Daten=C3=BCbertragung nicht erfolgreich abgeschlossen.
+
+3. Wir haben bereits die folgenden Schritte unternommen, um die Ursache einzu=
+grenzen:
+   a) Neustart aller WG-200 Einheiten.
+   b) Pr=C3=BCfen der APN-Einstellungen auf dem Mobilfunknetz.
+   c) Abgleich der Zeitzone auf Ger=C3=A4t und Server.
+   d) =C3=9Cberpr=C3=BCfung der Firmware-Version des VOSS-Control 3 Controlle=
+rs, welche noch auf 3.2.1 steht.
+
+4. Trotz dieser Ma=C3=9Fnahmen bleibt der Fehler bestehen. Besonders auff=C3=
+=A4llig ist, dass die Logfiles der WG-200 im Intervall von 5 Minuten keine ne=
+uen Eintr=C3=A4ge mehr generieren, sondern stattdessen wiederholt =E2=80=9ETi=
+meout=E2=80=9C-Meldungen protokollieren.
+
+5. Ich bitte Sie daher um dringende Analyse, ob es sich um einen Bug in der a=
+ktuellen Wartio Connect-Integration handelt. Bitte informieren Sie mich =C3=
+=BCber m=C3=B6gliche Workarounds oder Firmware-Updates.
+
+6. F=C3=BCr weitere R=C3=BCckfragen stehe ich gerne zur Verf=C3=BCgung. Ich w=
+=C3=BCrde es begr=C3=BC=C3=9Fen, wenn Sie mir bis sp=C3=A4testens Ende dieser=
+ Woche ein Update zukommen lassen.
+
+Mit freundlichen Gr=C3=BC=C3=9Fen,
+
+Frank Hethur
+Kundendiensttechniker
+Rust Geb=C3=A4udetechnik GmbH
+Telefon: +49 5149 724745

@@ -1,0 +1,127 @@
+{
+ "notice_id": "VPN-2025-006029",
+ "notice_uuid": "1ff33649-c13e-44ee-d6e2-a8fa639a0001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "UVgO"
+ },
+ "publication_date": "2025-11-10",
+ "dispatch_date": "2025-11-07",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-063",
+  "name": "Stadt Rahlbach",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Bahnhofstraße 18a",
+   "postal_code": "45122",
+   "city": "Rahlbach",
+   "nuts": "DEA1",
+   "country": "DEU"
+  },
+  "contact_point": "Zentrale Vergabestelle",
+  "contact_name": "Hans-Ulrich Schottin",
+  "email": "hans-ulrich.schottin@rahlbach.example",
+  "phone": "+49 2748 239317",
+  "url": "https://www.rahlbach.example"
+ },
+ "procedure": {
+  "id": "1ff33649-c13e-44ee-d6e2-a8fa639a1815",
+  "internal_id": "2025/182-V",
+  "type": "verh-tw",
+  "type_label": "Verhandlungsvergabe mit Teilnahmewettbewerb",
+  "regime": "UVgO",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Ausschreibung 2025-21 – Bestandsvermessung – Flughafen Rahlbach – Los 6",
+  "description": "Messung von Start- und Landebahnen, 12 km Gesamtstrecke, Ausführung Q3 2025.",
+  "nature": "services",
+  "main_cpv": {
+   "code": "71355000",
+   "label": "Vermessungsarbeiten"
+  },
+  "additional_cpv": [
+   {
+    "code": "71354000",
+    "label": "Kartierungsdienste"
+   }
+  ],
+  "estimated_value": {
+   "amount": 142000,
+   "currency": "EUR"
+  },
+  "place_of_performance": {
+   "town": "Rahlbach",
+   "postal_code": "45122",
+   "nuts": "DEA1",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": {
+    "amount": 142000,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 80
+    },
+    {
+     "type": "quality",
+     "name": "Lieferzeit und Service",
+     "weight": 20
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Rahlbach",
+    "postal_code": "45122",
+    "nuts": "DEA1",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false,
+   "candidates": {
+    "min": 3,
+    "max": 5
+   }
+  }
+ ],
+ "deadlines": {
+  "receipt_requests": "2025-12-01T11:00",
+  "questions": "2025-11-21",
+  "tender_validity_days": 45
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/1ff33649-c13e-44ee-d6e2-a8fa639a1815",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2025-006029",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

@@ -1,0 +1,118 @@
+{
+ "notice_id": "VPN-2026-000563",
+ "notice_uuid": "7ad793c2-61d8-4efd-a715-9b7cf2060001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "16",
+ "legal_basis": {
+  "code": "32014L0024",
+  "national": "VgV"
+ },
+ "publication_date": "2026-01-28",
+ "dispatch_date": "2026-01-26",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-091",
+  "name": "Stadt Zellburg",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Schulstraße 140",
+   "postal_code": "85071",
+   "city": "Zellburg",
+   "nuts": "DE21",
+   "country": "DEU"
+  },
+  "contact_point": "Bauamt, Sachgebiet Tiefbau",
+  "contact_name": "Thilo Loos",
+  "email": "thilo.loos@zellburg.example",
+  "phone": "+49 6530 538841",
+  "url": "https://www.zellburg.example"
+ },
+ "procedure": {
+  "id": "7ad793c2-61d8-4efd-a715-9b7cf206a203",
+  "internal_id": "66.1-2026-0235",
+  "type": "open",
+  "type_label": "Offenes Verfahren",
+  "regime": "VgV",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Vergabe Nr. 2026-06 – Netzwerkbetreuung – Fachbereich Soziales Zellburg",
+  "description": "Planung, Installation und fortlaufender Support des Fachnetzwerks im Sozialamt Zellburg für 12 Monate.",
+  "nature": "services",
+  "main_cpv": {
+   "code": "72000000",
+   "label": "IT-Dienste"
+  },
+  "additional_cpv": [
+   {
+    "code": "72611000",
+    "label": "Technische Computerunterstützung"
+   }
+  ],
+  "estimated_value": {
+   "amount": 478000,
+   "currency": "EUR"
+  },
+  "place_of_performance": {
+   "town": "Zellburg",
+   "postal_code": "85071",
+   "nuts": "DE21",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": {
+    "amount": 478000,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 100
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Zellburg",
+    "postal_code": "85071",
+    "nuts": "DE21",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false
+  }
+ ],
+ "deadlines": {
+  "receipt_tenders": "2026-03-11T11:00",
+  "questions": "2026-03-05",
+  "tender_validity_days": 90
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/7ad793c2-61d8-4efd-a715-9b7cf206a203",
+  "languages": [
+   "DEU"
+  ],
+  "form": "elektronisch über die Vergabeplattform"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2026-000563",
+  "restricted": false
+ },
+ "review": {
+  "body": "Vergabekammer Südbayern, München"
+ }
+}

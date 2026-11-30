@@ -1,0 +1,28 @@
+Message-ID: <fa452ae37b2eaffd.a-mw-002928@vosskamp-pumpen.example>
+Date: Thu, 06 Jul 2023 12:47:00 +0200
+From: Heinz-Peter =?utf-8?q?Neusch=C3=A4fer?=
+ <heinz-peter.neuschaefer@vosskamp-pumpen.example>
+To: Birgit Hermighausen <birgit.hermighausen@vosskamp-pumpen.example>
+Subject: Poolfahrzeug-Key-Log & Freigabe
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hi Birgit,
+
+kurzer Hinweis zur Schl=C3=BCsselverwaltung des Poolfahrzeugs. Nach dem Updat=
+e des Logistik-Skripts vom gestrigen Abend ist die Lock-Status-DB des Garagen=
+antriebs nicht mehr synchron.
+
+Log-Auszug:
+```
+[2023-07-06 08:15:02] WARN: KeyState: MISMATCH (Expected: IDLE, Actual: LOCKE=
+D)
+[2023-07-06 08:15:05] ERROR: Rfid_Auth: Token expired for user 'Transport'
+```
+
+Bitte pr=C3=BCfe, ob der physische Schl=C3=BCssel im Nachschub liegt oder im =
+Kassenb=C3=BCro h=C3=A4ngt. Nach Freigabe bitte den Status per *API-Call* res=
+yncen. Danke.
+
+Slavko

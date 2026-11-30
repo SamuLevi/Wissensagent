@@ -1,0 +1,131 @@
+{
+ "notice_id": "VPN-2025-005752",
+ "notice_uuid": "24bd7e2e-ec94-4e61-9b03-45a8809f0001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "16",
+ "legal_basis": {
+  "code": "32014L0024",
+  "national": "VgV"
+ },
+ "publication_date": "2025-10-24",
+ "dispatch_date": "2025-10-21",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-036",
+  "name": "Gemeinde Varnholz",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Industriestraße 62b",
+   "postal_code": "35410",
+   "city": "Varnholz",
+   "nuts": "DE72",
+   "country": "DEU"
+  },
+  "contact_point": "Bauamt, Sachgebiet Tiefbau",
+  "contact_name": "Otmar Förster",
+  "email": "otmar.foerster@varnholz.example",
+  "phone": "+49 7751 458879",
+  "url": "https://www.varnholz.example"
+ },
+ "procedure": {
+  "id": "24bd7e2e-ec94-4e61-9b03-45a8809f03ac",
+  "internal_id": "ZV25159",
+  "type": "neg-w-call",
+  "type_label": "Verhandlungsverfahren mit Teilnahmewettbewerb",
+  "regime": "VgV",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Ausschreibung 2025/14 – TLF-Kleinlöschfahrzeug, Los 3, Markt Varnholz",
+  "description": "Ein TLF-Modell für das Marktgebiet, Lieferung bis 31.08.2025.",
+  "nature": "supplies",
+  "main_cpv": {
+   "code": "34144210",
+   "label": "Feuerwehrfahrzeuge"
+  },
+  "additional_cpv": [
+   {
+    "code": "34144710",
+    "label": "Radlader"
+   },
+   {
+    "code": "34144511",
+    "label": "Müllsammelfahrzeuge"
+   }
+  ],
+  "estimated_value": {
+   "amount": 286000,
+   "currency": "EUR"
+  },
+  "place_of_performance": {
+   "town": "Varnholz",
+   "postal_code": "35410",
+   "nuts": "DE72",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": {
+    "amount": 286000,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 70
+    },
+    {
+     "type": "quality",
+     "name": "Lieferzeit und Service",
+     "weight": 30
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Varnholz",
+    "postal_code": "35410",
+    "nuts": "DE72",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false,
+   "candidates": {
+    "min": 3,
+    "max": 5
+   }
+  }
+ ],
+ "deadlines": {
+  "receipt_requests": "2025-11-25T10:00",
+  "questions": "2025-11-19",
+  "tender_validity_days": 45
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/24bd7e2e-ec94-4e61-9b03-45a8809f03ac",
+  "languages": [
+   "DEU"
+  ],
+  "form": "elektronisch über die Vergabeplattform"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2025-005752",
+  "restricted": false
+ },
+ "review": {
+  "body": "Vergabekammer des Landes Hessen, Darmstadt"
+ }
+}

@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2026-003566",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "29",
+ "publication_date": "2026-05-21",
+ "language": "DEU",
+ "related_notice": "VPN-2026-000798",
+ "buyer": {
+  "org_id": "ORG-U-105",
+  "name": "Stadtwerke Tiesen GmbH",
+  "email": "nico.wieloch@stadtwerke-tiesen.example"
+ },
+ "procedure": {
+  "id": "649cbd36-50be-41fa-8b98-2026200a6ab8",
+  "internal_id": "V 239/2026",
+  "type": "open",
+  "type_label": "Offenes Verfahren"
+ },
+ "contract": {
+  "title": "Los 2 – Rechenzentrumsbetrieb – Cloud-Integration Tiesen",
+  "main_cpv": {
+   "code": "72000000",
+   "label": "IT-Dienste"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2026-04-30",
+  "tenders_received": 9,
+  "winner": {
+   "org_id": "ORG-C_OPS-F-T1201",
+   "name": "Voigt IT-Service AG",
+   "city": "Tiesen",
+   "sme": true
+  },
+  "contract_value": {
+   "amount": 614000,
+   "currency": "EUR"
+  }
+ }
+}

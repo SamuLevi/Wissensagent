@@ -1,0 +1,121 @@
+{
+ "notice_id": "VPN-2025-004143",
+ "notice_uuid": "67232f1e-0bed-400e-c150-afb387350001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "16",
+ "legal_basis": {
+  "code": "32014L0024",
+  "national": "VgV"
+ },
+ "publication_date": "2025-07-29",
+ "dispatch_date": "2025-07-27",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-028",
+  "name": "Gemeinde Oldenbeck",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Schulstraße 115a",
+   "postal_code": "27386",
+   "city": "Oldenbeck",
+   "nuts": "DE93",
+   "country": "DEU"
+  },
+  "contact_point": "Zentrale Vergabestelle",
+  "contact_name": "Hans-Gerd Löffler",
+  "email": "hans-gerd.loeffler@oldenbeck.example",
+  "phone": "+49 2249 366064",
+  "url": "https://www.oldenbeck.example"
+ },
+ "procedure": {
+  "id": "67232f1e-0bed-400e-c150-afb38735c413",
+  "internal_id": "V 77/2025",
+  "type": "open",
+  "type_label": "Offenes Verfahren",
+  "regime": "VgV",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "TV-Inspektion Abwasserkanäle – Los 2 – Oldenbeck 2025",
+  "description": "TV-Inspektion der Abwasserkanäle im südlichen Stadtgebiet, Durchführung von 150 m Prüfungen, Zeitraum 01.04.–30.09.",
+  "nature": "services",
+  "main_cpv": {
+   "code": "90491000",
+   "label": "Inspektion von Abwasserkanälen"
+  },
+  "additional_cpv": [
+   {
+    "code": "90480000",
+    "label": "Betrieb von Abwasseranlagen"
+   },
+   {
+    "code": "90470000",
+    "label": "Reinigung von Abwasserkanälen"
+   }
+  ],
+  "estimated_value": null,
+  "place_of_performance": {
+   "town": "Oldenbeck",
+   "postal_code": "27386",
+   "nuts": "DE93",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": null,
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 70
+    },
+    {
+     "type": "quality",
+     "name": "Qualität des Konzepts",
+     "weight": 30
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Oldenbeck",
+    "postal_code": "27386",
+    "nuts": "DE93",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false
+  }
+ ],
+ "deadlines": {
+  "receipt_tenders": "2025-09-01T14:00",
+  "questions": "2025-08-25",
+  "tender_validity_days": 45
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/67232f1e-0bed-400e-c150-afb38735c413",
+  "languages": [
+   "DEU"
+  ],
+  "form": "elektronisch über die Vergabeplattform"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2025-004143",
+  "restricted": false
+ },
+ "review": {
+  "body": "Vergabekammer Niedersachsen, Lüneburg"
+ }
+}

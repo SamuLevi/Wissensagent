@@ -1,0 +1,112 @@
+{
+ "notice_id": "VPN-2026-003379",
+ "notice_uuid": "e715a8d3-489b-4d7d-b027-33c04aef0001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "16",
+ "legal_basis": {
+  "code": "32014L0024",
+  "national": "VgV"
+ },
+ "publication_date": "2026-05-13",
+ "dispatch_date": "2026-05-12",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-007",
+  "name": "Stadt Brunstadt",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Am Wasserwerk 117",
+   "postal_code": "45475",
+   "city": "Brunstadt",
+   "nuts": "DEA1",
+   "country": "DEU"
+  },
+  "contact_point": "Zentrale Vergabestelle",
+  "contact_name": "Ferdi Patberg",
+  "email": "ferdi.patberg@brunstadt.example",
+  "phone": "+49 6365 40154",
+  "url": "https://www.brunstadt.example"
+ },
+ "procedure": {
+  "id": "e715a8d3-489b-4d7d-b027-33c04aef0995",
+  "internal_id": "66.3-2026-0043",
+  "type": "open",
+  "type_label": "Offenes Verfahren",
+  "regime": "VgV",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Abfall-Service 2026-13 – Wohnungsbau Brunstadt Ost",
+  "description": "Einrichtung von Sammelstellen für Rest- und Bioabfall, wöchentliche Leerung, Projektzeitraum 01.03.–31.12. 2026.",
+  "nature": "services",
+  "main_cpv": {
+   "code": "90511000",
+   "label": "Abfuhr von Siedlungsabfällen"
+  },
+  "additional_cpv": [
+   {
+    "code": "90512000",
+    "label": "Abfalltransport"
+   }
+  ],
+  "estimated_value": null,
+  "place_of_performance": {
+   "town": "Brunstadt",
+   "postal_code": "45475",
+   "nuts": "DEA1",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": null,
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 100
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Brunstadt",
+    "postal_code": "45475",
+    "nuts": "DEA1",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false
+  }
+ ],
+ "deadlines": {
+  "receipt_tenders": "2026-06-16T12:00",
+  "questions": "2026-06-05",
+  "tender_validity_days": 60
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/e715a8d3-489b-4d7d-b027-33c04aef0995",
+  "languages": [
+   "DEU"
+  ],
+  "form": "elektronisch über die Vergabeplattform"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2026-003379",
+  "restricted": false
+ },
+ "review": {
+  "body": "Vergabekammer Westfalen, Münster"
+ }
+}

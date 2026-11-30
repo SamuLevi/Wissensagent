@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2026-006419",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "29",
+ "publication_date": "2026-09-09",
+ "language": "DEU",
+ "related_notice": "VPN-2026-004068",
+ "buyer": {
+  "org_id": "ORG-M-153",
+  "name": "Gemeinde Kaltborn",
+  "email": "g.junken@kaltborn.example"
+ },
+ "procedure": {
+  "id": "a1d03cad-0c0d-4a54-c95a-fb82845db78c",
+  "internal_id": "Az. 60-200/2026",
+  "type": "open",
+  "type_label": "Offenes Verfahren"
+ },
+ "contract": {
+  "title": "Vergabe Nr. 2026-12 – IT-Sicherheitsaudit – Verwaltung Kaltborn",
+  "main_cpv": {
+   "code": "72000000",
+   "label": "IT-Dienste"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2026-08-25",
+  "tenders_received": 2,
+  "winner": {
+   "org_id": "ORG-C_OPS-F-T1378",
+   "name": "Brinkmann IT-Service GmbH",
+   "city": "Kaltborn",
+   "sme": true
+  },
+  "contract_value": {
+   "amount": 365000,
+   "currency": "EUR"
+  }
+ }
+}

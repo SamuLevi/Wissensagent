@@ -1,0 +1,116 @@
+{
+ "notice_id": "VPN-2023-000634",
+ "notice_uuid": "52c91bbc-6bb8-49c3-bd91-dbd447c50001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "VOB/A"
+ },
+ "publication_date": "2023-02-28",
+ "dispatch_date": "2023-02-26",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-U-048",
+  "name": "Stadtwerke Elsstedt GmbH",
+  "legal_type": "pub-undert",
+  "activity": "env",
+  "address": {
+   "street": "Feldweg 20",
+   "postal_code": "31552",
+   "city": "Elsstedt",
+   "nuts": "DE92",
+   "country": "DEU"
+  },
+  "contact_point": "Leitung Wasserversorgung",
+  "contact_name": "Jaroslaw Rohleder",
+  "email": "jaroslaw.rohleder@stadtwerke-elsstedt.example",
+  "phone": "+49 6090 45040",
+  "url": "https://www.stadtwerke-elsstedt.example"
+ },
+ "procedure": {
+  "id": "52c91bbc-6bb8-49c3-bd91-dbd447c5eaa3",
+  "internal_id": "ZV23005",
+  "type": "oeff",
+  "type_label": "Öffentliche Ausschreibung",
+  "regime": "VOB/A",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Malerarbeiten Gemeindehaus Elsstedt, Vergabe 2023/121, Los E",
+  "description": "Innenanstrich aller Verwaltungsräume, inkl. Grundierung, 2 800 m², Ausführungszeit 3 Wochen.",
+  "nature": "works",
+  "main_cpv": {
+   "code": "45210000",
+   "label": "Bauleistungen im Hochbau"
+  },
+  "additional_cpv": [
+   {
+    "code": "45421000",
+    "label": "Bautischlerarbeiten"
+   },
+   {
+    "code": "45442100",
+    "label": "Anstricharbeiten"
+   }
+  ],
+  "estimated_value": null,
+  "place_of_performance": {
+   "town": "Elsstedt",
+   "postal_code": "31552",
+   "nuts": "DE92",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": null,
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 100
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Elsstedt",
+    "postal_code": "31552",
+    "nuts": "DE92",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false
+  }
+ ],
+ "deadlines": {
+  "receipt_tenders": "2023-03-24T11:00",
+  "questions": "2023-03-17",
+  "tender_validity_days": 45
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/52c91bbc-6bb8-49c3-bd91-dbd447c5eaa3",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2023-000634",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

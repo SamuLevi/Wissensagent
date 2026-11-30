@@ -1,0 +1,121 @@
+{
+ "notice_id": "VPN-2023-000781",
+ "notice_uuid": "e62f2546-d4a9-41be-acc0-96ad3dd20001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "16",
+ "legal_basis": {
+  "code": "32014L0024",
+  "national": "VgV"
+ },
+ "publication_date": "2023-03-13",
+ "dispatch_date": "2023-03-11",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-057",
+  "name": "Stadt Zelllage",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Uferstraße 1",
+   "postal_code": "37351",
+   "city": "Zelllage",
+   "nuts": "DE91",
+   "country": "DEU"
+  },
+  "contact_point": "Zentrale Vergabestelle",
+  "contact_name": "Ahmed Huhn",
+  "email": "a.huhn@zelllage.example",
+  "phone": "+49 6858 471147",
+  "url": "https://www.zelllage.example"
+ },
+ "procedure": {
+  "id": "e62f2546-d4a9-41be-acc0-96ad3dd273e2",
+  "internal_id": "66.4-2023-0056",
+  "type": "open",
+  "type_label": "Offenes Verfahren",
+  "regime": "VgV",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Vg. 2023-14 – Tablets für digitale Lernplattform, Objekt Zelllage",
+  "description": "Beschaffung von 180 Tablets mit vorinstallierter Lernsoftware, Lieferzeit: Q3 2023.",
+  "nature": "supplies",
+  "main_cpv": {
+   "code": "30213000",
+   "label": "Personalcomputer"
+  },
+  "additional_cpv": [
+   {
+    "code": "32420000",
+    "label": "Netzwerkausrüstung"
+   },
+   {
+    "code": "30213200",
+    "label": "Tablet-Computer"
+   }
+  ],
+  "estimated_value": null,
+  "place_of_performance": {
+   "town": "Zelllage",
+   "postal_code": "37351",
+   "nuts": "DE91",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": null,
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 80
+    },
+    {
+     "type": "quality",
+     "name": "Qualifikation des eingesetzten Personals",
+     "weight": 20
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Zelllage",
+    "postal_code": "37351",
+    "nuts": "DE91",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false
+  }
+ ],
+ "deadlines": {
+  "receipt_tenders": "2023-04-25T12:30",
+  "questions": "2023-04-19",
+  "tender_validity_days": 60
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/e62f2546-d4a9-41be-acc0-96ad3dd273e2",
+  "languages": [
+   "DEU"
+  ],
+  "form": "elektronisch über die Vergabeplattform"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2023-000781",
+  "restricted": false
+ },
+ "review": {
+  "body": "Vergabekammer Niedersachsen, Lüneburg"
+ }
+}

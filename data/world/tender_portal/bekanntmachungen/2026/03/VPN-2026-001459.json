@@ -1,0 +1,148 @@
+{
+ "notice_id": "VPN-2026-001459",
+ "notice_uuid": "96488f94-dd2f-441b-9917-e30f3c9d0001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "16",
+ "legal_basis": {
+  "code": "32014L0024",
+  "national": "VgV"
+ },
+ "publication_date": "2026-03-02",
+ "dispatch_date": "2026-02-28",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-127",
+  "name": "Stadt Lüthagen",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Lindenallee 112",
+   "postal_code": "44782",
+   "city": "Lüthagen",
+   "nuts": "DEA5",
+   "country": "DEU"
+  },
+  "contact_point": "Bauamt, Sachgebiet Tiefbau",
+  "contact_name": "Abbas Harloff",
+  "email": "abbas.harloff@luethagen.example",
+  "phone": "+49 8255 392016",
+  "url": "https://www.luethagen.example"
+ },
+ "procedure": {
+  "id": "96488f94-dd2f-441b-9917-e30f3c9df747",
+  "internal_id": "VgSt-2026-178",
+  "type": "neg-w-call",
+  "type_label": "Verhandlungsverfahren mit Teilnahmewettbewerb",
+  "regime": "VgV",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Aufbereitung Enthärtung Lüthagen",
+  "description": "Gegenstand: Objektplanung Ingenieurbauwerke und Technische Ausrüstung (Anlagengruppe 7 verfahrenstechnische Anlagen). Leistungsphasen 1-4 HOAI; beauftragt werden zunächst die LPH 1-4, weitere Leistungsphasen stufenweise. Geplanter Leistungsbeginn: 06/2026.",
+  "nature": "services",
+  "main_cpv": {
+   "code": "71322000",
+   "label": "Planung von Ingenieurbauwerken (Tiefbau)"
+  },
+  "additional_cpv": [
+   {
+    "code": "71800000",
+    "label": "Beratung im Bereich Wasserversorgung und Abfallentsorgung"
+   }
+  ],
+  "estimated_value": {
+   "amount": 448000,
+   "currency": "EUR"
+  },
+  "place_of_performance": {
+   "town": "Lüthagen",
+   "postal_code": "44782",
+   "nuts": "DEA5",
+   "country": "DEU"
+  },
+  "duration": {
+   "start": "2026-06-13",
+   "months": 48
+  }
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": {
+    "amount": 448000,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Honorar",
+     "weight": 30
+    },
+    {
+     "type": "quality",
+     "name": "Konzept zur Termin- und Kostensicherheit",
+     "weight": 30
+    },
+    {
+     "type": "quality",
+     "name": "Präsentation und Verhandlungsgespräch",
+     "weight": 35
+    },
+    {
+     "type": "quality",
+     "name": "Qualifikation und Erfahrung des Projektteams",
+     "weight": 5
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eintragung in das Berufs- oder Handelsregister bzw. Nachweis der Berufszulassung; Eigenerklärung zu Ausschlussgründen nach §§ 123, 124 GWB."
+    },
+    {
+     "type": "ef-stand",
+     "description": "Berufshaftpflichtversicherung mit Deckungssummen von mindestens 3.000.000 € für Personenschäden und 1.000.000 € für sonstige Schäden (Sach- und Vermögensschäden), mindestens zweifach maximiert pro Versicherungsjahr. Liegt die Deckung derzeit niedriger, genügt die Erklärung eines Versicherers, im Auftragsfall eine entsprechende Versicherung abzuschließen."
+    },
+    {
+     "type": "tp-abil",
+     "description": "Technische Leistungsfähigkeit: mindestens 1 vergleichbare Referenz(en) „Planung Wasserwerke/Aufbereitungsanlagen“, deren Leistungen innerhalb der letzten 8 Jahre vor Ablauf der Bewerbungsfrist abgeschlossen wurden (Referenzblatt mit Ansprechpartner des Auftraggebers)."
+    }
+   ],
+   "place_of_performance": {
+    "town": "Lüthagen",
+    "postal_code": "44782",
+    "nuts": "DEA5",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false,
+   "candidates": {
+    "min": 3,
+    "max": 5
+   }
+  }
+ ],
+ "deadlines": {
+  "receipt_requests": "2026-04-02T11:30",
+  "questions": "2026-03-25",
+  "tender_validity_days": 30
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/96488f94-dd2f-441b-9917-e30f3c9df747",
+  "languages": [
+   "DEU"
+  ],
+  "form": "elektronisch über die Vergabeplattform"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2026-001459",
+  "restricted": false
+ },
+ "review": {
+  "body": "Vergabekammer Westfalen, Münster"
+ }
+}

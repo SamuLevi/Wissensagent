@@ -1,0 +1,112 @@
+{
+ "notice_id": "VPN-2023-005067",
+ "notice_uuid": "9add6232-a1e0-46e5-c83e-e2598ae80001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "16",
+ "legal_basis": {
+  "code": "32014L0024",
+  "national": "VgV"
+ },
+ "publication_date": "2023-12-27",
+ "dispatch_date": "2023-12-25",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-140",
+  "name": "Gemeinde Fellmünde",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Kirchstraße 81",
+   "postal_code": "38667",
+   "city": "Fellmünde",
+   "nuts": "DE91",
+   "country": "DEU"
+  },
+  "contact_point": "Bauamt, Sachgebiet Tiefbau",
+  "contact_name": "Diethelm Heinz",
+  "email": "diethelm.heinz@fellmuende.example",
+  "phone": "+49 2692 765212",
+  "url": "https://www.fellmuende.example"
+ },
+ "procedure": {
+  "id": "9add6232-a1e0-46e5-c83e-e2598ae86201",
+  "internal_id": "2023/120-V",
+  "type": "open",
+  "type_label": "Offenes Verfahren",
+  "regime": "VgV",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Auftrag 2023-09 – Gebäudereinigung Sportkomplex Fellmünde – Los 1A",
+  "description": "Unterhaltsreinigung von Hallen, Umkleideräumen und Sanitäranlagen des Sportkomplexes Fellmünde, 1.900 m², wöchentliche Reinigung für das Jahr 2023.",
+  "nature": "services",
+  "main_cpv": {
+   "code": "90911200",
+   "label": "Gebäudereinigung"
+  },
+  "additional_cpv": [
+   {
+    "code": "90911300",
+    "label": "Fensterreinigung"
+   }
+  ],
+  "estimated_value": null,
+  "place_of_performance": {
+   "town": "Fellmünde",
+   "postal_code": "38667",
+   "nuts": "DE91",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": null,
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 100
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Fellmünde",
+    "postal_code": "38667",
+    "nuts": "DE91",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false
+  }
+ ],
+ "deadlines": {
+  "receipt_tenders": "2024-02-07T12:30",
+  "questions": "2024-01-31",
+  "tender_validity_days": 60
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/9add6232-a1e0-46e5-c83e-e2598ae86201",
+  "languages": [
+   "DEU"
+  ],
+  "form": "elektronisch über die Vergabeplattform"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2023-005067",
+  "restricted": false
+ },
+ "review": {
+  "body": "Vergabekammer Niedersachsen, Lüneburg"
+ }
+}

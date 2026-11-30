@@ -1,0 +1,146 @@
+{
+ "notice_id": "VPN-2025-004398",
+ "notice_uuid": "6ec0f166-b84b-44df-b7ed-62b455060001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "UVgO"
+ },
+ "publication_date": "2025-08-12",
+ "dispatch_date": "2025-08-11",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-149",
+  "name": "Stadt Dernrode",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "An der Pumpstation 134",
+   "postal_code": "65388",
+   "city": "Dernrode",
+   "nuts": "DE71",
+   "country": "DEU"
+  },
+  "contact_point": "Zentrale Vergabestelle",
+  "contact_name": "Laila Trub",
+  "email": "l.trub@dernrode.example",
+  "phone": "+49 7104 336556",
+  "url": "https://www.dernrode.example"
+ },
+ "procedure": {
+  "id": "6ec0f166-b84b-44df-b7ed-62b45506550d",
+  "internal_id": "V 224/2025",
+  "type": "beschr-tw",
+  "type_label": "Beschränkte Ausschreibung mit Teilnahmewettbewerb",
+  "regime": "UVgO",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Erstellung eines kommunalen Wärmeplans nach WPG – Dernrode",
+  "description": "Gegenstand: Bestands- und Potenzialanalyse, Zielszenario, Einteilung in Wärmeversorgungsgebiete und Umsetzungsstrategie nach WPG. Erstellung eines Wärmeplans gemäß Wärmeplanungsgesetz für das Gemeindegebiet (ca. 65.000 Einwohner). Geplanter Leistungsbeginn: 10/2025.",
+  "nature": "services",
+  "main_cpv": {
+   "code": "71314000",
+   "label": "Energie und zugehörige Leistungen"
+  },
+  "additional_cpv": [],
+  "estimated_value": {
+   "amount": 166000,
+   "currency": "EUR"
+  },
+  "place_of_performance": {
+   "town": "Dernrode",
+   "postal_code": "65388",
+   "nuts": "DE71",
+   "country": "DEU"
+  },
+  "duration": {
+   "start": "2025-10-16",
+   "months": 18
+  }
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": {
+    "amount": 166000,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Honorar",
+     "weight": 60
+    },
+    {
+     "type": "quality",
+     "name": "Präsentation und Verhandlungsgespräch",
+     "weight": 10
+    },
+    {
+     "type": "quality",
+     "name": "Qualifikation und Erfahrung des Projektleiters",
+     "weight": 30
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eintragung in das Berufs- oder Handelsregister bzw. Nachweis der Berufszulassung; Eigenerklärung zu Ausschlussgründen nach §§ 123, 124 GWB."
+    },
+    {
+     "type": "ef-stand",
+     "description": "Berufshaftpflichtversicherung mit Deckungssummen von mindestens 3.000.000 € für Personenschäden und 1.000.000 € für sonstige Schäden (Sach- und Vermögensschäden), mindestens zweifach maximiert pro Versicherungsjahr. Liegt die Deckung derzeit niedriger, genügt die Erklärung eines Versicherers, im Auftragsfall eine entsprechende Versicherung abzuschließen."
+    },
+    {
+     "type": "tp-abil",
+     "description": "Technische Leistungsfähigkeit: mindestens 2 vergleichbare Referenz(en) „Kommunale Wärmeplanung“ für Anlagen/Kommunen ab 20.000 EW, deren Leistungen innerhalb der letzten 5 Jahre vor Ablauf der Bewerbungsfrist abgeschlossen wurden (Referenzblatt mit Ansprechpartner des Auftraggebers)."
+    },
+    {
+     "type": "tp-abil",
+     "description": "Projektleitung mit mindestens 10 Jahren Berufserfahrung im Bereich der kommunalen Wärme-/Energieplanung (Lebenslauf)."
+    },
+    {
+     "type": "tp-abil",
+     "description": "Mindestens 3 fest angestellte Fachkräfte (Energie-/Wärmeplanung) mit einschlägiger Qualifikation im Projektteam."
+    }
+   ],
+   "place_of_performance": {
+    "town": "Dernrode",
+    "postal_code": "65388",
+    "nuts": "DE71",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false,
+   "candidates": {
+    "min": 3,
+    "max": 5
+   }
+  }
+ ],
+ "deadlines": {
+  "receipt_requests": "2025-08-22T10:30",
+  "questions": "2025-08-15",
+  "tender_validity_days": 45
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/6ec0f166-b84b-44df-b7ed-62b45506550d",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2025-004398",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

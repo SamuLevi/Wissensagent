@@ -1,0 +1,116 @@
+{
+ "notice_id": "VPN-2024-003597",
+ "notice_uuid": "2c830e6d-4cf8-42d9-ac27-417551770001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "UVgO"
+ },
+ "publication_date": "2024-07-18",
+ "dispatch_date": "2024-07-17",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-102",
+  "name": "Stadt Hammrode",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Am Bauhof 60b",
+   "postal_code": "16356",
+   "city": "Hammrode",
+   "nuts": "DE40",
+   "country": "DEU"
+  },
+  "contact_point": "Zentrale Vergabestelle",
+  "contact_name": "Meinolf Trubin",
+  "email": "m.trubin@hammrode.example",
+  "phone": "+49 8685 372115",
+  "url": "https://www.hammrode.example"
+ },
+ "procedure": {
+  "id": "2c830e6d-4cf8-42d9-ac27-417551770592",
+  "internal_id": "V 17/2024",
+  "type": "interesse",
+  "type_label": "Verhandlungsvergabe – Aufforderung zur Interessenbekundung",
+  "regime": "UVgO",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "HOAI-Phase 2 – Neubau Klinikum, Los 2, Auftrags-Nr. 2024/160",
+  "description": "Entwurfsplanung der Tragwerke für das neue Klinikum Hammrode. Lieferzeitraum: 120 Tage ab Auftragsbestätigung.",
+  "nature": "services",
+  "main_cpv": {
+   "code": "71327000",
+   "label": "Tragwerksplanung"
+  },
+  "additional_cpv": [],
+  "estimated_value": null,
+  "place_of_performance": {
+   "town": "Hammrode",
+   "postal_code": "16356",
+   "nuts": "DE40",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": null,
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 50
+    },
+    {
+     "type": "quality",
+     "name": "Lieferzeit und Service",
+     "weight": 50
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Hammrode",
+    "postal_code": "16356",
+    "nuts": "DE40",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false,
+   "candidates": {
+    "min": 3,
+    "max": 6
+   }
+  }
+ ],
+ "deadlines": {
+  "receipt_requests": "2024-07-25T10:00",
+  "questions": "2024-07-16",
+  "tender_validity_days": 30
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/2c830e6d-4cf8-42d9-ac27-417551770592",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2024-003597",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

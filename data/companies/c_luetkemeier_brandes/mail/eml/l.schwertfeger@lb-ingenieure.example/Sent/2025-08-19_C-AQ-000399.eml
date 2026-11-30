@@ -1,0 +1,44 @@
+Message-ID: <531890e4dc8cb029.c-aq-000399@lb-ingenieure.example>
+Date: Tue, 19 Aug 2025 14:48:00 +0200
+From: Leonie Schwertfeger <l.schwertfeger@lb-ingenieure.example>
+To: Jan-Philipp =?utf-8?q?Kr=C3=B6ger?= <j.kroeger@lb-ingenieure.example>,
+ Jan-Philipp =?utf-8?q?Kr=C3=B6ger?= <j.kroeger@lb-ingenieure.example>
+Subject: AW: AW: Ausschreibung Dernrode: Erstellung eines kommunalen
+ =?utf-8?q?W=C3=A4rmeplans_nach_WPG_=E2=80=93?= Dernrode
+In-Reply-To: <5738b9c63abffe27.c-aq-000398@lb-ingenieure.example>
+References: <683e414e174bc7b2.c-aq-000397@lb-ingenieure.example>
+ <5738b9c63abffe27.c-aq-000398@lb-ingenieure.example>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hallo beide,
+
+habe mir das Angebot mal durchgezogen. Hier meine Analyse:
+
+```json
+{
+  "projekt": "VPN-2025-004398",
+  "status": "ANALYSIS",
+  "gaps": [
+    {"type": "References", "required": 2, "available": 0, "status": "FAIL"},
+    {"type": "Experience_PL", "required": "10y", "available": "8y", "status":=
+ "FAIL"}
+  ],
+  "positives": [
+    "Strategische Relevanz: Hoch",
+    "Fachliche Passung: Ja",
+    "Volumen: 166k"
+  ]
+}
+```
+
+Logik-Kette:
+1. Wenn `Referenzen =3D=3D 0`, dann `Einsch=C3=A4tzung Ausschluss =3D Sehr Ho=
+ch`.
+2. Wenn `Strategie =3D=3D Wachstum_W=C3=A4rmeplanung`, dann `Risiko_Akzeptanz=
+ =3D H=C3=B6her`.
+
+Entscheidung: **Bid**.
+
+Gru=C3=9F, Leonie

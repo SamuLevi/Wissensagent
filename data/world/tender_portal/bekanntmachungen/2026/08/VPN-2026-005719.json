@@ -1,0 +1,154 @@
+{
+ "notice_id": "VPN-2026-005719",
+ "notice_uuid": "9510f76b-287c-48d1-f7a2-c9a4aae90001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "UVgO"
+ },
+ "publication_date": "2026-08-11",
+ "dispatch_date": "2026-08-10",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-032",
+  "name": "Stadt Brunhorst",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Schulstraße 41a",
+   "postal_code": "35398",
+   "city": "Brunhorst",
+   "nuts": "DE72",
+   "country": "DEU"
+  },
+  "contact_point": "Zentrale Vergabestelle",
+  "contact_name": "Lothar Hofmann",
+  "email": "l.hofmann@brunhorst.example",
+  "phone": "+49 9376 228898",
+  "url": "https://www.brunhorst.example"
+ },
+ "procedure": {
+  "id": "9510f76b-287c-48d1-f7a2-c9a4aae9cccb",
+  "internal_id": "ZV26045",
+  "type": "verh-tw",
+  "type_label": "Verhandlungsvergabe mit Teilnahmewettbewerb",
+  "regime": "UVgO",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "H-2026-16 – Transformationsplan Wärmenetz – Stadtteil Zentrum Brunhorst",
+  "description": "Erarbeitung eines Transformationsplans für die Innenstadt, Schwerpunkt: Wärmedämmung, Lastmanagement, Zeitrahmen bis 2026.",
+  "nature": "services",
+  "main_cpv": {
+   "code": "71314000",
+   "label": "Energie und zugehörige Leistungen"
+  },
+  "additional_cpv": [
+   {
+    "code": "71241000",
+    "label": "Durchführbarkeitsstudie, Beratung, Analyse"
+   }
+  ],
+  "estimated_value": {
+   "amount": 31600,
+   "currency": "EUR"
+  },
+  "place_of_performance": {
+   "town": "Brunhorst",
+   "postal_code": "35398",
+   "nuts": "DE72",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": {
+    "amount": 31600,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Honorar",
+     "weight": 40
+    },
+    {
+     "type": "quality",
+     "name": "Konzept zur Termin- und Kostensicherheit",
+     "weight": 15
+    },
+    {
+     "type": "quality",
+     "name": "Projektorganisation und Methodik der Auftragsdurchführung",
+     "weight": 25
+    },
+    {
+     "type": "quality",
+     "name": "Konzept Bürgerbeteiligung / Akteursbeteiligung",
+     "weight": 20
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eintragung in das Berufs- oder Handelsregister bzw. Nachweis der Berufszulassung; Eigenerklärung zu Ausschlussgründen nach §§ 123, 124 GWB."
+    },
+    {
+     "type": "ef-stand",
+     "description": "Berufshaftpflichtversicherung mit Deckungssummen von mindestens 2.000.000 € für Personenschäden und 1.000.000 € für sonstige Schäden (Sach- und Vermögensschäden), mindestens zweifach maximiert pro Versicherungsjahr. Liegt die Deckung derzeit niedriger, genügt die Erklärung eines Versicherers, im Auftragsfall eine entsprechende Versicherung abzuschließen."
+    },
+    {
+     "type": "tp-abil",
+     "description": "Technische Leistungsfähigkeit: mindestens 1 vergleichbare Referenz(en) „Wärmeplanung / Wärmenetzstudien“, deren Leistungen innerhalb der letzten 6 Jahre vor Ablauf der Bewerbungsfrist abgeschlossen wurden (Referenzblatt mit Ansprechpartner des Auftraggebers)."
+    },
+    {
+     "type": "tp-abil",
+     "description": "Projektleitung: Mitglied einer Ingenieurkammer als Beratende/r Ingenieur/in."
+    },
+    {
+     "type": "tp-abil",
+     "description": "Projektleitung mit Erfahrung aus mindestens 2 abgeschlossenen kommunalen Wärmeplänen (Nachweis durch Referenz)."
+    }
+   ],
+   "place_of_performance": {
+    "town": "Brunhorst",
+    "postal_code": "35398",
+    "nuts": "DE72",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false,
+   "candidates": {
+    "min": 3,
+    "max": 5
+   }
+  }
+ ],
+ "deadlines": {
+  "receipt_requests": "2026-08-18T12:30",
+  "questions": "2026-08-11",
+  "tender_validity_days": 90
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/9510f76b-287c-48d1-f7a2-c9a4aae9cccb",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2026-005719",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ },
+ "additional_information": "Es gelten die vergaberechtlichen Vorschriften in der Fassung des Vergabebeschleunigungsgesetzes (in Kraft seit 01.07.2026). Zur Eignung sind zunächst Eigenerklärungen vorzulegen; Nachweise werden nur von dem Bieter angefordert, der für den Zuschlag vorgesehen ist."
+}

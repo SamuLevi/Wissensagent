@@ -1,0 +1,52 @@
+Message-ID: <5b8b965f6b8864d3.c-kb-m-002249@lb-ingenieure.example>
+Date: Tue, 27 Feb 2024 11:20:00 +0100
+From: Carolina =?utf-8?q?H=C3=A4nel?= <c.haenel@lb-ingenieure.example>
+To: Monja Segebahn <m.segebahn@lb-ingenieure.example>
+Subject: AW: Urlaubsvertretung =?utf-8?q?w=C3=A4hrend?= meiner Abwesenheit
+In-Reply-To: <e533d9aa21b502ab.c-kb-m-002248@lb-ingenieure.example>
+References: <4f5cf60156c2846b.c-kb-m-002247@lb-ingenieure.example>
+ <e533d9aa21b502ab.c-kb-m-002248@lb-ingenieure.example>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hi Monja,
+
+super, dass du einspringst =E2=80=93 das nimmt mir echt den Stress! Ich habe =
+das Dashboard bereits in Grafana angelegt; du findest den Link im Docuvault-E=
+intrag **Process_X1_Monitoring**. Dort sind die Grafiken und ein kurzer Code-=
+Block, der die Alert-Schwellen definiert:
+```yaml
+alert:
+  name: temp_high
+  condition: temperature > 80
+```
+Falls du w=C3=A4hrend meiner Abwesenheit noch Fragen zum GIS-Layer hast, meld=
+e dich einfach per Chat. Und ja, ich plane, ein paar Tage an der Ostsee zu ve=
+rbringen, vielleicht ein bisschen Radfahren und frische Luft.
+
+Danke nochmals und bis bald!
+
+Liebe Gr=C3=BC=C3=9Fe
+
+-----Urspr=C3=BCngliche Nachricht-----
+Von: Monja Segebahn <m.segebahn@lb-ingenieure.example>
+Gesendet: 27.02.2024 09:19
+
+> Hey Carolina,
+>=20
+> erstmal danke f=C3=BCr die nette Info =E2=80=93 das klingt nach einem spann=
+enden Projekt! Ich hoffe, du hast schon ein paar Urlaubspl=C3=A4ne? Ich erinn=
+ere mich noch daran, wie wir letzten Sommer das GIS-Mapping f=C3=BCr das neue=
+ Pumpenfeld zusammengekn=C3=BCpft haben; das war echt ein Highlight.
+>=20
+> Zur Vertretung: Klar, ich kann das Monitoring =C3=BCbernehmen. Ich habe ger=
+ade ein paar neue Daten aus dem GIS-Layer importiert, die wir sp=C3=A4ter im =
+Bericht nutzen k=C3=B6nnen. Ich schaue mir die Log-Dateien an und richte mir =
+einen kleinen Dashboard-Alert ein, damit ich sofort Bescheid wei=C3=9F, falls=
+ etwas aus dem Rahmen f=C3=A4llt.
+>=20
+> Ach, und wie geht's deiner Familie? Hast du schon ein Ziel f=C3=BCr deinen =
+Urlaub im Kopf? Ich freue mich auf deine R=C3=BCckmeldung.
+>=20
+> Viele Gr=C3=BC=C3=9Fe

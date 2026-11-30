@@ -1,0 +1,113 @@
+{
+ "notice_id": "VPN-2025-004353",
+ "notice_uuid": "5dcbf0d3-3087-42b2-a3c7-b832b6fb0001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "16",
+ "legal_basis": {
+  "code": "32014L0024",
+  "national": "VgV"
+ },
+ "publication_date": "2025-08-11",
+ "dispatch_date": "2025-08-09",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-128",
+  "name": "Stadt Korshof",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Hafenstraße 11b",
+   "postal_code": "21762",
+   "city": "Korshof",
+   "nuts": "DE93",
+   "country": "DEU"
+  },
+  "contact_point": "Zentrale Vergabestelle",
+  "contact_name": "Christine Pohl",
+  "email": "c.pohl@korshof.example",
+  "phone": "+49 7745 486634",
+  "url": "https://www.korshof.example"
+ },
+ "procedure": {
+  "id": "5dcbf0d3-3087-42b2-a3c7-b832b6fb5a64",
+  "internal_id": "WV-2025-224",
+  "type": "open",
+  "type_label": "Offenes Verfahren",
+  "regime": "VgV",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Ökostrom für kommunale Abnahmestellen, Vergabe 2025-06, Objekt Korshof",
+  "description": "Lieferung von zertifiziertem Ökostrom, Jahresmenge 60 GWh, Lieferbeginn 01.03.2025 bis 28.02.2026.",
+  "nature": "supplies",
+  "main_cpv": {
+   "code": "09310000",
+   "label": "Elektrizität"
+  },
+  "additional_cpv": [],
+  "estimated_value": {
+   "amount": 776000,
+   "currency": "EUR"
+  },
+  "place_of_performance": {
+   "town": "Korshof",
+   "postal_code": "21762",
+   "nuts": "DE93",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": {
+    "amount": 776000,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 100
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Korshof",
+    "postal_code": "21762",
+    "nuts": "DE93",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false
+  }
+ ],
+ "deadlines": {
+  "receipt_tenders": "2025-09-10T14:00",
+  "questions": "2025-09-03",
+  "tender_validity_days": 30
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/5dcbf0d3-3087-42b2-a3c7-b832b6fb5a64",
+  "languages": [
+   "DEU"
+  ],
+  "form": "elektronisch über die Vergabeplattform"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2025-004353",
+  "restricted": false
+ },
+ "review": {
+  "body": "Vergabekammer Niedersachsen, Lüneburg"
+ }
+}

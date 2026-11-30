@@ -1,0 +1,122 @@
+{
+ "notice_id": "VPN-2025-006619",
+ "notice_uuid": "b3faa1af-edc2-4302-dd71-825151330001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "VOB/A"
+ },
+ "publication_date": "2025-12-09",
+ "dispatch_date": "2025-12-06",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-U-048",
+  "name": "Stadtwerke Elsstedt GmbH",
+  "legal_type": "pub-undert",
+  "activity": "env",
+  "address": {
+   "street": "Feldweg 20",
+   "postal_code": "31552",
+   "city": "Elsstedt",
+   "nuts": "DE92",
+   "country": "DEU"
+  },
+  "contact_point": "Leitung Wasserversorgung",
+  "contact_name": "Jaroslaw Rohleder",
+  "email": "jaroslaw.rohleder@stadtwerke-elsstedt.example",
+  "phone": "+49 6090 45040",
+  "url": "https://www.stadtwerke-elsstedt.example"
+ },
+ "procedure": {
+  "id": "b3faa1af-edc2-4302-dd71-825151334fcf",
+  "internal_id": "ZV25055",
+  "type": "oeff",
+  "type_label": "Öffentliche Ausschreibung",
+  "regime": "VOB/A",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Rohbau Feuerwehrgerätehaus Elsstedt – Vg. 2025/058, Los I",
+  "description": "Errichtung des Rohbaus eines neuen Gerätehauses, 1 200 m³ Beton, 8 000 m² Geschossfläche, Bauzeit 12 Monate.",
+  "nature": "works",
+  "main_cpv": {
+   "code": "45210000",
+   "label": "Bauleistungen im Hochbau"
+  },
+  "additional_cpv": [
+   {
+    "code": "45261000",
+    "label": "Dachdeckerarbeiten"
+   },
+   {
+    "code": "45421000",
+    "label": "Bautischlerarbeiten"
+   }
+  ],
+  "estimated_value": {
+   "amount": 551000,
+   "currency": "EUR"
+  },
+  "place_of_performance": {
+   "town": "Elsstedt",
+   "postal_code": "31552",
+   "nuts": "DE92",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": {
+    "amount": 551000,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 100
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Elsstedt",
+    "postal_code": "31552",
+    "nuts": "DE92",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false
+  }
+ ],
+ "deadlines": {
+  "receipt_tenders": "2025-12-24T10:30",
+  "questions": "2025-12-16",
+  "tender_validity_days": 30
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/b3faa1af-edc2-4302-dd71-825151334fcf",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2025-006619",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

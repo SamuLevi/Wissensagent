@@ -1,0 +1,107 @@
+{
+ "notice_id": "VPN-2023-004406",
+ "notice_uuid": "5a236d4d-34c7-4c02-840c-f4a983b50001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "16",
+ "legal_basis": {
+  "code": "32014L0024",
+  "national": "VgV"
+ },
+ "publication_date": "2023-11-10",
+ "dispatch_date": "2023-11-08",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-U-103",
+  "name": "Stadtwerke Uttrode GmbH",
+  "legal_type": "pub-undert",
+  "activity": "env",
+  "address": {
+   "street": "Brunnenweg 45",
+   "postal_code": "49699",
+   "city": "Uttrode",
+   "nuts": "DE94",
+   "country": "DEU"
+  },
+  "contact_point": "Einkauf",
+  "contact_name": "Sabine Kramer",
+  "email": "sabine.kramer@stadtwerke-uttrode.example",
+  "phone": "+49 6639 298163",
+  "url": "https://www.stadtwerke-uttrode.example"
+ },
+ "procedure": {
+  "id": "5a236d4d-34c7-4c02-840c-f4a983b5fd5a",
+  "internal_id": "ZV23014",
+  "type": "open",
+  "type_label": "Offenes Verfahren",
+  "regime": "VgV",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Softwarelizenz – Dokumentenmanagement – Los 4 – 2023/146 – Mühlenweg – Uttrode",
+  "description": "Anschaffung einer zusätzlichen Lizenz für das vorhandene DMS zur Ausweitung auf die Fachabteilung Uttrode. Nutzung für 120 Mitarbeitende, Support 2 Jahre.",
+  "nature": "services",
+  "main_cpv": {
+   "code": "48000000",
+   "label": "Softwarepaket und Informationssysteme"
+  },
+  "additional_cpv": [],
+  "estimated_value": null,
+  "place_of_performance": {
+   "town": "Uttrode",
+   "postal_code": "49699",
+   "nuts": "DE94",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": null,
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 100
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Uttrode",
+    "postal_code": "49699",
+    "nuts": "DE94",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false
+  }
+ ],
+ "deadlines": {
+  "receipt_tenders": "2023-12-14T10:00",
+  "questions": "2023-12-08",
+  "tender_validity_days": 45
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/5a236d4d-34c7-4c02-840c-f4a983b5fd5a",
+  "languages": [
+   "DEU"
+  ],
+  "form": "elektronisch über die Vergabeplattform"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2023-004406",
+  "restricted": false
+ },
+ "review": {
+  "body": "Vergabekammer Niedersachsen, Lüneburg"
+ }
+}

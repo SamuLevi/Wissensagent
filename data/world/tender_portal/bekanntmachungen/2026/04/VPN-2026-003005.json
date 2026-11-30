@@ -1,0 +1,122 @@
+{
+ "notice_id": "VPN-2026-003005",
+ "notice_uuid": "1781d61c-6f6c-4735-df93-833dddf40001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "UVgO"
+ },
+ "publication_date": "2026-04-30",
+ "dispatch_date": "2026-04-28",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-U-116",
+  "name": "Gemeindewerke Renlage AöR",
+  "legal_type": "pub-undert",
+  "activity": "env",
+  "address": {
+   "street": "Siemensring 73",
+   "postal_code": "33801",
+   "city": "Renlage",
+   "nuts": "DEA4",
+   "country": "DEU"
+  },
+  "contact_point": "Einkauf",
+  "contact_name": "Swantje Schuster",
+  "email": "swantje.schuster@gemeindewerke-renlage-aoer.example",
+  "phone": "+49 3200 26916",
+  "url": "https://www.gemeindewerke-renlage-aoer.example"
+ },
+ "procedure": {
+  "id": "1781d61c-6f6c-4735-df93-833dddf49f10",
+  "internal_id": "Az. 60-143/2026",
+  "type": "oeff",
+  "type_label": "Öffentliche Ausschreibung",
+  "regime": "UVgO",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Auftrag 2026-21 – Netzwerkbetreuung – Öffentliche Bibliotheken Renlage",
+  "description": "Wartung, WLAN-Ausbau und Sicherheitsupdates für die IT-Infrastruktur aller öffentlichen Bibliotheken in Renlage für 3 Jahre.",
+  "nature": "services",
+  "main_cpv": {
+   "code": "72000000",
+   "label": "IT-Dienste"
+  },
+  "additional_cpv": [
+   {
+    "code": "72611000",
+    "label": "Technische Computerunterstützung"
+   },
+   {
+    "code": "72222300",
+    "label": "IT-Dienstleistungen"
+   }
+  ],
+  "estimated_value": {
+   "amount": 113000,
+   "currency": "EUR"
+  },
+  "place_of_performance": {
+   "town": "Renlage",
+   "postal_code": "33801",
+   "nuts": "DEA4",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": {
+    "amount": 113000,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 100
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Renlage",
+    "postal_code": "33801",
+    "nuts": "DEA4",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false
+  }
+ ],
+ "deadlines": {
+  "receipt_tenders": "2026-05-29T10:00",
+  "questions": "2026-05-21",
+  "tender_validity_days": 45
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/1781d61c-6f6c-4735-df93-833dddf49f10",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2026-003005",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

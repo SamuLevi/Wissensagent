@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2023-004054",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "29",
+ "publication_date": "2023-10-20",
+ "language": "DEU",
+ "related_notice": "VPN-2023-002250",
+ "buyer": {
+  "org_id": "ORG-M-013",
+  "name": "Gemeinde Schwarzkamp",
+  "email": "henny.wulf@schwarzkamp.example"
+ },
+ "procedure": {
+  "id": "217e5a51-6ccc-4213-afbe-17ce43f59c95",
+  "internal_id": "2023/107-V",
+  "type": "neg-w-call",
+  "type_label": "Verhandlungsverfahren mit Teilnahmewettbewerb"
+ },
+ "contract": {
+  "title": "Los 5 – Rechenzentrumsbetrieb – Cloud-Integration Schwarzkamp",
+  "main_cpv": {
+   "code": "72000000",
+   "label": "IT-Dienste"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2023-10-06",
+  "tenders_received": 8,
+  "winner": {
+   "org_id": "ORG-C_OPS-F-T192",
+   "name": "Pieper IT-Service AG",
+   "city": "Schwarzkamp",
+   "sme": true
+  },
+  "contract_value": {
+   "amount": 508000,
+   "currency": "EUR"
+  }
+ }
+}

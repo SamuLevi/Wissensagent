@@ -1,0 +1,118 @@
+{
+ "notice_id": "VPN-2024-004596",
+ "notice_uuid": "50160665-af92-4ac2-d5bf-17665f980001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "16",
+ "legal_basis": {
+  "code": "32014L0024",
+  "national": "VgV"
+ },
+ "publication_date": "2024-09-17",
+ "dispatch_date": "2024-09-16",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-066",
+  "name": "Stadt Fellfeld",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Rathausplatz 119a",
+   "postal_code": "41538",
+   "city": "Fellfeld",
+   "nuts": "DEA1",
+   "country": "DEU"
+  },
+  "contact_point": "Zentrale Vergabestelle",
+  "contact_name": "Marvin Oderwald",
+  "email": "m.oderwald@fellfeld.example",
+  "phone": "+49 4188 149797",
+  "url": "https://www.fellfeld.example"
+ },
+ "procedure": {
+  "id": "50160665-af92-4ac2-d5bf-17665f98054c",
+  "internal_id": "Az. 60-254/2024",
+  "type": "open",
+  "type_label": "Offenes Verfahren",
+  "regime": "VgV",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Los 3 – Finanzsoftware – Vergabe Nr. 2024/015 – Berliner Allee",
+  "description": "Einführung einer cloud-basierten Finanzbuchhaltungssoftware mit Schnittstellen zu bestehenden ERP-Systemen. Laufzeitvertrag: 24 Monate, inkl. Wartung.",
+  "nature": "services",
+  "main_cpv": {
+   "code": "48000000",
+   "label": "Softwarepaket und Informationssysteme"
+  },
+  "additional_cpv": [
+   {
+    "code": "72268000",
+    "label": "Software-Lieferung"
+   }
+  ],
+  "estimated_value": {
+   "amount": 739000,
+   "currency": "EUR"
+  },
+  "place_of_performance": {
+   "town": "Fellfeld",
+   "postal_code": "41538",
+   "nuts": "DEA1",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": {
+    "amount": 739000,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 100
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Fellfeld",
+    "postal_code": "41538",
+    "nuts": "DEA1",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false
+  }
+ ],
+ "deadlines": {
+  "receipt_tenders": "2024-10-28T12:00",
+  "questions": "2024-10-21",
+  "tender_validity_days": 30
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/50160665-af92-4ac2-d5bf-17665f98054c",
+  "languages": [
+   "DEU"
+  ],
+  "form": "elektronisch über die Vergabeplattform"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2024-004596",
+  "restricted": false
+ },
+ "review": {
+  "body": "Vergabekammer Westfalen, Münster"
+ }
+}

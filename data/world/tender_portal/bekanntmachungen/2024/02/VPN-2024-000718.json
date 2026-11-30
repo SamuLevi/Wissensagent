@@ -1,0 +1,125 @@
+{
+ "notice_id": "VPN-2024-000718",
+ "notice_uuid": "c02e3ed1-8875-42c9-8733-8b00ca6e0001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "UVgO"
+ },
+ "publication_date": "2024-02-13",
+ "dispatch_date": "2024-02-12",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-005",
+  "name": "Stadt Elsingen",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Industriestraße 20",
+   "postal_code": "31683",
+   "city": "Elsingen",
+   "nuts": "DE92",
+   "country": "DEU"
+  },
+  "contact_point": "Zentrale Vergabestelle",
+  "contact_name": "Berthold Patberg",
+  "email": "b.patberg@elsingen.example",
+  "phone": "+49 2995 951466",
+  "url": "https://www.elsingen.example"
+ },
+ "procedure": {
+  "id": "c02e3ed1-8875-42c9-8733-8b00ca6eac6e",
+  "internal_id": "VgSt-2024-060",
+  "type": "beschr-tw",
+  "type_label": "Beschränkte Ausschreibung mit Teilnahmewettbewerb",
+  "regime": "UVgO",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Ratsinformationssystem – Los 4 – 2024/179 – Rathausallee – Elsingen",
+  "description": "Weiterentwicklung des Ratsinformationssystems um ein Live-Voting-Modul für Sitzungen. Projektzeitraum 8 Monate, inkl. Schulung.",
+  "nature": "services",
+  "main_cpv": {
+   "code": "48000000",
+   "label": "Softwarepaket und Informationssysteme"
+  },
+  "additional_cpv": [
+   {
+    "code": "48311000",
+    "label": "Dokumentenverwaltungssoftware"
+   },
+   {
+    "code": "72268000",
+    "label": "Software-Lieferung"
+   }
+  ],
+  "estimated_value": null,
+  "place_of_performance": {
+   "town": "Elsingen",
+   "postal_code": "31683",
+   "nuts": "DE92",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": null,
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 80
+    },
+    {
+     "type": "quality",
+     "name": "Qualität des Konzepts",
+     "weight": 20
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Elsingen",
+    "postal_code": "31683",
+    "nuts": "DE92",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false,
+   "candidates": {
+    "min": 3,
+    "max": 5
+   }
+  }
+ ],
+ "deadlines": {
+  "receipt_requests": "2024-02-27T12:00",
+  "questions": "2024-02-19",
+  "tender_validity_days": 60
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/c02e3ed1-8875-42c9-8733-8b00ca6eac6e",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2024-000718",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

@@ -1,0 +1,118 @@
+{
+ "notice_id": "VPN-2023-001091",
+ "notice_uuid": "d2126361-2ede-45b5-c02b-29d378d40001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "UVgO"
+ },
+ "publication_date": "2023-04-06",
+ "dispatch_date": "2023-04-03",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-107",
+  "name": "Gemeinde Brethagen",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Im Gewerbepark 103",
+   "postal_code": "44285",
+   "city": "Brethagen",
+   "nuts": "DEA5",
+   "country": "DEU"
+  },
+  "contact_point": "Zentrale Vergabestelle",
+  "contact_name": "Inge Margraf",
+  "email": "i.margraf@brethagen.example",
+  "phone": "+49 8301 358038",
+  "url": "https://www.brethagen.example"
+ },
+ "procedure": {
+  "id": "d2126361-2ede-45b5-c02b-29d378d4267d",
+  "internal_id": "VgSt-2023-060",
+  "type": "oeff",
+  "type_label": "Öffentliche Ausschreibung",
+  "regime": "UVgO",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Los 2 – Glasreinigung Schulgebäude Brethagen – Vg-Nr. 2023-015",
+  "description": "Glasreinigung aller Klassen- und Verwaltungsfenster an den Schulen in Brethagen im Zeitraum von Januar bis Dezember 2023.",
+  "nature": "services",
+  "main_cpv": {
+   "code": "90911200",
+   "label": "Gebäudereinigung"
+  },
+  "additional_cpv": [],
+  "estimated_value": {
+   "amount": 208000,
+   "currency": "EUR"
+  },
+  "place_of_performance": {
+   "town": "Brethagen",
+   "postal_code": "44285",
+   "nuts": "DEA5",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": {
+    "amount": 208000,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 80
+    },
+    {
+     "type": "quality",
+     "name": "Lieferzeit und Service",
+     "weight": 20
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Brethagen",
+    "postal_code": "44285",
+    "nuts": "DEA5",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false
+  }
+ ],
+ "deadlines": {
+  "receipt_tenders": "2023-04-24T12:00",
+  "questions": "2023-04-14",
+  "tender_validity_days": 60
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/d2126361-2ede-45b5-c02b-29d378d4267d",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2023-001091",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

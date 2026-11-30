@@ -1,0 +1,112 @@
+{
+ "notice_id": "VPN-2023-000194",
+ "notice_uuid": "41b38022-cc05-4a25-9568-4ef7acf90001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "VOB/A"
+ },
+ "publication_date": "2023-01-19",
+ "dispatch_date": "2023-01-16",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-089",
+  "name": "Stadt Grevstadt",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Hafenstraße 27b",
+   "postal_code": "30821",
+   "city": "Grevstadt",
+   "nuts": "DE92",
+   "country": "DEU"
+  },
+  "contact_point": "Zentrale Vergabestelle",
+  "contact_name": "Christel Binner",
+  "email": "christel.binner@grevstadt.example",
+  "phone": "+49 5365 810349",
+  "url": "https://www.grevstadt.example"
+ },
+ "procedure": {
+  "id": "41b38022-cc05-4a25-9568-4ef7acf9ab84",
+  "internal_id": "VgSt-2023-094",
+  "type": "oeff",
+  "type_label": "Öffentliche Ausschreibung",
+  "regime": "VOB/A",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Wärmespeicher Bau – Projekt 2023/08 – Westliche Fläche Grevstadt",
+  "description": "Bau eines unterirdischen Wärmespeichers (5.000 m³) mit Anschluss an das lokale Nahwärmenetz, Baubeginn Q2 2023.",
+  "nature": "works",
+  "main_cpv": {
+   "code": "45232140",
+   "label": "Bauarbeiten für Fernheizungen"
+  },
+  "additional_cpv": [
+   {
+    "code": "45331100",
+    "label": "Installation von Zentralheizungen"
+   }
+  ],
+  "estimated_value": null,
+  "place_of_performance": {
+   "town": "Grevstadt",
+   "postal_code": "30821",
+   "nuts": "DE92",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": null,
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 100
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Grevstadt",
+    "postal_code": "30821",
+    "nuts": "DE92",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false
+  }
+ ],
+ "deadlines": {
+  "receipt_tenders": "2023-02-06T11:00",
+  "questions": "2023-01-27",
+  "tender_validity_days": 45
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/41b38022-cc05-4a25-9568-4ef7acf9ab84",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2023-000194",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

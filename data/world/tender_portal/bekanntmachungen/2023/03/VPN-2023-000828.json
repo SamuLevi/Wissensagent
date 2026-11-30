@@ -1,0 +1,282 @@
+{
+ "notice_id": "VPN-2023-000828",
+ "notice_uuid": "2ba43bae-c27f-4922-fbcc-40b9706d0001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "VOB/A"
+ },
+ "publication_date": "2023-03-16",
+ "dispatch_date": "2023-03-14",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-010",
+  "name": "Stadt Querborn",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Rathausplatz 121",
+   "postal_code": "29459",
+   "city": "Querborn",
+   "nuts": "DE93",
+   "country": "DEU"
+  },
+  "contact_point": "Zentrale Vergabestelle",
+  "contact_name": "Friedemann Siering",
+  "email": "friedemann.siering@querborn.example",
+  "phone": "+49 3249 301283",
+  "url": "https://www.querborn.example"
+ },
+ "procedure": {
+  "id": "2ba43bae-c27f-4922-fbcc-40b9706d3c08",
+  "internal_id": "ZV23252",
+  "type": "beschr-tw",
+  "type_label": "Beschränkte Ausschreibung mit Teilnahmewettbewerb",
+  "regime": "VOB/A",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Fensteraustausch Rathaus Querborn, Los J, Vergabe 2023/176",
+  "description": "Austausch von 20 historischen Holzfenstern durch nachgerüstete Alu-Fenster, inkl. Verglasung, Lieferzeit 8 Wochen.",
+  "nature": "works",
+  "main_cpv": {
+   "code": "45210000",
+   "label": "Bauleistungen im Hochbau"
+  },
+  "additional_cpv": [],
+  "estimated_value": {
+   "amount": 46600,
+   "currency": "EUR"
+  },
+  "place_of_performance": {
+   "town": "Querborn",
+   "postal_code": "29459",
+   "nuts": "DE93",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Los 1",
+   "estimated_value": {
+    "amount": 4200,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 100
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Querborn",
+    "postal_code": "29459",
+    "nuts": "DE93",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false,
+   "candidates": {
+    "min": 3,
+    "max": 4
+   }
+  },
+  {
+   "lot_id": "LOT-0002",
+   "title": "Los 2",
+   "estimated_value": {
+    "amount": 9200,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 100
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Querborn",
+    "postal_code": "29459",
+    "nuts": "DE93",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false,
+   "candidates": {
+    "min": 3,
+    "max": 4
+   }
+  },
+  {
+   "lot_id": "LOT-0003",
+   "title": "Los 3",
+   "estimated_value": {
+    "amount": 7800,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 100
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Querborn",
+    "postal_code": "29459",
+    "nuts": "DE93",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false,
+   "candidates": {
+    "min": 3,
+    "max": 4
+   }
+  },
+  {
+   "lot_id": "LOT-0004",
+   "title": "Los 4",
+   "estimated_value": {
+    "amount": 5300,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 100
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Querborn",
+    "postal_code": "29459",
+    "nuts": "DE93",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false,
+   "candidates": {
+    "min": 3,
+    "max": 4
+   }
+  },
+  {
+   "lot_id": "LOT-0005",
+   "title": "Los 5",
+   "estimated_value": {
+    "amount": 12200,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 100
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Querborn",
+    "postal_code": "29459",
+    "nuts": "DE93",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false,
+   "candidates": {
+    "min": 3,
+    "max": 4
+   }
+  },
+  {
+   "lot_id": "LOT-0006",
+   "title": "Los 6",
+   "estimated_value": {
+    "amount": 7900,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 100
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Querborn",
+    "postal_code": "29459",
+    "nuts": "DE93",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false,
+   "candidates": {
+    "min": 3,
+    "max": 4
+   }
+  }
+ ],
+ "deadlines": {
+  "receipt_requests": "2023-04-04T14:00",
+  "questions": "2023-03-27",
+  "tender_validity_days": 45
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/2ba43bae-c27f-4922-fbcc-40b9706d3c08",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2023-000828",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

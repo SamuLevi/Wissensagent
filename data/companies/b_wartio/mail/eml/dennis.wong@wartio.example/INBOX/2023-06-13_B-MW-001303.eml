@@ -1,0 +1,40 @@
+Message-ID: <5c3826b0d017b310.b-mw-001303@wartio.example>
+Date: Tue, 13 Jun 2023 14:58:00 +0200
+From: Alpin =?utf-8?q?=C5=9Eafak?= <alpin.safak@wartio.example>
+To: Dennis Wong <dennis.wong@wartio.example>
+Subject: Re: Support load =?utf-8?b?4oCT?= incomplete reports & manual triage
+In-Reply-To: <94293587a4d29084.b-mw-001302@wartio.example>
+References: <94293587a4d29084.b-mw-001302@wartio.example>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hallo Dennis,
+
+Danke f=C3=BCr das Update. Ich schaue mir das Dokument an und melde mich, fal=
+ls wir zus=C3=A4tzliche Ressourcen ben=C3=B6tigen. Bitte halte mich =C3=BCber=
+ weitere Entwicklungen auf dem Laufenden.
+
+Beste Gr=C3=BC=C3=9Fe,
+Alpin
+
+-----Original message-----
+Von: Dennis Wong
+Gesendet: 13.06.2023
+Betreff: Support load =E2=80=93 incomplete reports & manual triage
+
+Alpin,
+
+We've got a spike in incomplete support tickets. Most come from `support@wart=
+io.example` and need manual triage into JIRA. See the current stats:
+- Open: 42
+- Missing fields: 27
+
+Please review the process doc and approve extra headcount if needed:
+https://confluence.example.example/pages/viewpage.action?pageId=3D123456
+
+Also, here's the latest commit fixing the auto-parser:
+https://git.example.example/wartio/support/commit/a1b2c3d
+
+Thanks,
+Dennis

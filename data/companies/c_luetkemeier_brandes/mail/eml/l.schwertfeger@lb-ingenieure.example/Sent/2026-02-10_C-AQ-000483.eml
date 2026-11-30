@@ -1,0 +1,39 @@
+Message-ID: <a0c753c58d6a4af6.c-aq-000483@lb-ingenieure.example>
+Date: Tue, 10 Feb 2026 08:20:00 +0100
+From: Leonie Schwertfeger <l.schwertfeger@lb-ingenieure.example>
+To: Jan-Philipp =?utf-8?q?Kr=C3=B6ger?= <j.kroeger@lb-ingenieure.example>,
+ Jan-Philipp =?utf-8?q?Kr=C3=B6ger?= <j.kroeger@lb-ingenieure.example>
+Subject: AW: AW: Ausschreibung Trebstedt: =?utf-8?q?W=C3=A4rmeplanung?=
+ Trebstedt (Konvoiverfahren mit Nachbarkommunen)
+In-Reply-To: <ae2379a0295796ef.c-aq-000482@lb-ingenieure.example>
+References: <e82d7c727bde51aa.c-aq-000481@lb-ingenieure.example>
+ <ae2379a0295796ef.c-aq-000482@lb-ingenieure.example>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hallo,
+
+kurzes Update zum Status **VPN-2026-000802** (W=C3=A4rmeplanung Trebstedt).
+
+Nach Analyse der harten Kriterien und der aktuellen Auslastungsprognose (**65=
+ %**) f=C3=A4llt meine Entscheidung **NO-BID**.
+
+```yaml
+status: rejected
+reasons:
+  - ref_count_required: 3
+  - ref_count_actual: 0
+  - pl_completed_projects_required: 2
+  - pl_completed_projects_actual: 1
+  - price_weightage: 50% # W2 check failed
+```
+
+Die L=C3=BCcken bei den Referenzen und der Projektleitung sind nicht durch Kl=
+=C3=A4rungstermine zu schlie=C3=9Fen, da es sich um harte Ausschlusskriterien=
+ handelt. Zudem ist das Preisgewicht von 50 % f=C3=BCr unsere Marge bei diese=
+r Entfernung (173 km) zu riskant. Bitte die Anfrage im System auf "Abgelehnt =
+- Eignung" setzen und den Vertrieb informieren.
+
+Beste Gr=C3=BC=C3=9Fe,
+Leonie

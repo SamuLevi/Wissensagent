@@ -1,0 +1,112 @@
+{
+ "notice_id": "VPN-2025-003197",
+ "notice_uuid": "940ca8d5-7eeb-4b48-e65a-a741d9ce0001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "UVgO"
+ },
+ "publication_date": "2025-06-11",
+ "dispatch_date": "2025-06-09",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-U-015",
+  "name": "Gemeindewerke Lohmingen AöR",
+  "legal_type": "pub-undert",
+  "activity": "env",
+  "address": {
+   "street": "Carl-Benz-Straße 25a",
+   "postal_code": "25551",
+   "city": "Lohmingen",
+   "nuts": "DEF0",
+   "country": "DEU"
+  },
+  "contact_point": "Technischer Leiter",
+  "contact_name": "Holm Stolze",
+  "email": "holm.stolze@gemeindewerke-lohmingen-aoer.example",
+  "phone": "+49 5238 921196",
+  "url": "https://www.gemeindewerke-lohmingen-aoer.example"
+ },
+ "procedure": {
+  "id": "940ca8d5-7eeb-4b48-e65a-a741d9cea691",
+  "internal_id": "66.1-2025-0067",
+  "type": "oeff",
+  "type_label": "Öffentliche Ausschreibung",
+  "regime": "UVgO",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Streusalz-Beschaffung – Teilauftrag 11, Notfallreserve Lohmingen",
+  "description": "Bereitstellung von 80 t Streusalz als Notfallreserve für kritische Einsatzlagen im Winter 2025.",
+  "nature": "supplies",
+  "main_cpv": {
+   "code": "34927100",
+   "label": "Streusalz"
+  },
+  "additional_cpv": [],
+  "estimated_value": null,
+  "place_of_performance": {
+   "town": "Lohmingen",
+   "postal_code": "25551",
+   "nuts": "DEF0",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": null,
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 60
+    },
+    {
+     "type": "quality",
+     "name": "Qualifikation des eingesetzten Personals",
+     "weight": 40
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Lohmingen",
+    "postal_code": "25551",
+    "nuts": "DEF0",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false
+  }
+ ],
+ "deadlines": {
+  "receipt_tenders": "2025-07-08T14:30",
+  "questions": "2025-06-27",
+  "tender_validity_days": 90
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/940ca8d5-7eeb-4b48-e65a-a741d9cea691",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2025-003197",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

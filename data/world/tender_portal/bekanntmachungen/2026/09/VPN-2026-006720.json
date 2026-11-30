@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2026-006720",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "E4",
+ "publication_date": "2026-09-21",
+ "language": "DEU",
+ "related_notice": "VPN-2026-003734",
+ "buyer": {
+  "org_id": "ORG-M-080",
+  "name": "Stadt Hollfurt",
+  "email": "rathaus@hollfurt.example"
+ },
+ "procedure": {
+  "id": "f8c0fd5e-1a04-4f43-a2c1-1ca935e6200f",
+  "internal_id": "Az. 60-203/2026",
+  "type": "oeff",
+  "type_label": "Öffentliche Ausschreibung"
+ },
+ "contract": {
+  "title": "Vergabe Nr. 2026-21 – Mitverlegung, Los 3, Hollfurt Nordost",
+  "main_cpv": {
+   "code": "45231600",
+   "label": "Bauarbeiten für Kommunikationsleitungen"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2026-08-31",
+  "tenders_received": 10,
+  "winner": {
+   "org_id": "ORG-C_OPS-F-T1366",
+   "name": "Voigt Tiefbau KG",
+   "city": "Hollfurt",
+   "sme": true
+  },
+  "contract_value": {
+   "amount": 2760000,
+   "currency": "EUR"
+  }
+ }
+}

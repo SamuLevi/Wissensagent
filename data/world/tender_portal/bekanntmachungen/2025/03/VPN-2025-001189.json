@@ -1,0 +1,150 @@
+{
+ "notice_id": "VPN-2025-001189",
+ "notice_uuid": "20cc750c-99b9-4dac-dee2-6d22363a0001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "UVgO"
+ },
+ "publication_date": "2025-03-04",
+ "dispatch_date": "2025-03-01",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-112",
+  "name": "Gemeinde Eschsen",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Mühlenweg 138b",
+   "postal_code": "63106",
+   "city": "Eschsen",
+   "nuts": "DE71",
+   "country": "DEU"
+  },
+  "contact_point": "Zentrale Vergabestelle",
+  "contact_name": "Aribert Zänker",
+  "email": "aribert.zaenker@eschsen.example",
+  "phone": "+49 3868 947297",
+  "url": "https://www.eschsen.example"
+ },
+ "procedure": {
+  "id": "20cc750c-99b9-4dac-dee2-6d22363a166e",
+  "internal_id": "ZV25260",
+  "type": "verh-tw",
+  "type_label": "Verhandlungsvergabe mit Teilnahmewettbewerb",
+  "regime": "UVgO",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Vergabe Nr. 2025-04 – Durchgängigkeit Wehr Eschsen West",
+  "description": "Optimierung der Wehrdurchgängigkeit zur Verbesserung des Wasserabflusses, Bauzeit 2025-2025, inkl. Mess- und Kontrollsystem.",
+  "nature": "services",
+  "main_cpv": {
+   "code": "71311000",
+   "label": "Beratung im Bereich Tiefbau"
+  },
+  "additional_cpv": [
+   {
+    "code": "45246400",
+    "label": "Hochwasserschutzarbeiten"
+   }
+  ],
+  "estimated_value": {
+   "amount": 162000,
+   "currency": "EUR"
+  },
+  "place_of_performance": {
+   "town": "Eschsen",
+   "postal_code": "63106",
+   "nuts": "DE71",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": {
+    "amount": 162000,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Honorar",
+     "weight": 50
+    },
+    {
+     "type": "quality",
+     "name": "Präsentation und Verhandlungsgespräch",
+     "weight": 20
+    },
+    {
+     "type": "quality",
+     "name": "Qualifikation und Erfahrung des Projektteams",
+     "weight": 5
+    },
+    {
+     "type": "quality",
+     "name": "Qualifikation und Erfahrung des Projektleiters",
+     "weight": 15
+    },
+    {
+     "type": "quality",
+     "name": "Erreichbarkeit und Präsenz vor Ort",
+     "weight": 10
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eintragung in das Berufs- oder Handelsregister bzw. Nachweis der Berufszulassung; Eigenerklärung zu Ausschlussgründen nach §§ 123, 124 GWB."
+    },
+    {
+     "type": "ef-stand",
+     "description": "Wirtschaftliche Leistungsfähigkeit: Gesamtumsatz (netto) in jedem der letzten drei abgeschlossenen Geschäftsjahre mindestens 500.000 €."
+    },
+    {
+     "type": "ef-stand",
+     "description": "Berufshaftpflichtversicherung mit Deckungssummen von mindestens 2.000.000 € für Personenschäden und 1.500.000 € für sonstige Schäden (Sach- und Vermögensschäden), mindestens zweifach maximiert pro Versicherungsjahr. Nachzuweisen ist eine bestehende Versicherung durch aktuelle Versicherungsbestätigung; Absichtserklärungen werden nicht anerkannt."
+    }
+   ],
+   "place_of_performance": {
+    "town": "Eschsen",
+    "postal_code": "63106",
+    "nuts": "DE71",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false,
+   "candidates": {
+    "min": 3,
+    "max": 6
+   }
+  }
+ ],
+ "deadlines": {
+  "receipt_requests": "2025-03-25T11:00",
+  "questions": "2025-03-14",
+  "tender_validity_days": 45
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/20cc750c-99b9-4dac-dee2-6d22363a166e",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2025-001189",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

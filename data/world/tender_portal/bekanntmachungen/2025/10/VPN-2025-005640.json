@@ -1,0 +1,29 @@
+{
+ "notice_id": "VPN-2025-005640",
+ "notice_type": "corr",
+ "form_type": "change",
+ "notice_subtype": "E3",
+ "publication_date": "2025-10-20",
+ "language": "DEU",
+ "changed_notice": "VPN-2025-005563",
+ "buyer": {
+  "org_id": "ORG-M-099",
+  "name": "Stadt Eschburg",
+  "email": "marisa.neuschaefer@eschburg.example"
+ },
+ "procedure": {
+  "id": "f06b3f4a-9e86-4e46-869c-5f61b50d1381",
+  "internal_id": "66.3-2025-0177"
+ },
+ "contract": {
+  "title": "Kommunale Wärmeplanung für die Stadt Eschburg"
+ },
+ "change_reason": "Änderung der Eignungskriterien (Referenzen)",
+ "changes": [
+  {
+   "section": "lots.selection_criteria",
+   "old": "mindestens 2 Referenz(en), letzte 6 Jahre",
+   "new": "mindestens 1 Referenz(en), letzte 8 Jahre"
+  }
+ ]
+}

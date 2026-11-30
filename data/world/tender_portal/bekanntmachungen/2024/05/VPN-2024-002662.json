@@ -1,0 +1,113 @@
+{
+ "notice_id": "VPN-2024-002662",
+ "notice_uuid": "243d9bae-57c7-4e98-8992-cbd36b480001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "VOB/A"
+ },
+ "publication_date": "2024-05-29",
+ "dispatch_date": "2024-05-26",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-125",
+  "name": "Stadt Rahlholz",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Werkstraße 18",
+   "postal_code": "33600",
+   "city": "Rahlholz",
+   "nuts": "DEA4",
+   "country": "DEU"
+  },
+  "contact_point": "Bauamt, Sachgebiet Tiefbau",
+  "contact_name": "Jana Huhn",
+  "email": "jana.huhn@rahlholz.example",
+  "phone": "+49 7467 331447",
+  "url": "https://www.rahlholz.example"
+ },
+ "procedure": {
+  "id": "243d9bae-57c7-4e98-8992-cbd36b481c87",
+  "internal_id": "WV-2024-136",
+  "type": "oeff",
+  "type_label": "Öffentliche Ausschreibung",
+  "regime": "VOB/A",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Sanitär- und Heizungsmodernisierung Sporthalle Rahlholz – Vg-2024-08/Los 4",
+  "description": "Sanierung von 60 Sanitäranlagen und Erneuerung der Heizungsinfrastruktur, Bauzeit 8 Monate ab Mai 2024.",
+  "nature": "works",
+  "main_cpv": {
+   "code": "45330000",
+   "label": "Klempner- und Installationsarbeiten"
+  },
+  "additional_cpv": [],
+  "estimated_value": {
+   "amount": 90500,
+   "currency": "EUR"
+  },
+  "place_of_performance": {
+   "town": "Rahlholz",
+   "postal_code": "33600",
+   "nuts": "DEA4",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": {
+    "amount": 90500,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 100
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Rahlholz",
+    "postal_code": "33600",
+    "nuts": "DEA4",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false
+  }
+ ],
+ "deadlines": {
+  "receipt_tenders": "2024-06-17T10:30",
+  "questions": "2024-06-10",
+  "tender_validity_days": 60
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/243d9bae-57c7-4e98-8992-cbd36b481c87",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2024-002662",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

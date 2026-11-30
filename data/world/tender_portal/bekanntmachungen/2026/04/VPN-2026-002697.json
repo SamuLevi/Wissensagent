@@ -1,0 +1,123 @@
+{
+ "notice_id": "VPN-2026-002697",
+ "notice_uuid": "4baadff3-756e-4a83-a48c-fdb9bbe90001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "UVgO"
+ },
+ "publication_date": "2026-04-20",
+ "dispatch_date": "2026-04-19",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-014",
+  "name": "Gemeinde Dörloh",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Zum Klärwerk 60a",
+   "postal_code": "95369",
+   "city": "Dörloh",
+   "nuts": "DE24",
+   "country": "DEU"
+  },
+  "contact_point": "Zentrale Vergabestelle",
+  "contact_name": "Olav Rädel",
+  "email": "o.raedel@doerloh.example",
+  "phone": "+49 4329 426262",
+  "url": "https://www.doerloh.example"
+ },
+ "procedure": {
+  "id": "4baadff3-756e-4a83-a48c-fdb9bbe9e9f6",
+  "internal_id": "66.1-2026-0248",
+  "type": "oeff",
+  "type_label": "Öffentliche Ausschreibung",
+  "regime": "UVgO",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Friedhofspflege – Teilbereich West Dörloh – Los 6 – 2026-04",
+  "description": "Unterhaltung von Grünflächen, Pflege von Grabplatten und Bepflanzung, zweimalige Durchführung im Frühjahr und Herbst 2026.",
+  "nature": "services",
+  "main_cpv": {
+   "code": "77310000",
+   "label": "Pflanz- und Pflegearbeiten an Grünflächen"
+  },
+  "additional_cpv": [
+   {
+    "code": "77211500",
+    "label": "Baumpflege"
+   }
+  ],
+  "estimated_value": {
+   "amount": 55800,
+   "currency": "EUR"
+  },
+  "place_of_performance": {
+   "town": "Dörloh",
+   "postal_code": "95369",
+   "nuts": "DE24",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": {
+    "amount": 55800,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 80
+    },
+    {
+     "type": "quality",
+     "name": "Qualifikation des eingesetzten Personals",
+     "weight": 20
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Dörloh",
+    "postal_code": "95369",
+    "nuts": "DE24",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false
+  }
+ ],
+ "deadlines": {
+  "receipt_tenders": "2026-05-08T12:00",
+  "questions": "2026-04-30",
+  "tender_validity_days": 30
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/4baadff3-756e-4a83-a48c-fdb9bbe9e9f6",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2026-002697",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

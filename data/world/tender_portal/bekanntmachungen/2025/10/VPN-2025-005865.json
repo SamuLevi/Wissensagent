@@ -1,0 +1,118 @@
+{
+ "notice_id": "VPN-2025-005865",
+ "notice_uuid": "60719b42-a2ec-4f97-9f2b-f1d137d10001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "16",
+ "legal_basis": {
+  "code": "32014L0024",
+  "national": "VgV"
+ },
+ "publication_date": "2025-10-30",
+ "dispatch_date": "2025-10-29",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-050",
+  "name": "Stadt Oldenmühlen",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Marktplatz 1a",
+   "postal_code": "88129",
+   "city": "Oldenmühlen",
+   "nuts": "DE14",
+   "country": "DEU"
+  },
+  "contact_point": "Bauamt, Sachgebiet Tiefbau",
+  "contact_name": "Laura Junken",
+  "email": "laura.junken@oldenmuehlen.example",
+  "phone": "+49 6446 136919",
+  "url": "https://www.oldenmuehlen.example"
+ },
+ "procedure": {
+  "id": "60719b42-a2ec-4f97-9f2b-f1d137d1a22e",
+  "internal_id": "66.1-2025-0168",
+  "type": "open",
+  "type_label": "Offenes Verfahren",
+  "regime": "VgV",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Dichtheitsprüfung 2025/008 – Verwaltungsgebäude Oldenmühlen – Los D",
+  "description": "Prüfung der Rohrdichtheit gemäß DIN 1999, 12 Prüfstellen, Ergebnislieferung bis 30.04.2025.",
+  "nature": "services",
+  "main_cpv": {
+   "code": "90491000",
+   "label": "Inspektion von Abwasserkanälen"
+  },
+  "additional_cpv": [
+   {
+    "code": "90480000",
+    "label": "Betrieb von Abwasseranlagen"
+   }
+  ],
+  "estimated_value": {
+   "amount": 233000,
+   "currency": "EUR"
+  },
+  "place_of_performance": {
+   "town": "Oldenmühlen",
+   "postal_code": "88129",
+   "nuts": "DE14",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": {
+    "amount": 233000,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 100
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Oldenmühlen",
+    "postal_code": "88129",
+    "nuts": "DE14",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false
+  }
+ ],
+ "deadlines": {
+  "receipt_tenders": "2025-12-08T10:00",
+  "questions": "2025-11-28",
+  "tender_validity_days": 90
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/60719b42-a2ec-4f97-9f2b-f1d137d1a22e",
+  "languages": [
+   "DEU"
+  ],
+  "form": "elektronisch über die Vergabeplattform"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2025-005865",
+  "restricted": false
+ },
+ "review": {
+  "body": "Vergabekammer Baden-Württemberg, Karlsruhe"
+ }
+}

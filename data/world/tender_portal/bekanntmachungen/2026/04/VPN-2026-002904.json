@@ -1,0 +1,121 @@
+{
+ "notice_id": "VPN-2026-002904",
+ "notice_uuid": "d042dc7e-9ba3-4df7-ea4a-5dffaac20001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "UVgO"
+ },
+ "publication_date": "2026-04-27",
+ "dispatch_date": "2026-04-25",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-130",
+  "name": "Stadt Langborn",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Schulstraße 68",
+   "postal_code": "31867",
+   "city": "Langborn",
+   "nuts": "DE92",
+   "country": "DEU"
+  },
+  "contact_point": "Zentrale Vergabestelle",
+  "contact_name": "Lucia Hettner",
+  "email": "l.hettner@langborn.example",
+  "phone": "+49 4349 816937",
+  "url": "https://www.langborn.example"
+ },
+ "procedure": {
+  "id": "d042dc7e-9ba3-4df7-ea4a-5dffaac2e150",
+  "internal_id": "VgSt-2026-008",
+  "type": "beschr-tw",
+  "type_label": "Beschränkte Ausschreibung mit Teilnahmewettbewerb",
+  "regime": "UVgO",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Vergabe 2026-04: Erstellung von Energieausweisen für kommunale Wohnanlagen, Langborn",
+  "description": "Durchführung von Vor-Ort-Begehungen und Ausstellung von Energieausweisen nach EnEV für 15 Gebäude.",
+  "nature": "services",
+  "main_cpv": {
+   "code": "71314300",
+   "label": "Energieeffizienzberatung"
+  },
+  "additional_cpv": [
+   {
+    "code": "71314000",
+    "label": "Energie und zugehörige Leistungen"
+   }
+  ],
+  "estimated_value": null,
+  "place_of_performance": {
+   "town": "Langborn",
+   "postal_code": "31867",
+   "nuts": "DE92",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": null,
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 80
+    },
+    {
+     "type": "quality",
+     "name": "Nachhaltigkeit",
+     "weight": 20
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Langborn",
+    "postal_code": "31867",
+    "nuts": "DE92",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false,
+   "candidates": {
+    "min": 3,
+    "max": 6
+   }
+  }
+ ],
+ "deadlines": {
+  "receipt_requests": "2026-05-18T14:00",
+  "questions": "2026-05-08",
+  "tender_validity_days": 30
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/d042dc7e-9ba3-4df7-ea4a-5dffaac2e150",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2026-002904",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

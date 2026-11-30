@@ -1,0 +1,31 @@
+Message-ID: <a91b7d934be7d8a2.c-kb-m-002933@lb-ingenieure.example>
+Date: Mon, 21 Aug 2023 14:33:00 +0200
+From: Oliver Winter <o.winter@lb-ingenieure.example>
+To: Emmy Stumpf <e.stumpf@lb-ingenieure.example>
+Subject: Server Bielefeld =?utf-8?q?=E2=80=93_Performance=E2=80=91Probleme?=
+ und =?utf-8?q?VPN=E2=80=91Verbindung?=
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hallo Emmy,
+
+ich habe aktuelle Messungen am Server-Standort Bielefeld durchgef=C3=BChrt. D=
+ie wichtigsten Befunde:
+
+- CPU-Auslastung: 78 % (Durchschnitt =C3=BCber 15 min, Spike bis 95 % bei Dat=
+enbank-Queries)
+- RAM-Nutzung: 68 % (4,3 GB von 6,4 GB belegt)
+- Netzwerk-Durchsatz: 12 Mbit/s inbound, 9 Mbit/s outbound (Soll-Wert laut LA=
+N-Standard 100BASE-TX =3D 100 Mbit/s)
+- VPN-Latenz: 210 ms (gemessen mit ping-6 zu 10.0.0.5, Zielwert <100 ms)
+
+Die Kombination aus hoher CPU-Last und erh=C3=B6hten VPN-Latenzzeiten f=C3=BC=
+hrt zu merklichen Verz=C3=B6gerungen bei Anwender-Zugriffen. Bitte pr=C3=BCfe=
+, ob auf deiner Seite zus=C3=A4tzliche VPN-Clients aktiv sind und ob eventuel=
+l Bandbreiten-Limits in den Router-Einstellungen greifen. Ich plane, in den n=
+=C3=A4chsten 24 h ein Update des Kernel-Patches (v5.15.22) zu testen, das bek=
+annterma=C3=9Fen die Netzwerk-Scheduler-Performance verbessert.
+
+Beste Gr=C3=BC=C3=9Fe,
+Oliver

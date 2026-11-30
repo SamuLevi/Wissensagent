@@ -1,0 +1,121 @@
+{
+ "notice_id": "VPN-2025-002023",
+ "notice_uuid": "f467ca82-16de-46d3-bf0f-4ce6d2900001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "UVgO"
+ },
+ "publication_date": "2025-04-15",
+ "dispatch_date": "2025-04-14",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-098",
+  "name": "Stadt Niemünde",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Werkstraße 16",
+   "postal_code": "30690",
+   "city": "Niemünde",
+   "nuts": "DE92",
+   "country": "DEU"
+  },
+  "contact_point": "Zentrale Vergabestelle",
+  "contact_name": "German Jäkel",
+  "email": "german.jaekel@niemuende.example",
+  "phone": "+49 6664 23042",
+  "url": "https://www.niemuende.example"
+ },
+ "procedure": {
+  "id": "f467ca82-16de-46d3-bf0f-4ce6d2909689",
+  "internal_id": "VgSt-2025-229",
+  "type": "oeff",
+  "type_label": "Öffentliche Ausschreibung",
+  "regime": "UVgO",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Vg. 2025-14 – Tablets für digitale Lernplattform, Objekt Niemünde",
+  "description": "Beschaffung von 180 Tablets mit vorinstallierter Lernsoftware, Lieferzeit: Q3 2025.",
+  "nature": "supplies",
+  "main_cpv": {
+   "code": "30213000",
+   "label": "Personalcomputer"
+  },
+  "additional_cpv": [
+   {
+    "code": "30213200",
+    "label": "Tablet-Computer"
+   },
+   {
+    "code": "32420000",
+    "label": "Netzwerkausrüstung"
+   }
+  ],
+  "estimated_value": null,
+  "place_of_performance": {
+   "town": "Niemünde",
+   "postal_code": "30690",
+   "nuts": "DE92",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": null,
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 50
+    },
+    {
+     "type": "quality",
+     "name": "Qualifikation des eingesetzten Personals",
+     "weight": 50
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Niemünde",
+    "postal_code": "30690",
+    "nuts": "DE92",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false
+  }
+ ],
+ "deadlines": {
+  "receipt_tenders": "2025-05-13T14:30",
+  "questions": "2025-05-02",
+  "tender_validity_days": 60
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/f467ca82-16de-46d3-bf0f-4ce6d2909689",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2025-002023",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

@@ -1,0 +1,113 @@
+{
+ "notice_id": "VPN-2023-004810",
+ "notice_uuid": "7e5e8e9f-f7cb-4a0f-ad55-79ec9f140001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "VOB/A"
+ },
+ "publication_date": "2023-12-06",
+ "dispatch_date": "2023-12-03",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-125",
+  "name": "Stadt Rahlholz",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Werkstraße 18",
+   "postal_code": "33600",
+   "city": "Rahlholz",
+   "nuts": "DEA4",
+   "country": "DEU"
+  },
+  "contact_point": "Bauamt, Sachgebiet Tiefbau",
+  "contact_name": "Jana Huhn",
+  "email": "jana.huhn@rahlholz.example",
+  "phone": "+49 7467 331447",
+  "url": "https://www.rahlholz.example"
+ },
+ "procedure": {
+  "id": "7e5e8e9f-f7cb-4a0f-ad55-79ec9f14ffe4",
+  "internal_id": "WV-2023-236",
+  "type": "oeff",
+  "type_label": "Öffentliche Ausschreibung",
+  "regime": "VOB/A",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Ausschreibung 2024-04/012 – Ausbau Gemeindestraße \"Lindenweg\" Los D – Rahlholz",
+  "description": "Erweiterung um 1,5 m Breite, neue Bordsteine und Beleuchtung, Gesamtlänge 5,0 km, Ausführungszeitraum 01.04.–31. August 2024.",
+  "nature": "works",
+  "main_cpv": {
+   "code": "45233120",
+   "label": "Straßenbauarbeiten"
+  },
+  "additional_cpv": [],
+  "estimated_value": {
+   "amount": 4140000,
+   "currency": "EUR"
+  },
+  "place_of_performance": {
+   "town": "Rahlholz",
+   "postal_code": "33600",
+   "nuts": "DEA4",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": {
+    "amount": 4140000,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 100
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Rahlholz",
+    "postal_code": "33600",
+    "nuts": "DEA4",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false
+  }
+ ],
+ "deadlines": {
+  "receipt_tenders": "2024-01-03T11:00",
+  "questions": "2023-12-22",
+  "tender_validity_days": 45
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/7e5e8e9f-f7cb-4a0f-ad55-79ec9f14ffe4",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2023-004810",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

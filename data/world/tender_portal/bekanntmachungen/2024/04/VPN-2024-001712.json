@@ -1,0 +1,112 @@
+{
+ "notice_id": "VPN-2024-001712",
+ "notice_uuid": "4428c811-9cc3-495c-e708-146206650001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "UVgO"
+ },
+ "publication_date": "2024-04-08",
+ "dispatch_date": "2024-04-07",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-033",
+  "name": "Stadt Marsen",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Brunnenweg 128",
+   "postal_code": "39448",
+   "city": "Marsen",
+   "nuts": "DEE0",
+   "country": "DEU"
+  },
+  "contact_point": "Bauamt, Sachgebiet Tiefbau",
+  "contact_name": "Hans-Wilhelm Rohleder",
+  "email": "hans-wilhelm.rohleder@marsen.example",
+  "phone": "+49 9620 517479",
+  "url": "https://www.marsen.example"
+ },
+ "procedure": {
+  "id": "4428c811-9cc3-495c-e708-1462066558de",
+  "internal_id": "V 116/2024",
+  "type": "oeff",
+  "type_label": "Öffentliche Ausschreibung",
+  "regime": "UVgO",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Schulverwaltung – Los 1 – Ausschreibung 2024/078 – Schulweg",
+  "description": "Einführung einer cloud-basierten Schulverwaltungslösung mit Anbindung an Lernplattformen. Lizenz für 500 Schüler, Vertragsdauer 4 Jahre.",
+  "nature": "services",
+  "main_cpv": {
+   "code": "48000000",
+   "label": "Softwarepaket und Informationssysteme"
+  },
+  "additional_cpv": [],
+  "estimated_value": null,
+  "place_of_performance": {
+   "town": "Marsen",
+   "postal_code": "39448",
+   "nuts": "DEE0",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": null,
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 70
+    },
+    {
+     "type": "quality",
+     "name": "Qualifikation des eingesetzten Personals",
+     "weight": 30
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Marsen",
+    "postal_code": "39448",
+    "nuts": "DEE0",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false
+  }
+ ],
+ "deadlines": {
+  "receipt_tenders": "2024-05-06T10:00",
+  "questions": "2024-04-26",
+  "tender_validity_days": 30
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/4428c811-9cc3-495c-e708-1462066558de",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2024-001712",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

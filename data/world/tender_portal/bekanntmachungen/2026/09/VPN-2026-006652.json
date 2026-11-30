@@ -1,0 +1,118 @@
+{
+ "notice_id": "VPN-2026-006652",
+ "notice_uuid": "d6d044c2-4868-42a0-d8c1-e028b5b80001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "UVgO"
+ },
+ "publication_date": "2026-09-17",
+ "dispatch_date": "2026-09-16",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-150",
+  "name": "Gemeinde Kaltwede",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Hauptstraße 39a",
+   "postal_code": "09481",
+   "city": "Kaltwede",
+   "nuts": "DED4",
+   "country": "DEU"
+  },
+  "contact_point": "Zentrale Vergabestelle",
+  "contact_name": "Adalbert Pölitz",
+  "email": "adalbert.poelitz@kaltwede.example",
+  "phone": "+49 6826 40056",
+  "url": "https://www.kaltwede.example"
+ },
+ "procedure": {
+  "id": "d6d044c2-4868-42a0-d8c1-e028b5b8f049",
+  "internal_id": "66.4-2026-0120",
+  "type": "oeff",
+  "type_label": "Öffentliche Ausschreibung",
+  "regime": "UVgO",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Los 2 – Kommunaltraktor, Jahresbedarf, Feldweg Kaltwede",
+  "description": "Ein Traktor für den Jahresbedarf an Feldweg-Pflege, Auslieferung bis 31.12.2026.",
+  "nature": "supplies",
+  "main_cpv": {
+   "code": "34144210",
+   "label": "Feuerwehrfahrzeuge"
+  },
+  "additional_cpv": [
+   {
+    "code": "34144511",
+    "label": "Müllsammelfahrzeuge"
+   }
+  ],
+  "estimated_value": null,
+  "place_of_performance": {
+   "town": "Kaltwede",
+   "postal_code": "09481",
+   "nuts": "DED4",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": null,
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 60
+    },
+    {
+     "type": "quality",
+     "name": "Lieferzeit und Service",
+     "weight": 40
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Kaltwede",
+    "postal_code": "09481",
+    "nuts": "DED4",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false
+  }
+ ],
+ "deadlines": {
+  "receipt_tenders": "2026-10-12T10:00",
+  "questions": "2026-10-06",
+  "tender_validity_days": 90
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/d6d044c2-4868-42a0-d8c1-e028b5b8f049",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2026-006652",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ },
+ "additional_information": "Es gelten die vergaberechtlichen Vorschriften in der Fassung des Vergabebeschleunigungsgesetzes (in Kraft seit 01.07.2026). Zur Eignung sind zunächst Eigenerklärungen vorzulegen; Nachweise werden nur von dem Bieter angefordert, der für den Zuschlag vorgesehen ist."
+}

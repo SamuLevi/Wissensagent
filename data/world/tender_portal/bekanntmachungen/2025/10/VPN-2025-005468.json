@@ -1,0 +1,127 @@
+{
+ "notice_id": "VPN-2025-005468",
+ "notice_uuid": "ce349ef2-9d11-47f1-cf35-b8b94caa0001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "16",
+ "legal_basis": {
+  "code": "32014L0024",
+  "national": "VgV"
+ },
+ "publication_date": "2025-10-10",
+ "dispatch_date": "2025-10-07",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-U-115",
+  "name": "Stadtwerke Gershof GmbH",
+  "legal_type": "pub-undert",
+  "activity": "env",
+  "address": {
+   "street": "Otto-Hahn-Straße 5a",
+   "postal_code": "21514",
+   "city": "Gershof",
+   "nuts": "DE93",
+   "country": "DEU"
+  },
+  "contact_point": "Einkauf",
+  "contact_name": "Miroslawa Drubin",
+  "email": "miroslawa.drubin@stadtwerke-gershof.example",
+  "phone": "+49 4519 661446",
+  "url": "https://www.stadtwerke-gershof.example"
+ },
+ "procedure": {
+  "id": "ce349ef2-9d11-47f1-cf35-b8b94caaea75",
+  "internal_id": "2025/029-V",
+  "type": "open",
+  "type_label": "Offenes Verfahren",
+  "regime": "VgV",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "2025/19 – Netzwerkkomponenten für Schulcampus Gershof – Los C",
+  "description": "Bereitstellung von 120 Access Points und zugehöriger Management-Software, Installation bis Ende 2025.",
+  "nature": "supplies",
+  "main_cpv": {
+   "code": "30213000",
+   "label": "Personalcomputer"
+  },
+  "additional_cpv": [
+   {
+    "code": "30213200",
+    "label": "Tablet-Computer"
+   },
+   {
+    "code": "32420000",
+    "label": "Netzwerkausrüstung"
+   }
+  ],
+  "estimated_value": {
+   "amount": 766000,
+   "currency": "EUR"
+  },
+  "place_of_performance": {
+   "town": "Gershof",
+   "postal_code": "21514",
+   "nuts": "DE93",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": {
+    "amount": 766000,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 80
+    },
+    {
+     "type": "quality",
+     "name": "Lieferzeit und Service",
+     "weight": 20
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Gershof",
+    "postal_code": "21514",
+    "nuts": "DE93",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false
+  }
+ ],
+ "deadlines": {
+  "receipt_tenders": "2025-11-25T11:00",
+  "questions": "2025-11-14",
+  "tender_validity_days": 60
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/ce349ef2-9d11-47f1-cf35-b8b94caaea75",
+  "languages": [
+   "DEU"
+  ],
+  "form": "elektronisch über die Vergabeplattform"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2025-005468",
+  "restricted": false
+ },
+ "review": {
+  "body": "Vergabekammer Niedersachsen, Lüneburg"
+ }
+}

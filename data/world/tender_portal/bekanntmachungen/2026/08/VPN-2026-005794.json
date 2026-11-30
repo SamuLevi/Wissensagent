@@ -1,0 +1,128 @@
+{
+ "notice_id": "VPN-2026-005794",
+ "notice_uuid": "89a28322-b5a3-4fec-cd7c-1dafd9700001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "UVgO"
+ },
+ "publication_date": "2026-08-13",
+ "dispatch_date": "2026-08-12",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-U-032",
+  "name": "Stadtwerke Brunhorst GmbH",
+  "legal_type": "pub-undert",
+  "activity": "env",
+  "address": {
+   "street": "Brunnenweg 68",
+   "postal_code": "35398",
+   "city": "Brunhorst",
+   "nuts": "DE72",
+   "country": "DEU"
+  },
+  "contact_point": "Leitung Wasserversorgung",
+  "contact_name": "Jasmina Scheibe",
+  "email": "jasmina.scheibe@stadtwerke-brunhorst.example",
+  "phone": "+49 6220 596244",
+  "url": "https://www.stadtwerke-brunhorst.example"
+ },
+ "procedure": {
+  "id": "89a28322-b5a3-4fec-cd7c-1dafd97034b4",
+  "internal_id": "ZV26211",
+  "type": "beschr-tw",
+  "type_label": "Beschränkte Ausschreibung mit Teilnahmewettbewerb",
+  "regime": "UVgO",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Los 2 – Stadtmobiliar: Beschilderung und Wegweiser Brunhorst 2026",
+  "description": "Aufstellung von 50 einheitlichen Wegweisern und 20 Informationsschildern, Ausführung innerhalb von 3 Monaten.",
+  "nature": "supplies",
+  "main_cpv": {
+   "code": "37535200",
+   "label": "Spielplatzausrüstung"
+  },
+  "additional_cpv": [
+   {
+    "code": "37440000",
+    "label": "Fitnessgeräte"
+   }
+  ],
+  "estimated_value": {
+   "amount": 18100,
+   "currency": "EUR"
+  },
+  "place_of_performance": {
+   "town": "Brunhorst",
+   "postal_code": "35398",
+   "nuts": "DE72",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": {
+    "amount": 18100,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 80
+    },
+    {
+     "type": "quality",
+     "name": "Qualität des Konzepts",
+     "weight": 20
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Brunhorst",
+    "postal_code": "35398",
+    "nuts": "DE72",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false,
+   "candidates": {
+    "min": 3,
+    "max": 5
+   }
+  }
+ ],
+ "deadlines": {
+  "receipt_requests": "2026-09-07T12:00",
+  "questions": "2026-08-28",
+  "tender_validity_days": 45
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/89a28322-b5a3-4fec-cd7c-1dafd97034b4",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2026-005794",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ },
+ "additional_information": "Es gelten die vergaberechtlichen Vorschriften in der Fassung des Vergabebeschleunigungsgesetzes (in Kraft seit 01.07.2026). Zur Eignung sind zunächst Eigenerklärungen vorzulegen; Nachweise werden nur von dem Bieter angefordert, der für den Zuschlag vorgesehen ist."
+}

@@ -1,0 +1,117 @@
+{
+ "notice_id": "VPN-2024-003743",
+ "notice_uuid": "cff76576-f7d3-48a1-dbeb-50b6d2050001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "UVgO"
+ },
+ "publication_date": "2024-07-26",
+ "dispatch_date": "2024-07-23",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-U-044",
+  "name": "Gemeindewerke Hammstedt AöR",
+  "legal_type": "pub-undert",
+  "activity": "env",
+  "address": {
+   "street": "Robert-Bosch-Straße 71b",
+   "postal_code": "31629",
+   "city": "Hammstedt",
+   "nuts": "DE92",
+   "country": "DEU"
+  },
+  "contact_point": "Einkauf",
+  "contact_name": "Kordula Scholz",
+  "email": "kordula.scholz@gemeindewerke-hammstedt-aoer.example",
+  "phone": "+49 8561 981131",
+  "url": "https://www.gemeindewerke-hammstedt-aoer.example"
+ },
+ "procedure": {
+  "id": "cff76576-f7d3-48a1-dbeb-50b6d20557a2",
+  "internal_id": "V 47/2024",
+  "type": "oeff",
+  "type_label": "Öffentliche Ausschreibung",
+  "regime": "UVgO",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Los 6 – Kopierpapier A3, 70 g/m², Straße Beispielallee Hammstedt",
+  "description": "Jährlicher Bedarf von 80 000 Blatt A3, Lieferung in vier gleichen Portionen.",
+  "nature": "supplies",
+  "main_cpv": {
+   "code": "30192000",
+   "label": "Büroartikel"
+  },
+  "additional_cpv": [
+   {
+    "code": "30197630",
+    "label": "Druckpapier"
+   }
+  ],
+  "estimated_value": null,
+  "place_of_performance": {
+   "town": "Hammstedt",
+   "postal_code": "31629",
+   "nuts": "DE92",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": null,
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 50
+    },
+    {
+     "type": "quality",
+     "name": "Nachhaltigkeit",
+     "weight": 50
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Hammstedt",
+    "postal_code": "31629",
+    "nuts": "DE92",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false
+  }
+ ],
+ "deadlines": {
+  "receipt_tenders": "2024-08-13T14:00",
+  "questions": "2024-08-02",
+  "tender_validity_days": 45
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/cff76576-f7d3-48a1-dbeb-50b6d20557a2",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2024-003743",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

@@ -1,0 +1,117 @@
+{
+ "notice_id": "VPN-2024-000309",
+ "notice_uuid": "9cecc82f-e169-44f5-ad6e-23e194980001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "UVgO"
+ },
+ "publication_date": "2024-01-17",
+ "dispatch_date": "2024-01-16",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-035",
+  "name": "Gemeinde Ilmholz",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Kanalstraße 76",
+   "postal_code": "06268",
+   "city": "Ilmholz",
+   "nuts": "DEE0",
+   "country": "DEU"
+  },
+  "contact_point": "Zentrale Vergabestelle",
+  "contact_name": "Cosimo Nette",
+  "email": "cosimo.nette@ilmholz.example",
+  "phone": "+49 5448 956194",
+  "url": "https://www.ilmholz.example"
+ },
+ "procedure": {
+  "id": "9cecc82f-e169-44f5-ad6e-23e194985fe5",
+  "internal_id": "2024/253-V",
+  "type": "oeff",
+  "type_label": "Öffentliche Ausschreibung",
+  "regime": "UVgO",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Los 2 – Bodengutachten – Neubauquartier Ring Ilmholz (Vg.-Nr. 2024-02)",
+  "description": "Erstellung eines Bodengutachtens nach DIN 1053 für die geplanten Wohngebiete. Liefertermin: 15.09.2024.",
+  "nature": "services",
+  "main_cpv": {
+   "code": "71351000",
+   "label": "Geologische Dienstleistungen"
+  },
+  "additional_cpv": [
+   {
+    "code": "90722200",
+    "label": "Umweltsanierungsmanagement"
+   }
+  ],
+  "estimated_value": null,
+  "place_of_performance": {
+   "town": "Ilmholz",
+   "postal_code": "06268",
+   "nuts": "DEE0",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": null,
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 70
+    },
+    {
+     "type": "quality",
+     "name": "Lieferzeit und Service",
+     "weight": 30
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Ilmholz",
+    "postal_code": "06268",
+    "nuts": "DEE0",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false
+  }
+ ],
+ "deadlines": {
+  "receipt_tenders": "2024-02-13T11:00",
+  "questions": "2024-02-06",
+  "tender_validity_days": 45
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/9cecc82f-e169-44f5-ad6e-23e194985fe5",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2024-000309",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

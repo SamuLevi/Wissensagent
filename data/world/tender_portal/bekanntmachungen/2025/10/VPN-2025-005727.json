@@ -1,0 +1,131 @@
+{
+ "notice_id": "VPN-2025-005727",
+ "notice_uuid": "967c1d65-81cb-494f-837d-70990da50001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "UVgO"
+ },
+ "publication_date": "2025-10-23",
+ "dispatch_date": "2025-10-20",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-115",
+  "name": "Stadt Gershof",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Im Gewerbepark 140",
+   "postal_code": "21514",
+   "city": "Gershof",
+   "nuts": "DE93",
+   "country": "DEU"
+  },
+  "contact_point": "Bauamt, Sachgebiet Tiefbau",
+  "contact_name": "Hellmut Heintze",
+  "email": "hellmut.heintze@gershof.example",
+  "phone": "+49 6205 436488",
+  "url": "https://www.gershof.example"
+ },
+ "procedure": {
+  "id": "967c1d65-81cb-494f-837d-70990da5e4d3",
+  "internal_id": "V 205/2025",
+  "type": "beschr-tw",
+  "type_label": "Beschränkte Ausschreibung mit Teilnahmewettbewerb",
+  "regime": "UVgO",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Vergabe 2025/010 – Müllfahrzeug Sonderfahrgestell Gershof – Los 1",
+  "description": "Anschaffung eines Sonderfahrgestells für Müllfahrzeug, inkl. Anpassungen, Auslieferung bis 31.08.2025.",
+  "nature": "supplies",
+  "main_cpv": {
+   "code": "34144210",
+   "label": "Feuerwehrfahrzeuge"
+  },
+  "additional_cpv": [
+   {
+    "code": "34144511",
+    "label": "Müllsammelfahrzeuge"
+   },
+   {
+    "code": "34144710",
+    "label": "Radlader"
+   }
+  ],
+  "estimated_value": {
+   "amount": 126000,
+   "currency": "EUR"
+  },
+  "place_of_performance": {
+   "town": "Gershof",
+   "postal_code": "21514",
+   "nuts": "DE93",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": {
+    "amount": 126000,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 70
+    },
+    {
+     "type": "quality",
+     "name": "Nachhaltigkeit",
+     "weight": 30
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Gershof",
+    "postal_code": "21514",
+    "nuts": "DE93",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false,
+   "candidates": {
+    "min": 3,
+    "max": 5
+   }
+  }
+ ],
+ "deadlines": {
+  "receipt_requests": "2025-11-13T12:00",
+  "questions": "2025-11-04",
+  "tender_validity_days": 60
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/967c1d65-81cb-494f-837d-70990da5e4d3",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2025-005727",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

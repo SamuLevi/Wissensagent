@@ -1,0 +1,146 @@
+{
+ "notice_id": "VPN-2026-002481",
+ "notice_uuid": "59c7ee9a-ba6b-4203-c247-9ff546470001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "16",
+ "legal_basis": {
+  "code": "32014L0024",
+  "national": "VgV"
+ },
+ "publication_date": "2026-04-13",
+ "dispatch_date": "2026-04-10",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-V-128",
+  "name": "Trink- und Abwasserverband Korshof",
+  "legal_type": "pub-undert",
+  "activity": "env",
+  "address": {
+   "street": "Uferstraße 61",
+   "postal_code": "21762",
+   "city": "Korshof",
+   "nuts": "DE93",
+   "country": "DEU"
+  },
+  "contact_point": "Betriebsleiter/in",
+  "contact_name": "Jörg-Peter Geisler",
+  "email": "joerg-peter.geisler@trink--und-abwasserverband-korshof.example",
+  "phone": "+49 9066 516987",
+  "url": "https://www.trink--und-abwasserverband-korshof.example"
+ },
+ "procedure": {
+  "id": "59c7ee9a-ba6b-4203-c247-9ff54647779b",
+  "internal_id": "WV-2026-225",
+  "type": "neg-w-call",
+  "type_label": "Verhandlungsverfahren mit Teilnahmewettbewerb",
+  "regime": "VgV",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Ertüchtigung Wasserwerk Korshof – Objektplanung und Technische Ausrüstung",
+  "description": "Gegenstand: Objektplanung Ingenieurbauwerke und Technische Ausrüstung (Anlagengruppe 7 verfahrenstechnische Anlagen). Leistungsphasen 1-4 HOAI; beauftragt werden zunächst die LPH 1-4, weitere Leistungsphasen stufenweise. Geplanter Leistungsbeginn: 08/2026.",
+  "nature": "services",
+  "main_cpv": {
+   "code": "71322000",
+   "label": "Planung von Ingenieurbauwerken (Tiefbau)"
+  },
+  "additional_cpv": [
+   {
+    "code": "71800000",
+    "label": "Beratung im Bereich Wasserversorgung und Abfallentsorgung"
+   }
+  ],
+  "estimated_value": null,
+  "place_of_performance": {
+   "town": "Korshof",
+   "postal_code": "21762",
+   "nuts": "DE93",
+   "country": "DEU"
+  },
+  "duration": {
+   "start": "2026-08-01",
+   "months": 18
+  }
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": null,
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Honorar",
+     "weight": 20
+    },
+    {
+     "type": "quality",
+     "name": "Qualifikation und Erfahrung des Projektteams",
+     "weight": 35
+    },
+    {
+     "type": "quality",
+     "name": "Präsentation und Verhandlungsgespräch",
+     "weight": 5
+    },
+    {
+     "type": "quality",
+     "name": "Konzept zur Termin- und Kostensicherheit",
+     "weight": 40
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eintragung in das Berufs- oder Handelsregister bzw. Nachweis der Berufszulassung; Eigenerklärung zu Ausschlussgründen nach §§ 123, 124 GWB."
+    },
+    {
+     "type": "ef-stand",
+     "description": "Wirtschaftliche Leistungsfähigkeit: Umsatz mit vergleichbaren Leistungen (netto) in jedem der letzten drei abgeschlossenen Geschäftsjahre mindestens 1.000.000 €."
+    },
+    {
+     "type": "ef-stand",
+     "description": "Berufshaftpflichtversicherung mit Deckungssummen von mindestens 1.500.000 € für Personenschäden und 500.000 € für sonstige Schäden (Sach- und Vermögensschäden), mindestens zweifach maximiert pro Versicherungsjahr. Nachzuweisen ist eine bestehende Versicherung durch aktuelle Versicherungsbestätigung; Absichtserklärungen werden nicht anerkannt."
+    },
+    {
+     "type": "tp-abil",
+     "description": "Projektleitung mit mindestens 10 Jahren Berufserfahrung im Bereich der Wasserversorgung (Lebenslauf)."
+    }
+   ],
+   "place_of_performance": {
+    "town": "Korshof",
+    "postal_code": "21762",
+    "nuts": "DE93",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false,
+   "candidates": {
+    "min": 3,
+    "max": 5
+   }
+  }
+ ],
+ "deadlines": {
+  "receipt_requests": "2026-05-13T12:00",
+  "questions": "2026-04-30",
+  "tender_validity_days": 45
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/59c7ee9a-ba6b-4203-c247-9ff54647779b",
+  "languages": [
+   "DEU"
+  ],
+  "form": "elektronisch über die Vergabeplattform"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2026-002481",
+  "restricted": false
+ },
+ "review": {
+  "body": "Vergabekammer Niedersachsen, Lüneburg"
+ }
+}

@@ -1,0 +1,123 @@
+{
+ "notice_id": "VPN-2026-004628",
+ "notice_uuid": "157a2f25-cb18-4bca-ce1e-71985eac0001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "16",
+ "legal_basis": {
+  "code": "32014L0024",
+  "national": "VgV"
+ },
+ "publication_date": "2026-06-26",
+ "dispatch_date": "2026-06-23",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-093",
+  "name": "Gemeinde Falkstadt",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Hauptstraße 69",
+   "postal_code": "65582",
+   "city": "Falkstadt",
+   "nuts": "DE71",
+   "country": "DEU"
+  },
+  "contact_point": "Bauamt, Sachgebiet Tiefbau",
+  "contact_name": "Irina Bloch",
+  "email": "i.bloch@falkstadt.example",
+  "phone": "+49 9440 555798",
+  "url": "https://www.falkstadt.example"
+ },
+ "procedure": {
+  "id": "157a2f25-cb18-4bca-ce1e-71985eacaba0",
+  "internal_id": "ZV26090",
+  "type": "open",
+  "type_label": "Offenes Verfahren",
+  "regime": "VgV",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "2026/006 – Schulverpflegung an Realschule Falkstadt, Los 3",
+  "description": "Bereitstellung von warmen Mittagessen (ca. 200 Portionen) von September 2026 bis Juni 2027. Einhaltung von Nährwertvorgaben gemäß KV.",
+  "nature": "services",
+  "main_cpv": {
+   "code": "55524000",
+   "label": "Verpflegung von Schulen"
+  },
+  "additional_cpv": [
+   {
+    "code": "55523100",
+    "label": "Verpflegung von Schulen und Kitas"
+   }
+  ],
+  "estimated_value": {
+   "amount": 1040000,
+   "currency": "EUR"
+  },
+  "place_of_performance": {
+   "town": "Falkstadt",
+   "postal_code": "65582",
+   "nuts": "DE71",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": {
+    "amount": 1040000,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 70
+    },
+    {
+     "type": "quality",
+     "name": "Qualität des Konzepts",
+     "weight": 30
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Falkstadt",
+    "postal_code": "65582",
+    "nuts": "DE71",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false
+  }
+ ],
+ "deadlines": {
+  "receipt_tenders": "2026-08-06T12:30",
+  "questions": "2026-07-27",
+  "tender_validity_days": 45
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/157a2f25-cb18-4bca-ce1e-71985eacaba0",
+  "languages": [
+   "DEU"
+  ],
+  "form": "elektronisch über die Vergabeplattform"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2026-004628",
+  "restricted": false
+ },
+ "review": {
+  "body": "Vergabekammer des Landes Hessen, Darmstadt"
+ }
+}

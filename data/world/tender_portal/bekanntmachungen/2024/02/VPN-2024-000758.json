@@ -1,0 +1,121 @@
+{
+ "notice_id": "VPN-2024-000758",
+ "notice_uuid": "db54428e-d929-43f3-a7bb-ee1942a40001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "UVgO"
+ },
+ "publication_date": "2024-02-14",
+ "dispatch_date": "2024-02-12",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-074",
+  "name": "Stadt Oldensen",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Borsigstraße 58",
+   "postal_code": "27419",
+   "city": "Oldensen",
+   "nuts": "DE93",
+   "country": "DEU"
+  },
+  "contact_point": "Bauamt, Sachgebiet Tiefbau",
+  "contact_name": "Cilli Eimer",
+  "email": "cilli.eimer@oldensen.example",
+  "phone": "+49 7701 388735",
+  "url": "https://www.oldensen.example"
+ },
+ "procedure": {
+  "id": "db54428e-d929-43f3-a7bb-ee1942a45ff8",
+  "internal_id": "V 237/2024",
+  "type": "beschr-tw",
+  "type_label": "Beschränkte Ausschreibung mit Teilnahmewettbewerb",
+  "regime": "UVgO",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Los 3 – Monitore für Klassenräume Oldensen – Ausschreibung 2024/06",
+  "description": "Bereitstellung von 300 24-Zoll-Monitoren, inkl. Montage und Anschluss, Liefertermin 15. Mai 2024.",
+  "nature": "supplies",
+  "main_cpv": {
+   "code": "30213000",
+   "label": "Personalcomputer"
+  },
+  "additional_cpv": [
+   {
+    "code": "30213200",
+    "label": "Tablet-Computer"
+   }
+  ],
+  "estimated_value": null,
+  "place_of_performance": {
+   "town": "Oldensen",
+   "postal_code": "27419",
+   "nuts": "DE93",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": null,
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 70
+    },
+    {
+     "type": "quality",
+     "name": "Nachhaltigkeit",
+     "weight": 30
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Oldensen",
+    "postal_code": "27419",
+    "nuts": "DE93",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false,
+   "candidates": {
+    "min": 3,
+    "max": 5
+   }
+  }
+ ],
+ "deadlines": {
+  "receipt_requests": "2024-02-26T10:00",
+  "questions": "2024-02-20",
+  "tender_validity_days": 30
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/db54428e-d929-43f3-a7bb-ee1942a45ff8",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2024-000758",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

@@ -1,0 +1,46 @@
+Message-ID: <a67a0e8e0f5f20d9.b-m-sup-02151@trupp-aufzugsservice.example>
+Date: Fri, 29 May 2026 12:22:25 +0200
+From: Antonietta Buchholz <antonietta.buchholz@trupp-aufzugsservice.example>
+To: Wartio Support <support@wartio.example>
+Subject: QR Code Scan =?utf-8?q?f=C3=BChrt?= zu falschem Asset
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Sehr geehrtes Wartio Support Team,
+
+Ich melde ein Problem im Wartio App 4.0.1 bei der Nutzung auf einem iPhone mi=
+t iOS 18.5. Zwei Benutzer (UserID 1023, 1045) erhalten bei Scan eines QR-Code=
+s das falsche Asset.
+
+**Tenant**: trupp-aufzug.app.wartio.example
+
+**Reproduktionsschritte**:
+1. =C3=96ffnen der Wartio Mobile App.
+2. Ausw=C3=A4hlen von "Asset scannen".
+3. Scannen des QR-Codes, der dem Asset "Pumpensteuerung 5" zugeordnet ist.
+4. App =C3=B6ffnet Asset-Detailseite "Pumpensteuerung 3".
+
+**Erwartetes Ergebnis**: =C3=96ffnung der Asset-Detailseite f=C3=BCr "Pumpens=
+teuerung 5".
+
+**Tats=C3=A4chliches Ergebnis**: =C3=96ffnung der Asset-Detailseite f=C3=BCr =
+"Pumpensteuerung 3".
+
+**Log-Auszug**:
+```
+2026-06-02 18:31:12.345 - INFO - Scan gestartet: QR123456
+2026-06-02 18:31:12.789 - ERROR - Asset Mapping fehlerhaft, ID 5 -> 3
+2026-06-02 18:31:13.001 - WARN - Fallback auf Default Asset
+2026-06-02 18:31:13.250 - INFO - Asset-Detailseite geladen: ID 3
+```
+
+Bitte pr=C3=BCfen Sie die Asset-Mapping-Logik f=C3=BCr diese QR-Codes. Die Fu=
+nktion ist f=C3=BCr den Betrieb kritisch.
+
+Mit freundlichen Gr=C3=BC=C3=9Fen,
+
+Antonietta Buchholz
+Wartio-Administratorin
+Trupp Aufzugsservice KG
+Telefon: +49 7814 756983

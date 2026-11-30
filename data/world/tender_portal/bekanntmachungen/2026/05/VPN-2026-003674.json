@@ -1,0 +1,148 @@
+{
+ "notice_id": "VPN-2026-003674",
+ "notice_uuid": "7236358d-10ab-4f05-d784-da7512db0001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "UVgO"
+ },
+ "publication_date": "2026-05-26",
+ "dispatch_date": "2026-05-25",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-004",
+  "name": "Gemeinde Trebstedt",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Marktplatz 44",
+   "postal_code": "21709",
+   "city": "Trebstedt",
+   "nuts": "DE93",
+   "country": "DEU"
+  },
+  "contact_point": "Bauamt, Sachgebiet Tiefbau",
+  "contact_name": "Kurt Fröhlich",
+  "email": "k.froehlich@trebstedt.example",
+  "phone": "+49 9284 362664",
+  "url": "https://www.trebstedt.example"
+ },
+ "procedure": {
+  "id": "7236358d-10ab-4f05-d784-da7512db2ba4",
+  "internal_id": "66.3-2026-0171",
+  "type": "verh-tw",
+  "type_label": "Verhandlungsvergabe mit Teilnahmewettbewerb",
+  "regime": "UVgO",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Machbarkeitsstudie Spurenstoffelimination (4. Reinigungsstufe) Kläranlage Trebstedt",
+  "description": "Gegenstand: Studien- und Planungsleistungen zur Spurenstoffelimination einschließlich Variantenvergleich und Kostenschätzung. Die Kläranlage Trebstedt ist für 35.000 EW ausgelegt. Leistungsphasen 1-3 HOAI; beauftragt werden zunächst die LPH 1-3, weitere Leistungsphasen stufenweise. Geplanter Leistungsbeginn: 09/2026.",
+  "nature": "services",
+  "main_cpv": {
+   "code": "71241000",
+   "label": "Durchführbarkeitsstudie, Beratung, Analyse"
+  },
+  "additional_cpv": [
+   {
+    "code": "90712000",
+    "label": "Umweltplanung"
+   }
+  ],
+  "estimated_value": {
+   "amount": 87800,
+   "currency": "EUR"
+  },
+  "place_of_performance": {
+   "town": "Trebstedt",
+   "postal_code": "21709",
+   "nuts": "DE93",
+   "country": "DEU"
+  },
+  "duration": {
+   "start": "2026-09-02",
+   "months": 18
+  }
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": {
+    "amount": 87800,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Honorar",
+     "weight": 70
+    },
+    {
+     "type": "quality",
+     "name": "Präsentation und Verhandlungsgespräch",
+     "weight": 5
+    },
+    {
+     "type": "quality",
+     "name": "Qualifikation und Erfahrung des Projektleiters",
+     "weight": 10
+    },
+    {
+     "type": "quality",
+     "name": "Konzept zur Termin- und Kostensicherheit",
+     "weight": 15
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eintragung in das Berufs- oder Handelsregister bzw. Nachweis der Berufszulassung; Eigenerklärung zu Ausschlussgründen nach §§ 123, 124 GWB."
+    },
+    {
+     "type": "ef-stand",
+     "description": "Wirtschaftliche Leistungsfähigkeit: Gesamtumsatz (netto) in jedem der letzten drei abgeschlossenen Geschäftsjahre mindestens 5.000.000 €."
+    },
+    {
+     "type": "ef-stand",
+     "description": "Berufshaftpflichtversicherung mit Deckungssummen von mindestens 3.000.000 € für Personenschäden und 500.000 € für sonstige Schäden (Sach- und Vermögensschäden), mindestens zweifach maximiert pro Versicherungsjahr. Liegt die Deckung derzeit niedriger, genügt die Erklärung eines Versicherers, im Auftragsfall eine entsprechende Versicherung abzuschließen."
+    }
+   ],
+   "place_of_performance": {
+    "town": "Trebstedt",
+    "postal_code": "21709",
+    "nuts": "DE93",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false,
+   "candidates": {
+    "min": 3,
+    "max": 5
+   }
+  }
+ ],
+ "deadlines": {
+  "receipt_requests": "2026-06-22T12:00",
+  "questions": "2026-06-12",
+  "tender_validity_days": 60
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/7236358d-10ab-4f05-d784-da7512db2ba4",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2026-003674",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

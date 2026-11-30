@@ -1,0 +1,55 @@
+Message-ID: <8a9d5e7bdffcfc59.b-m-sup-00866@zobel-chemie.example>
+Date: Fri, 15 Mar 2024 11:13:33 +0100
+From: Alexej Jungfer <alexej.jungfer@zobel-chemie.example>
+To: Wartio Support <support@wartio.example>
+Subject: Feature Request: SCIM User Provisioning
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Sehr geehrtes Wartio Support-Team,
+
+ich wende mich an Sie mit einem ausf=C3=BChrlichen Anliegen bez=C3=BCglich de=
+r Benutzerverwaltung in unserer Wartio-Instanz. In unserer Firma, Zobel Chemi=
+e GmbH, betreuen wir mehrere hundert Techniker und externe Partner, die regel=
+m=C3=A4=C3=9Fig Zugriff auf das Wartio-Webportal sowie die mobile App ben=C3=
+=B6tigen. Derzeit erfolgt die Einrichtung und das De- und Re-Provisioning von=
+ Benutzerkonten manuell =C3=BCber das Admin-Panel. Dabei entstehen folgende P=
+robleme:
+
+1. **Zeitaufwand**: F=C3=BCr jede Neueinstellung oder Vertragsende m=C3=BCsse=
+n wir manuell ein Benutzerkonto anlegen, Rollen zuweisen und ggf. deaktiviere=
+n. Bei einem durchschnittlichen Turnover von 15 % pro Quartal dauert das etwa=
+ 8=E2=80=9310 Stunden reiner Administrationsaufwand.
+2. **Fehleranf=C3=A4lligkeit**: Manuelle Eingaben f=C3=BChren h=C3=A4ufig zu =
+Tippfehlern bei E-Mail-Adressen oder falschen Rollen, was zu verz=C3=B6gerten=
+ Zugriffsrechten und Support-Tickets f=C3=BChrt.
+3. **Compliance**: Unser IT-Security-Team verlangt nach einem l=C3=BCckenlose=
+n Audit-Trail f=C3=BCr Benutzerzugriffe und einer automatisierten Deaktivieru=
+ng von Konten bei Vertragsende.
+
+Um diese Punkte zu adressieren, ben=C3=B6tigen wir eine **SCIM-basierte User =
+Provisioning**-Schnittstelle (System for Cross-Domain Identity Management). U=
+nser Szenario im Detail:
+
+- Unsere HR-Systeme (Workday) exportieren neue Mitarbeitende als SCIM-Objekte.
+- Wartio soll diese Objekte automatisch in das interne Benutzerverzeichnis im=
+portieren, Rollen zuweisen (z. B. Techniker, Supervisor, Externer Dienstleist=
+er) und bei K=C3=BCndigung das Konto sofort deaktivieren.
+- Zus=C3=A4tzlich ben=C3=B6tigen wir die M=C3=B6glichkeit, =C3=BCber SCIM Att=
+ribut-Updates (z. B. Telefonnummer, Abteilungszugeh=C3=B6rigkeit) zu pushen, =
+sodass die Daten in Wartio stets aktuell sind.
+
+Bitte pr=C3=BCfen Sie, ob und wann ein SCIM-Connector f=C3=BCr Wartio geplant=
+ ist, und teilen Sie uns mit, welche Schritte von unserer Seite n=C3=B6tig w=
+=C3=A4ren, um ihn zu aktivieren (z. B. Endpunkt-URL, Authentifizierungsmethod=
+e, erforderliche Felder).
+
+Ich danke Ihnen im Voraus f=C3=BCr Ihre R=C3=BCckmeldung und stehe f=C3=BCr R=
+=C3=BCckfragen jederzeit zur Verf=C3=BCgung.
+
+Mit freundlichen Gr=C3=BC=C3=9Fen,
+Alexej Jungfer
+IT-Administrator
+Zobel Chemie GmbH
+phone +49 2160 750744

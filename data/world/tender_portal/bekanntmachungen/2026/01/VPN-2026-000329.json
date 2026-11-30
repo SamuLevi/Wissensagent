@@ -1,0 +1,156 @@
+{
+ "notice_id": "VPN-2026-000329",
+ "notice_uuid": "e328840f-fc72-4b4a-ec8e-b5f612420001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "UVgO"
+ },
+ "publication_date": "2026-01-15",
+ "dispatch_date": "2026-01-14",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-V-081",
+  "name": "Wasserverband Fahrstadt",
+  "legal_type": "pub-undert",
+  "activity": "env",
+  "address": {
+   "street": "Im Gewerbepark 50",
+   "postal_code": "65925",
+   "city": "Fahrstadt",
+   "nuts": "DE71",
+   "country": "DEU"
+  },
+  "contact_point": "Betriebsleiter/in",
+  "contact_name": "Meike Davids",
+  "email": "meike.davids@wasserverband-fahrstadt.example",
+  "phone": "+49 7674 409665",
+  "url": "https://www.wasserverband-fahrstadt.example"
+ },
+ "procedure": {
+  "id": "e328840f-fc72-4b4a-ec8e-b5f61242b525",
+  "internal_id": "VgSt-2026-127",
+  "type": "oeff",
+  "type_label": "Öffentliche Ausschreibung",
+  "regime": "UVgO",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Neubau Regenrückhaltebecken Birkenkamp in Fahrstadt",
+  "description": "Gegenstand: Objektplanung Ingenieurbauwerke und Freianlagen für Regenrückhaltung und Regenwasserbehandlung. Leistungsphasen 2-8 HOAI; beauftragt werden zunächst die LPH 2-5, weitere Leistungsphasen stufenweise. Geplanter Leistungsbeginn: 04/2026.",
+  "nature": "services",
+  "main_cpv": {
+   "code": "71322000",
+   "label": "Planung von Ingenieurbauwerken (Tiefbau)"
+  },
+  "additional_cpv": [
+   {
+    "code": "71320000",
+    "label": "Planungsleistungen im Bauwesen"
+   }
+  ],
+  "estimated_value": {
+   "amount": 41600,
+   "currency": "EUR"
+  },
+  "place_of_performance": {
+   "town": "Fahrstadt",
+   "postal_code": "65925",
+   "nuts": "DE71",
+   "country": "DEU"
+  },
+  "duration": {
+   "start": "2026-04-11",
+   "months": 18
+  }
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": {
+    "amount": 41600,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Honorar",
+     "weight": 50
+    },
+    {
+     "type": "quality",
+     "name": "Konzept zur Termin- und Kostensicherheit",
+     "weight": 5
+    },
+    {
+     "type": "quality",
+     "name": "Präsentation und Verhandlungsgespräch",
+     "weight": 10
+    },
+    {
+     "type": "quality",
+     "name": "Projektorganisation und Methodik der Auftragsdurchführung",
+     "weight": 35
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eintragung in das Berufs- oder Handelsregister bzw. Nachweis der Berufszulassung; Eigenerklärung zu Ausschlussgründen nach §§ 123, 124 GWB."
+    },
+    {
+     "type": "ef-stand",
+     "description": "Wirtschaftliche Leistungsfähigkeit: Gesamtumsatz (netto) in jedem der letzten drei abgeschlossenen Geschäftsjahre mindestens 1.500.000 €."
+    },
+    {
+     "type": "ef-stand",
+     "description": "Berufshaftpflichtversicherung mit Deckungssummen von mindestens 1.500.000 € für Personenschäden und 500.000 € für sonstige Schäden (Sach- und Vermögensschäden), mindestens zweifach maximiert pro Versicherungsjahr. Liegt die Deckung derzeit niedriger, genügt die Erklärung eines Versicherers, im Auftragsfall eine entsprechende Versicherung abzuschließen."
+    },
+    {
+     "type": "tp-abil",
+     "description": "Technische Leistungsfähigkeit: mindestens 3 vergleichbare Referenz(en) „Planung Regenrückhalteanlagen“ mit mindestens 10000 m³, einschließlich Objektüberwachung (LPH 8), deren Leistungen innerhalb der letzten 5 Jahre vor Ablauf der Angebotsfrist abgeschlossen wurden (Referenzblatt mit Ansprechpartner des Auftraggebers)."
+    },
+    {
+     "type": "tp-abil",
+     "description": "Projektleitung mit mindestens 20 Jahren Berufserfahrung im Bereich der Regenwasserbewirtschaftung (Lebenslauf)."
+    },
+    {
+     "type": "tp-abil",
+     "description": "Büro oder Niederlassung mit fachkundigem Personal im Umkreis von höchstens 50 km um den Erfüllungsort (Präsenz bei Terminen vor Ort binnen kurzer Frist)."
+    }
+   ],
+   "place_of_performance": {
+    "town": "Fahrstadt",
+    "postal_code": "65925",
+    "nuts": "DE71",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false
+  }
+ ],
+ "deadlines": {
+  "receipt_tenders": "2026-02-09T11:30",
+  "questions": "2026-01-30",
+  "tender_validity_days": 30
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/e328840f-fc72-4b4a-ec8e-b5f61242b525",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2026-000329",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

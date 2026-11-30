@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Document xmlns="urn:iso:std:iso:20022:tech:xsd:camt.053.001.08" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+<BkToCstmrStmt>
+<GrpHdr><MsgId>999630002026020900018</MsgId><CreDtTm>2026-02-09T21:30:00+01:00</CreDtTm></GrpHdr>
+<Stmt><Id>202600018</Id><ElctrncSeqNb>18</ElctrncSeqNb><CreDtTm>2026-02-09T21:30:00+01:00</CreDtTm>
+<FrToDt><FrDtTm>2026-02-09T00:00:00+01:00</FrDtTm><ToDtTm>2026-02-09T23:59:59+01:00</ToDtTm></FrToDt>
+<Acct><Id><IBAN>DE63999630000408812300</IBAN></Id><Ccy>EUR</Ccy><Ownr><Nm>Voßkamp Pumpenwerk GmbH &amp; Co. KG</Nm></Ownr><Svcr><FinInstnId><BICFI>EWVBDE3MXXX</BICFI><Nm>Ems-Weser Volksbank eG</Nm></FinInstnId></Svcr></Acct>
+<Bal><Tp><CdOrPrtry><Cd>PRCD</Cd></CdOrPrtry></Tp><Amt Ccy="EUR">449488.47</Amt><CdtDbtInd>CRDT</CdtDbtInd><Dt><Dt>2026-02-08</Dt></Dt></Bal>
+<Bal><Tp><CdOrPrtry><Cd>CLBD</Cd></CdOrPrtry></Tp><Amt Ccy="EUR">1198234.02</Amt><CdtDbtInd>CRDT</CdtDbtInd><Dt><Dt>2026-02-09</Dt></Dt></Bal>
+<TxsSummry><TtlNtries><NbOfNtries>4</NbOfNtries></TtlNtries></TxsSummry>
+<Ntry><Amt Ccy="EUR">75742.82</Amt><CdtDbtInd>CRDT</CdtDbtInd><Sts><Cd>BOOK</Cd></Sts><BookgDt><Dt>2026-02-09</Dt></BookgDt><ValDt><Dt>2026-02-09</Dt></ValDt><AcctSvcrRef>260209400001</AcctSvcrRef><BkTxCd><Domn><Cd>PMNT</Cd><Fmly><Cd>RCDT</Cd><SubFmlyCd>ESCT</SubFmlyCd></Fmly></Domn><Prtry><Cd>NTRF+166+00931</Cd><Issr>DK</Issr></Prtry></BkTxCd>
+<NtryDtls><TxDtls><Refs><EndToEndId>NOTPROVIDED</EndToEndId></Refs><Amt Ccy="EUR">75742.82</Amt><CdtDbtInd>CRDT</CdtDbtInd><RltdPties><Dbtr><Pty><Nm>STADTWERKE FRIEINGEN GMBH</Nm></Pty></Dbtr><DbtrAcct><Id><IBAN>DE17999360008279173537</IBAN></Id></DbtrAcct></RltdPties><RltdAgts><DbtrAgt><FinInstnId><BICFI>RRKBDE3DXXX</BICFI></FinInstnId></DbtrAgt></RltdAgts><RmtInf><Ustrd>Rechnung</Ustrd></RmtInf></TxDtls></NtryDtls>
+<AddtlNtryInf>GUTSCHR. UEBERWEISUNG</AddtlNtryInf></Ntry>
+<Ntry><Amt Ccy="EUR">1729.67</Amt><CdtDbtInd>CRDT</CdtDbtInd><Sts><Cd>BOOK</Cd></Sts><BookgDt><Dt>2026-02-09</Dt></BookgDt><ValDt><Dt>2026-02-09</Dt></ValDt><AcctSvcrRef>260209400002</AcctSvcrRef><BkTxCd><Domn><Cd>PMNT</Cd><Fmly><Cd>RCDT</Cd><SubFmlyCd>ESCT</SubFmlyCd></Fmly></Domn><Prtry><Cd>NTRF+166+00931</Cd><Issr>DK</Issr></Prtry></BkTxCd>
+<NtryDtls><TxDtls><Refs><EndToEndId>PAY6474421037</EndToEndId></Refs><Amt Ccy="EUR">1729.67</Amt><CdtDbtInd>CRDT</CdtDbtInd><RltdPties><Dbtr><Pty><Nm>GEMEINDEWERKE FALKSTADT AOER</Nm></Pty></Dbtr><DbtrAcct><Id><IBAN>DE71999290001806455596</IBAN></Id></DbtrAcct></RltdPties><RltdAgts><DbtrAgt><FinInstnId><BICFI>WLSBDE2BXXX</BICFI></FinInstnId></DbtrAgt></RltdAgts><RmtInf><Ustrd>RE 26-10504</Ustrd></RmtInf></TxDtls></NtryDtls>
+<AddtlNtryInf>GUTSCHR. UEBERWEISUNG</AddtlNtryInf></Ntry>
+<Ntry><Amt Ccy="EUR">1273.06</Amt><CdtDbtInd>CRDT</CdtDbtInd><Sts><Cd>BOOK</Cd></Sts><BookgDt><Dt>2026-02-09</Dt></BookgDt><ValDt><Dt>2026-02-09</Dt></ValDt><AcctSvcrRef>260209400003</AcctSvcrRef><BkTxCd><Domn><Cd>PMNT</Cd><Fmly><Cd>RCDT</Cd><SubFmlyCd>ESCT</SubFmlyCd></Fmly></Domn><Prtry><Cd>NTRF+166+00931</Cd><Issr>DK</Issr></Prtry></BkTxCd>
+<NtryDtls><TxDtls><Refs><EndToEndId>NOTPROVIDED</EndToEndId></Refs><Amt Ccy="EUR">1273.06</Amt><CdtDbtInd>CRDT</CdtDbtInd><RltdPties><Dbtr><Pty><Nm>GEMEINDEWERKE FALKSTADT AOE</Nm></Pty></Dbtr><DbtrAcct><Id><IBAN>DE71999290001806455596</IBAN></Id></DbtrAcct></RltdPties><RltdAgts><DbtrAgt><FinInstnId><BICFI>WLSBDE2BXXX</BICFI></FinInstnId></DbtrAgt></RltdAgts><RmtInf><Ustrd>RE 26-10134</Ustrd></RmtInf></TxDtls></NtryDtls>
+<AddtlNtryInf>GUTSCHR. UEBERWEISUNG</AddtlNtryInf></Ntry>
+<Ntry><Amt Ccy="EUR">670000.00</Amt><CdtDbtInd>CRDT</CdtDbtInd><Sts><Cd>BOOK</Cd></Sts><BookgDt><Dt>2026-02-09</Dt></BookgDt><ValDt><Dt>2026-02-09</Dt></ValDt><AcctSvcrRef>260209400004</AcctSvcrRef><BkTxCd><Domn><Cd>PMNT</Cd><Fmly><Cd>RCDT</Cd><SubFmlyCd>ESCT</SubFmlyCd></Fmly></Domn><Prtry><Cd>NTRF+166+00931</Cd><Issr>DK</Issr></Prtry></BkTxCd>
+<NtryDtls><TxDtls><Refs><EndToEndId>NOTPROVIDED</EndToEndId></Refs><Amt Ccy="EUR">670000.00</Amt><CdtDbtInd>CRDT</CdtDbtInd><RltdPties><Dbtr><Pty><Nm>VOSSKAMP PUMPENWERK GMBH &amp; CO. KG</Nm></Pty></Dbtr><DbtrAcct><Id><IBAN>DE47999400000012450078</IBAN></Id></DbtrAcct></RltdPties><RmtInf><Ustrd>UMBUCHUNG LOHN-/STEUERKONTO</Ustrd></RmtInf></TxDtls></NtryDtls>
+<AddtlNtryInf>UMBUCHUNG</AddtlNtryInf></Ntry>
+</Stmt>
+</BkToCstmrStmt>
+</Document>

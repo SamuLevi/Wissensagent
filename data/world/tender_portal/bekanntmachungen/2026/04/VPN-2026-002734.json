@@ -1,0 +1,123 @@
+{
+ "notice_id": "VPN-2026-002734",
+ "notice_uuid": "749a04fe-d137-4958-c03c-76ee29d80001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "16",
+ "legal_basis": {
+  "code": "32014L0024",
+  "national": "VgV"
+ },
+ "publication_date": "2026-04-21",
+ "dispatch_date": "2026-04-19",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-050",
+  "name": "Stadt Oldenmühlen",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Marktplatz 1a",
+   "postal_code": "88129",
+   "city": "Oldenmühlen",
+   "nuts": "DE14",
+   "country": "DEU"
+  },
+  "contact_point": "Bauamt, Sachgebiet Tiefbau",
+  "contact_name": "Laura Junken",
+  "email": "laura.junken@oldenmuehlen.example",
+  "phone": "+49 6446 136919",
+  "url": "https://www.oldenmuehlen.example"
+ },
+ "procedure": {
+  "id": "749a04fe-d137-4958-c03c-76ee29d8fcc7",
+  "internal_id": "66.4-2026-0038",
+  "type": "open",
+  "type_label": "Offenes Verfahren",
+  "regime": "VgV",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Veranstaltungsschutz für Messegelände, Vergabenr. 2026-12",
+  "description": "Sicherheitskonzept und Personaleinsatz für die Jahresmesse in Oldenmühlen vom 20.04.2026 bis 23.04.2026, 4-Wochentage täglich.",
+  "nature": "services",
+  "main_cpv": {
+   "code": "79710000",
+   "label": "Dienstleistungen von Sicherheitsdiensten"
+  },
+  "additional_cpv": [
+   {
+    "code": "79714000",
+    "label": "Überwachungsdienste"
+   }
+  ],
+  "estimated_value": {
+   "amount": 228000,
+   "currency": "EUR"
+  },
+  "place_of_performance": {
+   "town": "Oldenmühlen",
+   "postal_code": "88129",
+   "nuts": "DE14",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": {
+    "amount": 228000,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 80
+    },
+    {
+     "type": "quality",
+     "name": "Qualität des Konzepts",
+     "weight": 20
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Oldenmühlen",
+    "postal_code": "88129",
+    "nuts": "DE14",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false
+  }
+ ],
+ "deadlines": {
+  "receipt_tenders": "2026-05-27T11:00",
+  "questions": "2026-05-18",
+  "tender_validity_days": 30
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/749a04fe-d137-4958-c03c-76ee29d8fcc7",
+  "languages": [
+   "DEU"
+  ],
+  "form": "elektronisch über die Vergabeplattform"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2026-002734",
+  "restricted": false
+ },
+ "review": {
+  "body": "Vergabekammer Baden-Württemberg, Karlsruhe"
+ }
+}

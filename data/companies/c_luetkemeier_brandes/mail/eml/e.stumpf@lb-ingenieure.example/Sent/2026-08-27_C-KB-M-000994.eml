@@ -1,0 +1,45 @@
+Message-ID: <0266e6f92fc659b9.c-kb-m-000994@lb-ingenieure.example>
+Date: Thu, 27 Aug 2026 14:00:00 +0200
+From: Emmy Stumpf <e.stumpf@lb-ingenieure.example>
+To: Polina =?utf-8?q?H=C3=A4ring?= <p.haering@girschner-tiefbau.example>
+Subject: LB-24-009 =?utf-8?b?4oCT?= Bauzeitenplan aktualisiert
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hallo Polina,
+
+ich habe den aktuellen Bauzeitenplan f=C3=BCr das Projekt **LB-24-009 Druckle=
+itung Neubau Trebstedt** angepasst. Die wichtigsten =C3=84nderungen:
+
+- **Starttermin** bleibt unver=C3=A4ndert: 07.02.2025
+- **Bemessungszufluss**: 19,8 l/s
+- **Pumpe**: Vo=C3=9Fkamp VTK080-45 wird ab Woche 12 eingesetzt
+
+```yaml
+milestones:
+  week01: Vorbereitung Gel=C3=A4nde
+  week04: Rohre verlegen
+  week12: Pumpe installieren
+  week20: Drucktest
+```
+
+Log-Excerpt:
+```
+[2026-08-27 09:15] INFO: Updated schedule file /projects/LB-24-009/schedule.md
+[2026-08-27 09:16] DEBUG: Checked pump specs, all parameters within range.
+```
+
+Bitte pr=C3=BCfe die =C3=84nderungen und gib mir ein kurzes Feedback.
+
+Beste Gr=C3=BC=C3=9Fe
+Emmy
+
+--=20
+Emmy Stumpf
+Bauleiterin
+L=C3=BCtkemeier + Brandes Ingenieurgesellschaft mbH
+Am Sparrenhang 4, 33602 Bielefeld
+Tel. +49 511 338620-55
+e.stumpf@lb-ingenieure.example
+www.lb-ingenieure.example

@@ -1,0 +1,117 @@
+{
+ "notice_id": "VPN-2025-005921",
+ "notice_uuid": "00252054-dfc9-4e36-8960-9f1229530001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "UVgO"
+ },
+ "publication_date": "2025-11-03",
+ "dispatch_date": "2025-11-02",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-028",
+  "name": "Gemeinde Oldenbeck",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Schulstraße 115a",
+   "postal_code": "27386",
+   "city": "Oldenbeck",
+   "nuts": "DE93",
+   "country": "DEU"
+  },
+  "contact_point": "Zentrale Vergabestelle",
+  "contact_name": "Hans-Gerd Löffler",
+  "email": "hans-gerd.loeffler@oldenbeck.example",
+  "phone": "+49 2249 366064",
+  "url": "https://www.oldenbeck.example"
+ },
+ "procedure": {
+  "id": "00252054-dfc9-4e36-8960-9f122953ce3f",
+  "internal_id": "V 185/2025",
+  "type": "oeff",
+  "type_label": "Öffentliche Ausschreibung",
+  "regime": "UVgO",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Auftragsnummer 2025-B-023 – Büromaterial, Los A – Technikpark",
+  "description": "Beschaffung von Büroklammern, Heftern und Schreibgeräten für die Einrichtungen des Technikparks in Oldenbeck für das Kalenderjahr 2025.",
+  "nature": "supplies",
+  "main_cpv": {
+   "code": "30192000",
+   "label": "Büroartikel"
+  },
+  "additional_cpv": [
+   {
+    "code": "30197630",
+    "label": "Druckpapier"
+   }
+  ],
+  "estimated_value": null,
+  "place_of_performance": {
+   "town": "Oldenbeck",
+   "postal_code": "27386",
+   "nuts": "DE93",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": null,
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 80
+    },
+    {
+     "type": "quality",
+     "name": "Qualifikation des eingesetzten Personals",
+     "weight": 20
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Oldenbeck",
+    "postal_code": "27386",
+    "nuts": "DE93",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false
+  }
+ ],
+ "deadlines": {
+  "receipt_tenders": "2025-12-01T14:00",
+  "questions": "2025-11-21",
+  "tender_validity_days": 90
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/00252054-dfc9-4e36-8960-9f122953ce3f",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2025-005921",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

@@ -1,0 +1,40 @@
+Message-ID: <8ace83e68727f7ef.a-m-p17-00090@vosskamp-pumpen.example>
+Date: Mon, 24 Nov 2025 12:36:58 +0100
+From: Siegbert Drubin <siegbert.drubin@vosskamp-pumpen.example>
+To: "Dr. Tim Sievers" <tim.sievers@vosskamp-pumpen.example>
+Cc:
+ Nadine =?utf-8?q?W=C3=B6stmann?= <nadine.woestmann@vosskamp-pumpen.example>
+Subject: E50 =?utf-8?q?=E2=80=93_Freigabe_f=C3=BCr_Reset_und_Netzwerk-Check_?=
+ =?utf-8?q?n=C3=B6tig?= (24.11.2025)
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hallo Dr. Sievers,
+
+ich bin gerade vor Ort im **Gewerbegebiet Bern** bei **Sch=C3=A4r Wassertechn=
+ik AG** (Kundennr. 112667). Die Steuerung zeigt den Fehlercode `E50` an.
+
+**Beobachtungen:**
+- Gestern Gewitter mit einem kompletten Stromausfall im Ort.
+- Seitdem liefert die Wartio-App keinerlei Werte.
+- Die LED am Modul leuchtet durchgehend orange (Dauerlicht).
+- Im Men=C3=BC *Signalst=C3=A4rke* (7.1) wird ein Wert von **20/31** angezeig=
+t.
+- Das Datum im Display steht fest auf **01.01.2000**.
+
+```
+[2025-11-24 09:12:03] INFO: Modul LED =3D orange (dauerhaft)
+[2025-11-24 09:12:07] WARN: Signalst=C3=A4rke =3D 20/31
+[2025-11-24 09:12:15] ERROR: Code E50
+[2025-11-24 09:12:20] INFO: Datum =3D 01.01.2000
+```
+
+K=C3=B6nntest du bitte die **Freigabe** f=C3=BCr einen kompletten Reset und g=
+gf. einen erneuten Netzwerk-Handshake geben? Eventuell muss die Zeit synchron=
+isiert werden, damit die Wartio-App wieder Daten liefert.
+
+Danke und Gru=C3=9F vom Feld,
+
+*Siegbert Drubin*
+Vo=C3=9Fkamp Au=C3=9Fendiensttechniker (Mobil)

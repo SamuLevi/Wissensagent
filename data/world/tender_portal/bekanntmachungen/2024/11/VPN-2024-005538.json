@@ -1,0 +1,117 @@
+{
+ "notice_id": "VPN-2024-005538",
+ "notice_uuid": "7b295b08-1618-48f1-c7f0-06068e980001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "UVgO"
+ },
+ "publication_date": "2024-11-07",
+ "dispatch_date": "2024-11-04",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-129",
+  "name": "Stadt Frieingen",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Werkstraße 20",
+   "postal_code": "48480",
+   "city": "Frieingen",
+   "nuts": "DEA3",
+   "country": "DEU"
+  },
+  "contact_point": "Zentrale Vergabestelle",
+  "contact_name": "Miroslav Wähner",
+  "email": "miroslav.waehner@frieingen.example",
+  "phone": "+49 5716 167967",
+  "url": "https://www.frieingen.example"
+ },
+ "procedure": {
+  "id": "7b295b08-1618-48f1-c7f0-06068e985306",
+  "internal_id": "66.1-2024-0248",
+  "type": "beschr-tw",
+  "type_label": "Beschränkte Ausschreibung mit Teilnahmewettbewerb",
+  "regime": "UVgO",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Los 6 – Webseitenrelaunch – Tourismus Frieingen",
+  "description": "Erstellung einer modernen, SEO-optimierten Tourismus-Website für Frieingen inklusive multimedialer Inhalte bis zum 2024.",
+  "nature": "services",
+  "main_cpv": {
+   "code": "72000000",
+   "label": "IT-Dienste"
+  },
+  "additional_cpv": [],
+  "estimated_value": {
+   "amount": 47300,
+   "currency": "EUR"
+  },
+  "place_of_performance": {
+   "town": "Frieingen",
+   "postal_code": "48480",
+   "nuts": "DEA3",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": {
+    "amount": 47300,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 100
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Frieingen",
+    "postal_code": "48480",
+    "nuts": "DEA3",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false,
+   "candidates": {
+    "min": 3,
+    "max": 5
+   }
+  }
+ ],
+ "deadlines": {
+  "receipt_requests": "2024-11-29T10:30",
+  "questions": "2024-11-19",
+  "tender_validity_days": 45
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/7b295b08-1618-48f1-c7f0-06068e985306",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2024-005538",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

@@ -1,0 +1,138 @@
+{
+ "notice_id": "VPN-2024-005427",
+ "notice_uuid": "831d660a-d19c-42ec-d0cd-88e651f90001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "VOB/A"
+ },
+ "publication_date": "2024-11-01",
+ "dispatch_date": "2024-10-31",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-U-111",
+  "name": "Stadtwerke Tiefeld GmbH",
+  "legal_type": "pub-undert",
+  "activity": "env",
+  "address": {
+   "street": "Brunnenweg 18a",
+   "postal_code": "95126",
+   "city": "Tiefeld",
+   "nuts": "DE24",
+   "country": "DEU"
+  },
+  "contact_point": "Einkauf",
+  "contact_name": "Alfredo Seidel",
+  "email": "a.seidel@stadtwerke-tiefeld.example",
+  "phone": "+49 8073 244132",
+  "url": "https://www.stadtwerke-tiefeld.example"
+ },
+ "procedure": {
+  "id": "831d660a-d19c-42ec-d0cd-88e651f9d2df",
+  "internal_id": "2024/225-V",
+  "type": "oeff",
+  "type_label": "Öffentliche Ausschreibung",
+  "regime": "VOB/A",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Auftragsbekanntmachung 2024-01 – Heizzentrale, Los C – Rathausplatz – Tiefeld",
+  "description": "Installation einer kombinierten Heizungs- und Kühlanlage (2,8 MW) in Tiefeld. Bauzeitraum: Februar–Oktober 2024.",
+  "nature": "works",
+  "main_cpv": {
+   "code": "45232140",
+   "label": "Bauarbeiten für Fernheizungen"
+  },
+  "additional_cpv": [
+   {
+    "code": "45331100",
+    "label": "Installation von Zentralheizungen"
+   }
+  ],
+  "estimated_value": null,
+  "place_of_performance": {
+   "town": "Tiefeld",
+   "postal_code": "95126",
+   "nuts": "DE24",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Los 1",
+   "estimated_value": null,
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 100
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Tiefeld",
+    "postal_code": "95126",
+    "nuts": "DE24",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false
+  },
+  {
+   "lot_id": "LOT-0002",
+   "title": "Los 2",
+   "estimated_value": null,
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 100
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Tiefeld",
+    "postal_code": "95126",
+    "nuts": "DE24",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false
+  }
+ ],
+ "deadlines": {
+  "receipt_tenders": "2024-12-02T12:30",
+  "questions": "2024-11-22",
+  "tender_validity_days": 90
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/831d660a-d19c-42ec-d0cd-88e651f9d2df",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2024-005427",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2026-000054",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "29",
+ "publication_date": "2026-01-06",
+ "language": "DEU",
+ "related_notice": "VPN-2025-004697",
+ "buyer": {
+  "org_id": "ORG-M-130",
+  "name": "Stadt Langborn",
+  "email": "l.hettner@langborn.example"
+ },
+ "procedure": {
+  "id": "1d1086bc-1037-4a5d-eb03-bab812edfc5f",
+  "internal_id": "VgSt-2025-243",
+  "type": "neg-w-call",
+  "type_label": "Verhandlungsverfahren mit Teilnahmewettbewerb"
+ },
+ "contract": {
+  "title": "2025/10 – Lieferung von Tablets für inklusiven Unterricht Langborn – Los C",
+  "main_cpv": {
+   "code": "30213000",
+   "label": "Personalcomputer"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2025-12-28",
+  "tenders_received": 6,
+  "winner": {
+   "org_id": "ORG-C_OPS-F-T1030",
+   "name": "Thies IT-Systemhaus GmbH",
+   "city": "Langborn",
+   "sme": true
+  },
+  "contract_value": {
+   "amount": 404000,
+   "currency": "EUR"
+  }
+ }
+}

@@ -1,0 +1,34 @@
+Message-ID: <2a2aa022d0e4e387.c-kb-m-002138@lb-ingenieure.example>
+Date: Mon, 06 Oct 2025 11:54:00 +0200
+From: Oliver Winter <o.winter@lb-ingenieure.example>
+To: Siegmar Stadelmann <s.stadelmann@lb-ingenieure.example>
+Subject: AW: DMS-Migration: Ordner fehlen nach Umzug
+In-Reply-To: <2993ada689342192.c-kb-m-002137@lb-ingenieure.example>
+References: <0227bffe888c79b1.c-kb-m-002135@lb-ingenieure.example>
+ <1053fa862dfc6295.c-kb-m-002136@lb-ingenieure.example>
+ <2993ada689342192.c-kb-m-002137@lb-ingenieure.example>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hallo Siegmar,
+
+Antwort zu den Punkten:
+1. Der Schreibschutz G wird ausschlie=C3=9Flich f=C3=BCr _Migration_Rest gese=
+tzt, damit die Quelle w=C3=A4hrend des Kopiervorgangs nicht ver=C3=A4ndert wi=
+rd. Nach erfolgreichem R=C3=BCcktransfer wird das Attribut dort wieder auf FA=
+LSE zur=C3=BCckgestellt.
+2. Durch das Kopieren mit dem Docuvault-CLI (Option =E2=80=93preserve-metadat=
+a) werden die Metadaten unver=C3=A4ndert =C3=BCbernommen, sodass keine Inkons=
+istenzen entstehen. Ich werde zus=C3=A4tzlich einen Validierungslauf nach ISO=
+ 9001-2015 ausf=C3=BChren.
+3. Der reine Kopiervorgang f=C3=BCr die drei Ordner (insgesamt ca. 12 GB, 4 G=
+B pro Projekt) ben=C3=B6tigt etwa 15 Minuten bei unserer Netzwerkgeschwindigk=
+eit von 1 Gbps. Der anschlie=C3=9Fende Metadaten-Check dauert ca. 5 Minuten p=
+ro Projekt.
+
+Ich setze den Schreibschutz jetzt und starte den R=C3=BCcktransfer. Ich melde=
+ mich, sobald alles abgeschlossen ist.
+
+Gru=C3=9F,
+Oliver

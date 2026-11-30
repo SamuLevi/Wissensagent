@@ -1,0 +1,112 @@
+{
+ "notice_id": "VPN-2025-000277",
+ "notice_uuid": "b09ccd95-7738-494c-caae-acb5a93b0001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "UVgO"
+ },
+ "publication_date": "2025-01-16",
+ "dispatch_date": "2025-01-15",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-007",
+  "name": "Stadt Brunstadt",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Am Wasserwerk 117",
+   "postal_code": "45475",
+   "city": "Brunstadt",
+   "nuts": "DEA1",
+   "country": "DEU"
+  },
+  "contact_point": "Zentrale Vergabestelle",
+  "contact_name": "Ferdi Patberg",
+  "email": "ferdi.patberg@brunstadt.example",
+  "phone": "+49 6365 40154",
+  "url": "https://www.brunstadt.example"
+ },
+ "procedure": {
+  "id": "b09ccd95-7738-494c-caae-acb5a93b8ff4",
+  "internal_id": "66.2-2025-0124",
+  "type": "oeff",
+  "type_label": "Öffentliche Ausschreibung",
+  "regime": "UVgO",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Friedhofspflege-Los 6 – Grünflächen- und Grabpflege – Friedhof Brunstadt",
+  "description": "Ganzjährige Pflege von Grünflächen, Grabumrandungen, Schnitt von Hecken, Arbeiten nach Saisonplan 2025.",
+  "nature": "services",
+  "main_cpv": {
+   "code": "77310000",
+   "label": "Pflanz- und Pflegearbeiten an Grünflächen"
+  },
+  "additional_cpv": [
+   {
+    "code": "77211500",
+    "label": "Baumpflege"
+   }
+  ],
+  "estimated_value": null,
+  "place_of_performance": {
+   "town": "Brunstadt",
+   "postal_code": "45475",
+   "nuts": "DEA1",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": null,
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 100
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Brunstadt",
+    "postal_code": "45475",
+    "nuts": "DEA1",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false
+  }
+ ],
+ "deadlines": {
+  "receipt_tenders": "2025-02-07T12:00",
+  "questions": "2025-01-28",
+  "tender_validity_days": 30
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/b09ccd95-7738-494c-caae-acb5a93b8ff4",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2025-000277",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

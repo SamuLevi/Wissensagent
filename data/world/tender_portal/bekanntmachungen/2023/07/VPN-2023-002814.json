@@ -1,0 +1,127 @@
+{
+ "notice_id": "VPN-2023-002814",
+ "notice_uuid": "f50be7ff-0a8a-4c74-9fe4-d5a810b30001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "16",
+ "legal_basis": {
+  "code": "32014L0024",
+  "national": "VgV"
+ },
+ "publication_date": "2023-07-27",
+ "dispatch_date": "2023-07-24",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-122",
+  "name": "Stadt Ahnloh",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Borsigstraße 134",
+   "postal_code": "98708",
+   "city": "Ahnloh",
+   "nuts": "DEG0",
+   "country": "DEU"
+  },
+  "contact_point": "Bauamt, Sachgebiet Tiefbau",
+  "contact_name": "Bernd-Dieter Kohl",
+  "email": "bernd-dieter.kohl@ahnloh.example",
+  "phone": "+49 8001 348524",
+  "url": "https://www.ahnloh.example"
+ },
+ "procedure": {
+  "id": "f50be7ff-0a8a-4c74-9fe4-d5a810b3b743",
+  "internal_id": "WV-2023-30",
+  "type": "open",
+  "type_label": "Offenes Verfahren",
+  "regime": "VgV",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Sinkkastenreinigung 2024/015 – Einkaufszentrum Ahnloh – Los J",
+  "description": "Entfernung von Ablagerungen aus 22 Sinkkästen des Einkaufszentrums, Durchführung im August 2023.",
+  "nature": "services",
+  "main_cpv": {
+   "code": "90491000",
+   "label": "Inspektion von Abwasserkanälen"
+  },
+  "additional_cpv": [
+   {
+    "code": "90470000",
+    "label": "Reinigung von Abwasserkanälen"
+   },
+   {
+    "code": "90480000",
+    "label": "Betrieb von Abwasseranlagen"
+   }
+  ],
+  "estimated_value": {
+   "amount": 446000,
+   "currency": "EUR"
+  },
+  "place_of_performance": {
+   "town": "Ahnloh",
+   "postal_code": "98708",
+   "nuts": "DEG0",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": {
+    "amount": 446000,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 50
+    },
+    {
+     "type": "quality",
+     "name": "Lieferzeit und Service",
+     "weight": 50
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Ahnloh",
+    "postal_code": "98708",
+    "nuts": "DEG0",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false
+  }
+ ],
+ "deadlines": {
+  "receipt_tenders": "2023-08-28T12:00",
+  "questions": "2023-08-21",
+  "tender_validity_days": 30
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/f50be7ff-0a8a-4c74-9fe4-d5a810b3b743",
+  "languages": [
+   "DEU"
+  ],
+  "form": "elektronisch über die Vergabeplattform"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2023-002814",
+  "restricted": false
+ },
+ "review": {
+  "body": "Vergabekammer Freistaat Thüringen, Weimar"
+ }
+}

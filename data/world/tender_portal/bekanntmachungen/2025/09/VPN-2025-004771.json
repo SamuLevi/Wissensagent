@@ -1,0 +1,126 @@
+{
+ "notice_id": "VPN-2025-004771",
+ "notice_uuid": "dc00c195-9bd3-4f0d-ebe4-47be74b20001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "UVgO"
+ },
+ "publication_date": "2025-09-03",
+ "dispatch_date": "2025-08-31",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-035",
+  "name": "Gemeinde Ilmholz",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Kanalstraße 76",
+   "postal_code": "06268",
+   "city": "Ilmholz",
+   "nuts": "DEE0",
+   "country": "DEU"
+  },
+  "contact_point": "Zentrale Vergabestelle",
+  "contact_name": "Cosimo Nette",
+  "email": "cosimo.nette@ilmholz.example",
+  "phone": "+49 5448 956194",
+  "url": "https://www.ilmholz.example"
+ },
+ "procedure": {
+  "id": "dc00c195-9bd3-4f0d-ebe4-47be74b21100",
+  "internal_id": "2025/170-V",
+  "type": "verh-tw",
+  "type_label": "Verhandlungsvergabe mit Teilnahmewettbewerb",
+  "regime": "UVgO",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Verfahren zur Umgestaltung der Ortsdurchfahrt Ilmholz – Los 1 (Vg-Nr. 2025-02)",
+  "description": "Planung einer verkehrsberuhigten Ortsdurchfahrt inkl. Entwurfs- und Ausführungsplanung. Gesamtvolumen ca. 120 000 €, Ausführungszeitraum 01.2025–06.2025.",
+  "nature": "services",
+  "main_cpv": {
+   "code": "71311200",
+   "label": "Beratung im Verkehrswesen"
+  },
+  "additional_cpv": [
+   {
+    "code": "71311210",
+    "label": "Beratung im Straßenbau"
+   },
+   {
+    "code": "71311000",
+    "label": "Beratung im Bereich Tiefbau"
+   }
+  ],
+  "estimated_value": {
+   "amount": 65100,
+   "currency": "EUR"
+  },
+  "place_of_performance": {
+   "town": "Ilmholz",
+   "postal_code": "06268",
+   "nuts": "DEE0",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": {
+    "amount": 65100,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 100
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Ilmholz",
+    "postal_code": "06268",
+    "nuts": "DEE0",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false,
+   "candidates": {
+    "min": 3,
+    "max": 6
+   }
+  }
+ ],
+ "deadlines": {
+  "receipt_requests": "2025-09-15T10:00",
+  "questions": "2025-09-05",
+  "tender_validity_days": 60
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/dc00c195-9bd3-4f0d-ebe4-47be74b21100",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2025-004771",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

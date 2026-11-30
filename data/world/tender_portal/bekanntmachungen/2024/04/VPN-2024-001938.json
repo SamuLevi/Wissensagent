@@ -1,0 +1,123 @@
+{
+ "notice_id": "VPN-2024-001938",
+ "notice_uuid": "da1d62ae-d00c-4673-d727-25e027a60001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "16",
+ "legal_basis": {
+  "code": "32014L0024",
+  "national": "VgV"
+ },
+ "publication_date": "2024-04-18",
+ "dispatch_date": "2024-04-16",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-069",
+  "name": "Gemeinde Bretrode",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Lindenallee 83a",
+   "postal_code": "24994",
+   "city": "Bretrode",
+   "nuts": "DEF0",
+   "country": "DEU"
+  },
+  "contact_point": "Zentrale Vergabestelle",
+  "contact_name": "Alice Vollbrecht",
+  "email": "alice.vollbrecht@bretrode.example",
+  "phone": "+49 7968 958459",
+  "url": "https://www.bretrode.example"
+ },
+ "procedure": {
+  "id": "da1d62ae-d00c-4673-d727-25e027a67297",
+  "internal_id": "Az. 60-042/2024",
+  "type": "open",
+  "type_label": "Offenes Verfahren",
+  "regime": "VgV",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Sicherheitsdienst – Los 6 – Universität Bretrode – 2024/24",
+  "description": "Bereitstellung von Sicherheitskräften für die Universität Bretrode während der Vorlesungszeit im Jahr 2024.",
+  "nature": "services",
+  "main_cpv": {
+   "code": "79710000",
+   "label": "Dienstleistungen von Sicherheitsdiensten"
+  },
+  "additional_cpv": [
+   {
+    "code": "79714000",
+    "label": "Überwachungsdienste"
+   }
+  ],
+  "estimated_value": {
+   "amount": 621000,
+   "currency": "EUR"
+  },
+  "place_of_performance": {
+   "town": "Bretrode",
+   "postal_code": "24994",
+   "nuts": "DEF0",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": {
+    "amount": 621000,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 70
+    },
+    {
+     "type": "quality",
+     "name": "Lieferzeit und Service",
+     "weight": 30
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Bretrode",
+    "postal_code": "24994",
+    "nuts": "DEF0",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false
+  }
+ ],
+ "deadlines": {
+  "receipt_tenders": "2024-06-03T10:00",
+  "questions": "2024-05-27",
+  "tender_validity_days": 60
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/da1d62ae-d00c-4673-d727-25e027a67297",
+  "languages": [
+   "DEU"
+  ],
+  "form": "elektronisch über die Vergabeplattform"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2024-001938",
+  "restricted": false
+ },
+ "review": {
+  "body": "Vergabekammer Schleswig-Holstein, Kiel"
+ }
+}

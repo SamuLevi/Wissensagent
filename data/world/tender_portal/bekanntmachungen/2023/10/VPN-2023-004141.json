@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2023-004141",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "29",
+ "publication_date": "2023-10-25",
+ "language": "DEU",
+ "related_notice": "VPN-2023-003073",
+ "buyer": {
+  "org_id": "ORG-M-129",
+  "name": "Stadt Frieingen",
+  "email": "miroslav.waehner@frieingen.example"
+ },
+ "procedure": {
+  "id": "c19c45f8-9307-4ba6-9d9c-99a8ffe3ea39",
+  "internal_id": "66.1-2023-0034",
+  "type": "neg-w-call",
+  "type_label": "Verhandlungsverfahren mit Teilnahmewettbewerb"
+ },
+ "contract": {
+  "title": "Los 5 – Glasreinigung Kindergarten Frieingen – Vg-2023-22",
+  "main_cpv": {
+   "code": "90911200",
+   "label": "Gebäudereinigung"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2023-10-16",
+  "tenders_received": 12,
+  "winner": {
+   "org_id": "ORG-C_OPS-F-T240",
+   "name": "Ebeling Gebäudeservice AG",
+   "city": "Frieingen",
+   "sme": true
+  },
+  "contract_value": {
+   "amount": 1090000,
+   "currency": "EUR"
+  }
+ }
+}

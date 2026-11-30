@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2026-001967",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "29",
+ "publication_date": "2026-03-23",
+ "language": "DEU",
+ "related_notice": "VPN-2025-005672",
+ "buyer": {
+  "org_id": "ORG-M-017",
+  "name": "Gemeinde Elsborn",
+  "email": "h.kobelt@elsborn.example"
+ },
+ "procedure": {
+  "id": "d61da1e8-4170-4f25-fa77-97ab9b216cc5",
+  "internal_id": "VgSt-2025-194",
+  "type": "neg-w-call",
+  "type_label": "Verhandlungsverfahren mit Teilnahmewettbewerb"
+ },
+ "contract": {
+  "title": "Mäharbeiten Los 5 – Grünfläche am Schwimmbad Elsborn",
+  "main_cpv": {
+   "code": "77310000",
+   "label": "Pflanz- und Pflegearbeiten an Grünflächen"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2026-02-28",
+  "tenders_received": 2,
+  "winner": {
+   "org_id": "ORG-C_OPS-F-T374",
+   "name": "Rehbein Garten- und Landschaftsbau GmbH",
+   "city": "Hollensiek",
+   "sme": true
+  },
+  "contract_value": {
+   "amount": 418000,
+   "currency": "EUR"
+  }
+ }
+}

@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2025-004034",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "29",
+ "publication_date": "2025-07-23",
+ "language": "DEU",
+ "related_notice": "VPN-2025-002028",
+ "buyer": {
+  "org_id": "ORG-V-128",
+  "name": "Trink- und Abwasserverband Korshof",
+  "email": "joerg-peter.geisler@trink--und-abwasserverband-korshof.example"
+ },
+ "procedure": {
+  "id": "d04ccdcc-f277-4741-c49d-a3bc448d13c8",
+  "internal_id": "WV-2025-19",
+  "type": "neg-w-call",
+  "type_label": "Verhandlungsverfahren mit Teilnahmewettbewerb"
+ },
+ "contract": {
+  "title": "Objektplanung Ingenieurbauwerke und Technische Ausrüstung – Ausbau Kläranlage Korshof",
+  "main_cpv": {
+   "code": "71322000",
+   "label": "Planung von Ingenieurbauwerken (Tiefbau)"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2025-07-07",
+  "tenders_received": 7,
+  "winner": {
+   "org_id": "ORG-CC-03",
+   "name": "IWS Ingenieure Wasser Siedlung GmbH",
+   "city": "Vellhagen",
+   "sme": true
+  },
+  "contract_value": {
+   "amount": 1460000,
+   "currency": "EUR"
+  }
+ }
+}

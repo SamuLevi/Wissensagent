@@ -1,0 +1,137 @@
+{
+ "notice_id": "VPN-2025-002219",
+ "notice_uuid": "06ab10c7-540a-4603-bafe-c77c11be0001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "UVgO"
+ },
+ "publication_date": "2025-04-24",
+ "dispatch_date": "2025-04-23",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-020",
+  "name": "Gemeinde Bretdorf",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Mühlenweg 75",
+   "postal_code": "19399",
+   "city": "Bretdorf",
+   "nuts": "DE40",
+   "country": "DEU"
+  },
+  "contact_point": "Bauamt, Sachgebiet Tiefbau",
+  "contact_name": "Flora Trommler",
+  "email": "flora.trommler@bretdorf.example",
+  "phone": "+49 2328 880926",
+  "url": "https://www.bretdorf.example"
+ },
+ "procedure": {
+  "id": "06ab10c7-540a-4603-bafe-c77c11beee08",
+  "internal_id": "2025/223-V",
+  "type": "verh-tw",
+  "type_label": "Verhandlungsvergabe mit Teilnahmewettbewerb",
+  "regime": "UVgO",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Kommunale Wärmeplanung für die Gemeinde Bretdorf",
+  "description": "Gegenstand: Bestands- und Potenzialanalyse, Zielszenario, Einteilung in Wärmeversorgungsgebiete und Umsetzungsstrategie nach WPG. Erstellung eines Wärmeplans gemäß Wärmeplanungsgesetz für das Gemeindegebiet (ca. 4.000 Einwohner). Geplanter Leistungsbeginn: 08/2025.",
+  "nature": "services",
+  "main_cpv": {
+   "code": "71314000",
+   "label": "Energie und zugehörige Leistungen"
+  },
+  "additional_cpv": [],
+  "estimated_value": null,
+  "place_of_performance": {
+   "town": "Bretdorf",
+   "postal_code": "19399",
+   "nuts": "DE40",
+   "country": "DEU"
+  },
+  "duration": {
+   "start": "2025-08-13",
+   "months": 30
+  }
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": null,
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Honorar",
+     "weight": 40
+    },
+    {
+     "type": "quality",
+     "name": "Präsentation und Verhandlungsgespräch",
+     "weight": 5
+    },
+    {
+     "type": "quality",
+     "name": "Konzept Bürgerbeteiligung / Akteursbeteiligung",
+     "weight": 20
+    },
+    {
+     "type": "quality",
+     "name": "Projektorganisation und Methodik der Auftragsdurchführung",
+     "weight": 35
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eintragung in das Berufs- oder Handelsregister bzw. Nachweis der Berufszulassung; Eigenerklärung zu Ausschlussgründen nach §§ 123, 124 GWB."
+    },
+    {
+     "type": "ef-stand",
+     "description": "Berufshaftpflichtversicherung mit Deckungssummen von mindestens 2.000.000 € für Personenschäden und 2.000.000 € für sonstige Schäden (Sach- und Vermögensschäden), mindestens zweifach maximiert pro Versicherungsjahr. Liegt die Deckung derzeit niedriger, genügt die Erklärung eines Versicherers, im Auftragsfall eine entsprechende Versicherung abzuschließen."
+    },
+    {
+     "type": "tp-abil",
+     "description": "Projektleitung mit mindestens 8 Jahren Berufserfahrung im Bereich der kommunalen Wärme-/Energieplanung (Lebenslauf)."
+    }
+   ],
+   "place_of_performance": {
+    "town": "Bretdorf",
+    "postal_code": "19399",
+    "nuts": "DE40",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false,
+   "candidates": {
+    "min": 3,
+    "max": 5
+   }
+  }
+ ],
+ "deadlines": {
+  "receipt_requests": "2025-05-19T11:30",
+  "questions": "2025-05-09",
+  "tender_validity_days": 45
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/06ab10c7-540a-4603-bafe-c77c11beee08",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2025-002219",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

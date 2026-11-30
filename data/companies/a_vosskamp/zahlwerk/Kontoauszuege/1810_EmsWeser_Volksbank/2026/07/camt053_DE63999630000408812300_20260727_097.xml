@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Document xmlns="urn:iso:std:iso:20022:tech:xsd:camt.053.001.08" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+<BkToCstmrStmt>
+<GrpHdr><MsgId>999630002026072700097</MsgId><CreDtTm>2026-07-27T21:29:00+02:00</CreDtTm></GrpHdr>
+<Stmt><Id>202600097</Id><ElctrncSeqNb>97</ElctrncSeqNb><CreDtTm>2026-07-27T21:29:00+02:00</CreDtTm>
+<FrToDt><FrDtTm>2026-07-27T00:00:00+02:00</FrDtTm><ToDtTm>2026-07-27T23:59:59+02:00</ToDtTm></FrToDt>
+<Acct><Id><IBAN>DE63999630000408812300</IBAN></Id><Ccy>EUR</Ccy><Ownr><Nm>Voßkamp Pumpenwerk GmbH &amp; Co. KG</Nm></Ownr><Svcr><FinInstnId><BICFI>EWVBDE3MXXX</BICFI><Nm>Ems-Weser Volksbank eG</Nm></FinInstnId></Svcr></Acct>
+<Bal><Tp><CdOrPrtry><Cd>PRCD</Cd></CdOrPrtry></Tp><Amt Ccy="EUR">2253161.61</Amt><CdtDbtInd>CRDT</CdtDbtInd><Dt><Dt>2026-07-26</Dt></Dt></Bal>
+<Bal><Tp><CdOrPrtry><Cd>CLBD</Cd></CdOrPrtry></Tp><Amt Ccy="EUR">2254030.32</Amt><CdtDbtInd>CRDT</CdtDbtInd><Dt><Dt>2026-07-27</Dt></Dt></Bal>
+<TxsSummry><TtlNtries><NbOfNtries>1</NbOfNtries></TtlNtries></TxsSummry>
+<Ntry><Amt Ccy="EUR">868.71</Amt><CdtDbtInd>CRDT</CdtDbtInd><Sts><Cd>BOOK</Cd></Sts><BookgDt><Dt>2026-07-27</Dt></BookgDt><ValDt><Dt>2026-07-27</Dt></ValDt><AcctSvcrRef>260727400001</AcctSvcrRef><BkTxCd><Domn><Cd>PMNT</Cd><Fmly><Cd>RCDT</Cd><SubFmlyCd>ESCT</SubFmlyCd></Fmly></Domn><Prtry><Cd>NTRF+166+00931</Cd><Issr>DK</Issr></Prtry></BkTxCd>
+<NtryDtls><TxDtls><Refs><EndToEndId>SAP4347397382</EndToEndId></Refs><Amt Ccy="EUR">868.71</Amt><CdtDbtInd>CRDT</CdtDbtInd><RltdPties><Dbtr><Pty><Nm>GEMEINDEWERKE FALKSTADT AOER</Nm></Pty></Dbtr><DbtrAcct><Id><IBAN>DE71999290001806455596</IBAN></Id></DbtrAcct></RltdPties><RltdAgts><DbtrAgt><FinInstnId><BICFI>WLSBDE2BXXX</BICFI></FinInstnId></DbtrAgt></RltdAgts><RmtInf><Ustrd>Kd.-Nr. 110361 RE 26-12925</Ustrd></RmtInf></TxDtls></NtryDtls>
+<AddtlNtryInf>GUTSCHR. UEBERWEISUNG</AddtlNtryInf></Ntry>
+</Stmt>
+</BkToCstmrStmt>
+</Document>

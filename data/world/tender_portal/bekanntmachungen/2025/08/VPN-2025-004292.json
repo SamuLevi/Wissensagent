@@ -1,0 +1,113 @@
+{
+ "notice_id": "VPN-2025-004292",
+ "notice_uuid": "2a45de0e-1ebc-41d7-fb72-c1e6a62e0001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "UVgO"
+ },
+ "publication_date": "2025-08-06",
+ "dispatch_date": "2025-08-04",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-U-048",
+  "name": "Stadtwerke Elsstedt GmbH",
+  "legal_type": "pub-undert",
+  "activity": "env",
+  "address": {
+   "street": "Feldweg 20",
+   "postal_code": "31552",
+   "city": "Elsstedt",
+   "nuts": "DE92",
+   "country": "DEU"
+  },
+  "contact_point": "Leitung Wasserversorgung",
+  "contact_name": "Jaroslaw Rohleder",
+  "email": "jaroslaw.rohleder@stadtwerke-elsstedt.example",
+  "phone": "+49 6090 45040",
+  "url": "https://www.stadtwerke-elsstedt.example"
+ },
+ "procedure": {
+  "id": "2a45de0e-1ebc-41d7-fb72-c1e6a62ec511",
+  "internal_id": "ZV25066",
+  "type": "oeff",
+  "type_label": "Öffentliche Ausschreibung",
+  "regime": "UVgO",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Schachtinspektion – Vergabe-Nr. 2025-004 – Elsstedt",
+  "description": "Visuelle und kamerabasierte Inspektion von 28 Schachtanlagen, Dokumentation nach VDI-2052, Ausführung von Mai bis Oktober.",
+  "nature": "services",
+  "main_cpv": {
+   "code": "90491000",
+   "label": "Inspektion von Abwasserkanälen"
+  },
+  "additional_cpv": [],
+  "estimated_value": {
+   "amount": 31800,
+   "currency": "EUR"
+  },
+  "place_of_performance": {
+   "town": "Elsstedt",
+   "postal_code": "31552",
+   "nuts": "DE92",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": {
+    "amount": 31800,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 100
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Elsstedt",
+    "postal_code": "31552",
+    "nuts": "DE92",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false
+  }
+ ],
+ "deadlines": {
+  "receipt_tenders": "2025-08-18T10:00",
+  "questions": "2025-08-11",
+  "tender_validity_days": 90
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/2a45de0e-1ebc-41d7-fb72-c1e6a62ec511",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2025-004292",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

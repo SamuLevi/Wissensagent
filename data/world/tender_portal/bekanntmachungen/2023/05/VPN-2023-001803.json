@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2023-001803",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "E4",
+ "publication_date": "2023-05-24",
+ "language": "DEU",
+ "related_notice": "VPN-2023-000422",
+ "buyer": {
+  "org_id": "ORG-M-035",
+  "name": "Gemeinde Ilmholz",
+  "email": "cosimo.nette@ilmholz.example"
+ },
+ "procedure": {
+  "id": "162da808-7bc2-4130-f012-17da60dc0d58",
+  "internal_id": "2023/070-V",
+  "type": "interesse",
+  "type_label": "Verhandlungsvergabe – Aufforderung zur Interessenbekundung"
+ },
+ "contract": {
+  "title": "Vg-2024-05 – Bestandsvermessung Straßenabschnitt Ilmholz – Los 5",
+  "main_cpv": {
+   "code": "71355000",
+   "label": "Vermessungsarbeiten"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2023-05-07",
+  "tenders_received": 12,
+  "winner": {
+   "org_id": "ORG-C_OPS-F-T035",
+   "name": "Hilmer Vermessung GmbH",
+   "city": "Ilmholz",
+   "sme": true
+  },
+  "contract_value": {
+   "amount": 30500,
+   "currency": "EUR"
+  }
+ }
+}

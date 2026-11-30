@@ -1,0 +1,116 @@
+{
+ "notice_id": "VPN-2025-000991",
+ "notice_uuid": "316b4dbd-a4dc-4fdb-83b8-e9acb6a80001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "VOB/A"
+ },
+ "publication_date": "2025-02-25",
+ "dispatch_date": "2025-02-24",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-117",
+  "name": "Gemeinde Brethof",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Schulstraße 140",
+   "postal_code": "49448",
+   "city": "Brethof",
+   "nuts": "DE94",
+   "country": "DEU"
+  },
+  "contact_point": "Zentrale Vergabestelle",
+  "contact_name": "Diethelm Gotthard",
+  "email": "diethelm.gotthard@brethof.example",
+  "phone": "+49 2032 898920",
+  "url": "https://www.brethof.example"
+ },
+ "procedure": {
+  "id": "316b4dbd-a4dc-4fdb-83b8-e9acb6a88765",
+  "internal_id": "ZV25110",
+  "type": "oeff",
+  "type_label": "Öffentliche Ausschreibung",
+  "regime": "VOB/A",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Malerarbeiten Rathaus Brethof, VN 2025/192, Los L",
+  "description": "Außenfassade neu streichen, 4 200 m², inklusive Vorreinigung und Schutzanstrich, Ausführungszeit 5 Wochen.",
+  "nature": "works",
+  "main_cpv": {
+   "code": "45210000",
+   "label": "Bauleistungen im Hochbau"
+  },
+  "additional_cpv": [
+   {
+    "code": "45421000",
+    "label": "Bautischlerarbeiten"
+   },
+   {
+    "code": "45442100",
+    "label": "Anstricharbeiten"
+   }
+  ],
+  "estimated_value": null,
+  "place_of_performance": {
+   "town": "Brethof",
+   "postal_code": "49448",
+   "nuts": "DE94",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": null,
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 100
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Brethof",
+    "postal_code": "49448",
+    "nuts": "DE94",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false
+  }
+ ],
+ "deadlines": {
+  "receipt_tenders": "2025-03-20T14:30",
+  "questions": "2025-03-11",
+  "tender_validity_days": 60
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/316b4dbd-a4dc-4fdb-83b8-e9acb6a88765",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2025-000991",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

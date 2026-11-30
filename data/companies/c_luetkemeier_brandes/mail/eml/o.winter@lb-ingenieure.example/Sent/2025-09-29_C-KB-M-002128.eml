@@ -1,0 +1,59 @@
+Message-ID: <b59610d6acc9abbd.c-kb-m-002128@lb-ingenieure.example>
+Date: Mon, 29 Sep 2025 15:04:00 +0200
+From: Oliver Winter <o.winter@lb-ingenieure.example>
+To: Vladimir Gehringer <v.gehringer@lb-ingenieure.example>
+Subject: AW: DMS-Migration: Ordner fehlen nach Umzug
+In-Reply-To: <e332074c88a49faa.c-kb-m-002127@lb-ingenieure.example>
+References: <e332074c88a49faa.c-kb-m-002127@lb-ingenieure.example>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Vladimir,
+
+nach Durchsicht der Log-Dateien und der Migrations-Dokumentation (normativ na=
+ch ISO/IEC 27001) best=C3=A4tige ich: Die betroffenen Projektordner wurden ko=
+rrekt in `_Migration_Rest` abgelegt, jedoch wurde der abschlie=C3=9Fende Schr=
+itt zum Verschieben in den Zielpfad \DMS\Projekte noch nicht ausgef=C3=BChrt.=
+ Der Schreibschutz-Status "G: noch nicht schreibgesch=C3=BCtzt" ist ebenfalls=
+ Teil des ausstehenden Post-Processing.
+
+Ma=C3=9Fnahmen:
+1. Initiieren des Transfer-Jobs (Skript `move_folders.sh` mit Parameter `--so=
+urce=3D_Migration_Rest --dest=3D\DMS\Projekte`).
+2. Nach erfolgreichem Transfer das Attribut `readonly` setzen (`chmod 440` au=
+f Linux-=C3=84quivalenz).
+3. Verifizieren, dass alle Ordner im Zielverzeichnis sichtbar und gesperrt si=
+nd.
+
+Bitte f=C3=BChre das Skript im n=C3=A4chsten Wartungsfenster aus und melde da=
+s Ergebnis.
+
+Viele Gr=C3=BC=C3=9Fe,
+Oliver
+
+-----Urspr=C3=BCngliche Nachricht-----
+Von: Vladimir Gehringer <v.gehringer@lb-ingenieure.example>
+Gesendet: 22.09.2025 13:03
+
+> Hey Oliver,
+>=20
+> ich habe gerade das Ergebnis der Docuvault-Go-Live (15.09.2025) gepr=C3=BCf=
+t und dabei festgestellt, dass mehrere Projektordner nicht im erwarteten Pfad=
+ erscheinen. Sie liegen stattdessen im Verzeichnis `_Migration_Rest`. Hier ei=
+n kurzer Log-Auszug:
+>=20
+> ```
+> 2025-09-22 09:13:42 INFO  MigrationCheck: Verzeichnis _Migration_Rest gefun=
+den, 12 Ordner vorhanden
+> 2025-09-22 09:13:45 WARN  FolderAccess: Ordner "Projekt_XYZ" ist noch nicht=
+ schreibgesch=C3=BCtzt
+> 2025-09-22 09:13:48 INFO  MigrationCheck: Erwarteter Pfad \DMS\Projekte\Pro=
+jekt_XYZ nicht gefunden
+> ```
+>=20
+> K=C3=B6nntest du bitte pr=C3=BCfen, ob das Verschieben der Ordner noch auss=
+teht und ob wir den Schreibschutz aktivieren m=C3=BCssen? Danke!
+>=20
+> Gru=C3=9F,
+> Vladimir

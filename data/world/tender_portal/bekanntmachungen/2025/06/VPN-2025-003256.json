@@ -1,0 +1,123 @@
+{
+ "notice_id": "VPN-2025-003256",
+ "notice_uuid": "021ae5c4-eed4-4281-ea69-706aa7ba0001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "16",
+ "legal_basis": {
+  "code": "32014L0024",
+  "national": "VgV"
+ },
+ "publication_date": "2025-06-16",
+ "dispatch_date": "2025-06-14",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-013",
+  "name": "Gemeinde Schwarzkamp",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Dieselstraße 119a",
+   "postal_code": "49659",
+   "city": "Schwarzkamp",
+   "nuts": "DE94",
+   "country": "DEU"
+  },
+  "contact_point": "Bauamt, Sachgebiet Tiefbau",
+  "contact_name": "Henny Wulf",
+  "email": "henny.wulf@schwarzkamp.example",
+  "phone": "+49 4172 195161",
+  "url": "https://www.schwarzkamp.example"
+ },
+ "procedure": {
+  "id": "021ae5c4-eed4-4281-ea69-706aa7bab9dc",
+  "internal_id": "2025/221-V",
+  "type": "open",
+  "type_label": "Offenes Verfahren",
+  "regime": "VgV",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Streusalz-Lieferung – Los 3, kommunale Lager Schwarzkamp (Vg-Nr. 2025-08)",
+  "description": "Jährliche Lieferung von 120 t Streusalz an das zentrale Lager in Schwarzkamp für den Winter 2025.",
+  "nature": "supplies",
+  "main_cpv": {
+   "code": "34927100",
+   "label": "Streusalz"
+  },
+  "additional_cpv": [
+   {
+    "code": "90620000",
+    "label": "Schneeräumung"
+   }
+  ],
+  "estimated_value": {
+   "amount": 240000,
+   "currency": "EUR"
+  },
+  "place_of_performance": {
+   "town": "Schwarzkamp",
+   "postal_code": "49659",
+   "nuts": "DE94",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": {
+    "amount": 240000,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 60
+    },
+    {
+     "type": "quality",
+     "name": "Qualifikation des eingesetzten Personals",
+     "weight": 40
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Schwarzkamp",
+    "postal_code": "49659",
+    "nuts": "DE94",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false
+  }
+ ],
+ "deadlines": {
+  "receipt_tenders": "2025-07-31T10:30",
+  "questions": "2025-07-25",
+  "tender_validity_days": 60
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/021ae5c4-eed4-4281-ea69-706aa7bab9dc",
+  "languages": [
+   "DEU"
+  ],
+  "form": "elektronisch über die Vergabeplattform"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2025-003256",
+  "restricted": false
+ },
+ "review": {
+  "body": "Vergabekammer Niedersachsen, Lüneburg"
+ }
+}

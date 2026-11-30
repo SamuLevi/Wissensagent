@@ -1,0 +1,123 @@
+{
+ "notice_id": "VPN-2023-004505",
+ "notice_uuid": "32812bcb-ec4d-495d-ae83-37c4fe2e0001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "UVgO"
+ },
+ "publication_date": "2023-11-17",
+ "dispatch_date": "2023-11-14",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-110",
+  "name": "Stadt Woltsen",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Am Wasserwerk 88a",
+   "postal_code": "06774",
+   "city": "Woltsen",
+   "nuts": "DEE0",
+   "country": "DEU"
+  },
+  "contact_point": "Zentrale Vergabestelle",
+  "contact_name": "Notburga Scheel",
+  "email": "n.scheel@woltsen.example",
+  "phone": "+49 7238 148863",
+  "url": "https://www.woltsen.example"
+ },
+ "procedure": {
+  "id": "32812bcb-ec4d-495d-ae83-37c4fe2ee94b",
+  "internal_id": "ZV23051",
+  "type": "oeff",
+  "type_label": "Öffentliche Ausschreibung",
+  "regime": "UVgO",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Bekanntmachung 2023-016 – Kommunale Haftpflicht – Sonderaufgabe Woltsen – Los 5",
+  "description": "Spezielle Haftpflichtdeckung für Sonderaufgabe Woltsen, Deckungsumfang bis 9 Mio. €, Laufzeit 1 Jahr, Beginn 2023.",
+  "nature": "services",
+  "main_cpv": {
+   "code": "66510000",
+   "label": "Versicherungsdienstleistungen"
+  },
+  "additional_cpv": [
+   {
+    "code": "66516000",
+    "label": "Haftpflichtversicherungen"
+   }
+  ],
+  "estimated_value": {
+   "amount": 28900,
+   "currency": "EUR"
+  },
+  "place_of_performance": {
+   "town": "Woltsen",
+   "postal_code": "06774",
+   "nuts": "DEE0",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": {
+    "amount": 28900,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 50
+    },
+    {
+     "type": "quality",
+     "name": "Qualität des Konzepts",
+     "weight": 50
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Woltsen",
+    "postal_code": "06774",
+    "nuts": "DEE0",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false
+  }
+ ],
+ "deadlines": {
+  "receipt_tenders": "2023-11-23T11:00",
+  "questions": "2023-11-17",
+  "tender_validity_days": 60
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/32812bcb-ec4d-495d-ae83-37c4fe2ee94b",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2023-004505",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

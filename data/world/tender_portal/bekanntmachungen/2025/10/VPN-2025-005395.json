@@ -1,0 +1,118 @@
+{
+ "notice_id": "VPN-2025-005395",
+ "notice_uuid": "fcb7d469-29bd-4349-99d1-adb901b70001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "UVgO"
+ },
+ "publication_date": "2025-10-06",
+ "dispatch_date": "2025-10-04",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-U-096",
+  "name": "Gemeindewerke Gersloh AöR",
+  "legal_type": "pub-undert",
+  "activity": "env",
+  "address": {
+   "street": "Schulstraße 68",
+   "postal_code": "15345",
+   "city": "Gersloh",
+   "nuts": "DE40",
+   "country": "DEU"
+  },
+  "contact_point": "Einkauf",
+  "contact_name": "Gesine Römer",
+  "email": "gesine.roemer@gemeindewerke-gersloh-aoer.example",
+  "phone": "+49 7811 47572",
+  "url": "https://www.gemeindewerke-gersloh-aoer.example"
+ },
+ "procedure": {
+  "id": "fcb7d469-29bd-4349-99d1-adb901b73ae6",
+  "internal_id": "ZV25188",
+  "type": "oeff",
+  "type_label": "Öffentliche Ausschreibung",
+  "regime": "UVgO",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "2025-10 – Busverkehre, Los I, Schulgelände Gersloh",
+  "description": "Betrieb von Linienbussen innerhalb des Schulkomplexes, 5 Fahrten pro Tag, 9 Monate Laufzeit.",
+  "nature": "services",
+  "main_cpv": {
+   "code": "60130000",
+   "label": "Sonderpersonenbeförderung im Straßenverkehr"
+  },
+  "additional_cpv": [],
+  "estimated_value": {
+   "amount": 123000,
+   "currency": "EUR"
+  },
+  "place_of_performance": {
+   "town": "Gersloh",
+   "postal_code": "15345",
+   "nuts": "DE40",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": {
+    "amount": 123000,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 50
+    },
+    {
+     "type": "quality",
+     "name": "Qualität des Konzepts",
+     "weight": 50
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Gersloh",
+    "postal_code": "15345",
+    "nuts": "DE40",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false
+  }
+ ],
+ "deadlines": {
+  "receipt_tenders": "2025-10-28T10:00",
+  "questions": "2025-10-17",
+  "tender_validity_days": 30
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/fcb7d469-29bd-4349-99d1-adb901b73ae6",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2025-005395",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

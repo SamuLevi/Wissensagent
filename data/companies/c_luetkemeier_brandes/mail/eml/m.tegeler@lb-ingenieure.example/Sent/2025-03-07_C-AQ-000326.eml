@@ -1,0 +1,28 @@
+Message-ID: <30f0d7df666915e2.c-aq-000326@lb-ingenieure.example>
+Date: Fri, 07 Mar 2025 17:20:00 +0100
+From: Matthias Tegeler <m.tegeler@lb-ingenieure.example>
+To: Mandy Heinz <m.heinz@lb-ingenieure.example>
+Subject: AW: Ausschreibung Kronstadt: Ingenieurleistungen Erweiterung und
+ =?utf-8?q?Ert=C3=BCchtigung_der_Kl=C3=A4ranl?=
+In-Reply-To: <0cc2380f92ae26fa.c-aq-000325@lb-ingenieure.example>
+References: <0cc2380f92ae26fa.c-aq-000325@lb-ingenieure.example>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Mandy,
+
+gewisse. Hier die technische Breakdown gem=C3=A4=C3=9F deinen Fragen:
+
+```log
+[STATUS_CHECK] VPN-2025-001160
+- Distance: 181 km (OK for mid-size project)
+- Utilization_AW: 119% (CRITICAL OVERFLOW)
+- References_KAE: 0/3 (FAIL)
+- Budget_Value: 1.180.000 EUR
+- Price_Weight: 30%
+```
+
+Die Distanz ist unkritisch. Die Referenzl=C3=BCcke ist aber hard fail. Ohne 3=
+ objektbezogene Referenzen fliegen wir im ersten Screening raus. Zudem blocki=
+ert die 119% Auslastung jegliches Einsatzpersonal. Von meiner Seite: kein Go.

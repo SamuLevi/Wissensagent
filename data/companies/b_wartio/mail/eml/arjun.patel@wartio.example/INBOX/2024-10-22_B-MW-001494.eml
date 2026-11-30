@@ -1,0 +1,37 @@
+Message-ID: <ec983c57204395f4.b-mw-001494@wartio.example>
+Date: Tue, 22 Oct 2024 10:51:00 +0200
+From: Solomiia Lutsenko <solomiia.lutsenko@wartio.example>
+To: Arjun Patel <arjun.patel@wartio.example>
+Subject: Re: INC-2024-10: Database Disk Full (Sev 2)
+In-Reply-To: <4996f2e7792725eb.b-mw-001493@wartio.example>
+References: <4996f2e7792725eb.b-mw-001493@wartio.example>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hi Arjun,
+
+Thank you for the heads-up. I=E2=80=99ll look into the disk usage and aim to =
+free up space shortly. I=E2=80=99ll update you once the cleanup is complete a=
+nd the replication status is confirmed.
+
+Kind regards,
+Solomiia
+
+-----Original message-----
+Von: Arjun Patel
+Gesendet: 22.10.2024
+Betreff: INC-2024-10: Database Disk Full (Sev 2)
+
+Hi Solomiia,
+
+- Incident ID: INC-2024-10
+- Severity: 2 (Database disk full)
+- Immediate actions needed:
+  1. Free up space on /var/lib/postgres
+  2. Verify replication health after cleanup
+  3. Update the run-book with findings
+- Please start remediation asap and keep me posted.
+
+Thanks,
+Arjun

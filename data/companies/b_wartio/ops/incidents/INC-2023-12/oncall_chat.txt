@@ -1,0 +1,51 @@
+08:12 Arjun: 🚨 Login failures for ~40 min, p95 on auth-rps spiking, 500s on /login. 20% of users blocked.
+ 08:12 Henni: Was das Dashboard zeigt? Gibt's auch DB‑Latency?
+ 08:12 Arjun: Dashboard shows err=500, p95=4000ms, rps=120. DB ping normal.
+ 08:13 Arjun: Check auth‑proxy logs.
+ 08:13 Henni: Logging shows “verify peer failed: certificate expired”
+ 08:13 Arjun: 🤔. Warum? No cert rotation scheduled.
+ 08:14 Arjun: Deploy v3.6.2 yesterday changed login page text.
+ 08:15 Henni: That was frontend. Auth‑proxy still same.
+ 08:16 Arjun: Vielleicht die neue Version bricht die Auth‑Proxy‑API?
+ 08:17 Henni: Check health endpoint /auth/status.
+ 08:18 Henni: 200 OK. All good.
+ 08:19 Arjun: Could be tenant noise? Tenant A has 10k requests.
+ 08:20 Arjun: Ping tenant A's IP, see traffic.
+ 08:21 Henni: Tenant A traffic normal.
+ 08:22 Arjun: DB? connection pool?
+ 08:22 Henni: Connection pool hit 100% but queries fine.
+ 08:23 Arjun: Maybe auth‑proxy can't verify IdP cert?
+ 08:23 Henni: Check /etc/ssl/idp-chain.pem?
+ 08:24 Henni: Hey, it says notAfter=2023-12-12.
+ 08:24 Arjun: Oh. That cert just expired.
+ 08:25 Arjun: No, we didn't rotate.
+ 08:25 Mira (CTO): Hey team, what's the status?
+ 08:25 Arjun: We're hunting.
+ 08:26 Mira: Any rollback?
+ 08:27 Arjun: Could we revert to v3.6.1?
+ 08:27 Henni: Deploying 3.6.1...
+ 08:28 Henni: Rollback failed: 503 on auth‑proxy.
+ 08:29 Arjun: So auth‑proxy still using expired CA.
+ 08:29 Henni: Let's patch idp-chain.pem with 2023 CA.
+ 08:30 Henni: Replacing file...
+ 08:30 Henni: auth‑proxy restart pending.
+ 08:31 Arjun: Restart now?
+ 08:31 Henni: Rolling restart in 5s.
+ 08:31 Henni: ✔️ auth‑proxy restarted.
+ 08:31 Arjun: Users still see 500?
+ 08:31 Henni: No, login works!
+ 08:32 Arjun: Great.
+ 08:33 Mira: Nice work, team.
+ 08:34 Arjun: Add cert‑expiry alert ASAP.
+ 08:35 Henni: Alert set, test with 2024 CA.
+ 08:36 Jonas (CEO): Warum hat das überhaupt passiert?
+ 08:36 Arjun: Cert expired yesterday.
+ 08:37 Jonas: We had no policy.
+ 08:37 Henni: Adding new alert and policy.
+ 08:38 Arjun: Incident closed.
+ 08:38 Henni: Closing ticket INC‑2023‑12.
+ 08:39 Arjun: Done.
+ 08:40 Arjun: Log snippet:
+ 08:40 Arjun: 2023-12-12T08:15:32Z [auth] ERROR verify peer failed: certificate expired  
+
+

@@ -1,0 +1,118 @@
+{
+ "notice_id": "VPN-2026-003479",
+ "notice_uuid": "92a2889d-d590-4888-ff5e-1f853ec80001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "UVgO"
+ },
+ "publication_date": "2026-05-18",
+ "dispatch_date": "2026-05-16",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-025",
+  "name": "Stadt Hagingen",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Rathausplatz 131",
+   "postal_code": "38271",
+   "city": "Hagingen",
+   "nuts": "DE91",
+   "country": "DEU"
+  },
+  "contact_point": "Zentrale Vergabestelle",
+  "contact_name": "Slavko Tintzmann",
+  "email": "slavko.tintzmann@hagingen.example",
+  "phone": "+49 5082 256781",
+  "url": "https://www.hagingen.example"
+ },
+ "procedure": {
+  "id": "92a2889d-d590-4888-ff5e-1f853ec8388b",
+  "internal_id": "ZV26169",
+  "type": "oeff",
+  "type_label": "Öffentliche Ausschreibung",
+  "regime": "UVgO",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Vergabe 2026/001 – Fachplanung Technische Ausrüstung – Schule am Lindenweg, Los 1",
+  "description": "Planung von Heizungs-, Lüftungs- und Sanitärsystemen für das Neubauprojekt der Grundschule Hagingen mit voraussichtlicher Ausführungszeit von 12 Monaten.",
+  "nature": "services",
+  "main_cpv": {
+   "code": "71321000",
+   "label": "Technische Planungsleistungen für maschinen- und elektrotechnische Gebäudeanlagen"
+  },
+  "additional_cpv": [],
+  "estimated_value": {
+   "amount": 90700,
+   "currency": "EUR"
+  },
+  "place_of_performance": {
+   "town": "Hagingen",
+   "postal_code": "38271",
+   "nuts": "DE91",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": {
+    "amount": 90700,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 70
+    },
+    {
+     "type": "quality",
+     "name": "Nachhaltigkeit",
+     "weight": 30
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Hagingen",
+    "postal_code": "38271",
+    "nuts": "DE91",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false
+  }
+ ],
+ "deadlines": {
+  "receipt_tenders": "2026-06-08T10:00",
+  "questions": "2026-05-29",
+  "tender_validity_days": 30
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/92a2889d-d590-4888-ff5e-1f853ec8388b",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2026-003479",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

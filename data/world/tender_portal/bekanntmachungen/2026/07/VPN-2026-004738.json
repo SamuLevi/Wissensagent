@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2026-004738",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "29",
+ "publication_date": "2026-07-02",
+ "language": "DEU",
+ "related_notice": "VPN-2026-001852",
+ "buyer": {
+  "org_id": "ORG-M-070",
+  "name": "Stadt Riepstadt",
+  "email": "n.tlustek@riepstadt.example"
+ },
+ "procedure": {
+  "id": "0c10d8cb-48f4-46ab-f29b-ddecdc1eac3b",
+  "internal_id": "WV-2026-206",
+  "type": "neg-w-call",
+  "type_label": "Verhandlungsverfahren mit Teilnahmewettbewerb"
+ },
+ "contract": {
+  "title": "Ingenieurleistungen Ertüchtigung Pumpwerk Am Hochfeld, Riepstadt",
+  "main_cpv": {
+   "code": "71322000",
+   "label": "Planung von Ingenieurbauwerken (Tiefbau)"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2026-06-18",
+  "tenders_received": 3,
+  "winner": {
+   "org_id": "ORG-CC-01",
+   "name": "Ingenieurbüro Harms & Wedekind GmbH",
+   "city": "Lütstedt",
+   "sme": true
+  },
+  "contract_value": {
+   "amount": 226000,
+   "currency": "EUR"
+  }
+ }
+}

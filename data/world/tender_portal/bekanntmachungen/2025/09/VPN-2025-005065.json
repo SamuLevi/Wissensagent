@@ -1,0 +1,118 @@
+{
+ "notice_id": "VPN-2025-005065",
+ "notice_uuid": "b556be30-0a42-424e-90dc-d31ff3030001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "UVgO"
+ },
+ "publication_date": "2025-09-18",
+ "dispatch_date": "2025-09-16",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-U-103",
+  "name": "Stadtwerke Uttrode GmbH",
+  "legal_type": "pub-undert",
+  "activity": "env",
+  "address": {
+   "street": "Brunnenweg 45",
+   "postal_code": "49699",
+   "city": "Uttrode",
+   "nuts": "DE94",
+   "country": "DEU"
+  },
+  "contact_point": "Leitung Wasserversorgung",
+  "contact_name": "Hartmuth Hering",
+  "email": "h.hering@stadtwerke-uttrode.example",
+  "phone": "+49 6639 298194",
+  "url": "https://www.stadtwerke-uttrode.example"
+ },
+ "procedure": {
+  "id": "b556be30-0a42-424e-90dc-d31ff303beeb",
+  "internal_id": "ZV25239",
+  "type": "oeff",
+  "type_label": "Öffentliche Ausschreibung",
+  "regime": "UVgO",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Vergabe 2025-174 – Büroeinrichtung für die Personalabteilung Uttrode",
+  "description": "Modulare Möblierung von 35 Arbeitsplätzen, inklusive Besprechungstisch, Lieferung bis 30.04.2025.",
+  "nature": "supplies",
+  "main_cpv": {
+   "code": "39160000",
+   "label": "Schulmöbel"
+  },
+  "additional_cpv": [],
+  "estimated_value": {
+   "amount": 33000,
+   "currency": "EUR"
+  },
+  "place_of_performance": {
+   "town": "Uttrode",
+   "postal_code": "49699",
+   "nuts": "DE94",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": {
+    "amount": 33000,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 80
+    },
+    {
+     "type": "quality",
+     "name": "Qualität des Konzepts",
+     "weight": 20
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Uttrode",
+    "postal_code": "49699",
+    "nuts": "DE94",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false
+  }
+ ],
+ "deadlines": {
+  "receipt_tenders": "2025-10-08T10:00",
+  "questions": "2025-09-29",
+  "tender_validity_days": 30
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/b556be30-0a42-424e-90dc-d31ff303beeb",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2025-005065",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

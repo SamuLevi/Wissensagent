@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2023-002680",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "29",
+ "publication_date": "2023-07-19",
+ "language": "DEU",
+ "related_notice": "VPN-2023-000839",
+ "buyer": {
+  "org_id": "ORG-M-082",
+  "name": "Gemeinde Elsrode",
+  "email": "ernest.neureuther@elsrode.example"
+ },
+ "procedure": {
+  "id": "89f0b559-a907-4c1f-a927-8f3ab5180d59",
+  "internal_id": "V 222/2023",
+  "type": "neg-w-call",
+  "type_label": "Verhandlungsverfahren mit Teilnahmewettbewerb"
+ },
+ "contract": {
+  "title": "Finanzsoftware – Los F – Vergabe 2023/212 – Bankenweg",
+  "main_cpv": {
+   "code": "48000000",
+   "label": "Softwarepaket und Informationssysteme"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2023-06-30",
+  "tenders_received": 10,
+  "winner": {
+   "org_id": "ORG-C_OPS-F-T077",
+   "name": "Oltmann Software e.K.",
+   "city": "Elsrode",
+   "sme": true
+  },
+  "contract_value": {
+   "amount": 248000,
+   "currency": "EUR"
+  }
+ }
+}

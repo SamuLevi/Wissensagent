@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2026-003492",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "E4",
+ "publication_date": "2026-05-19",
+ "language": "DEU",
+ "related_notice": "VPN-2026-001759",
+ "buyer": {
+  "org_id": "ORG-M-115",
+  "name": "Stadt Gershof",
+  "email": "hellmut.heintze@gershof.example"
+ },
+ "procedure": {
+  "id": "6d72bea6-7885-44c8-ff58-5f639b8b1a8f",
+  "internal_id": "V 77/2026",
+  "type": "verh-tw",
+  "type_label": "Verhandlungsvergabe mit Teilnahmewettbewerb"
+ },
+ "contract": {
+  "title": "Ratsinformationssystem – Los 6 – Vergabe 2026/135 – Gershof",
+  "main_cpv": {
+   "code": "48000000",
+   "label": "Softwarepaket und Informationssysteme"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2026-04-24",
+  "tenders_received": 9,
+  "winner": {
+   "org_id": "ORG-C_OPS-F-T1253",
+   "name": "Uhde Software KG",
+   "city": "Gershof",
+   "sme": true
+  },
+  "contract_value": {
+   "amount": 91000,
+   "currency": "EUR"
+  }
+ }
+}

@@ -1,0 +1,123 @@
+{
+ "notice_id": "VPN-2025-006361",
+ "notice_uuid": "da148500-ef1b-4f17-b9b5-4704700f0001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "16",
+ "legal_basis": {
+  "code": "32014L0024",
+  "national": "VgV"
+ },
+ "publication_date": "2025-11-24",
+ "dispatch_date": "2025-11-23",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-116",
+  "name": "Gemeinde Renlage",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Rathausplatz 18b",
+   "postal_code": "33801",
+   "city": "Renlage",
+   "nuts": "DEA4",
+   "country": "DEU"
+  },
+  "contact_point": "Zentrale Vergabestelle",
+  "contact_name": "Reimund Ring",
+  "email": "reimund.ring@renlage.example",
+  "phone": "+49 5318 464680",
+  "url": "https://www.renlage.example"
+ },
+ "procedure": {
+  "id": "da148500-ef1b-4f17-b9b5-4704700f8497",
+  "internal_id": "V 3/2025",
+  "type": "open",
+  "type_label": "Offenes Verfahren",
+  "regime": "VgV",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Los 3 – Glasreinigung Grundschule Renlage – Vg-2025-16",
+  "description": "Glas- und Fensterreinigung (ca. 350 m²) der Grundschule Renlage im ersten Quartal 2025, zweimalige Ausführung.",
+  "nature": "services",
+  "main_cpv": {
+   "code": "90911200",
+   "label": "Gebäudereinigung"
+  },
+  "additional_cpv": [
+   {
+    "code": "90911300",
+    "label": "Fensterreinigung"
+   }
+  ],
+  "estimated_value": {
+   "amount": 377000,
+   "currency": "EUR"
+  },
+  "place_of_performance": {
+   "town": "Renlage",
+   "postal_code": "33801",
+   "nuts": "DEA4",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": {
+    "amount": 377000,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 50
+    },
+    {
+     "type": "quality",
+     "name": "Nachhaltigkeit",
+     "weight": 50
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Renlage",
+    "postal_code": "33801",
+    "nuts": "DEA4",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false
+  }
+ ],
+ "deadlines": {
+  "receipt_tenders": "2026-01-09T11:30",
+  "questions": "2025-12-31",
+  "tender_validity_days": 60
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/da148500-ef1b-4f17-b9b5-4704700f8497",
+  "languages": [
+   "DEU"
+  ],
+  "form": "elektronisch über die Vergabeplattform"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2025-006361",
+  "restricted": false
+ },
+ "review": {
+  "body": "Vergabekammer Westfalen, Münster"
+ }
+}

@@ -1,0 +1,118 @@
+{
+ "notice_id": "VPN-2025-003046",
+ "notice_uuid": "a1c2076c-858f-4680-cf45-701fd2d10001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "UVgO"
+ },
+ "publication_date": "2025-06-02",
+ "dispatch_date": "2025-06-01",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-U-023",
+  "name": "Gemeindewerke Bretkamp AöR",
+  "legal_type": "pub-undert",
+  "activity": "env",
+  "address": {
+   "street": "Werkstraße 53a",
+   "postal_code": "21720",
+   "city": "Bretkamp",
+   "nuts": "DE93",
+   "country": "DEU"
+  },
+  "contact_point": "Einkauf",
+  "contact_name": "Edmund Hecker",
+  "email": "edmund.hecker@gemeindewerke-bretkamp-aoer.example",
+  "phone": "+49 8881 810119",
+  "url": "https://www.gemeindewerke-bretkamp-aoer.example"
+ },
+ "procedure": {
+  "id": "a1c2076c-858f-4680-cf45-701fd2d11bf2",
+  "internal_id": "Az. 60-213/2025",
+  "type": "oeff",
+  "type_label": "Öffentliche Ausschreibung",
+  "regime": "UVgO",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Energie-Management-Dienstleistung Nr. 2025-03, Los B – Rathaus Bretkamp",
+  "description": "Implementierung eines Energiemanagementsystems nach DIN EN 16001 für das Rathaus, monatliche Reporting und Optimierungsmaßnahmen für das Jahr 2025.",
+  "nature": "services",
+  "main_cpv": {
+   "code": "71314300",
+   "label": "Energieeffizienzberatung"
+  },
+  "additional_cpv": [
+   {
+    "code": "71314000",
+    "label": "Energie und zugehörige Leistungen"
+   }
+  ],
+  "estimated_value": {
+   "amount": 83200,
+   "currency": "EUR"
+  },
+  "place_of_performance": {
+   "town": "Bretkamp",
+   "postal_code": "21720",
+   "nuts": "DE93",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": {
+    "amount": 83200,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 100
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Bretkamp",
+    "postal_code": "21720",
+    "nuts": "DE93",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false
+  }
+ ],
+ "deadlines": {
+  "receipt_tenders": "2025-06-20T14:00",
+  "questions": "2025-06-13",
+  "tender_validity_days": 60
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/a1c2076c-858f-4680-cf45-701fd2d11bf2",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2025-003046",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

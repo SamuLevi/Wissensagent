@@ -1,0 +1,38 @@
+Message-ID: <a30fec72a0caf294.c-kb-m-002800@lb-ingenieure.example>
+Date: Tue, 27 Aug 2024 13:13:00 +0200
+From: Matthias Tegeler <m.tegeler@lb-ingenieure.example>
+To: Birgit Sander <b.sander@lb-ingenieure.example>
+Subject: =?utf-8?q?Projekt=C3=BCbergabe_Bielefeld_=E2=80=93_n=C3=A4chste?=
+ Schritte
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hi Birgit,
+
+die Projekt=C3=BCbergabe f=C3=BCr das Bielefeld-Projekt steht an. Ich habe di=
+e aktuellen Build-Logs und das Deploy-Script im Anhang. Bitte pr=C3=BCfe, ob =
+die Reisekosten-Abrechnung f=C3=BCr das letzte Sprint-Review korrekt ist und =
+gib mir ein kurzes Go-Signal, damit wir das Release-Tag `v1.2.0` pushen k=C3=
+=B6nnen.
+
+```bash
+# Deploy script
+git checkout release
+git pull origin release
+./deploy.sh --env prod
+```
+
+Log-Auszug (letzte 10 Zeilen):
+```
+2024-08-27 14:32:01 INFO Deploy started
+2024-08-27 14:32:05 INFO Pulling latest changes
+2024-08-27 14:32:12 INFO Building Docker image
+2024-08-27 14:32:45 INFO Pushing to registry
+2024-08-27 14:33:02 INFO Deploy finished successfully
+```
+
+Lass mich wissen, falls noch offene Punkte sind.
+
+Viele Gr=C3=BC=C3=9Fe,
+Matthias

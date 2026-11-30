@@ -1,0 +1,44 @@
+Message-ID: <4fe9f5a27d088d66.c-aq-000034@lb-ingenieure.example>
+Date: Mon, 27 Mar 2023 15:43:00 +0200
+From: Emmy Stumpf <e.stumpf@lb-ingenieure.example>
+To: Mandy Heinz <m.heinz@lb-ingenieure.example>
+Subject: AW: Ausschreibung =?utf-8?q?Brunsm=C3=BChlen=3A_SiGeKo_f=C3=BCr?=
+ Leitungsbau Los A =?utf-8?q?=E2=80=93_Bahnhofsvorplatz_Brunsm=C3=BChlen?=
+In-Reply-To: <5a99ffe8e51f84f6.c-aq-000033@lb-ingenieure.example>
+References: <5a99ffe8e51f84f6.c-aq-000033@lb-ingenieure.example>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hallo Mandy,
+
+kurz zur Sache, die Urlaubsplanung besprechen wir am Montag.
+
+Hier die technische Pr=C3=BCfung:
+
+```yaml
+projekt: VPN-2023-000908
+los: A_Bahnhofsvorplatz
+entfernung_km: 147
+ist_bestandskunde: false
+fachliche_passung: teilweise
+```.
+
+Die fachliche Passung ist nur "teilweise" bewertet. Zudem ist die SiGeKo hier=
+ als Einzelleistung ausgeschrieben. In unserer internen Logik sieht das folge=
+nde H=C3=BCrden:
+
+```python
+def check_bid(values):
+    if values['ist_bestandskunde'] =3D=3D False:
+        return REJECT
+    return ACCEPT
+
+check_bid({'ist_bestandskunde': False, 'entfernung': 147})
+```
+
+Ich empfehle: Nein. Die Logik blockt hier ab, da wir SiGeKo als Einzelleistun=
+g strategisch nur f=C3=BCr Bestandskunden anbieten.
+
+Viele Gr=C3=BC=C3=9Fe
+Emmy

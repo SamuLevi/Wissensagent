@@ -1,0 +1,123 @@
+{
+ "notice_id": "VPN-2024-000374",
+ "notice_uuid": "32eba466-6379-4a31-eae0-981bee860001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "UVgO"
+ },
+ "publication_date": "2024-01-23",
+ "dispatch_date": "2024-01-21",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-108",
+  "name": "Stadt Frieberg",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Bahnhofstraße 22",
+   "postal_code": "44357",
+   "city": "Frieberg",
+   "nuts": "DEA5",
+   "country": "DEU"
+  },
+  "contact_point": "Zentrale Vergabestelle",
+  "contact_name": "Ole Warmer",
+  "email": "ole.warmer@frieberg.example",
+  "phone": "+49 3318 795533",
+  "url": "https://www.frieberg.example"
+ },
+ "procedure": {
+  "id": "32eba466-6379-4a31-eae0-981bee86fee7",
+  "internal_id": "VgSt-2024-228",
+  "type": "oeff",
+  "type_label": "Öffentliche Ausschreibung",
+  "regime": "UVgO",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Dichtheitsprüfung – Los 2 – Frieberg – 2024",
+  "description": "Dichtheitsprüfung von 95 Einheiten im Industriegelände, nach VDI-6020, Ergebnisbericht bis 30.11.",
+  "nature": "services",
+  "main_cpv": {
+   "code": "90491000",
+   "label": "Inspektion von Abwasserkanälen"
+  },
+  "additional_cpv": [
+   {
+    "code": "90470000",
+    "label": "Reinigung von Abwasserkanälen"
+   }
+  ],
+  "estimated_value": {
+   "amount": 218000,
+   "currency": "EUR"
+  },
+  "place_of_performance": {
+   "town": "Frieberg",
+   "postal_code": "44357",
+   "nuts": "DEA5",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": {
+    "amount": 218000,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 80
+    },
+    {
+     "type": "quality",
+     "name": "Lieferzeit und Service",
+     "weight": 20
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Frieberg",
+    "postal_code": "44357",
+    "nuts": "DEA5",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false
+  }
+ ],
+ "deadlines": {
+  "receipt_tenders": "2024-02-06T10:00",
+  "questions": "2024-01-30",
+  "tender_validity_days": 45
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/32eba466-6379-4a31-eae0-981bee86fee7",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2024-000374",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2026-005059",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "E4",
+ "publication_date": "2026-07-14",
+ "language": "DEU",
+ "related_notice": "VPN-2026-003000",
+ "buyer": {
+  "org_id": "ORG-M-032",
+  "name": "Stadt Brunhorst",
+  "email": "l.hofmann@brunhorst.example"
+ },
+ "procedure": {
+  "id": "f01114dc-06b3-4d15-8d95-0d7f394f4c28",
+  "internal_id": "ZV26179",
+  "type": "oeff",
+  "type_label": "Öffentliche Ausschreibung"
+ },
+ "contract": {
+  "title": "Kanalreinigung – Auftrags-Nr. 2026-013 – Ringweg Brunhorst",
+  "main_cpv": {
+   "code": "90491000",
+   "label": "Inspektion von Abwasserkanälen"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2026-06-22",
+  "tenders_received": 4,
+  "winner": {
+   "org_id": "ORG-C_OPS-F-T1321",
+   "name": "Ziemer Kanalservice GmbH",
+   "city": "Brunhorst",
+   "sme": true
+  },
+  "contract_value": {
+   "amount": 118000,
+   "currency": "EUR"
+  }
+ }
+}

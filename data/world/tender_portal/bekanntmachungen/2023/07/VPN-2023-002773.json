@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2023-002773",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "E4",
+ "publication_date": "2023-07-25",
+ "language": "DEU",
+ "related_notice": "VPN-2023-001898",
+ "buyer": {
+  "org_id": "ORG-U-023",
+  "name": "Gemeindewerke Bretkamp AöR",
+  "email": "edmund.hecker@gemeindewerke-bretkamp-aoer.example"
+ },
+ "procedure": {
+  "id": "63b6196f-980d-45f4-e8c4-525a5fe37d43",
+  "internal_id": "Az. 60-014/2023",
+  "type": "oeff",
+  "type_label": "Öffentliche Ausschreibung"
+ },
+ "contract": {
+  "title": "Vergabe Nr. 2023-20 – Glasfaser-Leerrohr, Los 3, Bretkamp West",
+  "main_cpv": {
+   "code": "45231600",
+   "label": "Bauarbeiten für Kommunikationsleitungen"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2023-06-30",
+  "tenders_received": 3,
+  "winner": {
+   "org_id": "ORG-C_OPS-F-T164",
+   "name": "Tebbe Tiefbau e.K.",
+   "city": "Bretkamp",
+   "sme": true
+  },
+  "contract_value": {
+   "amount": 4430000,
+   "currency": "EUR"
+  }
+ }
+}

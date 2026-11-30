@@ -1,0 +1,127 @@
+{
+ "notice_id": "VPN-2024-005368",
+ "notice_uuid": "d2a27603-2cc4-4948-8b70-dc7c5d2e0001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "16",
+ "legal_basis": {
+  "code": "32014L0024",
+  "national": "VgV"
+ },
+ "publication_date": "2024-10-28",
+ "dispatch_date": "2024-10-25",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-U-105",
+  "name": "Stadtwerke Tiesen GmbH",
+  "legal_type": "pub-undert",
+  "activity": "env",
+  "address": {
+   "street": "Kanalstraße 96",
+   "postal_code": "39217",
+   "city": "Tiesen",
+   "nuts": "DEE0",
+   "country": "DEU"
+  },
+  "contact_point": "Einkauf",
+  "contact_name": "Nico Wieloch",
+  "email": "nico.wieloch@stadtwerke-tiesen.example",
+  "phone": "+49 2194 533483",
+  "url": "https://www.stadtwerke-tiesen.example"
+ },
+ "procedure": {
+  "id": "d2a27603-2cc4-4948-8b70-dc7c5d2e9335",
+  "internal_id": "V 238/2024",
+  "type": "neg-w-call",
+  "type_label": "Verhandlungsverfahren mit Teilnahmewettbewerb",
+  "regime": "VgV",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Sanitär- und Abwasserplan – Grundschule Tiesen – VK-2024-18, Los 1",
+  "description": "Planung der Sanitärinstallation einschließlich WC-Anlagen und Waschräumen.",
+  "nature": "services",
+  "main_cpv": {
+   "code": "71321000",
+   "label": "Technische Planungsleistungen für maschinen- und elektrotechnische Gebäudeanlagen"
+  },
+  "additional_cpv": [
+   {
+    "code": "71321200",
+    "label": "Planung von Heizungsanlagen"
+   }
+  ],
+  "estimated_value": {
+   "amount": 347000,
+   "currency": "EUR"
+  },
+  "place_of_performance": {
+   "town": "Tiesen",
+   "postal_code": "39217",
+   "nuts": "DEE0",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": {
+    "amount": 347000,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 50
+    },
+    {
+     "type": "quality",
+     "name": "Qualität des Konzepts",
+     "weight": 50
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Tiesen",
+    "postal_code": "39217",
+    "nuts": "DEE0",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false,
+   "candidates": {
+    "min": 3,
+    "max": 5
+   }
+  }
+ ],
+ "deadlines": {
+  "receipt_requests": "2024-12-04T11:30",
+  "questions": "2024-11-26",
+  "tender_validity_days": 60
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/d2a27603-2cc4-4948-8b70-dc7c5d2e9335",
+  "languages": [
+   "DEU"
+  ],
+  "form": "elektronisch über die Vergabeplattform"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2024-005368",
+  "restricted": false
+ },
+ "review": {
+  "body": "Vergabekammer des Landes Sachsen-Anhalt, Halle (Saale)"
+ }
+}

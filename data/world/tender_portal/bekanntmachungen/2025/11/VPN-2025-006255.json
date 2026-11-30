@@ -1,0 +1,118 @@
+{
+ "notice_id": "VPN-2025-006255",
+ "notice_uuid": "367f8f15-b13b-4174-92f8-54d1d0c30001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "VOB/A"
+ },
+ "publication_date": "2025-11-19",
+ "dispatch_date": "2025-11-17",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-U-109",
+  "name": "Gemeindewerke Kettkamp AöR",
+  "legal_type": "pub-undert",
+  "activity": "env",
+  "address": {
+   "street": "Lindenallee 28a",
+   "postal_code": "31867",
+   "city": "Kettkamp",
+   "nuts": "DE92",
+   "country": "DEU"
+  },
+  "contact_point": "Einkauf",
+  "contact_name": "Irmtraud Söding",
+  "email": "irmtraud.soeding@gemeindewerke-kettkamp-aoer.example",
+  "phone": "+49 7949 779032",
+  "url": "https://www.gemeindewerke-kettkamp-aoer.example"
+ },
+ "procedure": {
+  "id": "367f8f15-b13b-4174-92f8-54d1d0c33087",
+  "internal_id": "WV-2025-59",
+  "type": "oeff",
+  "type_label": "Öffentliche Ausschreibung",
+  "regime": "VOB/A",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Heizungs- und Trinkwasser-Installation, Grundschule Kettkamp – Vg-2025-19/Los 3",
+  "description": "Installation von Heizkörpern in 15 Klassenräumen, Trinkwasserverteilung über 1 300 m, Ausführungszeitraum Q1/Q2 2025.",
+  "nature": "works",
+  "main_cpv": {
+   "code": "45330000",
+   "label": "Klempner- und Installationsarbeiten"
+  },
+  "additional_cpv": [
+   {
+    "code": "45332000",
+    "label": "Wasser- und Abwasserinstallationsarbeiten"
+   }
+  ],
+  "estimated_value": {
+   "amount": 847000,
+   "currency": "EUR"
+  },
+  "place_of_performance": {
+   "town": "Kettkamp",
+   "postal_code": "31867",
+   "nuts": "DE92",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": {
+    "amount": 847000,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 100
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Kettkamp",
+    "postal_code": "31867",
+    "nuts": "DE92",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false
+  }
+ ],
+ "deadlines": {
+  "receipt_tenders": "2025-12-15T12:00",
+  "questions": "2025-12-09",
+  "tender_validity_days": 45
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/367f8f15-b13b-4174-92f8-54d1d0c33087",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2025-006255",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2023-003070",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "E4",
+ "publication_date": "2023-08-15",
+ "language": "DEU",
+ "related_notice": "VPN-2023-001335",
+ "buyer": {
+  "org_id": "ORG-M-067",
+  "name": "Gemeinde Ahnstadt",
+  "email": "magnus.zaenker@ahnstadt.example"
+ },
+ "procedure": {
+  "id": "cfcad290-bbb8-466a-df5e-599094a8616f",
+  "internal_id": "2023/158-V",
+  "type": "oeff",
+  "type_label": "Öffentliche Ausschreibung"
+ },
+ "contract": {
+  "title": "Los 4 Laboranalysen Abwasser Ahnstadt – Projekt Alpha",
+  "main_cpv": {
+   "code": "71900000",
+   "label": "Laborleistungen"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2023-08-03",
+  "tenders_received": 11,
+  "winner": {
+   "org_id": "ORG-C_OPS-F-T120",
+   "name": "Hagedorn Handel und Service KG",
+   "city": "Ahnstadt",
+   "sme": true
+  },
+  "contract_value": {
+   "amount": 19900,
+   "currency": "EUR"
+  }
+ }
+}

@@ -1,0 +1,122 @@
+{
+ "notice_id": "VPN-2024-005163",
+ "notice_uuid": "9be7f27d-df37-4b57-b10a-920252210001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "VOB/A"
+ },
+ "publication_date": "2024-10-17",
+ "dispatch_date": "2024-10-16",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-U-054",
+  "name": "Stadtwerke Eckmühlen GmbH",
+  "legal_type": "pub-undert",
+  "activity": "env",
+  "address": {
+   "street": "An der Pumpstation 39",
+   "postal_code": "03249",
+   "city": "Eckmühlen",
+   "nuts": "DE40",
+   "country": "DEU"
+  },
+  "contact_point": "Einkauf",
+  "contact_name": "Lambert Buchholz",
+  "email": "lambert.buchholz@stadtwerke-eckmuehlen.example",
+  "phone": "+49 3801 501597",
+  "url": "https://www.stadtwerke-eckmuehlen.example"
+ },
+ "procedure": {
+  "id": "9be7f27d-df37-4b57-b10a-920252212d6f",
+  "internal_id": "VgSt-2024-028",
+  "type": "oeff",
+  "type_label": "Öffentliche Ausschreibung",
+  "regime": "VOB/A",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Vergabe 2024/02 – Los 1: Schachtsanierung West Eckmühlen",
+  "description": "Sanierung von 8 Schachtanlagen, inkl. Dichtheits- und Belastungsprüfung, Frist 9 Wochen.",
+  "nature": "works",
+  "main_cpv": {
+   "code": "45232410",
+   "label": "Kanalisationsarbeiten"
+  },
+  "additional_cpv": [
+   {
+    "code": "45232440",
+    "label": "Bau von Abwasserrohrleitungen"
+   },
+   {
+    "code": "45232411",
+    "label": "Abwasserleitungsbau"
+   }
+  ],
+  "estimated_value": {
+   "amount": 445000,
+   "currency": "EUR"
+  },
+  "place_of_performance": {
+   "town": "Eckmühlen",
+   "postal_code": "03249",
+   "nuts": "DE40",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": {
+    "amount": 445000,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 100
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Eckmühlen",
+    "postal_code": "03249",
+    "nuts": "DE40",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false
+  }
+ ],
+ "deadlines": {
+  "receipt_tenders": "2024-10-29T12:00",
+  "questions": "2024-10-22",
+  "tender_validity_days": 45
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/9be7f27d-df37-4b57-b10a-920252212d6f",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2024-005163",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

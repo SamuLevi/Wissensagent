@@ -1,0 +1,120 @@
+{
+ "notice_id": "VPN-2025-000768",
+ "notice_uuid": "37190393-7b65-4f58-82a8-6039b4e80001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "VOB/A"
+ },
+ "publication_date": "2025-02-13",
+ "dispatch_date": "2025-02-11",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-104",
+  "name": "Gemeinde Lemholz",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "An der Pumpstation 130",
+   "postal_code": "53719",
+   "city": "Lemholz",
+   "nuts": "DEA2",
+   "country": "DEU"
+  },
+  "contact_point": "Bauamt, Sachgebiet Tiefbau",
+  "contact_name": "Malte Metz",
+  "email": "malte.metz@lemholz.example",
+  "phone": "+49 6263 562241",
+  "url": "https://www.lemholz.example"
+ },
+ "procedure": {
+  "id": "37190393-7b65-4f58-82a8-6039b4e8fc17",
+  "internal_id": "ZV25223",
+  "type": "beschr-tw",
+  "type_label": "Beschränkte Ausschreibung mit Teilnahmewettbewerb",
+  "regime": "VOB/A",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Auftrag 2025-201 – Dachsanierung Grundschule Lemholz – Photovoltaik-Integration",
+  "description": "Integration einer PV-Anlage (30 kW) in die neue Dacheindeckung, Ausführung 02/2025–04/2025.",
+  "nature": "works",
+  "main_cpv": {
+   "code": "45210000",
+   "label": "Bauleistungen im Hochbau"
+  },
+  "additional_cpv": [
+   {
+    "code": "45261000",
+    "label": "Dachdeckerarbeiten"
+   },
+   {
+    "code": "45442100",
+    "label": "Anstricharbeiten"
+   }
+  ],
+  "estimated_value": null,
+  "place_of_performance": {
+   "town": "Lemholz",
+   "postal_code": "53719",
+   "nuts": "DEA2",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": null,
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 100
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Lemholz",
+    "postal_code": "53719",
+    "nuts": "DEA2",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false,
+   "candidates": {
+    "min": 3,
+    "max": 5
+   }
+  }
+ ],
+ "deadlines": {
+  "receipt_requests": "2025-03-10T10:00",
+  "questions": "2025-03-04",
+  "tender_validity_days": 30
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/37190393-7b65-4f58-82a8-6039b4e8fc17",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2025-000768",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

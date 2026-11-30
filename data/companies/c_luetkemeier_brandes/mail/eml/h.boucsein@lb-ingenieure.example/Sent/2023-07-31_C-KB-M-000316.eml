@@ -1,0 +1,47 @@
+Message-ID: <3f95d9a6fcc9279e.c-kb-m-000316@lb-ingenieure.example>
+Date: Mon, 31 Jul 2023 12:34:00 +0200
+From: Hanns Boucsein <h.boucsein@lb-ingenieure.example>
+To: Agata =?utf-8?q?R=C3=A4del?= <a.raedel@gutknecht-pumpenservice-ek.example>
+Subject: AW: AW: Bauzeitenplan aktualisiert
+In-Reply-To:
+ <9ff3f3da7333e206.c-kb-m-000315@gutknecht-pumpenservice-ek.example>
+References: <6e727ba1bc906e5f.c-kb-m-000314@lb-ingenieure.example>
+ <9ff3f3da7333e206.c-kb-m-000315@gutknecht-pumpenservice-ek.example>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hey Agata,
+
+kein Problem, die Kosten- und Leistungsdaten f=C3=BCr die Regenwasser-Umleitu=
+ng stehen gerade in der Pipeline. Ich habe gerade ein kurzes Script laufen la=
+ssen, das die aktuellen Werte aus unserer Datenbank zieht:
+
+```python
+import pandas as pd
+df =3D pd.read_sql("SELECT * FROM kosten WHERE projekt=3D'LB-22-015' AND posi=
+tion=3D'Regenwasser-Umleitung'", conn)
+print(df)
+```
+
+Ergebnis (Stand 26.07.2023):
+- Material: =E2=82=AC 12.400
+- Arbeitszeit: =E2=82=AC 8.750
+- Gesamt: =E2=82=AC 21.150
+
+Ich lade das Ergebnis gleich in unser gemeinsames Share-Folder hoch und setze=
+ euch als Viewer. Dann k=C3=B6nnt ihr es bis zum 31.07.2023 pr=C3=BCfen und f=
+reigeben.
+
+Falls noch Fragen auftauchen, einfach melden.
+
+Beste Gr=C3=BC=C3=9Fe
+
+--=20
+Hanns Boucsein
+Bauleiter
+L=C3=BCtkemeier + Brandes Ingenieurgesellschaft mbH
+Elbuferweg 21, 39104 Magdeburg
+Tel. +49 511 338620-58
+h.boucsein@lb-ingenieure.example
+www.lb-ingenieure.example

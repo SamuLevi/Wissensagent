@@ -1,0 +1,44 @@
+Message-ID: <1548577f6dd607a1.c-kb-m-002458@lb-ingenieure.example>
+Date: Fri, 24 Apr 2026 15:25:00 +0200
+From: Elizabeth =?utf-8?q?R=C3=A4del?= <e.raedel@lb-ingenieure.example>
+To: Oliver Winter <o.winter@lb-ingenieure.example>
+Subject: AW: IT: Pflichtiges Passwort-Reset und VPN-Zertifikat
+In-Reply-To: <b8a7cdb052a070af.c-kb-m-002457@lb-ingenieure.example>
+References: <b8a7cdb052a070af.c-kb-m-002457@lb-ingenieure.example>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hi Oliver,
+
+ich habe den Reset gerade in den virtuellen Laboren getestet. Der Log-Auszug =
+zeigt einen ordentlichen `200 OK`, aber die SSL-Handshake-Verz=C3=B6gerung li=
+egt bei ca. 450ms, was in meiner Umgebung auff=C3=A4llig ist.
+
+```log
+[INFO] Auth success for user: er
+[WARN] Latency > 400ms detected on initial probe
+```
+
+Ist das bei der neuen Zertifikats-Ausstellung normal oder muss ich das Gatewa=
+y neu konfigurieren? Grundsitze ich das erneute Zertifikat gerne, sobald die =
+Latenz niedrig ist. Danke f=C3=BCr die kurze R=C3=BCckmeldung, ob das ein bek=
+anntes Issue ist.
+
+LG
+Elizabeth
+
+-----Urspr=C3=BCngliche Nachricht-----
+Von: Oliver Winter <o.winter@lb-ingenieure.example>
+Gesendet: 24.04.2026 13:55
+
+> Hallo Elizabeth,
+>=20
+> das aktuelle VPN-Zertifikat l=C3=A4uft am 30.04.2026 aus. Bitte aktualisier=
+e deine Zugangsdaten gem=C3=A4=C3=9F Richtlinie ISO/IEC 27001. Die neuen Cred=
+entials sind kurzlebig (Lebensdauer: 24h). Nach dem Reset muss das lokale Zer=
+tifikat =C3=BCber das Portal erneuert werden. Bitte best=C3=A4tige die Fertig=
+stellung bis Freitag, 17:00 Uhr, da dann die Wartungsfenster starten.
+>=20
+> Viele Gr=C3=BC=C3=9Fe
+> Oliver Winter

@@ -1,0 +1,82 @@
+Message-ID: <94c3bd0da97e877e.c-kb-m-002364@lb-ingenieure.example>
+Date: Mon, 05 Jan 2026 08:53:00 +0100
+From: Leonie Schwertfeger <l.schwertfeger@lb-ingenieure.example>
+To: Ulrike Brandes <u.brandes@lb-ingenieure.example>,
+ Tobias Rehkopf <t.rehkopf@lb-ingenieure.example>
+Subject: AW: Gesellschafter: =?utf-8?q?W=C3=A4rmeplanung_=E2=80=93?=
+ Diskussion zum Positionspapier =?utf-8?q?M=C3=A4rz?= 2025
+In-Reply-To: <3d5f9b5de73f60a5.c-kb-m-002363@lb-ingenieure.example>
+References: <1a810801435ac17b.c-kb-m-002362@lb-ingenieure.example>
+ <3d5f9b5de73f60a5.c-kb-m-002363@lb-ingenieure.example>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hi Ulrike, hi Tobias,
+
+```json
+{
+  "heatPlanning": {
+    "demandTrend": "-3.2% p.a.",
+    "adjustedFactor": 0.97,
+    "reference": "DIN18599-2"
+  },
+  "CHP": {
+    "minPowerMW": 25,
+    "efficiencyGain": 4.5,
+    "partialLoad": 60,
+    "norm": "EN15316-4"
+  },
+  "legal": {
+    "nov2025Decision": "no new pipelines, modernization allowed",
+    "section": "=C2=A78 Abs.2 WPG"
+  }
+}
+```
+
+- Ich habe die Daten in unser internes Ticket-System (Ticket-ID **WB-2025-12-=
+03**) hochgeladen und die Datei **W=C3=A4rmeplanung_Q3_2025.xlsx** als Anhang=
+ verlinkt.
+- Die Log-Ausgabe des Imports (siehe unten) zeigt, dass alle Zeilen erfolgrei=
+ch verarbeitet wurden:
+```
+2025-12-19 10:15:32 INFO  Import started
+2025-12-19 10:15:34 INFO  Row 1 processed
+2025-12-19 10:15:35 INFO  Row 2 processed
+2025-12-19 10:15:36 INFO  Import completed =E2=80=93 2 records
+```
+- Bitte pr=C3=BCft, ob noch weitere Felder ben=C3=B6tigt werden, bevor wir da=
+s Reporting-Dashboard aktualisieren.
+
+LG,
+Leonie
+
+-----Urspr=C3=BCngliche Nachricht-----
+Von: Tobias Rehkopf <t.rehkopf@lb-ingenieure.example>
+Gesendet: 22.12.2025 08:39
+
+> Hallo Ulrike,
+>=20
+> - W=C3=A4rmebedarfsprognose: Die aktuelle Messreihe (2023-2024) zeigt einen=
+ R=C3=BCckgang von 3,2 % p.a. gegen=C3=BCber dem linearen Anstieg im Papier. =
+Ich schlage vor, den Faktor auf 0,97 zu korrigieren (DIN 18599-2).
+> - Fernw=C3=A4rme-Kraftwerk: Die geplante Mindestleistung von 25 MW entspric=
+ht 1,2 MW pro 1000 Einheiten (EN 15316-4). Unsere Berechnungen (vgl. Anhang 1=
+) ergeben eine Jahreswirkungsgrad-Verbesserung von 4,5 % bei einer Teillast v=
+on 60 %.
+> - Beschluss November 2025: Der Vermerk "kein Ausbau" bezieht sich ausschlie=
+=C3=9Flich auf neue Leitungsnetze, nicht jedoch auf Modernisierungsma=C3=9Fna=
+hmen. Das ist nach =C2=A7 8 Abs. 2 WPG eindeutig.
+>=20
+> Ich habe die relevanten Daten aus den Quartalsberichten (Q3 2025) bereits e=
+xtrahiert und in einer Excel-Tabelle (Datei: W=C3=A4rmeplanung_Q3_2025.xlsx) =
+zusammengefasst. Bitte pr=C3=BCfe, ob das f=C3=BCr die Pr=C3=A4sentation ausr=
+eicht.
+>=20
+> Zur Rechtsabteilung: Die R=C3=BCckmeldung liegt vor, sie best=C3=A4tigt die=
+ Interpretation des Beschlusses (siehe Anhang 2).
+>=20
+> F=C3=BCr weitere Fragen stehe ich bereit.
+>=20
+> Gru=C3=9F,
+> Tobias

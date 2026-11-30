@@ -1,0 +1,113 @@
+{
+ "notice_id": "VPN-2024-002021",
+ "notice_uuid": "d950b146-9d52-4585-d8d4-78aec5890001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "VOB/A"
+ },
+ "publication_date": "2024-04-23",
+ "dispatch_date": "2024-04-21",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-103",
+  "name": "Stadt Uttrode",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Robert-Bosch-Straße 39",
+   "postal_code": "49699",
+   "city": "Uttrode",
+   "nuts": "DE94",
+   "country": "DEU"
+  },
+  "contact_point": "Zentrale Vergabestelle",
+  "contact_name": "Tony Franke",
+  "email": "tony.franke@uttrode.example",
+  "phone": "+49 9102 741479",
+  "url": "https://www.uttrode.example"
+ },
+ "procedure": {
+  "id": "d950b146-9d52-4585-d8d4-78aec589769f",
+  "internal_id": "66.4-2024-0233",
+  "type": "oeff",
+  "type_label": "Öffentliche Ausschreibung",
+  "regime": "VOB/A",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Los 3 – Trinkwasserinstallation Schule Uttrode – Vg-2024-14",
+  "description": "Erneuerung der Trinkwasserverteilung in der Oberstufe, Gesamtlänge 1,2 km, Fertigstellung bis 15.11.2024.",
+  "nature": "works",
+  "main_cpv": {
+   "code": "45330000",
+   "label": "Klempner- und Installationsarbeiten"
+  },
+  "additional_cpv": [],
+  "estimated_value": {
+   "amount": 654000,
+   "currency": "EUR"
+  },
+  "place_of_performance": {
+   "town": "Uttrode",
+   "postal_code": "49699",
+   "nuts": "DE94",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": {
+    "amount": 654000,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 100
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Uttrode",
+    "postal_code": "49699",
+    "nuts": "DE94",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false
+  }
+ ],
+ "deadlines": {
+  "receipt_tenders": "2024-05-22T10:00",
+  "questions": "2024-05-14",
+  "tender_validity_days": 30
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/d950b146-9d52-4585-d8d4-78aec589769f",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2024-002021",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

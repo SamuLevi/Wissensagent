@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2023-001885",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "29",
+ "publication_date": "2023-05-30",
+ "language": "DEU",
+ "related_notice": "VPN-2023-000705",
+ "buyer": {
+  "org_id": "ORG-U-120",
+  "name": "Gemeindewerke Oldenborn AöR",
+  "email": "a.karz@gemeindewerke-oldenborn-aoer.example"
+ },
+ "procedure": {
+  "id": "3d6a651e-eedc-4dc3-def1-cba986d5e57f",
+  "internal_id": "VgSt-2023-227",
+  "type": "neg-w-call",
+  "type_label": "Verhandlungsverfahren mit Teilnahmewettbewerb"
+ },
+ "contract": {
+  "title": "Sicherheitsdienst – Schulgebäude Lindenweg, Los A, VN 2023-07 – Oldenborn",
+  "main_cpv": {
+   "code": "79710000",
+   "label": "Dienstleistungen von Sicherheitsdiensten"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2023-05-11",
+  "tenders_received": 11,
+  "winner": {
+   "org_id": "ORG-C_OPS-F-T064",
+   "name": "Bödeker Handel und Service GmbH",
+   "city": "Oldenborn",
+   "sme": true
+  },
+  "contract_value": {
+   "amount": 350000,
+   "currency": "EUR"
+  }
+ }
+}

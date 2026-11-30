@@ -1,0 +1,134 @@
+{
+ "notice_id": "VPN-2024-003870",
+ "notice_uuid": "af954dcc-c9d1-4b95-fbf7-c916d3780001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "UVgO"
+ },
+ "publication_date": "2024-08-05",
+ "dispatch_date": "2024-08-02",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-V-128",
+  "name": "Trink- und Abwasserverband Korshof",
+  "legal_type": "pub-undert",
+  "activity": "env",
+  "address": {
+   "street": "Uferstraße 61",
+   "postal_code": "21762",
+   "city": "Korshof",
+   "nuts": "DE93",
+   "country": "DEU"
+  },
+  "contact_point": "Betriebsleiter/in",
+  "contact_name": "Jörg-Peter Geisler",
+  "email": "joerg-peter.geisler@trink--und-abwasserverband-korshof.example",
+  "phone": "+49 9066 516987",
+  "url": "https://www.trink--und-abwasserverband-korshof.example"
+ },
+ "procedure": {
+  "id": "af954dcc-c9d1-4b95-fbf7-c916d3781e3b",
+  "internal_id": "WV-2024-181",
+  "type": "oeff",
+  "type_label": "Öffentliche Ausschreibung",
+  "regime": "UVgO",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Neubau Transportleitung Trinkwasser Korshof – Grevstadt",
+  "description": "Gegenstand: Objektplanung Ingenieurbauwerke für Trinkwasserleitungen einschließlich Trassenplanung und Genehmigungen. Leistungsphasen 1-9 HOAI; beauftragt werden zunächst die LPH 1-4, weitere Leistungsphasen stufenweise. Geplanter Leistungsbeginn: 11/2024.",
+  "nature": "services",
+  "main_cpv": {
+   "code": "71322000",
+   "label": "Planung von Ingenieurbauwerken (Tiefbau)"
+  },
+  "additional_cpv": [
+   {
+    "code": "71320000",
+    "label": "Planungsleistungen im Bauwesen"
+   }
+  ],
+  "estimated_value": null,
+  "place_of_performance": {
+   "town": "Korshof",
+   "postal_code": "21762",
+   "nuts": "DE93",
+   "country": "DEU"
+  },
+  "duration": {
+   "start": "2024-11-20",
+   "months": 36
+  }
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": null,
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Honorar",
+     "weight": 80
+    },
+    {
+     "type": "quality",
+     "name": "Erreichbarkeit und Präsenz vor Ort",
+     "weight": 10
+    },
+    {
+     "type": "quality",
+     "name": "Präsentation und Verhandlungsgespräch",
+     "weight": 5
+    },
+    {
+     "type": "quality",
+     "name": "Qualifikation und Erfahrung des Projektteams",
+     "weight": 5
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eintragung in das Berufs- oder Handelsregister bzw. Nachweis der Berufszulassung; Eigenerklärung zu Ausschlussgründen nach §§ 123, 124 GWB."
+    },
+    {
+     "type": "tp-abil",
+     "description": "Technische Leistungsfähigkeit: mindestens 2 vergleichbare Referenz(en) „Planung Trinkwasserleitungen“ mit mindestens 2 km, mindestens bis einschließlich Entwurfsplanung (LPH 3), deren Leistungen innerhalb der letzten 5 Jahre vor Ablauf der Angebotsfrist abgeschlossen wurden (Referenzblatt mit Ansprechpartner des Auftraggebers)."
+    }
+   ],
+   "place_of_performance": {
+    "town": "Korshof",
+    "postal_code": "21762",
+    "nuts": "DE93",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false
+  }
+ ],
+ "deadlines": {
+  "receipt_tenders": "2024-08-26T11:30",
+  "questions": "2024-08-19",
+  "tender_validity_days": 90
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/af954dcc-c9d1-4b95-fbf7-c916d3781e3b",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2024-003870",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

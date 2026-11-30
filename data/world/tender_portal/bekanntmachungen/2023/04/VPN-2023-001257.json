@@ -1,0 +1,107 @@
+{
+ "notice_id": "VPN-2023-001257",
+ "notice_uuid": "5a363528-17ef-4f4e-a5de-ca8864a60001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "VOB/A"
+ },
+ "publication_date": "2023-04-17",
+ "dispatch_date": "2023-04-14",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-061",
+  "name": "Gemeinde Orbwald",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Bahnhofstraße 68b",
+   "postal_code": "86692",
+   "city": "Orbwald",
+   "nuts": "DE27",
+   "country": "DEU"
+  },
+  "contact_point": "Bauamt, Sachgebiet Tiefbau",
+  "contact_name": "Bartholomäus Wesack",
+  "email": "bartholomaeus.wesack@orbwald.example",
+  "phone": "+49 2680 176970",
+  "url": "https://www.orbwald.example"
+ },
+ "procedure": {
+  "id": "5a363528-17ef-4f4e-a5de-ca8864a67a98",
+  "internal_id": "ZV23183",
+  "type": "oeff",
+  "type_label": "Öffentliche Ausschreibung",
+  "regime": "VOB/A",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Ausschreibung 2023-09/003 – Ausbau Gemeindestraße \"Industriepark\" Los C – Orbwald",
+  "description": "Erweiterung der Fahrbahn, Anlegen von Fahrbahnschranken und Entwässerungsnetzen, Gesamtlänge 3,2 km, Fertigstellung bis 31. März 2024.",
+  "nature": "works",
+  "main_cpv": {
+   "code": "45233120",
+   "label": "Straßenbauarbeiten"
+  },
+  "additional_cpv": [],
+  "estimated_value": null,
+  "place_of_performance": {
+   "town": "Orbwald",
+   "postal_code": "86692",
+   "nuts": "DE27",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": null,
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 100
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Orbwald",
+    "postal_code": "86692",
+    "nuts": "DE27",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false
+  }
+ ],
+ "deadlines": {
+  "receipt_tenders": "2023-05-15T10:00",
+  "questions": "2023-05-09",
+  "tender_validity_days": 30
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/5a363528-17ef-4f4e-a5de-ca8864a67a98",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2023-001257",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

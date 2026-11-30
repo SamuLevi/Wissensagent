@@ -1,0 +1,116 @@
+{
+ "notice_id": "VPN-2023-003549",
+ "notice_uuid": "e882d0e7-80f1-44fe-a9e3-0dde66070001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "UVgO"
+ },
+ "publication_date": "2023-09-18",
+ "dispatch_date": "2023-09-17",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-036",
+  "name": "Gemeinde Varnholz",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Industriestraße 62b",
+   "postal_code": "35410",
+   "city": "Varnholz",
+   "nuts": "DE72",
+   "country": "DEU"
+  },
+  "contact_point": "Zentrale Vergabestelle",
+  "contact_name": "Agatha Hendriks",
+  "email": "agatha.hendriks@varnholz.example",
+  "phone": "+49 7751 458826",
+  "url": "https://www.varnholz.example"
+ },
+ "procedure": {
+  "id": "e882d0e7-80f1-44fe-a9e3-0dde6607a4e4",
+  "internal_id": "ZV23046",
+  "type": "beschr-tw",
+  "type_label": "Beschränkte Ausschreibung mit Teilnahmewettbewerb",
+  "regime": "UVgO",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Vergabe 2023-047 – Sporthallen Varnholz – Gebäudereinigung",
+  "description": "Flächenreinigung, Sportgerätepflege und Glasreinigung in den Sporthallen von Varnholz in wöchentlichen Intervallen, Laufzeit 2023.",
+  "nature": "services",
+  "main_cpv": {
+   "code": "90911200",
+   "label": "Gebäudereinigung"
+  },
+  "additional_cpv": [
+   {
+    "code": "90911300",
+    "label": "Fensterreinigung"
+   }
+  ],
+  "estimated_value": null,
+  "place_of_performance": {
+   "town": "Varnholz",
+   "postal_code": "35410",
+   "nuts": "DE72",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": null,
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 100
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Varnholz",
+    "postal_code": "35410",
+    "nuts": "DE72",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false,
+   "candidates": {
+    "min": 3,
+    "max": 5
+   }
+  }
+ ],
+ "deadlines": {
+  "receipt_requests": "2023-09-28T10:00",
+  "questions": "2023-09-22",
+  "tender_validity_days": 60
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/e882d0e7-80f1-44fe-a9e3-0dde6607a4e4",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2023-003549",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

@@ -1,0 +1,70 @@
+Message-ID: <fd2840d72ad7223d.c-kb-m-002836@lb-ingenieure.example>
+Date: Fri, 29 Nov 2024 14:47:00 +0100
+From: Hanns Boucsein <h.boucsein@lb-ingenieure.example>
+To: Matthias Tegeler <m.tegeler@lb-ingenieure.example>
+Subject: AW: =?utf-8?q?Standort=C3=BCbergreifende?= Teamrunde
+In-Reply-To: <6ddf0ff0aecc4db8.c-kb-m-002835@lb-ingenieure.example>
+References: <6ddf0ff0aecc4db8.c-kb-m-002835@lb-ingenieure.example>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hi Matthias,
+
+freut mich, deine Nachricht zu erhalten =E2=80=93 die Baustellen-Logs sind no=
+ch intakt, danke der Nachfrage!=20
+
+Die vorgeschlagene Agenda klingt gut. Ich habe die Zoom-Link-Erstellung =C3=
+=BCbernommen und sende dir hier die Details:
+
+```markdown
+**Meeting-ID:** 123 456 789
+**Passwort:** 321
+```
+
+Bez=C3=BCglich des Skriptes: Der Pfad zu den Status-JSONs stimmt, allerdings =
+liegt bei mir ein Tippfehler im Dateinamen vor (`status.json` statt `status.j=
+son`). Ich korrigiere das gleich.
+
+=C3=9Cbrigens, ich habe letzte Woche einen kleinen Ausflug in die L=C3=BCnebu=
+rger Heide gemacht =E2=80=93 die Landschaft war atemberaubend, besonders nach=
+ dem Regen. Wie war dein Wochenende? Hattest du Zeit f=C3=BCr einen entspannt=
+en Spaziergang?
+
+Bis zum 15.12. =E2=80=93 bis dahin viel Erfolg mit dem Deployment!
+
+Liebe Gr=C3=BC=C3=9Fe
+Hanns
+
+-----Urspr=C3=BCngliche Nachricht-----
+Von: Matthias Tegeler <m.tegeler@lb-ingenieure.example>
+Gesendet: 28.11.2024 12:50
+
+> Hallo Hanns,
+>=20
+> wie geht's? Ich hoffe, dein Baustellen-Logbook ist noch nicht komplett in d=
+en Sand gefallen.=20
+>=20
+> Wir haben die Idee, eine standort=C3=BCbergreifende Teamrunde zu organisier=
+en, um die internen Prozesse zu optimieren. Hier ein erster Vorschlag:
+>=20
+> ```markdown
+> **Datum:** 15.12.2024
+> **Ort:** Videokonferenz (Zoom)
+> **Agenda:**
+> 1. =C3=9Cberblick =C3=BCber aktuelle Projekte
+> 2. Austausch von Best Practices
+> 3. Kick-off f=C3=BCr gemeinsames Tool-Deployment
+> ```
+>=20
+> F=C3=BCr die Vorbereitung habe ich bereits ein kleines Skript geschrieben, =
+um die aktuellen Statusberichte aus unseren jeweiligen Projekten zu sammeln:
+>=20
+> ```python
+> import json, os
+>=20
+> projects =3D ['Bielefeld', 'Hannover']
+> status =3D {}
+> for p in projects:
+>     with open(f'/data/{p}/status.json') as f:
+>         status[p] =3D json.load(f)

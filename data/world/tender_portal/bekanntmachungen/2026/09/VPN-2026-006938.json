@@ -1,0 +1,123 @@
+{
+ "notice_id": "VPN-2026-006938",
+ "notice_uuid": "934de63c-4a9e-4832-bd1e-366c681f0001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "16",
+ "legal_basis": {
+  "code": "32014L0024",
+  "national": "VgV"
+ },
+ "publication_date": "2026-09-25",
+ "dispatch_date": "2026-09-23",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-110",
+  "name": "Stadt Woltsen",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Am Wasserwerk 88a",
+   "postal_code": "06774",
+   "city": "Woltsen",
+   "nuts": "DEE0",
+   "country": "DEU"
+  },
+  "contact_point": "Zentrale Vergabestelle",
+  "contact_name": "Notburga Scheel",
+  "email": "n.scheel@woltsen.example",
+  "phone": "+49 7238 148863",
+  "url": "https://www.woltsen.example"
+ },
+ "procedure": {
+  "id": "934de63c-4a9e-4832-bd1e-366c681f1576",
+  "internal_id": "ZV26033",
+  "type": "open",
+  "type_label": "Offenes Verfahren",
+  "regime": "VgV",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Rohre & Formstücke, Los 4, 2026/008 – Neubau Woltsen",
+  "description": "Lieferung von 300 m Stahlrohren (DN 150) samt 120 Formstücken für das Neubauprojekt, Lieferfrist 10 Wochen.",
+  "nature": "supplies",
+  "main_cpv": {
+   "code": "38421100",
+   "label": "Wasserzähler"
+  },
+  "additional_cpv": [
+   {
+    "code": "42131000",
+    "label": "Hähne, Ventile und ähnliche Armaturen"
+   },
+   {
+    "code": "44163000",
+    "label": "Rohre und Zubehör"
+   }
+  ],
+  "estimated_value": {
+   "amount": 343000,
+   "currency": "EUR"
+  },
+  "place_of_performance": {
+   "town": "Woltsen",
+   "postal_code": "06774",
+   "nuts": "DEE0",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": {
+    "amount": 343000,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 100
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Woltsen",
+    "postal_code": "06774",
+    "nuts": "DEE0",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false
+  }
+ ],
+ "deadlines": {
+  "receipt_tenders": "2026-11-03T10:30",
+  "questions": "2026-10-23",
+  "tender_validity_days": 45
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/934de63c-4a9e-4832-bd1e-366c681f1576",
+  "languages": [
+   "DEU"
+  ],
+  "form": "elektronisch über die Vergabeplattform"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2026-006938",
+  "restricted": false
+ },
+ "review": {
+  "body": "Vergabekammer des Landes Sachsen-Anhalt, Halle (Saale)"
+ },
+ "additional_information": "Es gelten die vergaberechtlichen Vorschriften in der Fassung des Vergabebeschleunigungsgesetzes (in Kraft seit 01.07.2026). Zur Eignung sind zunächst Eigenerklärungen vorzulegen; Nachweise werden nur von dem Bieter angefordert, der für den Zuschlag vorgesehen ist."
+}

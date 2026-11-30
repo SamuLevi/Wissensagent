@@ -1,0 +1,131 @@
+{
+ "notice_id": "VPN-2023-005072",
+ "notice_uuid": "9c823ce0-a942-4fdc-e8cb-410afd720001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "UVgO"
+ },
+ "publication_date": "2023-12-27",
+ "dispatch_date": "2023-12-24",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-119",
+  "name": "Stadt Wendfurt",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Marktplatz 52",
+   "postal_code": "36452",
+   "city": "Wendfurt",
+   "nuts": "DE73",
+   "country": "DEU"
+  },
+  "contact_point": "Zentrale Vergabestelle",
+  "contact_name": "Leander Vollbrecht",
+  "email": "leander.vollbrecht@wendfurt.example",
+  "phone": "+49 3103 683386",
+  "url": "https://www.wendfurt.example"
+ },
+ "procedure": {
+  "id": "9c823ce0-a942-4fdc-e8cb-410afd72085f",
+  "internal_id": "VgSt-2023-057",
+  "type": "verh-tw",
+  "type_label": "Verhandlungsvergabe mit Teilnahmewettbewerb",
+  "regime": "UVgO",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "V-2023-010 – Webseitenrelaunch der Stadt Wendfurt – Los E",
+  "description": "Komplette Neuentwicklung der städtischen Homepage, responsive Design, Integration von Open-Data-Schnittstellen, Fertigstellung Q3 2023.",
+  "nature": "services",
+  "main_cpv": {
+   "code": "72000000",
+   "label": "IT-Dienste"
+  },
+  "additional_cpv": [
+   {
+    "code": "72222300",
+    "label": "IT-Dienstleistungen"
+   },
+   {
+    "code": "72611000",
+    "label": "Technische Computerunterstützung"
+   }
+  ],
+  "estimated_value": {
+   "amount": 47100,
+   "currency": "EUR"
+  },
+  "place_of_performance": {
+   "town": "Wendfurt",
+   "postal_code": "36452",
+   "nuts": "DE73",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": {
+    "amount": 47100,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 80
+    },
+    {
+     "type": "quality",
+     "name": "Nachhaltigkeit",
+     "weight": 20
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Wendfurt",
+    "postal_code": "36452",
+    "nuts": "DE73",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false,
+   "candidates": {
+    "min": 3,
+    "max": 5
+   }
+  }
+ ],
+ "deadlines": {
+  "receipt_requests": "2024-01-08T12:00",
+  "questions": "2023-12-29",
+  "tender_validity_days": 90
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/9c823ce0-a942-4fdc-e8cb-410afd72085f",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2023-005072",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

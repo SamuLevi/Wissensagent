@@ -1,0 +1,127 @@
+{
+ "notice_id": "VPN-2024-004463",
+ "notice_uuid": "09d455bd-9860-40f5-e947-a96351620001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "16",
+ "legal_basis": {
+  "code": "32014L0024",
+  "national": "VgV"
+ },
+ "publication_date": "2024-09-11",
+ "dispatch_date": "2024-09-08",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-131",
+  "name": "Gemeinde Lütingen",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Mühlenweg 133a",
+   "postal_code": "44285",
+   "city": "Lütingen",
+   "nuts": "DEA5",
+   "country": "DEU"
+  },
+  "contact_point": "Zentrale Vergabestelle",
+  "contact_name": "Cornelius Käster",
+  "email": "c.kaester@luetingen.example",
+  "phone": "+49 2025 329516",
+  "url": "https://www.luetingen.example"
+ },
+ "procedure": {
+  "id": "09d455bd-9860-40f5-e947-a9635162a358",
+  "internal_id": "WV-2024-194",
+  "type": "neg-w-call",
+  "type_label": "Verhandlungsverfahren mit Teilnahmewettbewerb",
+  "regime": "VgV",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "HOAI 2024 – Los 1: Neubau Kita Lütingen – VN 2024-01",
+  "description": "Umfassende Objektplanung für den Neubau einer Kindertagesstätte, geplante Bauzeit 2024-2026.",
+  "nature": "services",
+  "main_cpv": {
+   "code": "71221000",
+   "label": "Dienstleistungen von Architekturbüros für Gebäude"
+  },
+  "additional_cpv": [
+   {
+    "code": "71220000",
+    "label": "Architekturentwurf"
+   }
+  ],
+  "estimated_value": {
+   "amount": 1570000,
+   "currency": "EUR"
+  },
+  "place_of_performance": {
+   "town": "Lütingen",
+   "postal_code": "44285",
+   "nuts": "DEA5",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": {
+    "amount": 1570000,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 50
+    },
+    {
+     "type": "quality",
+     "name": "Lieferzeit und Service",
+     "weight": 50
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Lütingen",
+    "postal_code": "44285",
+    "nuts": "DEA5",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false,
+   "candidates": {
+    "min": 3,
+    "max": 6
+   }
+  }
+ ],
+ "deadlines": {
+  "receipt_requests": "2024-10-21T12:00",
+  "questions": "2024-10-11",
+  "tender_validity_days": 90
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/09d455bd-9860-40f5-e947-a9635162a358",
+  "languages": [
+   "DEU"
+  ],
+  "form": "elektronisch über die Vergabeplattform"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2024-004463",
+  "restricted": false
+ },
+ "review": {
+  "body": "Vergabekammer Westfalen, Münster"
+ }
+}

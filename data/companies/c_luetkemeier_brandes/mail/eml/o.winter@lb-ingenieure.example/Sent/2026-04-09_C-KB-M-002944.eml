@@ -1,0 +1,27 @@
+Message-ID: <ebfb6c633e9986f3.c-kb-m-002944@lb-ingenieure.example>
+Date: Thu, 09 Apr 2026 13:57:00 +0200
+From: Oliver Winter <o.winter@lb-ingenieure.example>
+To: Matthias Tegeler <m.tegeler@lb-ingenieure.example>
+Subject: Server Bielefeld =?utf-8?q?=E2=80=93_Performance=E2=80=91Probleme?=
+ bei =?utf-8?q?VPN=E2=80=91Tunnel?=
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hallo Matthias,
+
+seit dem gestrigen Update (Version 3.2.7) zeigt der Server in Bielefeld signi=
+fikante Latenzspitzen. Folgende Punkte habe ich bereits gemessen:
+
+- Durchsatz: 12 Mbit/s (Soll: =E2=89=A5 100 Mbit/s)
+- RTT (Ping) zum VPN-Gateway: 250 ms (Soll: =E2=89=A4 50 ms)
+- CPU-Auslastung: 85 % (Spitzen bei 95 % w=C3=A4hrend Datenbank-Sync)
+- Fehlermeldungen im Syslog: "TCP retransmission timeout" (ID 3421)
+
+Die aktuelle Netzwerkkonfiguration entspricht IEC 60730-2-1, jedoch scheint e=
+in Bottleneck im NAT-Routing zu bestehen. Bitte pr=C3=BCfe, ob die neuen Fire=
+wall-Regeln (Rule-Set B-2026) korrekt angewendet werden und ob die VPN-Tunnel=
+-Parameter (Phase-1-Lifetime 86400 s, Phase-2-Lifetime 3600 s) mit den Vorgab=
+en =C3=BCbereinstimmen.
+
+Beste Gr=C3=BC=C3=9Fe

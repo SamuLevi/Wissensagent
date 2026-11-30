@@ -1,0 +1,39 @@
+Message-ID: <c4bb7925a70fc3db.c-kb-m-002411@lb-ingenieure.example>
+Date: Mon, 15 Jul 2024 13:06:00 +0200
+From: Hanns Boucsein <h.boucsein@lb-ingenieure.example>
+To: Rena =?utf-8?q?D=C3=B6rr?= <r.doerr@lb-ingenieure.example>
+Subject: AW: QM-Audit November
+In-Reply-To: <4351339a0b1efc61.c-kb-m-002410@lb-ingenieure.example>
+References: <4351339a0b1efc61.c-kb-m-002410@lb-ingenieure.example>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hi Rena,
+
+> das interne QM-Audit im November steht an.
+
+Hier ein kurzer =C3=9Cberblick, was noch fehlt und wie wir es erledigen:
+
+```markdown
+- [ ] Checklisten unter `QM/Audit2024/` pr=C3=BCfen
+- [ ] Fehlendes Protokoll vom 08.06.2024 hochladen
+- [ ] Messwerte aus Baustelle #12 importieren
+```
+
+Ich habe das Verzeichnis **QM/Audit2024** bereits gescannt. Log-Auszug:
+
+```
+2024-07-14 10:32:01 INFO  Scan completed: 42 files found
+2024-07-14 10:32:05 WARN  Missing file: Protokoll_2024-06-08.pdf
+2024-07-14 10:32:07 INFO  Latest measurements: measurements_site12.csv (size:=
+ 3.2 MB)
+```
+
+Ich werde das fehlende Protokoll bis morgen 12 Uhr hochladen und die Messwert=
+e in das Audit-Tool importieren. Sobald das erledigt ist, setze ich den Statu=
+s auf *ready*.
+
+Lass mich wissen, falls du noch etwas brauchst.
+
+Viele Gr=C3=BC=C3=9Fe

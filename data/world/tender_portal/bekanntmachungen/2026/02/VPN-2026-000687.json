@@ -1,0 +1,168 @@
+{
+ "notice_id": "VPN-2026-000687",
+ "notice_uuid": "afc571c9-525b-476e-ac76-68fffe560001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "UVgO"
+ },
+ "publication_date": "2026-02-03",
+ "dispatch_date": "2026-01-31",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-004",
+  "name": "Gemeinde Trebstedt",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Marktplatz 44",
+   "postal_code": "21709",
+   "city": "Trebstedt",
+   "nuts": "DE93",
+   "country": "DEU"
+  },
+  "contact_point": "Bauamt, Sachgebiet Tiefbau",
+  "contact_name": "Kurt Fröhlich",
+  "email": "k.froehlich@trebstedt.example",
+  "phone": "+49 9284 362664",
+  "url": "https://www.trebstedt.example"
+ },
+ "procedure": {
+  "id": "afc571c9-525b-476e-ac76-68fffe5672f6",
+  "internal_id": "66.3-2026-0072",
+  "type": "verh-tw",
+  "type_label": "Verhandlungsvergabe mit Teilnahmewettbewerb",
+  "regime": "UVgO",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Erstellung eines kommunalen Wärmeplans nach WPG – Trebstedt",
+  "description": "Gegenstand: Bestands- und Potenzialanalyse, Zielszenario, Einteilung in Wärmeversorgungsgebiete und Umsetzungsstrategie nach WPG. Erstellung eines Wärmeplans gemäß Wärmeplanungsgesetz für das Gemeindegebiet (ca. 4.000 Einwohner). Geplanter Leistungsbeginn: 05/2026.",
+  "nature": "services",
+  "main_cpv": {
+   "code": "71314000",
+   "label": "Energie und zugehörige Leistungen"
+  },
+  "additional_cpv": [
+   {
+    "code": "71241000",
+    "label": "Durchführbarkeitsstudie, Beratung, Analyse"
+   },
+   {
+    "code": "90712000",
+    "label": "Umweltplanung"
+   }
+  ],
+  "estimated_value": {
+   "amount": 77800,
+   "currency": "EUR"
+  },
+  "place_of_performance": {
+   "town": "Trebstedt",
+   "postal_code": "21709",
+   "nuts": "DE93",
+   "country": "DEU"
+  },
+  "duration": {
+   "start": "2026-05-21",
+   "months": 24
+  }
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": {
+    "amount": 77800,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Honorar",
+     "weight": 50
+    },
+    {
+     "type": "quality",
+     "name": "Konzept zur Termin- und Kostensicherheit",
+     "weight": 5
+    },
+    {
+     "type": "quality",
+     "name": "Qualifikation und Erfahrung des Projektleiters",
+     "weight": 15
+    },
+    {
+     "type": "quality",
+     "name": "Projektorganisation und Methodik der Auftragsdurchführung",
+     "weight": 30
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eintragung in das Berufs- oder Handelsregister bzw. Nachweis der Berufszulassung; Eigenerklärung zu Ausschlussgründen nach §§ 123, 124 GWB."
+    },
+    {
+     "type": "ef-stand",
+     "description": "Berufshaftpflichtversicherung mit Deckungssummen von mindestens 3.000.000 € für Personenschäden und 500.000 € für sonstige Schäden (Sach- und Vermögensschäden), mindestens zweifach maximiert pro Versicherungsjahr. Nachzuweisen ist eine bestehende Versicherung durch aktuelle Versicherungsbestätigung; Absichtserklärungen werden nicht anerkannt."
+    },
+    {
+     "type": "tp-abil",
+     "description": "Technische Leistungsfähigkeit: mindestens 2 vergleichbare Referenz(en) „Kommunale Wärmeplanung“ für Anlagen/Kommunen ab 10.000 EW, deren Leistungen innerhalb der letzten 5 Jahre vor Ablauf der Bewerbungsfrist abgeschlossen wurden (Referenzblatt mit Ansprechpartner des Auftraggebers)."
+    },
+    {
+     "type": "tp-abil",
+     "description": "Projektleitung mit mindestens 8 Jahren Berufserfahrung im Bereich der kommunalen Wärme-/Energieplanung (Lebenslauf)."
+    },
+    {
+     "type": "tp-abil",
+     "description": "Projektleitung: Mitglied einer Ingenieurkammer als Beratende/r Ingenieur/in."
+    },
+    {
+     "type": "tp-abil",
+     "description": "Mindestens 3 fest angestellte Fachkräfte (Energie-/Wärmeplanung) mit einschlägiger Qualifikation im Projektteam."
+    },
+    {
+     "type": "tp-abil",
+     "description": "Büro oder Niederlassung mit fachkundigem Personal im Umkreis von höchstens 60 km um den Erfüllungsort (Präsenz bei Terminen vor Ort binnen kurzer Frist)."
+    }
+   ],
+   "place_of_performance": {
+    "town": "Trebstedt",
+    "postal_code": "21709",
+    "nuts": "DE93",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false,
+   "candidates": {
+    "min": 3,
+    "max": 6
+   }
+  }
+ ],
+ "deadlines": {
+  "receipt_requests": "2026-02-23T12:00",
+  "questions": "2026-02-13",
+  "tender_validity_days": 45
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/afc571c9-525b-476e-ac76-68fffe5672f6",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2026-000687",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

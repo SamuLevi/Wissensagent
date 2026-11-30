@@ -1,0 +1,111 @@
+{
+ "notice_id": "VPN-2024-005108",
+ "notice_uuid": "1a183322-8544-44aa-b09e-a2e82bee0001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "UVgO"
+ },
+ "publication_date": "2024-10-14",
+ "dispatch_date": "2024-10-11",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-113",
+  "name": "Stadt Tielage",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Am Wasserwerk 54",
+   "postal_code": "52445",
+   "city": "Tielage",
+   "nuts": "DEA2",
+   "country": "DEU"
+  },
+  "contact_point": "Bauamt, Sachgebiet Tiefbau",
+  "contact_name": "Wolf-Dietrich Bien",
+  "email": "wolf-dietrich.bien@tielage.example",
+  "phone": "+49 5726 569131",
+  "url": "https://www.tielage.example"
+ },
+ "procedure": {
+  "id": "1a183322-8544-44aa-b09e-a2e82bee979d",
+  "internal_id": "VgSt-2024-061",
+  "type": "interesse",
+  "type_label": "Verhandlungsvergabe – Aufforderung zur Interessenbekundung",
+  "regime": "UVgO",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Tragwerksplanung kommunaler Verwaltungsbau, Los 4, 2024/131",
+  "description": "Entwurfs- und Ausführungsplanung für das Verwaltungsgebäude am Marktplatz Tielage. Bauzeit: 18 Monate.",
+  "nature": "services",
+  "main_cpv": {
+   "code": "71327000",
+   "label": "Tragwerksplanung"
+  },
+  "additional_cpv": [],
+  "estimated_value": null,
+  "place_of_performance": {
+   "town": "Tielage",
+   "postal_code": "52445",
+   "nuts": "DEA2",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": null,
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 100
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Tielage",
+    "postal_code": "52445",
+    "nuts": "DEA2",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false,
+   "candidates": {
+    "min": 3,
+    "max": 4
+   }
+  }
+ ],
+ "deadlines": {
+  "receipt_requests": "2024-11-04T10:00",
+  "questions": "2024-10-28",
+  "tender_validity_days": 60
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/1a183322-8544-44aa-b09e-a2e82bee979d",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2024-005108",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

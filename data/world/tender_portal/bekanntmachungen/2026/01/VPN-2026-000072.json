@@ -1,0 +1,112 @@
+{
+ "notice_id": "VPN-2026-000072",
+ "notice_uuid": "0c87dbdd-944a-4c7f-81ab-2440e75a0001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "VOB/A"
+ },
+ "publication_date": "2026-01-06",
+ "dispatch_date": "2026-01-03",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-099",
+  "name": "Stadt Eschburg",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Werkstraße 45a",
+   "postal_code": "32255",
+   "city": "Eschburg",
+   "nuts": "DEA4",
+   "country": "DEU"
+  },
+  "contact_point": "Zentrale Vergabestelle",
+  "contact_name": "Marisa Neuschäfer",
+  "email": "marisa.neuschaefer@eschburg.example",
+  "phone": "+49 3320 224236",
+  "url": "https://www.eschburg.example"
+ },
+ "procedure": {
+  "id": "0c87dbdd-944a-4c7f-81ab-2440e75a2913",
+  "internal_id": "66.2-2026-0198",
+  "type": "oeff",
+  "type_label": "Öffentliche Ausschreibung",
+  "regime": "VOB/A",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Vg-Nr. 2026-045 – Teilabschnitt Deckensanierung West Eschburg",
+  "description": "Erneuerung der Deckschicht von 600 m Weststraße, inkl. Asphaltfräsung, Neubefestigung und Entwässerungsreinigung, Ausführung Q2/2026.",
+  "nature": "works",
+  "main_cpv": {
+   "code": "45233120",
+   "label": "Straßenbauarbeiten"
+  },
+  "additional_cpv": [
+   {
+    "code": "45233161",
+    "label": "Bau von Gehwegen"
+   }
+  ],
+  "estimated_value": null,
+  "place_of_performance": {
+   "town": "Eschburg",
+   "postal_code": "32255",
+   "nuts": "DEA4",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": null,
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 100
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Eschburg",
+    "postal_code": "32255",
+    "nuts": "DEA4",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false
+  }
+ ],
+ "deadlines": {
+  "receipt_tenders": "2026-01-30T14:00",
+  "questions": "2026-01-23",
+  "tender_validity_days": 90
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/0c87dbdd-944a-4c7f-81ab-2440e75a2913",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2026-000072",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

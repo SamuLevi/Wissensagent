@@ -1,0 +1,118 @@
+{
+ "notice_id": "VPN-2026-004756",
+ "notice_uuid": "2029e470-2073-4082-8bf3-584701010001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "16",
+ "legal_basis": {
+  "code": "32014L0024",
+  "national": "VgV"
+ },
+ "publication_date": "2026-07-02",
+ "dispatch_date": "2026-06-29",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-028",
+  "name": "Gemeinde Oldenbeck",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Schulstraße 115a",
+   "postal_code": "27386",
+   "city": "Oldenbeck",
+   "nuts": "DE93",
+   "country": "DEU"
+  },
+  "contact_point": "Zentrale Vergabestelle",
+  "contact_name": "Hans-Gerd Löffler",
+  "email": "hans-gerd.loeffler@oldenbeck.example",
+  "phone": "+49 2249 366064",
+  "url": "https://www.oldenbeck.example"
+ },
+ "procedure": {
+  "id": "2029e470-2073-4082-8bf3-58470101130d",
+  "internal_id": "V 200/2026",
+  "type": "open",
+  "type_label": "Offenes Verfahren",
+  "regime": "VgV",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Auftrag 2026-05 – Gebäudereinigung Stadtbibliothek Oldenbeck – Los I",
+  "description": "Reinigung von Lesesälen, Regalen und Eingangsbereich der Stadtbibliothek Oldenbeck für das Kalenderjahr 2026, ca. 2.500 m², tägliche Unterhaltsreinigung.",
+  "nature": "services",
+  "main_cpv": {
+   "code": "90911200",
+   "label": "Gebäudereinigung"
+  },
+  "additional_cpv": [
+   {
+    "code": "90911300",
+    "label": "Fensterreinigung"
+   }
+  ],
+  "estimated_value": null,
+  "place_of_performance": {
+   "town": "Oldenbeck",
+   "postal_code": "27386",
+   "nuts": "DE93",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": null,
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 80
+    },
+    {
+     "type": "quality",
+     "name": "Qualität des Konzepts",
+     "weight": 20
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Oldenbeck",
+    "postal_code": "27386",
+    "nuts": "DE93",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false
+  }
+ ],
+ "deadlines": {
+  "receipt_tenders": "2026-08-11T11:30",
+  "questions": "2026-08-04",
+  "tender_validity_days": 30
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/2029e470-2073-4082-8bf3-58470101130d",
+  "languages": [
+   "DEU"
+  ],
+  "form": "elektronisch über die Vergabeplattform"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2026-004756",
+  "restricted": false
+ },
+ "review": {
+  "body": "Vergabekammer Niedersachsen, Lüneburg"
+ },
+ "additional_information": "Es gelten die vergaberechtlichen Vorschriften in der Fassung des Vergabebeschleunigungsgesetzes (in Kraft seit 01.07.2026). Zur Eignung sind zunächst Eigenerklärungen vorzulegen; Nachweise werden nur von dem Bieter angefordert, der für den Zuschlag vorgesehen ist."
+}

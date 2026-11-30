@@ -1,0 +1,118 @@
+{
+ "notice_id": "VPN-2024-001807",
+ "notice_uuid": "e79969a7-0732-4417-b6a3-5f79973c0001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "VOB/A"
+ },
+ "publication_date": "2024-04-11",
+ "dispatch_date": "2024-04-09",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-108",
+  "name": "Stadt Frieberg",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Bahnhofstraße 22",
+   "postal_code": "44357",
+   "city": "Frieberg",
+   "nuts": "DEA5",
+   "country": "DEU"
+  },
+  "contact_point": "Zentrale Vergabestelle",
+  "contact_name": "Ole Warmer",
+  "email": "ole.warmer@frieberg.example",
+  "phone": "+49 3318 795533",
+  "url": "https://www.frieberg.example"
+ },
+ "procedure": {
+  "id": "e79969a7-0732-4417-b6a3-5f79973c109c",
+  "internal_id": "VgSt-2024-235",
+  "type": "oeff",
+  "type_label": "Öffentliche Ausschreibung",
+  "regime": "VOB/A",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Ausschreibung 2024-11/006 – Gehweg \"Burgplatz\" Sanierung Los II – Frieberg",
+  "description": "Erneuerung von 1,1 km Gehwegflächen inkl. Beleuchtung und Oberflächenmarkierung, Ausführung vom 01.11. bis 31. Januar 2025.",
+  "nature": "works",
+  "main_cpv": {
+   "code": "45233120",
+   "label": "Straßenbauarbeiten"
+  },
+  "additional_cpv": [
+   {
+    "code": "45233161",
+    "label": "Bau von Gehwegen"
+   }
+  ],
+  "estimated_value": {
+   "amount": 2380000,
+   "currency": "EUR"
+  },
+  "place_of_performance": {
+   "town": "Frieberg",
+   "postal_code": "44357",
+   "nuts": "DEA5",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": {
+    "amount": 2380000,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 100
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Frieberg",
+    "postal_code": "44357",
+    "nuts": "DEA5",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false
+  }
+ ],
+ "deadlines": {
+  "receipt_tenders": "2024-05-02T10:00",
+  "questions": "2024-04-23",
+  "tender_validity_days": 90
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/e79969a7-0732-4417-b6a3-5f79973c109c",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2024-001807",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

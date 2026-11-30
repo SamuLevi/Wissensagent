@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2026-003044",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "29",
+ "publication_date": "2026-05-04",
+ "language": "DEU",
+ "related_notice": "VPN-2026-000909",
+ "buyer": {
+  "org_id": "ORG-M-125",
+  "name": "Stadt Rahlholz",
+  "email": "jana.huhn@rahlholz.example"
+ },
+ "procedure": {
+  "id": "4bd5226f-1568-4471-e9b5-fba85bdefef8",
+  "internal_id": "WV-2026-148",
+  "type": "neg-w-call",
+  "type_label": "Verhandlungsverfahren mit Teilnahmewettbewerb"
+ },
+ "contract": {
+  "title": "Los 1 – Fachplanung TGA – Umbau Sekundarschule Rahlholz, HOAI-Nr. 2026-33",
+  "main_cpv": {
+   "code": "71321000",
+   "label": "Technische Planungsleistungen für maschinen- und elektrotechnische Gebäudeanlagen"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2026-04-24",
+  "tenders_received": 4,
+  "winner": {
+   "org_id": "ORG-C_OPS-F-T1210",
+   "name": "Wolters Haustechnikplanung e.K.",
+   "city": "Rahlholz",
+   "sme": true
+  },
+  "contract_value": {
+   "amount": 394000,
+   "currency": "EUR"
+  }
+ }
+}

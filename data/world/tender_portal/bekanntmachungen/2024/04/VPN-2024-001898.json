@@ -1,0 +1,116 @@
+{
+ "notice_id": "VPN-2024-001898",
+ "notice_uuid": "56cdc7af-5640-48f6-a0ec-4620972c0001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "UVgO"
+ },
+ "publication_date": "2024-04-16",
+ "dispatch_date": "2024-04-15",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-117",
+  "name": "Gemeinde Brethof",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Schulstraße 140",
+   "postal_code": "49448",
+   "city": "Brethof",
+   "nuts": "DE94",
+   "country": "DEU"
+  },
+  "contact_point": "Zentrale Vergabestelle",
+  "contact_name": "Diethelm Gotthard",
+  "email": "diethelm.gotthard@brethof.example",
+  "phone": "+49 2032 898920",
+  "url": "https://www.brethof.example"
+ },
+ "procedure": {
+  "id": "56cdc7af-5640-48f6-a0ec-4620972c073c",
+  "internal_id": "ZV24169",
+  "type": "verh-tw",
+  "type_label": "Verhandlungsvergabe mit Teilnahmewettbewerb",
+  "regime": "UVgO",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Mobilitätskonzept „Grünzone“ Brethof – Teilprojekt 1",
+  "description": "Konzeption einer verkehrsberuhigten Grünzone mit Fokus auf Rad- und Fußverkehr, Liefertermin 30.06.2024.",
+  "nature": "services",
+  "main_cpv": {
+   "code": "71311200",
+   "label": "Beratung im Verkehrswesen"
+  },
+  "additional_cpv": [],
+  "estimated_value": null,
+  "place_of_performance": {
+   "town": "Brethof",
+   "postal_code": "49448",
+   "nuts": "DE94",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": null,
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 70
+    },
+    {
+     "type": "quality",
+     "name": "Lieferzeit und Service",
+     "weight": 30
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Brethof",
+    "postal_code": "49448",
+    "nuts": "DE94",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false,
+   "candidates": {
+    "min": 3,
+    "max": 6
+   }
+  }
+ ],
+ "deadlines": {
+  "receipt_requests": "2024-05-06T14:00",
+  "questions": "2024-04-29",
+  "tender_validity_days": 60
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/56cdc7af-5640-48f6-a0ec-4620972c073c",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2024-001898",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

@@ -1,0 +1,122 @@
+{
+ "notice_id": "VPN-2026-002833",
+ "notice_uuid": "f0927583-357f-4d01-9cbf-a2bf489a0001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "UVgO"
+ },
+ "publication_date": "2026-04-24",
+ "dispatch_date": "2026-04-21",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-104",
+  "name": "Gemeinde Lemholz",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "An der Pumpstation 130",
+   "postal_code": "53719",
+   "city": "Lemholz",
+   "nuts": "DEA2",
+   "country": "DEU"
+  },
+  "contact_point": "Bauamt, Sachgebiet Tiefbau",
+  "contact_name": "Malte Metz",
+  "email": "malte.metz@lemholz.example",
+  "phone": "+49 6263 562241",
+  "url": "https://www.lemholz.example"
+ },
+ "procedure": {
+  "id": "f0927583-357f-4d01-9cbf-a2bf489a6bab",
+  "internal_id": "ZV26258",
+  "type": "verh-tw",
+  "type_label": "Verhandlungsvergabe mit Teilnahmewettbewerb",
+  "regime": "UVgO",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Auftrag 2026/058 – Kfz-Flotte Sonderfahrzeuge Lemholz – Los D",
+  "description": "Versicherung von Sonderfahrzeugen (Feuerwehr, Müllabfuhr) mit erweiterter Haftpflicht, Vertragsdauer 36 Monate.",
+  "nature": "services",
+  "main_cpv": {
+   "code": "66510000",
+   "label": "Versicherungsdienstleistungen"
+  },
+  "additional_cpv": [
+   {
+    "code": "66516000",
+    "label": "Haftpflichtversicherungen"
+   }
+  ],
+  "estimated_value": {
+   "amount": 34600,
+   "currency": "EUR"
+  },
+  "place_of_performance": {
+   "town": "Lemholz",
+   "postal_code": "53719",
+   "nuts": "DEA2",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": {
+    "amount": 34600,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 100
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Lemholz",
+    "postal_code": "53719",
+    "nuts": "DEA2",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false,
+   "candidates": {
+    "min": 3,
+    "max": 5
+   }
+  }
+ ],
+ "deadlines": {
+  "receipt_requests": "2026-05-15T12:30",
+  "questions": "2026-05-08",
+  "tender_validity_days": 90
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/f0927583-357f-4d01-9cbf-a2bf489a6bab",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2026-002833",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

@@ -1,0 +1,152 @@
+{
+ "notice_id": "VPN-2023-002603",
+ "notice_uuid": "843aa51f-a807-4bc4-b448-e82d6e6f0001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "UVgO"
+ },
+ "publication_date": "2023-07-13",
+ "dispatch_date": "2023-07-11",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-098",
+  "name": "Stadt Niemünde",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Werkstraße 16",
+   "postal_code": "30690",
+   "city": "Niemünde",
+   "nuts": "DE92",
+   "country": "DEU"
+  },
+  "contact_point": "Zentrale Vergabestelle",
+  "contact_name": "German Jäkel",
+  "email": "german.jaekel@niemuende.example",
+  "phone": "+49 6664 23042",
+  "url": "https://www.niemuende.example"
+ },
+ "procedure": {
+  "id": "843aa51f-a807-4bc4-b448-e82d6e6f85e5",
+  "internal_id": "VgSt-2023-214",
+  "type": "verh-tw",
+  "type_label": "Verhandlungsvergabe mit Teilnahmewettbewerb",
+  "regime": "UVgO",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Vergabe 2024/07 – Machbarkeitsstudie, Wärmenetz-Projekt Niemünde",
+  "description": "Leistungen: Marktanalyse, technische Bewertung, Finanzierungsmodelle; Gesamtzeitraum 8 Monate, Beginn sofort nach Auftragserteilung.",
+  "nature": "services",
+  "main_cpv": {
+   "code": "71314000",
+   "label": "Energie und zugehörige Leistungen"
+  },
+  "additional_cpv": [],
+  "estimated_value": {
+   "amount": 93300,
+   "currency": "EUR"
+  },
+  "place_of_performance": {
+   "town": "Niemünde",
+   "postal_code": "30690",
+   "nuts": "DE92",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": {
+    "amount": 93300,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Honorar",
+     "weight": 40
+    },
+    {
+     "type": "quality",
+     "name": "Präsentation und Verhandlungsgespräch",
+     "weight": 10
+    },
+    {
+     "type": "quality",
+     "name": "Konzept Bürgerbeteiligung / Akteursbeteiligung",
+     "weight": 5
+    },
+    {
+     "type": "quality",
+     "name": "Konzept zur Termin- und Kostensicherheit",
+     "weight": 45
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eintragung in das Berufs- oder Handelsregister bzw. Nachweis der Berufszulassung; Eigenerklärung zu Ausschlussgründen nach §§ 123, 124 GWB."
+    },
+    {
+     "type": "ef-stand",
+     "description": "Berufshaftpflichtversicherung mit Deckungssummen von mindestens 2.000.000 € für Personenschäden und 1.000.000 € für sonstige Schäden (Sach- und Vermögensschäden), mindestens zweifach maximiert pro Versicherungsjahr. Liegt die Deckung derzeit niedriger, genügt die Erklärung eines Versicherers, im Auftragsfall eine entsprechende Versicherung abzuschließen."
+    },
+    {
+     "type": "tp-abil",
+     "description": "Projektleitung mit mindestens 10 Jahren Berufserfahrung im Bereich der kommunalen Wärme-/Energieplanung (Lebenslauf)."
+    },
+    {
+     "type": "tp-abil",
+     "description": "Projektleitung: Mitglied einer Ingenieurkammer als Beratende/r Ingenieur/in."
+    },
+    {
+     "type": "tp-abil",
+     "description": "Mindestens 3 fest angestellte Fachkräfte (Energie-/Wärmeplanung) mit einschlägiger Qualifikation im Projektteam."
+    },
+    {
+     "type": "tp-abil",
+     "description": "Projektleitung mit Erfahrung aus mindestens 1 abgeschlossenen kommunalen Wärmeplänen (Nachweis durch Referenz)."
+    }
+   ],
+   "place_of_performance": {
+    "town": "Niemünde",
+    "postal_code": "30690",
+    "nuts": "DE92",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false,
+   "candidates": {
+    "min": 3,
+    "max": 6
+   }
+  }
+ ],
+ "deadlines": {
+  "receipt_requests": "2023-07-25T11:00",
+  "questions": "2023-07-18",
+  "tender_validity_days": 90
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/843aa51f-a807-4bc4-b448-e82d6e6f85e5",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2023-002603",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

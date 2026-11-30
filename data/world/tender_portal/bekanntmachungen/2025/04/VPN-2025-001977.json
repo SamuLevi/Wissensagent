@@ -1,0 +1,113 @@
+{
+ "notice_id": "VPN-2025-001977",
+ "notice_uuid": "5b458ec1-219b-4dd3-8cd2-293da9c00001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "VOB/A"
+ },
+ "publication_date": "2025-04-11",
+ "dispatch_date": "2025-04-09",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-U-002",
+  "name": "Stadtwerke Hollensiek GmbH",
+  "legal_type": "pub-undert",
+  "activity": "env",
+  "address": {
+   "street": "Im Gewerbepark 35",
+   "postal_code": "51578",
+   "city": "Hollensiek",
+   "nuts": "DEA2",
+   "country": "DEU"
+  },
+  "contact_point": "Einkauf",
+  "contact_name": "Pero Hethur",
+  "email": "p.hethur@stadtwerke-hollensiek.example",
+  "phone": "+49 5784 724661",
+  "url": "https://www.stadtwerke-hollensiek.example"
+ },
+ "procedure": {
+  "id": "5b458ec1-219b-4dd3-8cd2-293da9c0c056",
+  "internal_id": "2025/155-V",
+  "type": "oeff",
+  "type_label": "Öffentliche Ausschreibung",
+  "regime": "VOB/A",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Schlauchlinerverfahren – Los 2 – 2025/022 Hollensiek",
+  "description": "Verlegung von 1 100 m Schlauchlinern, Arbeiten geplant für Q3 2025 mit Abschluss bis Jahresende.",
+  "nature": "works",
+  "main_cpv": {
+   "code": "45232410",
+   "label": "Kanalisationsarbeiten"
+  },
+  "additional_cpv": [],
+  "estimated_value": {
+   "amount": 2110000,
+   "currency": "EUR"
+  },
+  "place_of_performance": {
+   "town": "Hollensiek",
+   "postal_code": "51578",
+   "nuts": "DEA2",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": {
+    "amount": 2110000,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 100
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Hollensiek",
+    "postal_code": "51578",
+    "nuts": "DEA2",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false
+  }
+ ],
+ "deadlines": {
+  "receipt_tenders": "2025-05-05T11:00",
+  "questions": "2025-04-25",
+  "tender_validity_days": 30
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/5b458ec1-219b-4dd3-8cd2-293da9c0c056",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2025-001977",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

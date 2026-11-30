@@ -1,0 +1,123 @@
+{
+ "notice_id": "VPN-2026-005202",
+ "notice_uuid": "b1664492-f621-4760-c70b-2a3369ba0001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "UVgO"
+ },
+ "publication_date": "2026-07-21",
+ "dispatch_date": "2026-07-20",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-112",
+  "name": "Gemeinde Eschsen",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Mühlenweg 138b",
+   "postal_code": "63106",
+   "city": "Eschsen",
+   "nuts": "DE71",
+   "country": "DEU"
+  },
+  "contact_point": "Zentrale Vergabestelle",
+  "contact_name": "Aribert Zänker",
+  "email": "aribert.zaenker@eschsen.example",
+  "phone": "+49 3868 947297",
+  "url": "https://www.eschsen.example"
+ },
+ "procedure": {
+  "id": "b1664492-f621-4760-c70b-2a3369ba54da",
+  "internal_id": "ZV26211",
+  "type": "beschr-tw",
+  "type_label": "Beschränkte Ausschreibung mit Teilnahmewettbewerb",
+  "regime": "UVgO",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Rufbereitschaft Kläranlage Eschsen – Los C – Vg-2026-005",
+  "description": "Störungs- und Notfalldienst rund um die Uhr, 365 Tage, mit Vor-Ort-Einsatz innerhalb von 45 Min.",
+  "nature": "services",
+  "main_cpv": {
+   "code": "65100000",
+   "label": "Wasserverteilung und zugehörige Dienstleistungen"
+  },
+  "additional_cpv": [],
+  "estimated_value": {
+   "amount": 129000,
+   "currency": "EUR"
+  },
+  "place_of_performance": {
+   "town": "Eschsen",
+   "postal_code": "63106",
+   "nuts": "DE71",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": {
+    "amount": 129000,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 60
+    },
+    {
+     "type": "quality",
+     "name": "Qualität des Konzepts",
+     "weight": 40
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Eschsen",
+    "postal_code": "63106",
+    "nuts": "DE71",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false,
+   "candidates": {
+    "min": 3,
+    "max": 6
+   }
+  }
+ ],
+ "deadlines": {
+  "receipt_requests": "2026-08-13T12:00",
+  "questions": "2026-08-03",
+  "tender_validity_days": 30
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/b1664492-f621-4760-c70b-2a3369ba54da",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2026-005202",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ },
+ "additional_information": "Es gelten die vergaberechtlichen Vorschriften in der Fassung des Vergabebeschleunigungsgesetzes (in Kraft seit 01.07.2026). Zur Eignung sind zunächst Eigenerklärungen vorzulegen; Nachweise werden nur von dem Bieter angefordert, der für den Zuschlag vorgesehen ist."
+}

@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2024-004003",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "29",
+ "publication_date": "2024-08-14",
+ "language": "DEU",
+ "related_notice": "VPN-2024-001227",
+ "buyer": {
+  "org_id": "ORG-V-003",
+  "name": "Trink- und Abwasserverband Wendelstedt",
+  "email": "olga.lorch@trink--und-abwasserverband-wendelstedt.example"
+ },
+ "procedure": {
+  "id": "539121d8-2eb1-4e2c-8c8b-c79080db4953",
+  "internal_id": "66.2-2024-0220",
+  "type": "neg-w-call",
+  "type_label": "Verhandlungsverfahren mit Teilnahmewettbewerb"
+ },
+ "contract": {
+  "title": "Aufbereitung Enthärtung Wendelstedt (Objektplanung)",
+  "main_cpv": {
+   "code": "71322000",
+   "label": "Planung von Ingenieurbauwerken (Tiefbau)"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2024-07-23",
+  "tenders_received": 3,
+  "winner": {
+   "org_id": "ORG-C",
+   "name": "Lütkemeier + Brandes Ingenieurgesellschaft mbH",
+   "city": "Hannover",
+   "sme": true
+  },
+  "contract_value": {
+   "amount": 227100.0,
+   "currency": "EUR"
+  }
+ }
+}

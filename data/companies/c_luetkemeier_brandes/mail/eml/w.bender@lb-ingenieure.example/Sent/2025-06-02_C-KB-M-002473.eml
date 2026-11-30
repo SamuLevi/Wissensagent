@@ -1,0 +1,28 @@
+Message-ID: <4dfc0335c5680713.c-kb-m-002473@lb-ingenieure.example>
+Date: Mon, 02 Jun 2025 10:32:00 +0200
+From: Walter Bender <w.bender@lb-ingenieure.example>
+To: Oliver Winter <o.winter@lb-ingenieure.example>
+Subject: Passwortwechsel und VPN-Konfiguration
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hallo Oliver,
+
+im Rahmen des aktuellen Sicherheits-Audits muss das Nutzerpasswort f=C3=BCr d=
+en VPN-Server bis zum 15.06.2025 gem=C3=A4=C3=9F ISO/IEC 27001 ge=C3=A4ndert =
+werden. Bitte f=C3=BChre folgende Schritte durch:
+1. Generiere ein neues Passwort mit mindestens 12 Zeichen, inkl. Gro=C3=9F-/K=
+leinbuchstaben, Ziffern und Sonderzeichen.
+2. Aktualisiere das Passwort im RADIUS-Server (Version 2.5.3) und teste die A=
+uthentifizierung mit einem Test-User.
+3. Dokumentiere die =C3=84nderung im Change-Log (Ticket-Nr. 2025-06-02) und i=
+nformiere das Projektteam.
+Zus=C3=A4tzlich pr=C3=BCfe bitte, ob die aktuelle VPN-Konfiguration (IPsec, A=
+ES-256, SHA-2) den Vorgaben der DIN TS 965 entspricht. Bei Abweichungen bitte=
+ umgehend melden.
+
+Danke f=C3=BCr die zeitnahe Umsetzung.
+
+Viele Gr=C3=BC=C3=9Fe
+Walter

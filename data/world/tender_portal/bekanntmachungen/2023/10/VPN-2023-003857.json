@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2023-003857",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "29",
+ "publication_date": "2023-10-09",
+ "language": "DEU",
+ "related_notice": "VPN-2023-002674",
+ "buyer": {
+  "org_id": "ORG-M-064",
+  "name": "Stadt Grevborn",
+  "email": "ayten.mude@grevborn.example"
+ },
+ "procedure": {
+  "id": "4f00d7ed-213e-4997-c4c4-b76f111c311f",
+  "internal_id": "VgSt-2023-193",
+  "type": "neg-w-call",
+  "type_label": "Verhandlungsverfahren mit Teilnahmewettbewerb"
+ },
+ "contract": {
+  "title": "Kläranlage Grevborn – Anpassung an die Anforderungen der Kommunalabwasserrichtlinie, Planungsleistungen LPH 2-8",
+  "main_cpv": {
+   "code": "71322000",
+   "label": "Planung von Ingenieurbauwerken (Tiefbau)"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2023-09-27",
+  "tenders_received": 8,
+  "winner": {
+   "org_id": "ORG-CC-02",
+   "name": "Aquaplan Nord Ingenieure GmbH",
+   "city": "Dernlage",
+   "sme": true
+  },
+  "contract_value": {
+   "amount": 291000,
+   "currency": "EUR"
+  }
+ }
+}

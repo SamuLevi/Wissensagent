@@ -1,0 +1,53 @@
+Message-ID: <80cf430bf3d69e29.c-kb-m-002333@lb-ingenieure.example>
+Date: Thu, 02 Jan 2025 16:41:00 +0100
+From: Jan-Philipp =?utf-8?q?Kr=C3=B6ger?= <j.kroeger@lb-ingenieure.example>
+To: Leonie Schwertfeger <l.schwertfeger@lb-ingenieure.example>
+Subject: AW: AW: AW: =?utf-8?q?W=C3=A4rmeplanung=3A?= Statusupdate &
+ Datenanalyse
+In-Reply-To: <004cb71af271a414.c-kb-m-002332@lb-ingenieure.example>
+References: <3b27ed83e939f40a.c-kb-m-002330@lb-ingenieure.example>
+ <0961266f5629377d.c-kb-m-002331@lb-ingenieure.example>
+ <004cb71af271a414.c-kb-m-002332@lb-ingenieure.example>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hallo Leonie,
+
+die JSON-Bedingung ist schlau, da hab ich nichts dagegen. Ich passe das Angeb=
+ot dann entsprechend an, wenn die Datenlage sicher ist.=20
+
+Viel Erfolg in den Feiertagen! Ich freue mich auf unser Q1-Update. Und danke,=
+ dass du dir die Zeit f=C3=BCr die Analyse genommen hast. Bist du am 5. Janua=
+r erreichbar?
+
+--=20
+Dr. Jan-Philipp Kr=C3=B6ger
+Leiter W=C3=A4rmeplanung
+L=C3=BCtkemeier + Brandes Ingenieurgesellschaft mbH
+Am Leineufer 17, 30159 Hannover
+Tel. +49 511 338620-15
+j.kroeger@lb-ingenieure.example
+www.lb-ingenieure.example
+
+-----Urspr=C3=BCngliche Nachricht-----
+Von: Leonie Schwertfeger <l.schwertfeger@lb-ingenieure.example>
+Gesendet: 23.12.2024 13:07
+
+> Hi,
+>=20
+> der Log ist korrekt: `status=3D'won'` filtert nur Abschluss.=20
+>=20
+> Familie: Gut. Urlaub: Angemeldet f=C3=BCr Mai.
+>=20
+> Zur Antwort: **Ja**, neues Angebot machen, aber nur bei >90% Vollst=C3=A4nd=
+igkeit der Antragsteller-Daten. Sonst Risiko.
+>=20
+> ```json
+> {
+>   "action": "create_offer",
+>   "condition": "data_completeness > 0.9"
+> }
+> ```
+>=20
+> MfG Leonie

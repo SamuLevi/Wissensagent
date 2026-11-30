@@ -1,0 +1,155 @@
+{
+ "notice_id": "VPN-2026-000552",
+ "notice_uuid": "5feff1c7-eed2-478a-e581-f21d64330001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "17",
+ "legal_basis": {
+  "code": "32014L0025",
+  "national": "SektVO"
+ },
+ "publication_date": "2026-01-28",
+ "dispatch_date": "2026-01-26",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-U-067",
+  "name": "Gemeindewerke Ahnstadt AöR",
+  "legal_type": "pub-undert",
+  "activity": "water",
+  "address": {
+   "street": "Carl-Benz-Straße 59b",
+   "postal_code": "77813",
+   "city": "Ahnstadt",
+   "nuts": "DE13",
+   "country": "DEU"
+  },
+  "contact_point": "Einkauf",
+  "contact_name": "Stefan Gumprich",
+  "email": "stefan.gumprich@gemeindewerke-ahnstadt-aoer.example",
+  "phone": "+49 6122 730260",
+  "url": "https://www.gemeindewerke-ahnstadt-aoer.example"
+ },
+ "procedure": {
+  "id": "5feff1c7-eed2-478a-e581-f21d64337927",
+  "internal_id": "ZV26242",
+  "type": "neg-w-call",
+  "type_label": "Verhandlungsverfahren mit Teilnahmewettbewerb",
+  "regime": "SektVO",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Wasserwerk Ahnstadt: Erneuerung Aufbereitung und Pumpentechnik",
+  "description": "Gegenstand: Objektplanung Ingenieurbauwerke und Technische Ausrüstung (Anlagengruppe 7 verfahrenstechnische Anlagen). Leistungsphasen 1-4 HOAI; beauftragt werden zunächst die LPH 1-4, weitere Leistungsphasen stufenweise. Geplanter Leistungsbeginn: 04/2026.",
+  "nature": "services",
+  "main_cpv": {
+   "code": "71322000",
+   "label": "Planung von Ingenieurbauwerken (Tiefbau)"
+  },
+  "additional_cpv": [
+   {
+    "code": "71800000",
+    "label": "Beratung im Bereich Wasserversorgung und Abfallentsorgung"
+   },
+   {
+    "code": "71320000",
+    "label": "Planungsleistungen im Bauwesen"
+   }
+  ],
+  "estimated_value": {
+   "amount": 436000,
+   "currency": "EUR"
+  },
+  "place_of_performance": {
+   "town": "Ahnstadt",
+   "postal_code": "77813",
+   "nuts": "DE13",
+   "country": "DEU"
+  },
+  "duration": {
+   "start": "2026-04-25",
+   "months": 30
+  }
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": {
+    "amount": 436000,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Honorar",
+     "weight": 25
+    },
+    {
+     "type": "quality",
+     "name": "Projektorganisation und Methodik der Auftragsdurchführung",
+     "weight": 10
+    },
+    {
+     "type": "quality",
+     "name": "Präsentation und Verhandlungsgespräch",
+     "weight": 65
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eintragung in das Berufs- oder Handelsregister bzw. Nachweis der Berufszulassung; Eigenerklärung zu Ausschlussgründen nach §§ 123, 124 GWB."
+    },
+    {
+     "type": "ef-stand",
+     "description": "Berufshaftpflichtversicherung mit Deckungssummen von mindestens 1.500.000 € für Personenschäden und 2.000.000 € für sonstige Schäden (Sach- und Vermögensschäden), mindestens zweifach maximiert pro Versicherungsjahr. Liegt die Deckung derzeit niedriger, genügt die Erklärung eines Versicherers, im Auftragsfall eine entsprechende Versicherung abzuschließen."
+    },
+    {
+     "type": "tp-abil",
+     "description": "Technische Leistungsfähigkeit: mindestens 1 vergleichbare Referenz(en) „Planung Wasserwerke/Aufbereitungsanlagen“ mit mindestens 10000 m³/d, deren Leistungen innerhalb der letzten 3 Jahre vor Ablauf der Bewerbungsfrist abgeschlossen wurden (Referenzblatt mit Ansprechpartner des Auftraggebers)."
+    },
+    {
+     "type": "tp-abil",
+     "description": "Projektleitung: Mitglied einer Ingenieurkammer als Beratende/r Ingenieur/in."
+    },
+    {
+     "type": "tp-abil",
+     "description": "Büro oder Niederlassung mit fachkundigem Personal im Umkreis von höchstens 60 km um den Erfüllungsort (Präsenz bei Terminen vor Ort binnen kurzer Frist)."
+    }
+   ],
+   "place_of_performance": {
+    "town": "Ahnstadt",
+    "postal_code": "77813",
+    "nuts": "DE13",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false,
+   "candidates": {
+    "min": 3,
+    "max": 6
+   }
+  }
+ ],
+ "deadlines": {
+  "receipt_requests": "2026-02-27T12:00",
+  "questions": "2026-02-20",
+  "tender_validity_days": 90
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/5feff1c7-eed2-478a-e581-f21d64337927",
+  "languages": [
+   "DEU"
+  ],
+  "form": "elektronisch über die Vergabeplattform"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2026-000552",
+  "restricted": false
+ },
+ "review": {
+  "body": "Vergabekammer Baden-Württemberg, Karlsruhe"
+ }
+}

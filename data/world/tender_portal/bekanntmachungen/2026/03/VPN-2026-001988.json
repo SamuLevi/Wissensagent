@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2026-001988",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "E4",
+ "publication_date": "2026-03-23",
+ "language": "DEU",
+ "related_notice": "VPN-2026-000060",
+ "buyer": {
+  "org_id": "ORG-U-044",
+  "name": "Gemeindewerke Hammstedt AöR",
+  "email": "kordula.scholz@gemeindewerke-hammstedt-aoer.example"
+ },
+ "procedure": {
+  "id": "cfa4f6b5-e29f-4ed3-94a3-da0dde9fe24d",
+  "internal_id": "V 258/2026",
+  "type": "beschr-tw",
+  "type_label": "Beschränkte Ausschreibung mit Teilnahmewettbewerb"
+ },
+ "contract": {
+  "title": "Regenwasserkanal Hammstedt – Los 2 – Vg-2026-015",
+  "main_cpv": {
+   "code": "45232410",
+   "label": "Kanalisationsarbeiten"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2026-02-28",
+  "tenders_received": 3,
+  "winner": {
+   "org_id": "ORG-C_OPS-F-T197",
+   "name": "Albers Tiefbau e.K.",
+   "city": "Hammstedt",
+   "sme": true
+  },
+  "contract_value": {
+   "amount": 185000,
+   "currency": "EUR"
+  }
+ }
+}

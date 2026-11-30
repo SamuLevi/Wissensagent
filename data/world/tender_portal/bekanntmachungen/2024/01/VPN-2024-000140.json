@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2024-000140",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "E4",
+ "publication_date": "2024-01-08",
+ "language": "DEU",
+ "related_notice": "VPN-2023-003598",
+ "buyer": {
+  "org_id": "ORG-M-056",
+  "name": "Gemeinde Lemfurt",
+  "email": "raimund.hahn@lemfurt.example"
+ },
+ "procedure": {
+  "id": "1ab9ed64-c306-4c65-a4f2-e7c3566fe5e4",
+  "internal_id": "WV-2023-13",
+  "type": "oeff",
+  "type_label": "Öffentliche Ausschreibung"
+ },
+ "contract": {
+  "title": "Vergabe 2023-21 – Server-Hardware für Datenarchiv, Los 2, Archivgebäude Lemfurt",
+  "main_cpv": {
+   "code": "30213000",
+   "label": "Personalcomputer"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2023-12-31",
+  "tenders_received": 7,
+  "winner": {
+   "org_id": "ORG-C_OPS-F-T272",
+   "name": "Wolters IT-Systemhaus GmbH",
+   "city": "Lemfurt",
+   "sme": true
+  },
+  "contract_value": {
+   "amount": 66400,
+   "currency": "EUR"
+  }
+ }
+}

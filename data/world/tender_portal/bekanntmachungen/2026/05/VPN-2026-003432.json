@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2026-003432",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "E4",
+ "publication_date": "2026-05-18",
+ "language": "DEU",
+ "related_notice": "VPN-2026-000407",
+ "buyer": {
+  "org_id": "ORG-M-048",
+  "name": "Stadt Elsstedt",
+  "email": "r.koch-ii@elsstedt.example"
+ },
+ "procedure": {
+  "id": "8c3d246e-4a6d-4d46-d509-4dff864fc07d",
+  "internal_id": "VgSt-2026-159",
+  "type": "verh-tw",
+  "type_label": "Verhandlungsvergabe mit Teilnahmewettbewerb"
+ },
+ "contract": {
+  "title": "Ertüchtigung Regenrückhaltebecken und Regenklärbecken Elsstedt",
+  "main_cpv": {
+   "code": "71322000",
+   "label": "Planung von Ingenieurbauwerken (Tiefbau)"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2026-04-25",
+  "tenders_received": 2,
+  "winner": {
+   "org_id": "ORG-C_OPS-IB-T056",
+   "name": "Ingenieurbüro Ebeling & Tebbe",
+   "city": "Elsstedt",
+   "sme": true
+  },
+  "contract_value": {
+   "amount": 26800,
+   "currency": "EUR"
+  }
+ }
+}

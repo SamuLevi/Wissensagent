@@ -1,0 +1,117 @@
+{
+ "notice_id": "VPN-2024-005134",
+ "notice_uuid": "db6940f3-3201-4815-8d19-c01dd12a0001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "UVgO"
+ },
+ "publication_date": "2024-10-15",
+ "dispatch_date": "2024-10-12",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-099",
+  "name": "Stadt Eschburg",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Werkstraße 45a",
+   "postal_code": "32255",
+   "city": "Eschburg",
+   "nuts": "DEA4",
+   "country": "DEU"
+  },
+  "contact_point": "Zentrale Vergabestelle",
+  "contact_name": "Marisa Neuschäfer",
+  "email": "marisa.neuschaefer@eschburg.example",
+  "phone": "+49 3320 224236",
+  "url": "https://www.eschburg.example"
+ },
+ "procedure": {
+  "id": "db6940f3-3201-4815-8d19-c01dd12ad438",
+  "internal_id": "66.1-2024-0260",
+  "type": "oeff",
+  "type_label": "Öffentliche Ausschreibung",
+  "regime": "UVgO",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Los 2 – Stadtmobiliar: Sitzgruppen und Pavillons Eschburg 2024",
+  "description": "Errichtung von 6 Sitzgruppen und 2 offenen Pavillons, Fertigstellung bis zum 31.10.2024.",
+  "nature": "supplies",
+  "main_cpv": {
+   "code": "37535200",
+   "label": "Spielplatzausrüstung"
+  },
+  "additional_cpv": [
+   {
+    "code": "37440000",
+    "label": "Fitnessgeräte"
+   }
+  ],
+  "estimated_value": null,
+  "place_of_performance": {
+   "town": "Eschburg",
+   "postal_code": "32255",
+   "nuts": "DEA4",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": null,
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 70
+    },
+    {
+     "type": "quality",
+     "name": "Qualifikation des eingesetzten Personals",
+     "weight": 30
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Eschburg",
+    "postal_code": "32255",
+    "nuts": "DEA4",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false
+  }
+ ],
+ "deadlines": {
+  "receipt_tenders": "2024-11-07T11:00",
+  "questions": "2024-10-28",
+  "tender_validity_days": 30
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/db6940f3-3201-4815-8d19-c01dd12ad438",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2024-005134",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

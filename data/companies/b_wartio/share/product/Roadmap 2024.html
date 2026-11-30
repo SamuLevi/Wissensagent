@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Roadmap 2024</title><meta name="author" content="Sofia Marquardt"><meta name="generator" content="Kolibri Webdienst">
+<meta name="dcterms.created" content="2024-01-15T00:00:00"><meta name="dcterms.modified" content="2024-01-15T00:00:00">
+
+<style>
+:root { --accent: #0F6E73; } * { box-sizing: border-box; }
+body { margin: 0; background: #f6f6f4; color: #252a2e; font: 16px/1.6 "Asap",sans-serif; }
+header { background: white; border-top: 5px solid var(--accent); border-bottom: 1px solid #ddd; padding: 22px max(24px, calc((100vw - 1100px)/2)); }
+header img { max-width: 240px; max-height: 58px; } header a { color: var(--accent); font-size: 22px; text-decoration: none; }
+.shell { max-width: 1100px; margin: 28px auto; display: grid; grid-template-columns: 230px minmax(0,1fr); gap: 32px; padding: 0 24px; }
+nav { align-self: start; border-left: 3px solid var(--accent); padding-left: 16px; }
+nav a { display: block; margin-bottom: 12px;font-size: 14px; }
+main { background: white; padding: 30px 38px; min-width: 0; border: 1px solid #e4e5e3; }
+h1,h2,h3 { line-height: 1.25; color: var(--accent); } h1 { font-size: 32px; } h2 { margin-top: 32px; font-size: 23px; }
+a { color: var(--accent); } img { max-width: 100%; } table { width:100%; border-collapse: collapse; font-size: 14px; }
+td,th { border-bottom: 1px solid #d6d9d9; padding: 10px; text-align: left; } th { background: #eef2f1; } tr:nth-child(even) { background: #f8f9f8; }
+pre { overflow:auto; padding:18px; background:#f2f4f5; } code { font-family:'DejaVu Sans Mono',monospace; }
+footer { max-width: 1050px; margin: 24px auto; padding: 18px 24px; font-size: 12px; color: #666; border-top: 1px solid #ddd; }
+.breadcrumbs { max-width: 1050px; margin: 18px auto 0; padding: 0 24px; font-size: 13px; color: #67727b; }
+.edited { border-bottom: 1px solid #e4e5e3; padding-bottom: 12px; margin-bottom: 22px; font-size: 12px; color: #68727a; }
+
+body { background: #eef1f4; }
+header { border-top: none; padding-top: 16px; padding-bottom: 16px; background: #26394b; color: white; font-weight: bold; }
+header a { color: white; font-size: 19px; }
+nav { border-left: none; padding: 14px; background: #e6ebef; }
+main { border-radius: 3px; }
+
+.archive-banner { font: 12px/1.4 monospace; background: #fff8d6; color: #4a4a4a; border-bottom: 1px solid #e0d38a; padding: 6px 12px; }
+.applies { display: inline-block; font-size: 12px; color: #555; border: 1px solid #ccc; border-radius: 10px; padding: 1px 9px; margin-bottom: 10px; }
+@media(max-width:750px) { .shell { display:block; } nav { margin-bottom:20px; } main { padding:20px; } }
+</style></head><body>
+<header><a href="PRD - Customer portal.html">Wartio Handbook</a></header>
+<div class="breadcrumbs" aria-label="Folder path">share / product</div>
+<div class="shell"><nav aria-label="Pages in this folder"><a href="PRD - Customer portal.html">PRD – Customer Portal</a><a href="PRD - Offline sync v2.html">PRD – Offline Sync v2</a><a href="Release process.html">Release Process</a><a href="Roadmap 2023 H2.html">Roadmap 2023 H2</a><a href="Roadmap 2024.html">Roadmap 2024</a><a href="Roadmap 2025.html">Roadmap 2025</a><a href="Roadmap 2026.html">Roadmap 2026</a></nav><main><div class="edited">Last edited by Sofia Marquardt on 2024-01-15</div><h1>Roadmap 2024</h1> <p><em>Date:</em> 2024-01-15<br> <em>Author:</em> Sofia Marquardt  </p> <hr> <h2>Overview</h2> <p>This page outlines the product roadmap for the remainder of 2024. It captures the major feature releases that have been scoped, the items that are explicitly <strong>not</strong> planned, and a short list of ideas we are keeping on the radar for 2025.  </p> <hr> <h2>Quarterly Milestones</h2> <table> <thead> <tr> <th>Quarter</th> <th>Version</th> <th>Feature(s)</th> <th>Target month</th> <th>Status</th> </tr> </thead> <tbody> <tr> <td>Q1 2024</td> <td>4.0</td> <td>Per-site permission model<br>OIDC SSO integration</td> <td>February</td> <td>✅ Planned</td> </tr> <tr> <td>Q2 2024</td> <td>4.2</td> <td>Reporting v2<br>CSV export for reports</td> <td>May</td> <td>✅ Planned</td> </tr> <tr> <td>Q3 2024</td> <td>4.4</td> <td><strong>Connect</strong> alarm-rules editor<br>Firmware 2.0</td> <td>September</td> <td>✅ Planned</td> </tr> <tr> <td>Q4 2024</td> <td>–</td> <td>Offline sync v2 for mobile app<br>API v2 with webhooks</td> <td>–</td> <td>✅ Planned</td> </tr> </tbody> </table> <blockquote> <p><strong>Note:</strong> All dates are target months; exact release weeks will be refined in the corresponding sprint planning sessions.  </p> </blockquote> <hr> <h2>Not Planned (at least for 2024)</h2> <ul> <li><strong>SAML</strong> – OIDC covers the majority of IdPs we need to support.  </li> <li><strong>SCIM</strong> – No current demand from our enterprise customers.  </li> <li><strong>Custom roles</strong> – The per-site permission model introduced in 4.0 already provides the flexibility we need.  </li> </ul> <p>These items are documented in the <em>Feature Request backlog</em> and will be revisited if a strong business case emerges.  </p> <hr> <h2>Ideas for 2025 (Long-term vision)</h2> <table> <thead> <tr> <th>Idea</th> <th>Description</th> <th>Owner (tentative)</th> <th>Status</th> </tr> </thead> <tbody> <tr> <td>Customer portal for our customers’ customers</td> <td>A self-service portal that lets end-users (the customers of our customers) view tickets, request service, and track SLA compliance.</td> <td>Product Team</td> <td>💡 Idea</td> </tr> <tr> <td>Checklist templates marketplace</td> <td>A marketplace where users can share, buy, or sell pre-built service-checklist templates.</td> <td>UX/Design</td> <td>💡 Idea</td> </tr> </tbody> </table> <blockquote> <p><strong>TODO:</strong> Schedule a discovery workshop in Q4 2024 to evaluate feasibility and required effort for the 2025 ideas.  </p> </blockquote> <hr> <h2>Open Items &amp; Next Steps</h2> <ul> <li><strong>Q1 2024:</strong> Finalise OIDC provider list and update the authentication docs.  </li> <li><strong>Q2 2024:</strong> Define CSV schema and create sample export files for QA.  </li> <li><strong>Q3 2024:</strong> Prototype the alarm-rules editor UI; gather feedback from the field-service team.  </li> <li><strong>Q4 2024:</strong> Draft API v2 specification and outline webhook event types.  </li> </ul> <hr> <p><em>Owner:</em> Sofia Marquardt<br> <em>Last edited:</em> 2024-01-15  </p></main></div>
+
+</body></html>

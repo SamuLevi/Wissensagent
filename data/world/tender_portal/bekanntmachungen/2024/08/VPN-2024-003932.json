@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2024-003932",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "E4",
+ "publication_date": "2024-08-08",
+ "language": "DEU",
+ "related_notice": "VPN-2024-002182",
+ "buyer": {
+  "org_id": "ORG-M-035",
+  "name": "Gemeinde Ilmholz",
+  "email": "cosimo.nette@ilmholz.example"
+ },
+ "procedure": {
+  "id": "36e9351c-3a4f-4f8f-db08-e586c50d6fe2",
+  "internal_id": "2024/231-V",
+  "type": "interesse",
+  "type_label": "Verhandlungsvergabe – Aufforderung zur Interessenbekundung"
+ },
+ "contract": {
+  "title": "Vergabe 2024/01 – Machbarkeitsstudie für ein Wärmenetz, Los 1, Ilmholz",
+  "main_cpv": {
+   "code": "71314000",
+   "label": "Energie und zugehörige Leistungen"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2024-07-31",
+  "tenders_received": 5,
+  "winner": {
+   "org_id": "ORG-C_OPS-IB-T031",
+   "name": "Ingenieurbüro Stuckenberg",
+   "city": "Ilmholz",
+   "sme": true
+  },
+  "contract_value": {
+   "amount": 149000,
+   "currency": "EUR"
+  }
+ }
+}

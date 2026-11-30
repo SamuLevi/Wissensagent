@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2026-003787",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "E4",
+ "publication_date": "2026-05-29",
+ "language": "DEU",
+ "related_notice": "VPN-2026-001060",
+ "buyer": {
+  "org_id": "ORG-M-141",
+  "name": "Gemeinde Tierode",
+  "email": "selim.gutknecht@tierode.example"
+ },
+ "procedure": {
+  "id": "3c6b87df-fde9-4ab2-b337-3a6240a8940e",
+  "internal_id": "Az. 60-035/2026",
+  "type": "interesse",
+  "type_label": "Verhandlungsvergabe – Aufforderung zur Interessenbekundung"
+ },
+ "contract": {
+  "title": "Vergabe 2026-015 – Feuerwehrhaus Ausbau, Los 2, Ringstraße, Tierode",
+  "main_cpv": {
+   "code": "71221000",
+   "label": "Dienstleistungen von Architekturbüros für Gebäude"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2026-05-14",
+  "tenders_received": 9,
+  "winner": {
+   "org_id": "ORG-C_OPS-F-T1218",
+   "name": "Dreyer Architekten GmbH",
+   "city": "Tierode",
+   "sme": true
+  },
+  "contract_value": {
+   "amount": 100000,
+   "currency": "EUR"
+  }
+ }
+}

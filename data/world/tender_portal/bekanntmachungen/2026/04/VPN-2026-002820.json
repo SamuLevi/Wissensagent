@@ -1,0 +1,113 @@
+{
+ "notice_id": "VPN-2026-002820",
+ "notice_uuid": "6d56dca9-10de-432f-f7b4-be248f270001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "VOB/A"
+ },
+ "publication_date": "2026-04-24",
+ "dispatch_date": "2026-04-21",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-049",
+  "name": "Gemeinde Grevburg",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Am Bauhof 55a",
+   "postal_code": "76833",
+   "city": "Grevburg",
+   "nuts": "DE12",
+   "country": "DEU"
+  },
+  "contact_point": "Bauamt, Sachgebiet Tiefbau",
+  "contact_name": "Bernd-Dieter Neuschäfer",
+  "email": "bernd-dieter.neuschaefer@grevburg.example",
+  "phone": "+49 9529 527234",
+  "url": "https://www.grevburg.example"
+ },
+ "procedure": {
+  "id": "6d56dca9-10de-432f-f7b4-be248f270294",
+  "internal_id": "66.3-2026-0080",
+  "type": "oeff",
+  "type_label": "Öffentliche Ausschreibung",
+  "regime": "VOB/A",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Los 6 – Breitbandausbau – Tiefbau, Südwest Grevburg – Vg-2026-20",
+  "description": "Verlegung von 3,1 km Glasfaserkabel, einschließlich Tiefbausicherung, Ausführungszeitraum Q4 2026.",
+  "nature": "works",
+  "main_cpv": {
+   "code": "45231600",
+   "label": "Bauarbeiten für Kommunikationsleitungen"
+  },
+  "additional_cpv": [],
+  "estimated_value": {
+   "amount": 723000,
+   "currency": "EUR"
+  },
+  "place_of_performance": {
+   "town": "Grevburg",
+   "postal_code": "76833",
+   "nuts": "DE12",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": {
+    "amount": 723000,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 100
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Grevburg",
+    "postal_code": "76833",
+    "nuts": "DE12",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false
+  }
+ ],
+ "deadlines": {
+  "receipt_tenders": "2026-05-15T11:30",
+  "questions": "2026-05-08",
+  "tender_validity_days": 45
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/6d56dca9-10de-432f-f7b4-be248f270294",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2026-002820",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

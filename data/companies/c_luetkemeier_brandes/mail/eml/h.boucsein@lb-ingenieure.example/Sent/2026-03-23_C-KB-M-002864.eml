@@ -1,0 +1,64 @@
+Message-ID: <a8b976ad890e0aef.c-kb-m-002864@lb-ingenieure.example>
+Date: Mon, 23 Mar 2026 13:00:00 +0100
+From: Hanns Boucsein <h.boucsein@lb-ingenieure.example>
+To: Matthias Tegeler <m.tegeler@lb-ingenieure.example>
+Subject: AW: =?utf-8?q?Standort=C3=BCbergreifende?= Teamrunde
+In-Reply-To: <6ff956063a51ec00.c-kb-m-002863@lb-ingenieure.example>
+References: <6ff956063a51ec00.c-kb-m-002863@lb-ingenieure.example>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hi Matthias,
+
+danke f=C3=BCr die Einladung. F=C3=BCr den 25. M=C3=A4rz passt das f=C3=BCr m=
+ich, allerdings habe ich am selben Tag eine Baustelleninspektion in K=C3=B6ln=
+. Ich schlage vor, wir nutzen eine Live-Stream-Option, damit ich trotzdem tei=
+lnehmen kann.
+
+Ein weiteres Thema: die Integration der Bau-APIs. Wir ben=C3=B6tigen klare En=
+dpunkte, bevor wir die Tool-Debatte starten. Hier ein kurzer =C3=9Cberblick:
+```
+API-Endpoint: /build/status
+Method: GET
+Response: {
+  "status": "ok",
+  "progress": 0.73
+}
+```
+Bitte gebt mir Bescheid, ob das passt.
+
+Viele Gr=C3=BC=C3=9Fe,
+Hanns
+
+-----Urspr=C3=BCngliche Nachricht-----
+Von: Matthias Tegeler <m.tegeler@lb-ingenieure.example>
+Gesendet: 23.03.2026 11:29
+
+> Hallo Hanns,
+>=20
+> wie bereits in unserem letzten Call kurz angedeutet, plane ich die standort=
+=C3=BCbergreifende Teamrunde f=C3=BCr den **25.03.2026**. Ziel: Prozessablauf=
+ harmonisieren, Tool-Auswahl finalisieren und die n=C3=A4chste Phase der Proj=
+ektplanung einleiten.
+>=20
+> Agenda:
+> 1. Kick-off (5 Min) =E2=80=93 kurze Vorstellung der Ziele
+> 2. Status-Update Bielefeld (10 Min) =E2=80=93=20
+> ```markdown
+> - Fertigstellung 1.1.3: abgeschlossen
+> - Offene Punkte: Schnittstellen zu BSC
+> ```
+> 3. Status-Update Bonn (10 Min) =E2=80=93=20
+> ```log
+> [2026-03-01 14:32] Projektstatus: 68% abgeschlossen
+> [2026-03-01 14:35] Offene Aufgaben: 3
+> ```
+> 4. Tool-Debatte: Aufgabenliste vs. Azure DevOps (15 Min)
+> 5. Next-Steps & Verantwortlichkeiten (10 Min)
+>=20
+> Bitte bringt eure aktuellen Reports und ggf. Fragen mit. Ich werde die Einl=
+adung mit Outlook senden, sobald ich die finalen Details gekl=C3=A4rt habe.
+>=20
+> Beste Gr=C3=BC=C3=9Fe,
+> Matthias

@@ -1,0 +1,123 @@
+{
+ "notice_id": "VPN-2025-005414",
+ "notice_uuid": "d1210d0f-4b84-4ecb-a314-c8d470bd0001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "16",
+ "legal_basis": {
+  "code": "32014L0024",
+  "national": "VgV"
+ },
+ "publication_date": "2025-10-07",
+ "dispatch_date": "2025-10-04",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-020",
+  "name": "Gemeinde Bretdorf",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Mühlenweg 75",
+   "postal_code": "19399",
+   "city": "Bretdorf",
+   "nuts": "DE40",
+   "country": "DEU"
+  },
+  "contact_point": "Bauamt, Sachgebiet Tiefbau",
+  "contact_name": "Flora Trommler",
+  "email": "flora.trommler@bretdorf.example",
+  "phone": "+49 2328 880926",
+  "url": "https://www.bretdorf.example"
+ },
+ "procedure": {
+  "id": "d1210d0f-4b84-4ecb-a314-c8d470bde672",
+  "internal_id": "2025/200-V",
+  "type": "open",
+  "type_label": "Offenes Verfahren",
+  "regime": "VgV",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Los 5 – Betreuung von Flüchtlingsunterkunft „Sonnenschein\" Bretdorf – 2025-09",
+  "description": "Bereitstellung von sozialpädagogischen Fachkräften, 6 Stunden/Tag, für 150 Bewohner, Laufzeit 01.05.2025 bis 31.10.2025.",
+  "nature": "services",
+  "main_cpv": {
+   "code": "85312000",
+   "label": "Sozialfürsorgeleistungen"
+  },
+  "additional_cpv": [
+   {
+    "code": "80400000",
+    "label": "Erwachsenenbildung"
+   }
+  ],
+  "estimated_value": {
+   "amount": 773000,
+   "currency": "EUR"
+  },
+  "place_of_performance": {
+   "town": "Bretdorf",
+   "postal_code": "19399",
+   "nuts": "DE40",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": {
+    "amount": 773000,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 50
+    },
+    {
+     "type": "quality",
+     "name": "Qualität des Konzepts",
+     "weight": 50
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Bretdorf",
+    "postal_code": "19399",
+    "nuts": "DE40",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false
+  }
+ ],
+ "deadlines": {
+  "receipt_tenders": "2025-11-07T10:00",
+  "questions": "2025-10-30",
+  "tender_validity_days": 30
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/d1210d0f-4b84-4ecb-a314-c8d470bde672",
+  "languages": [
+   "DEU"
+  ],
+  "form": "elektronisch über die Vergabeplattform"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2025-005414",
+  "restricted": false
+ },
+ "review": {
+  "body": "Vergabekammer des Landes Brandenburg, Potsdam"
+ }
+}

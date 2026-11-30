@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2025-001373",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "E4",
+ "publication_date": "2025-03-14",
+ "language": "DEU",
+ "related_notice": "VPN-2024-006218",
+ "buyer": {
+  "org_id": "ORG-M-004",
+  "name": "Gemeinde Trebstedt",
+  "email": "k.froehlich@trebstedt.example"
+ },
+ "procedure": {
+  "id": "d8a660dc-5667-4a4e-d20b-d234e388d826",
+  "internal_id": "66.2-2024-0126",
+  "type": "verh-tw",
+  "type_label": "Verhandlungsvergabe mit Teilnahmewettbewerb"
+ },
+ "contract": {
+  "title": "Objektplanung Kanalbau – Erschließung Baugebiet Am Sonnenhang, Trebstedt",
+  "main_cpv": {
+   "code": "71322000",
+   "label": "Planung von Ingenieurbauwerken (Tiefbau)"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2025-03-01",
+  "tenders_received": 6,
+  "winner": {
+   "org_id": "ORG-CC-02",
+   "name": "Aquaplan Nord Ingenieure GmbH",
+   "city": "Dernlage",
+   "sme": true
+  },
+  "contract_value": {
+   "amount": 103000,
+   "currency": "EUR"
+  }
+ }
+}

@@ -1,0 +1,118 @@
+{
+ "notice_id": "VPN-2025-002833",
+ "notice_uuid": "ef7a9bd5-7053-4993-f031-2ef36ea20001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "UVgO"
+ },
+ "publication_date": "2025-05-23",
+ "dispatch_date": "2025-05-20",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-140",
+  "name": "Gemeinde Fellmünde",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Kirchstraße 81",
+   "postal_code": "38667",
+   "city": "Fellmünde",
+   "nuts": "DE91",
+   "country": "DEU"
+  },
+  "contact_point": "Bauamt, Sachgebiet Tiefbau",
+  "contact_name": "Diethelm Heinz",
+  "email": "diethelm.heinz@fellmuende.example",
+  "phone": "+49 2692 765212",
+  "url": "https://www.fellmuende.example"
+ },
+ "procedure": {
+  "id": "ef7a9bd5-7053-4993-f031-2ef36ea26c4d",
+  "internal_id": "2025/242-V",
+  "type": "oeff",
+  "type_label": "Öffentliche Ausschreibung",
+  "regime": "UVgO",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Los 5 – Ersatzpumpen, Vergabe 2025/010, Industriepark Fellmünde",
+  "description": "Lieferung von 20 modularen Ersatzpumpen, Montage innerhalb von 45 Tagen nach Auftragsvergabe.",
+  "nature": "supplies",
+  "main_cpv": {
+   "code": "42122000",
+   "label": "Pumpen"
+  },
+  "additional_cpv": [],
+  "estimated_value": {
+   "amount": 131000,
+   "currency": "EUR"
+  },
+  "place_of_performance": {
+   "town": "Fellmünde",
+   "postal_code": "38667",
+   "nuts": "DE91",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": {
+    "amount": 131000,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 60
+    },
+    {
+     "type": "quality",
+     "name": "Qualität des Konzepts",
+     "weight": 40
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Fellmünde",
+    "postal_code": "38667",
+    "nuts": "DE91",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false
+  }
+ ],
+ "deadlines": {
+  "receipt_tenders": "2025-06-16T11:30",
+  "questions": "2025-06-06",
+  "tender_validity_days": 60
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/ef7a9bd5-7053-4993-f031-2ef36ea26c4d",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2025-002833",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

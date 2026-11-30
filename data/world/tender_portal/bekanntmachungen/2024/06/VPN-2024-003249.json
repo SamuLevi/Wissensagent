@@ -1,0 +1,112 @@
+{
+ "notice_id": "VPN-2024-003249",
+ "notice_uuid": "6dcc642c-3219-480d-ec23-7905b1600001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "UVgO"
+ },
+ "publication_date": "2024-06-27",
+ "dispatch_date": "2024-06-26",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-015",
+  "name": "Gemeinde Lohmingen",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Gewerbering 44a",
+   "postal_code": "25551",
+   "city": "Lohmingen",
+   "nuts": "DEF0",
+   "country": "DEU"
+  },
+  "contact_point": "Zentrale Vergabestelle",
+  "contact_name": "Hülya Zorbach",
+  "email": "huelya.zorbach@lohmingen.example",
+  "phone": "+49 7791 86492",
+  "url": "https://www.lohmingen.example"
+ },
+ "procedure": {
+  "id": "6dcc642c-3219-480d-ec23-7905b1605428",
+  "internal_id": "66.3-2024-0217",
+  "type": "oeff",
+  "type_label": "Öffentliche Ausschreibung",
+  "regime": "UVgO",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Werbemittel – Plakate für Bauprojekte – Los D – Lohmingen 2024",
+  "description": "Herstellung von 1.200 großformatigen Plakaten (A1) zur Bewerbung laufender Infrastrukturprojekte.",
+  "nature": "services",
+  "main_cpv": {
+   "code": "79800000",
+   "label": "Druckereidienste"
+  },
+  "additional_cpv": [],
+  "estimated_value": null,
+  "place_of_performance": {
+   "town": "Lohmingen",
+   "postal_code": "25551",
+   "nuts": "DEF0",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": null,
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 80
+    },
+    {
+     "type": "quality",
+     "name": "Lieferzeit und Service",
+     "weight": 20
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Lohmingen",
+    "postal_code": "25551",
+    "nuts": "DEF0",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false
+  }
+ ],
+ "deadlines": {
+  "receipt_tenders": "2024-07-22T10:00",
+  "questions": "2024-07-12",
+  "tender_validity_days": 60
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/6dcc642c-3219-480d-ec23-7905b1605428",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2024-003249",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

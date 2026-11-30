@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2024-003359",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "29",
+ "publication_date": "2024-07-08",
+ "language": "DEU",
+ "related_notice": "VPN-2024-000509",
+ "buyer": {
+  "org_id": "ORG-U-082",
+  "name": "Gemeindewerke Elsrode AöR",
+  "email": "aloys.geisler@gemeindewerke-elsrode-aoer.example"
+ },
+ "procedure": {
+  "id": "cf1d259d-be6c-4300-e539-5fe0f782af4a",
+  "internal_id": "Az. 60-214/2024",
+  "type": "neg-w-call",
+  "type_label": "Verhandlungsverfahren mit Teilnahmewettbewerb"
+ },
+ "contract": {
+  "title": "Vergabenummer 2024-008 – Rathaus-Erweiterung, Los IV, Bahnhofplatz, Elsrode",
+  "main_cpv": {
+   "code": "71221000",
+   "label": "Dienstleistungen von Architekturbüros für Gebäude"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2024-06-20",
+  "tenders_received": 1,
+  "winner": {
+   "org_id": "ORG-C_OPS-F-T406",
+   "name": "Brinkmann Architekten GmbH",
+   "city": "Elsrode",
+   "sme": true
+  },
+  "contract_value": {
+   "amount": 305000,
+   "currency": "EUR"
+  }
+ }
+}

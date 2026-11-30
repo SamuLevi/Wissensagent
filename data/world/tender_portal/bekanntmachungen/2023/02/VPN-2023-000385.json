@@ -1,0 +1,107 @@
+{
+ "notice_id": "VPN-2023-000385",
+ "notice_uuid": "4899af62-3ac3-4e94-e8e4-951444490001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "VOB/A"
+ },
+ "publication_date": "2023-02-06",
+ "dispatch_date": "2023-02-05",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-094",
+  "name": "Stadt Holllage",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Dieselstraße 101",
+   "postal_code": "38379",
+   "city": "Holllage",
+   "nuts": "DE91",
+   "country": "DEU"
+  },
+  "contact_point": "Zentrale Vergabestelle",
+  "contact_name": "Eckart Heinrich",
+  "email": "eckart.heinrich@holllage.example",
+  "phone": "+49 3843 35175",
+  "url": "https://www.holllage.example"
+ },
+ "procedure": {
+  "id": "4899af62-3ac3-4e94-e8e4-951444493330",
+  "internal_id": "66.2-2023-0068",
+  "type": "oeff",
+  "type_label": "Öffentliche Ausschreibung",
+  "regime": "VOB/A",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Rohbau Feuerwehrgerätehaus Holllage – Bauabschnitt 2, Vg. 2023/134, Los F",
+  "description": "Aufstockung um 2 000 m² Nutzfläche, Stahlbetonrahmen, Ausführungszeit 9 Monate.",
+  "nature": "works",
+  "main_cpv": {
+   "code": "45210000",
+   "label": "Bauleistungen im Hochbau"
+  },
+  "additional_cpv": [],
+  "estimated_value": null,
+  "place_of_performance": {
+   "town": "Holllage",
+   "postal_code": "38379",
+   "nuts": "DE91",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": null,
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 100
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Holllage",
+    "postal_code": "38379",
+    "nuts": "DE91",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false
+  }
+ ],
+ "deadlines": {
+  "receipt_tenders": "2023-03-06T11:30",
+  "questions": "2023-02-27",
+  "tender_validity_days": 45
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/4899af62-3ac3-4e94-e8e4-951444493330",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2023-000385",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

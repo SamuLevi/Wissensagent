@@ -1,0 +1,127 @@
+{
+ "notice_id": "VPN-2025-000340",
+ "notice_uuid": "f8ce7177-0061-4476-9876-99f808700001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "UVgO"
+ },
+ "publication_date": "2025-01-21",
+ "dispatch_date": "2025-01-20",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-044",
+  "name": "Gemeinde Hammstedt",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Kirchstraße 79",
+   "postal_code": "31629",
+   "city": "Hammstedt",
+   "nuts": "DE92",
+   "country": "DEU"
+  },
+  "contact_point": "Zentrale Vergabestelle",
+  "contact_name": "Hassan Rogner",
+  "email": "h.rogner@hammstedt.example",
+  "phone": "+49 3412 879329",
+  "url": "https://www.hammstedt.example"
+ },
+ "procedure": {
+  "id": "f8ce7177-0061-4476-9876-99f80870ea7f",
+  "internal_id": "VgSt-2025-010",
+  "type": "verh-tw",
+  "type_label": "Verhandlungsvergabe mit Teilnahmewettbewerb",
+  "regime": "UVgO",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Vergabe Nr. 2025/01 – Los 1 – Heizungsplanung Grundschule Hammstedt",
+  "description": "Erstellung der Fachplanung für die Heizungsanlage der Grundschule Hammstedt inklusive Bemessungsnachweis für das Baujahr 2025.",
+  "nature": "services",
+  "main_cpv": {
+   "code": "71321000",
+   "label": "Technische Planungsleistungen für maschinen- und elektrotechnische Gebäudeanlagen"
+  },
+  "additional_cpv": [
+   {
+    "code": "71321200",
+    "label": "Planung von Heizungsanlagen"
+   }
+  ],
+  "estimated_value": {
+   "amount": 41600,
+   "currency": "EUR"
+  },
+  "place_of_performance": {
+   "town": "Hammstedt",
+   "postal_code": "31629",
+   "nuts": "DE92",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": {
+    "amount": 41600,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 60
+    },
+    {
+     "type": "quality",
+     "name": "Qualität des Konzepts",
+     "weight": 40
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Hammstedt",
+    "postal_code": "31629",
+    "nuts": "DE92",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false,
+   "candidates": {
+    "min": 3,
+    "max": 5
+   }
+  }
+ ],
+ "deadlines": {
+  "receipt_requests": "2025-02-10T12:00",
+  "questions": "2025-01-31",
+  "tender_validity_days": 60
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/f8ce7177-0061-4476-9876-99f80870ea7f",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2025-000340",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

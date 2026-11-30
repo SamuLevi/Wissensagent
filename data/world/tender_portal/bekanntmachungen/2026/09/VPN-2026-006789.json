@@ -1,0 +1,138 @@
+{
+ "notice_id": "VPN-2026-006789",
+ "notice_uuid": "fdcc4f4c-abcc-4782-8195-e6028f780001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "16",
+ "legal_basis": {
+  "code": "32014L0024",
+  "national": "VgV"
+ },
+ "publication_date": "2026-09-22",
+ "dispatch_date": "2026-09-19",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-079",
+  "name": "Stadt Gersrode",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Carl-Benz-Straße 87",
+   "postal_code": "46446",
+   "city": "Gersrode",
+   "nuts": "DEA3",
+   "country": "DEU"
+  },
+  "contact_point": "Zentrale Vergabestelle",
+  "contact_name": "Arnulf Dietz",
+  "email": "arnulf.dietz@gersrode.example",
+  "phone": "+49 8763 755485",
+  "url": "https://www.gersrode.example"
+ },
+ "procedure": {
+  "id": "fdcc4f4c-abcc-4782-8195-e6028f7868db",
+  "internal_id": "2026/098-V",
+  "type": "neg-w-call",
+  "type_label": "Verhandlungsverfahren mit Teilnahmewettbewerb",
+  "regime": "VgV",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Ertüchtigung Regenrückhaltebecken und Regenklärbecken Gersrode",
+  "description": "Gegenstand: Objektplanung Ingenieurbauwerke und Freianlagen für Regenrückhaltung und Regenwasserbehandlung. Leistungsphasen 1-4 HOAI; beauftragt werden zunächst die LPH 1-4, weitere Leistungsphasen stufenweise. Geplanter Leistungsbeginn: 12/2026.",
+  "nature": "services",
+  "main_cpv": {
+   "code": "71322000",
+   "label": "Planung von Ingenieurbauwerken (Tiefbau)"
+  },
+  "additional_cpv": [
+   {
+    "code": "71320000",
+    "label": "Planungsleistungen im Bauwesen"
+   }
+  ],
+  "estimated_value": null,
+  "place_of_performance": {
+   "town": "Gersrode",
+   "postal_code": "46446",
+   "nuts": "DEA3",
+   "country": "DEU"
+  },
+  "duration": {
+   "start": "2026-12-13",
+   "months": 18
+  }
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": null,
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Honorar",
+     "weight": 40
+    },
+    {
+     "type": "quality",
+     "name": "Präsentation und Verhandlungsgespräch",
+     "weight": 30
+    },
+    {
+     "type": "quality",
+     "name": "Projektorganisation und Methodik der Auftragsdurchführung",
+     "weight": 30
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eintragung in das Berufs- oder Handelsregister bzw. Nachweis der Berufszulassung; Eigenerklärung zu Ausschlussgründen nach §§ 123, 124 GWB."
+    },
+    {
+     "type": "ef-stand",
+     "description": "Wirtschaftliche Leistungsfähigkeit: Gesamtumsatz (netto) in jedem der letzten drei abgeschlossenen Geschäftsjahre mindestens 1.500.000 €."
+    },
+    {
+     "type": "tp-abil",
+     "description": "Technische Leistungsfähigkeit: mindestens 3 vergleichbare Referenz(en) „Planung Regenrückhalteanlagen“, deren Leistungen innerhalb der letzten 8 Jahre vor Ablauf der Bewerbungsfrist abgeschlossen wurden (Referenzblatt mit Ansprechpartner des Auftraggebers)."
+    }
+   ],
+   "place_of_performance": {
+    "town": "Gersrode",
+    "postal_code": "46446",
+    "nuts": "DEA3",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false,
+   "candidates": {
+    "min": 3,
+    "max": 4
+   }
+  }
+ ],
+ "deadlines": {
+  "receipt_requests": "2026-10-26T12:30",
+  "questions": "2026-10-16",
+  "tender_validity_days": 30
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/fdcc4f4c-abcc-4782-8195-e6028f7868db",
+  "languages": [
+   "DEU"
+  ],
+  "form": "elektronisch über die Vergabeplattform"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2026-006789",
+  "restricted": false
+ },
+ "review": {
+  "body": "Vergabekammer Westfalen, Münster"
+ },
+ "additional_information": "Es gelten die vergaberechtlichen Vorschriften in der Fassung des Vergabebeschleunigungsgesetzes (in Kraft seit 01.07.2026). Zur Eignung sind zunächst Eigenerklärungen vorzulegen; Nachweise werden nur von dem Bieter angefordert, der für den Zuschlag vorgesehen ist."
+}

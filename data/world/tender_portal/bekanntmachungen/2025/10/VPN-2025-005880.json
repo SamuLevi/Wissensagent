@@ -1,0 +1,127 @@
+{
+ "notice_id": "VPN-2025-005880",
+ "notice_uuid": "35f22204-54b3-4b3f-eba9-c95a33660001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "UVgO"
+ },
+ "publication_date": "2025-10-30",
+ "dispatch_date": "2025-10-27",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-094",
+  "name": "Stadt Holllage",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Dieselstraße 101",
+   "postal_code": "38379",
+   "city": "Holllage",
+   "nuts": "DE91",
+   "country": "DEU"
+  },
+  "contact_point": "Zentrale Vergabestelle",
+  "contact_name": "Eckart Heinrich",
+  "email": "eckart.heinrich@holllage.example",
+  "phone": "+49 3843 35175",
+  "url": "https://www.holllage.example"
+ },
+ "procedure": {
+  "id": "35f22204-54b3-4b3f-eba9-c95a33662b94",
+  "internal_id": "66.2-2025-0155",
+  "type": "beschr-tw",
+  "type_label": "Beschränkte Ausschreibung mit Teilnahmewettbewerb",
+  "regime": "UVgO",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Elektro-Installationsplanung – Gesamtschule Holllage – VK 2025-11, Los 4",
+  "description": "Planung der Stromversorgung, Daten- und Kommunikationsnetze für den Neubau.",
+  "nature": "services",
+  "main_cpv": {
+   "code": "71321000",
+   "label": "Technische Planungsleistungen für maschinen- und elektrotechnische Gebäudeanlagen"
+  },
+  "additional_cpv": [
+   {
+    "code": "71321200",
+    "label": "Planung von Heizungsanlagen"
+   }
+  ],
+  "estimated_value": {
+   "amount": 110000,
+   "currency": "EUR"
+  },
+  "place_of_performance": {
+   "town": "Holllage",
+   "postal_code": "38379",
+   "nuts": "DE91",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": {
+    "amount": 110000,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 60
+    },
+    {
+     "type": "quality",
+     "name": "Qualifikation des eingesetzten Personals",
+     "weight": 40
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Holllage",
+    "postal_code": "38379",
+    "nuts": "DE91",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false,
+   "candidates": {
+    "min": 3,
+    "max": 6
+   }
+  }
+ ],
+ "deadlines": {
+  "receipt_requests": "2025-11-12T11:00",
+  "questions": "2025-11-03",
+  "tender_validity_days": 90
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/35f22204-54b3-4b3f-eba9-c95a33662b94",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2025-005880",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

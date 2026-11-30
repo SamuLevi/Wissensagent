@@ -1,0 +1,122 @@
+{
+ "notice_id": "VPN-2023-001034",
+ "notice_uuid": "59c21a05-b694-49d8-d880-36eb48270001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "VOB/A"
+ },
+ "publication_date": "2023-04-03",
+ "dispatch_date": "2023-04-01",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-098",
+  "name": "Stadt Niemünde",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Werkstraße 16",
+   "postal_code": "30690",
+   "city": "Niemünde",
+   "nuts": "DE92",
+   "country": "DEU"
+  },
+  "contact_point": "Zentrale Vergabestelle",
+  "contact_name": "German Jäkel",
+  "email": "german.jaekel@niemuende.example",
+  "phone": "+49 6664 23042",
+  "url": "https://www.niemuende.example"
+ },
+ "procedure": {
+  "id": "59c21a05-b694-49d8-d880-36eb48276463",
+  "internal_id": "VgSt-2023-136",
+  "type": "oeff",
+  "type_label": "Öffentliche Ausschreibung",
+  "regime": "VOB/A",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Schlauchlinerverfahren – Projekt Niemünde – Vg-2023-12",
+  "description": "Installation von 750 m Schlauchlinern, Arbeiten erfolgen im Zeitraum 04/–06/ 2023.",
+  "nature": "works",
+  "main_cpv": {
+   "code": "45232410",
+   "label": "Kanalisationsarbeiten"
+  },
+  "additional_cpv": [
+   {
+    "code": "45232440",
+    "label": "Bau von Abwasserrohrleitungen"
+   },
+   {
+    "code": "45232411",
+    "label": "Abwasserleitungsbau"
+   }
+  ],
+  "estimated_value": {
+   "amount": 3360000,
+   "currency": "EUR"
+  },
+  "place_of_performance": {
+   "town": "Niemünde",
+   "postal_code": "30690",
+   "nuts": "DE92",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": {
+    "amount": 3360000,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 100
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Niemünde",
+    "postal_code": "30690",
+    "nuts": "DE92",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false
+  }
+ ],
+ "deadlines": {
+  "receipt_tenders": "2023-04-18T12:00",
+  "questions": "2023-04-12",
+  "tender_validity_days": 90
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/59c21a05-b694-49d8-d880-36eb48276463",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2023-001034",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

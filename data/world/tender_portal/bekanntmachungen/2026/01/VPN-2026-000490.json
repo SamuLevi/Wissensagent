@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2026-000490",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "E4",
+ "publication_date": "2026-01-26",
+ "language": "DEU",
+ "related_notice": "VPN-2025-005557",
+ "buyer": {
+  "org_id": "ORG-M-029",
+  "name": "Gemeinde Borrode",
+  "email": "h.bender@borrode.example"
+ },
+ "procedure": {
+  "id": "6346c4f3-6363-4183-db4e-88b53e74be20",
+  "internal_id": "ZV25186",
+  "type": "interesse",
+  "type_label": "Verhandlungsvergabe – Aufforderung zur Interessenbekundung"
+ },
+ "contract": {
+  "title": "Starkregen-Hinweiskarte und Maßnahmenkonzept Gemeinde Borrode",
+  "main_cpv": {
+   "code": "71800000",
+   "label": "Beratung im Bereich Wasserversorgung und Abfallentsorgung"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2026-01-17",
+  "tenders_received": 8,
+  "winner": {
+   "org_id": "ORG-CC-05",
+   "name": "Ingenieurgesellschaft Nordwasser mbH",
+   "city": "Dörrode",
+   "sme": true
+  },
+  "contract_value": {
+   "amount": 86500,
+   "currency": "EUR"
+  }
+ }
+}

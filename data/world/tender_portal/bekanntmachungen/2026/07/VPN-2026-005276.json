@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2026-005276",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "E4",
+ "publication_date": "2026-07-24",
+ "language": "DEU",
+ "related_notice": "VPN-2026-002082",
+ "buyer": {
+  "org_id": "ORG-U-018",
+  "name": "Gemeindewerke Marwald AöR",
+  "email": "r.peukert@gemeindewerke-marwald-aoer.example"
+ },
+ "procedure": {
+  "id": "250c26ef-73e5-4520-9e1d-7d9fc31579f1",
+  "internal_id": "VgSt-2026-057",
+  "type": "verh-tw",
+  "type_label": "Verhandlungsvergabe mit Teilnahmewettbewerb"
+ },
+ "contract": {
+  "title": "Erneuerung Druckrohrleitung Pumpwerk Klosterfeld – Ingenieurleistungen",
+  "main_cpv": {
+   "code": "71322000",
+   "label": "Planung von Ingenieurbauwerken (Tiefbau)"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2026-07-02",
+  "tenders_received": 4,
+  "winner": {
+   "org_id": "ORG-CC-04",
+   "name": "Kessel + Rohlfing Beratende Ingenieure PartGmbB",
+   "city": "Wesfeld",
+   "sme": false
+  },
+  "contract_value": {
+   "amount": 220000,
+   "currency": "EUR"
+  }
+ }
+}

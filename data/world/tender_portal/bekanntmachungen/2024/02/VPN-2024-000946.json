@@ -1,0 +1,118 @@
+{
+ "notice_id": "VPN-2024-000946",
+ "notice_uuid": "87fe3d19-c8f5-4a56-a074-700a2afd0001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "16",
+ "legal_basis": {
+  "code": "32014L0024",
+  "national": "VgV"
+ },
+ "publication_date": "2024-02-26",
+ "dispatch_date": "2024-02-23",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-U-120",
+  "name": "Gemeindewerke Oldenborn AöR",
+  "legal_type": "pub-undert",
+  "activity": "env",
+  "address": {
+   "street": "Lindenallee 11b",
+   "postal_code": "06925",
+   "city": "Oldenborn",
+   "nuts": "DEE0",
+   "country": "DEU"
+  },
+  "contact_point": "Leitung Wasserversorgung",
+  "contact_name": "Anne Karz",
+  "email": "a.karz@gemeindewerke-oldenborn-aoer.example",
+  "phone": "+49 3224 348940",
+  "url": "https://www.gemeindewerke-oldenborn-aoer.example"
+ },
+ "procedure": {
+  "id": "87fe3d19-c8f5-4a56-a074-700a2afde902",
+  "internal_id": "VgSt-2024-092",
+  "type": "open",
+  "type_label": "Offenes Verfahren",
+  "regime": "VgV",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Kantinenbetrieb – Verwaltungsgebäude Oldenborn, Los 6 (2024/014)",
+  "description": "Betrieb einer Selbstbedienungskantine für 500 Mitarbeitende, 5 Tage/Woche, inkl. Reinigung, Wartung und Warenlogistik.",
+  "nature": "services",
+  "main_cpv": {
+   "code": "55524000",
+   "label": "Verpflegung von Schulen"
+  },
+  "additional_cpv": [],
+  "estimated_value": {
+   "amount": 1350000,
+   "currency": "EUR"
+  },
+  "place_of_performance": {
+   "town": "Oldenborn",
+   "postal_code": "06925",
+   "nuts": "DEE0",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": {
+    "amount": 1350000,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 60
+    },
+    {
+     "type": "quality",
+     "name": "Lieferzeit und Service",
+     "weight": 40
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Oldenborn",
+    "postal_code": "06925",
+    "nuts": "DEE0",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false
+  }
+ ],
+ "deadlines": {
+  "receipt_tenders": "2024-04-12T12:00",
+  "questions": "2024-04-04",
+  "tender_validity_days": 60
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/87fe3d19-c8f5-4a56-a074-700a2afde902",
+  "languages": [
+   "DEU"
+  ],
+  "form": "elektronisch über die Vergabeplattform"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2024-000946",
+  "restricted": false
+ },
+ "review": {
+  "body": "Vergabekammer des Landes Sachsen-Anhalt, Halle (Saale)"
+ }
+}

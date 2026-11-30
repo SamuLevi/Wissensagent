@@ -1,0 +1,42 @@
+Message-ID: <7a75c3fd4453bc5d.c-kb-m-000710@lb-ingenieure.example>
+Date: Wed, 15 Mar 2023 15:09:00 +0100
+From: =?utf-8?q?J=C3=B6rg-Peter?= Wirth <j.wirth@lb-ingenieure.example>
+To: Paolo Eigenwillig <paolo.eigenwillig@stadtwerke-hollensiek.example>
+Subject: AW: Vorabzug Vorplanung
+In-Reply-To: <b70a725d7c77a78f.c-kb-m-000709@stadtwerke-hollensiek.example>
+References: <b70a725d7c77a78f.c-kb-m-000709@stadtwerke-hollensiek.example>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hallo Paolo,
+
+ich habe den Vorabzug bereits im Repo `lb-23-018/plan` abgelegt. Du findest d=
+ie Datei unter:
+```bash
+$ cd /projects/lb-23-018/plan
+$ ls -l vorabzug_vorplanung.pdf
+-rw-r--r-- 1 jpwirth engineers 1.2M Mar 15 10:45 vorabzug_vorplanung.pdf
+```
+
+Kurz zum Inhalt (Stichpunkte):
+- Gesamtl=C3=A4nge Rohrleitungen: 342 m (nach DIN 1998-100)
+- Druckverlust: 0,28 bar bei 0,8 m/s
+- Heizlast nach DIN EN 12831: 1 200 kW
+- Kritische Punkte: =C3=9Cbergangsstelle bei Pumpenhaus, Materialwahl f=C3=BC=
+r Leitungsf=C3=BChrung C-Stahl (EN 10216-2)
+
+Bitte pr=C3=BCfe die Angaben und gib mir bis zum 20.03.2023 ein Feedback, dam=
+it wir ggf. Korrekturen einpflegen k=C3=B6nnen.
+
+Viele Gr=C3=BC=C3=9Fe,
+J=C3=B6rg-Peter Wirth
+
+--=20
+J=C3=B6rg-Peter Wirth
+Projektingenieur
+L=C3=BCtkemeier + Brandes Ingenieurgesellschaft mbH
+Am Leineufer 17, 30159 Hannover
+Tel. +49 511 338620-31
+j.wirth@lb-ingenieure.example
+www.lb-ingenieure.example

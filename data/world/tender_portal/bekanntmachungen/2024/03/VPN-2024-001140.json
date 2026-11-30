@@ -1,0 +1,118 @@
+{
+ "notice_id": "VPN-2024-001140",
+ "notice_uuid": "1c638021-f27d-4be6-9f32-c56d3eff0001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "UVgO"
+ },
+ "publication_date": "2024-03-07",
+ "dispatch_date": "2024-03-05",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-026",
+  "name": "Gemeinde Sonnsiek",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Brunnenweg 15a",
+   "postal_code": "51369",
+   "city": "Sonnsiek",
+   "nuts": "DEA2",
+   "country": "DEU"
+  },
+  "contact_point": "Bauamt, Sachgebiet Tiefbau",
+  "contact_name": "Miodrag Mans",
+  "email": "m.mans@sonnsiek.example",
+  "phone": "+49 6719 667959",
+  "url": "https://www.sonnsiek.example"
+ },
+ "procedure": {
+  "id": "1c638021-f27d-4be6-9f32-c56d3eff2a90",
+  "internal_id": "WV-2024-104",
+  "type": "oeff",
+  "type_label": "Öffentliche Ausschreibung",
+  "regime": "UVgO",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Vergabe 2024/007 – HLF Sonderausstattung Sonnsiek – Los 2",
+  "description": "Zusatzbeschaffung von Sondermodulen für bereits vorhandene HLF, Montage vor Ort bis 31.10.2024.",
+  "nature": "supplies",
+  "main_cpv": {
+   "code": "34144210",
+   "label": "Feuerwehrfahrzeuge"
+  },
+  "additional_cpv": [],
+  "estimated_value": {
+   "amount": 163000,
+   "currency": "EUR"
+  },
+  "place_of_performance": {
+   "town": "Sonnsiek",
+   "postal_code": "51369",
+   "nuts": "DEA2",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": {
+    "amount": 163000,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 50
+    },
+    {
+     "type": "quality",
+     "name": "Qualität des Konzepts",
+     "weight": 50
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Sonnsiek",
+    "postal_code": "51369",
+    "nuts": "DEA2",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false
+  }
+ ],
+ "deadlines": {
+  "receipt_tenders": "2024-04-04T10:30",
+  "questions": "2024-03-25",
+  "tender_validity_days": 30
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/1c638021-f27d-4be6-9f32-c56d3eff2a90",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2024-001140",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

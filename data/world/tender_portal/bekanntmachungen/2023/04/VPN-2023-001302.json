@@ -1,0 +1,118 @@
+{
+ "notice_id": "VPN-2023-001302",
+ "notice_uuid": "b1341d5e-1cab-46d9-d311-86de0a6e0001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "UVgO"
+ },
+ "publication_date": "2023-04-19",
+ "dispatch_date": "2023-04-18",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-064",
+  "name": "Stadt Grevborn",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Werkstraße 86",
+   "postal_code": "39221",
+   "city": "Grevborn",
+   "nuts": "DEE0",
+   "country": "DEU"
+  },
+  "contact_point": "Zentrale Vergabestelle",
+  "contact_name": "Ayten Mude",
+  "email": "ayten.mude@grevborn.example",
+  "phone": "+49 2921 108126",
+  "url": "https://www.grevborn.example"
+ },
+ "procedure": {
+  "id": "b1341d5e-1cab-46d9-d311-86de0a6e4d9c",
+  "internal_id": "VgSt-2023-014",
+  "type": "oeff",
+  "type_label": "Öffentliche Ausschreibung",
+  "regime": "UVgO",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Vergabe Nr. 2023/01 – Los 1 – Baugrunderkundung Hauptstraße Grevborn",
+  "description": "Durchführung einer geotechnischen Baugrunderkundung inkl. Bohrungen und Laboranalysen für das Bauvorhaben an der Hauptstraße in Grevborn. Zeitraum: 01.03.2024 bis 30.04.2024.",
+  "nature": "services",
+  "main_cpv": {
+   "code": "71351000",
+   "label": "Geologische Dienstleistungen"
+  },
+  "additional_cpv": [
+   {
+    "code": "90722200",
+    "label": "Umweltsanierungsmanagement"
+   }
+  ],
+  "estimated_value": {
+   "amount": 109000,
+   "currency": "EUR"
+  },
+  "place_of_performance": {
+   "town": "Grevborn",
+   "postal_code": "39221",
+   "nuts": "DEE0",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": {
+    "amount": 109000,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 100
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Grevborn",
+    "postal_code": "39221",
+    "nuts": "DEE0",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false
+  }
+ ],
+ "deadlines": {
+  "receipt_tenders": "2023-05-15T10:00",
+  "questions": "2023-05-09",
+  "tender_validity_days": 90
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/b1341d5e-1cab-46d9-d311-86de0a6e4d9c",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2023-001302",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

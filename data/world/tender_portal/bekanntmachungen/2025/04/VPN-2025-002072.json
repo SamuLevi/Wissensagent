@@ -1,0 +1,122 @@
+{
+ "notice_id": "VPN-2025-002072",
+ "notice_uuid": "a5cfec36-7d48-4f80-8cdd-799d01ab0001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "VOB/A"
+ },
+ "publication_date": "2025-04-17",
+ "dispatch_date": "2025-04-15",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-044",
+  "name": "Gemeinde Hammstedt",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Kirchstraße 79",
+   "postal_code": "31629",
+   "city": "Hammstedt",
+   "nuts": "DE92",
+   "country": "DEU"
+  },
+  "contact_point": "Zentrale Vergabestelle",
+  "contact_name": "Hassan Rogner",
+  "email": "h.rogner@hammstedt.example",
+  "phone": "+49 3412 879329",
+  "url": "https://www.hammstedt.example"
+ },
+ "procedure": {
+  "id": "a5cfec36-7d48-4f80-8cdd-799d01abce56",
+  "internal_id": "VgSt-2025-187",
+  "type": "beschr-tw",
+  "type_label": "Beschränkte Ausschreibung mit Teilnahmewettbewerb",
+  "regime": "VOB/A",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Ausschreibung 2025-09/003 – Ausbau Gemeindestraße \"Industriepark\" Los C",
+  "description": "Erweiterung der Fahrbahn, Anlegen von Fahrbahnschranken und Entwässerungsnetzen, Gesamtlänge 3,2 km, Fertigstellung bis 31. März 2026.",
+  "nature": "works",
+  "main_cpv": {
+   "code": "45233120",
+   "label": "Straßenbauarbeiten"
+  },
+  "additional_cpv": [
+   {
+    "code": "45233140",
+    "label": "Straßenarbeiten"
+   }
+  ],
+  "estimated_value": {
+   "amount": 1440000,
+   "currency": "EUR"
+  },
+  "place_of_performance": {
+   "town": "Hammstedt",
+   "postal_code": "31629",
+   "nuts": "DE92",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": {
+    "amount": 1440000,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 100
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Hammstedt",
+    "postal_code": "31629",
+    "nuts": "DE92",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false,
+   "candidates": {
+    "min": 3,
+    "max": 5
+   }
+  }
+ ],
+ "deadlines": {
+  "receipt_requests": "2025-05-12T10:00",
+  "questions": "2025-05-02",
+  "tender_validity_days": 90
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/a5cfec36-7d48-4f80-8cdd-799d01abce56",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2025-002072",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

@@ -1,0 +1,121 @@
+{
+ "notice_id": "VPN-2023-000561",
+ "notice_uuid": "78b2bab9-57ad-41f8-a151-52362e130001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "UVgO"
+ },
+ "publication_date": "2023-02-20",
+ "dispatch_date": "2023-02-17",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-020",
+  "name": "Gemeinde Bretdorf",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Mühlenweg 75",
+   "postal_code": "19399",
+   "city": "Bretdorf",
+   "nuts": "DE40",
+   "country": "DEU"
+  },
+  "contact_point": "Bauamt, Sachgebiet Tiefbau",
+  "contact_name": "Flora Trommler",
+  "email": "flora.trommler@bretdorf.example",
+  "phone": "+49 2328 880926",
+  "url": "https://www.bretdorf.example"
+ },
+ "procedure": {
+  "id": "78b2bab9-57ad-41f8-a151-52362e135d98",
+  "internal_id": "2023/074-V",
+  "type": "beschr-tw",
+  "type_label": "Beschränkte Ausschreibung mit Teilnahmewettbewerb",
+  "regime": "UVgO",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Auftrag 2023-17 – IT-Sicherheitsaudit – Klinikum Bretdorf",
+  "description": "Umfassendes Sicherheitsaudit der medizinischen IT-Systeme im Klinikum Bretdorf inkl. Schwachstellenanalyse und Handlungsempfehlungen.",
+  "nature": "services",
+  "main_cpv": {
+   "code": "72000000",
+   "label": "IT-Dienste"
+  },
+  "additional_cpv": [
+   {
+    "code": "72222300",
+    "label": "IT-Dienstleistungen"
+   }
+  ],
+  "estimated_value": null,
+  "place_of_performance": {
+   "town": "Bretdorf",
+   "postal_code": "19399",
+   "nuts": "DE40",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": null,
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 50
+    },
+    {
+     "type": "quality",
+     "name": "Nachhaltigkeit",
+     "weight": 50
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Bretdorf",
+    "postal_code": "19399",
+    "nuts": "DE40",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false,
+   "candidates": {
+    "min": 3,
+    "max": 5
+   }
+  }
+ ],
+ "deadlines": {
+  "receipt_requests": "2023-03-02T12:00",
+  "questions": "2023-02-24",
+  "tender_validity_days": 30
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/78b2bab9-57ad-41f8-a151-52362e135d98",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2023-000561",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

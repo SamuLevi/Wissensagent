@@ -1,0 +1,122 @@
+{
+ "notice_id": "VPN-2026-005382",
+ "notice_uuid": "b03388b1-c6ce-47d6-e70a-24d271090001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "UVgO"
+ },
+ "publication_date": "2026-07-28",
+ "dispatch_date": "2026-07-25",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-026",
+  "name": "Gemeinde Sonnsiek",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Brunnenweg 15a",
+   "postal_code": "51369",
+   "city": "Sonnsiek",
+   "nuts": "DEA2",
+   "country": "DEU"
+  },
+  "contact_point": "Bauamt, Sachgebiet Tiefbau",
+  "contact_name": "Miodrag Mans",
+  "email": "m.mans@sonnsiek.example",
+  "phone": "+49 6719 667959",
+  "url": "https://www.sonnsiek.example"
+ },
+ "procedure": {
+  "id": "b03388b1-c6ce-47d6-e70a-24d27109645e",
+  "internal_id": "WV-2026-28",
+  "type": "beschr-tw",
+  "type_label": "Beschränkte Ausschreibung mit Teilnahmewettbewerb",
+  "regime": "UVgO",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Elektro-Grundlagenermittlung – Schule Sonnsiek – Los 3 – VN 2026-04",
+  "description": "Ermittlung des elektrotechnischen Grundlagenplans für die Neubau-Schulgebäude, Lieferzeit bis Ende 2026.",
+  "nature": "services",
+  "main_cpv": {
+   "code": "71321000",
+   "label": "Technische Planungsleistungen für maschinen- und elektrotechnische Gebäudeanlagen"
+  },
+  "additional_cpv": [
+   {
+    "code": "71321200",
+    "label": "Planung von Heizungsanlagen"
+   }
+  ],
+  "estimated_value": null,
+  "place_of_performance": {
+   "town": "Sonnsiek",
+   "postal_code": "51369",
+   "nuts": "DEA2",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": null,
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 60
+    },
+    {
+     "type": "quality",
+     "name": "Qualifikation des eingesetzten Personals",
+     "weight": 40
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Sonnsiek",
+    "postal_code": "51369",
+    "nuts": "DEA2",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false,
+   "candidates": {
+    "min": 3,
+    "max": 5
+   }
+  }
+ ],
+ "deadlines": {
+  "receipt_requests": "2026-08-18T14:30",
+  "questions": "2026-08-10",
+  "tender_validity_days": 90
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/b03388b1-c6ce-47d6-e70a-24d27109645e",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2026-005382",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ },
+ "additional_information": "Es gelten die vergaberechtlichen Vorschriften in der Fassung des Vergabebeschleunigungsgesetzes (in Kraft seit 01.07.2026). Zur Eignung sind zunächst Eigenerklärungen vorzulegen; Nachweise werden nur von dem Bieter angefordert, der für den Zuschlag vorgesehen ist."
+}

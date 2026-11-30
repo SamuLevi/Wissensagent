@@ -1,0 +1,112 @@
+{
+ "notice_id": "VPN-2024-003946",
+ "notice_uuid": "45cf17a1-f28a-4cc8-909c-2ebfaff10001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "VOB/A"
+ },
+ "publication_date": "2024-08-09",
+ "dispatch_date": "2024-08-06",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-149",
+  "name": "Stadt Dernrode",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "An der Pumpstation 134",
+   "postal_code": "65388",
+   "city": "Dernrode",
+   "nuts": "DE71",
+   "country": "DEU"
+  },
+  "contact_point": "Zentrale Vergabestelle",
+  "contact_name": "Laila Trub",
+  "email": "l.trub@dernrode.example",
+  "phone": "+49 7104 336556",
+  "url": "https://www.dernrode.example"
+ },
+ "procedure": {
+  "id": "45cf17a1-f28a-4cc8-909c-2ebfaff1da8e",
+  "internal_id": "V 32/2024",
+  "type": "oeff",
+  "type_label": "Öffentliche Ausschreibung",
+  "regime": "VOB/A",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Wärmepumpe-Nachrüstung Sporthalle Dernrode – Vg-2024-17/Los 4",
+  "description": "Einbau einer wasser-geführten Wärmepumpe (450 kW), Integration in bestehende Heizungsanlage, Inbetriebnahme Q2 2024.",
+  "nature": "works",
+  "main_cpv": {
+   "code": "45330000",
+   "label": "Klempner- und Installationsarbeiten"
+  },
+  "additional_cpv": [
+   {
+    "code": "45331000",
+    "label": "Installation von Heizungs-, Lüftungs- und Klimaanlagen"
+   }
+  ],
+  "estimated_value": null,
+  "place_of_performance": {
+   "town": "Dernrode",
+   "postal_code": "65388",
+   "nuts": "DE71",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": null,
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 100
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Dernrode",
+    "postal_code": "65388",
+    "nuts": "DE71",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false
+  }
+ ],
+ "deadlines": {
+  "receipt_tenders": "2024-09-02T12:30",
+  "questions": "2024-08-23",
+  "tender_validity_days": 90
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/45cf17a1-f28a-4cc8-909c-2ebfaff1da8e",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2024-003946",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

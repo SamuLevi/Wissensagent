@@ -1,0 +1,29 @@
+Message-ID: <6bf594ace608b3fe.c-kb-m-002811@lb-ingenieure.example>
+Date: Thu, 30 Oct 2025 09:25:00 +0100
+From: Matthias Tegeler <m.tegeler@lb-ingenieure.example>
+To: Wolfgang Pape <w.pape@lb-ingenieure.example>
+Subject: Bielefeld: =?utf-8?q?Projekt=C3=BCbergabe?=
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hallo Wolfgang,
+
+wie besprochen, hier die wichtigsten Infos zur Projekt=C3=BCbergabe in Bielef=
+eld. Ich habe die aktuelle Build-Version und das Log-File angeh=C3=A4ngt, dam=
+it du sofort loslegen kannst.
+
+```bash
+# Build-Version
+VERSION=3D2.3.1
+# Log-Ausschnitt der letzten 100 Zeilen
+tail -n 100 /var/log/project/transfer.log
+```
+
+Bitte pr=C3=BCfe, ob alle Artefakte im Artefakt-Repository (repo-bielefeld) v=
+orhanden sind und gib mir kurz R=C3=BCckmeldung, falls etwas fehlt. Die =C3=
+=9Cbergabe-Checkliste liegt im Docuvault-Space unter *Bielefeld/Projekt=C3=BC=
+bergabe*.
+
+Viele Gr=C3=BC=C3=9Fe,
+Matthias

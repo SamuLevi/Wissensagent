@@ -1,0 +1,119 @@
+{
+ "notice_id": "VPN-2026-006433",
+ "notice_uuid": "62f6eaec-6a41-4e12-f444-66e074e70001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "UVgO"
+ },
+ "publication_date": "2026-09-09",
+ "dispatch_date": "2026-09-08",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-010",
+  "name": "Stadt Querborn",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Rathausplatz 121",
+   "postal_code": "29459",
+   "city": "Querborn",
+   "nuts": "DE93",
+   "country": "DEU"
+  },
+  "contact_point": "Zentrale Vergabestelle",
+  "contact_name": "Friedemann Siering",
+  "email": "friedemann.siering@querborn.example",
+  "phone": "+49 3249 301283",
+  "url": "https://www.querborn.example"
+ },
+ "procedure": {
+  "id": "62f6eaec-6a41-4e12-f444-66e074e70316",
+  "internal_id": "ZV26255",
+  "type": "oeff",
+  "type_label": "Öffentliche Ausschreibung",
+  "regime": "UVgO",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Ausschreibung 2026-019 – Neubau Feuerwehrhaus West, Los 5, Querborn",
+  "description": "Leistungsphasen 1-9 für den Neubau einer Feuerwehrstation inklusive Fahrzeughalle und Übungsplatz. Projektlaufzeit 2026-2026.",
+  "nature": "services",
+  "main_cpv": {
+   "code": "71221000",
+   "label": "Dienstleistungen von Architekturbüros für Gebäude"
+  },
+  "additional_cpv": [
+   {
+    "code": "71220000",
+    "label": "Architekturentwurf"
+   }
+  ],
+  "estimated_value": {
+   "amount": 169000,
+   "currency": "EUR"
+  },
+  "place_of_performance": {
+   "town": "Querborn",
+   "postal_code": "29459",
+   "nuts": "DE93",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": {
+    "amount": 169000,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 100
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Querborn",
+    "postal_code": "29459",
+    "nuts": "DE93",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false
+  }
+ ],
+ "deadlines": {
+  "receipt_tenders": "2026-09-17T11:00",
+  "questions": "2026-09-08",
+  "tender_validity_days": 30
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/62f6eaec-6a41-4e12-f444-66e074e70316",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2026-006433",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ },
+ "additional_information": "Es gelten die vergaberechtlichen Vorschriften in der Fassung des Vergabebeschleunigungsgesetzes (in Kraft seit 01.07.2026). Zur Eignung sind zunächst Eigenerklärungen vorzulegen; Nachweise werden nur von dem Bieter angefordert, der für den Zuschlag vorgesehen ist."
+}

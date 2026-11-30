@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2026-001970",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "29",
+ "publication_date": "2026-03-23",
+ "language": "DEU",
+ "related_notice": "VPN-2025-005755",
+ "buyer": {
+  "org_id": "ORG-M-067",
+  "name": "Gemeinde Ahnstadt",
+  "email": "magnus.zaenker@ahnstadt.example"
+ },
+ "procedure": {
+  "id": "3be28c81-496a-4142-bea3-f841347fdaf5",
+  "internal_id": "2025/151-V",
+  "type": "neg-w-call",
+  "type_label": "Verhandlungsverfahren mit Teilnahmewettbewerb"
+ },
+ "contract": {
+  "title": "HOAI 2025 – Erweiterung Rathaus Ahnstadt – Los D, VN 2025-08",
+  "main_cpv": {
+   "code": "71221000",
+   "label": "Dienstleistungen von Architekturbüros für Gebäude"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2026-03-09",
+  "tenders_received": 8,
+  "winner": {
+   "org_id": "ORG-C_OPS-F-T1082",
+   "name": "Janssen Architekten e.K.",
+   "city": "Ahnstadt",
+   "sme": true
+  },
+  "contract_value": {
+   "amount": 302000,
+   "currency": "EUR"
+  }
+ }
+}

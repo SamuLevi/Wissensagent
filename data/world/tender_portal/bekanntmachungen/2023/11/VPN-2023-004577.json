@@ -1,0 +1,116 @@
+{
+ "notice_id": "VPN-2023-004577",
+ "notice_uuid": "4024a0d2-a658-4762-ea56-d6df6f8d0001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "UVgO"
+ },
+ "publication_date": "2023-11-22",
+ "dispatch_date": "2023-11-20",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-021",
+  "name": "Stadt Lütfeld",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Zum Klärwerk 127",
+   "postal_code": "22949",
+   "city": "Lütfeld",
+   "nuts": "DEF0",
+   "country": "DEU"
+  },
+  "contact_point": "Zentrale Vergabestelle",
+  "contact_name": "Ada Hering",
+  "email": "ada.hering@luetfeld.example",
+  "phone": "+49 3380 102383",
+  "url": "https://www.luetfeld.example"
+ },
+ "procedure": {
+  "id": "4024a0d2-a658-4762-ea56-d6df6f8d7d6a",
+  "internal_id": "WV-2023-72",
+  "type": "beschr-tw",
+  "type_label": "Beschränkte Ausschreibung mit Teilnahmewettbewerb",
+  "regime": "UVgO",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Veranstaltungsschutz für Weihnachtsmarkt, VN 2023-21",
+  "description": "Sicherheitsdienst für den Weihnachtsmarkt in Lütfeld vom 01.12.2023 bis 24.12.2023, inkl. Einlasskontrolle.",
+  "nature": "services",
+  "main_cpv": {
+   "code": "79710000",
+   "label": "Dienstleistungen von Sicherheitsdiensten"
+  },
+  "additional_cpv": [
+   {
+    "code": "79714000",
+    "label": "Überwachungsdienste"
+   }
+  ],
+  "estimated_value": null,
+  "place_of_performance": {
+   "town": "Lütfeld",
+   "postal_code": "22949",
+   "nuts": "DEF0",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": null,
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 100
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Lütfeld",
+    "postal_code": "22949",
+    "nuts": "DEF0",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false,
+   "candidates": {
+    "min": 3,
+    "max": 5
+   }
+  }
+ ],
+ "deadlines": {
+  "receipt_requests": "2023-12-07T12:30",
+  "questions": "2023-12-01",
+  "tender_validity_days": 60
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/4024a0d2-a658-4762-ea56-d6df6f8d7d6a",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2023-004577",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

@@ -1,0 +1,116 @@
+{
+ "notice_id": "VPN-2023-000159",
+ "notice_uuid": "5f5664a3-f4e7-409d-a042-b1c56d680001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "UVgO"
+ },
+ "publication_date": "2023-01-17",
+ "dispatch_date": "2023-01-15",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-129",
+  "name": "Stadt Frieingen",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Werkstraße 20",
+   "postal_code": "48480",
+   "city": "Frieingen",
+   "nuts": "DEA3",
+   "country": "DEU"
+  },
+  "contact_point": "Zentrale Vergabestelle",
+  "contact_name": "Miroslav Wähner",
+  "email": "miroslav.waehner@frieingen.example",
+  "phone": "+49 5716 167967",
+  "url": "https://www.frieingen.example"
+ },
+ "procedure": {
+  "id": "5f5664a3-f4e7-409d-a042-b1c56d68c63e",
+  "internal_id": "66.1-2023-0018",
+  "type": "oeff",
+  "type_label": "Öffentliche Ausschreibung",
+  "regime": "UVgO",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Umgestaltung der Ortsdurchfahrt Frieingen – Bauleitplan-Integration (Vg-Nr. 2023-22)",
+  "description": "Integration der Umgestaltung in den bestehenden Bauleitplan, Erstellung von Bebauungsplan-Änderungen und Abstimmung mit Fachbehörden.",
+  "nature": "services",
+  "main_cpv": {
+   "code": "71311200",
+   "label": "Beratung im Verkehrswesen"
+  },
+  "additional_cpv": [
+   {
+    "code": "71311210",
+    "label": "Beratung im Straßenbau"
+   },
+   {
+    "code": "71311000",
+    "label": "Beratung im Bereich Tiefbau"
+   }
+  ],
+  "estimated_value": null,
+  "place_of_performance": {
+   "town": "Frieingen",
+   "postal_code": "48480",
+   "nuts": "DEA3",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": null,
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 100
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Frieingen",
+    "postal_code": "48480",
+    "nuts": "DEA3",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false
+  }
+ ],
+ "deadlines": {
+  "receipt_tenders": "2023-02-02T10:00",
+  "questions": "2023-01-26",
+  "tender_validity_days": 45
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/5f5664a3-f4e7-409d-a042-b1c56d68c63e",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2023-000159",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

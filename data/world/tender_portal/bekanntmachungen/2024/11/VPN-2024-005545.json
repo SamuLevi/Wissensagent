@@ -1,0 +1,123 @@
+{
+ "notice_id": "VPN-2024-005545",
+ "notice_uuid": "5cf5daca-0817-4f58-92b4-ffcf0a460001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "UVgO"
+ },
+ "publication_date": "2024-11-07",
+ "dispatch_date": "2024-11-06",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-036",
+  "name": "Gemeinde Varnholz",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Industriestraße 62b",
+   "postal_code": "35410",
+   "city": "Varnholz",
+   "nuts": "DE72",
+   "country": "DEU"
+  },
+  "contact_point": "Zentrale Vergabestelle",
+  "contact_name": "Agatha Hendriks",
+  "email": "agatha.hendriks@varnholz.example",
+  "phone": "+49 7751 458826",
+  "url": "https://www.varnholz.example"
+ },
+ "procedure": {
+  "id": "5cf5daca-0817-4f58-92b4-ffcf0a465967",
+  "internal_id": "ZV24168",
+  "type": "oeff",
+  "type_label": "Öffentliche Ausschreibung",
+  "regime": "UVgO",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Vg. 2024/078 – Fachraumeinrichtung für Chemielabor, Forschungsweg Varnholz",
+  "description": "Lieferung von Labortischen, Sicherheitsmöbeln und Abluftsystemen, Ausführung bis 15.2024.",
+  "nature": "supplies",
+  "main_cpv": {
+   "code": "39160000",
+   "label": "Schulmöbel"
+  },
+  "additional_cpv": [
+   {
+    "code": "39130000",
+    "label": "Büromöbel"
+   }
+  ],
+  "estimated_value": {
+   "amount": 64900,
+   "currency": "EUR"
+  },
+  "place_of_performance": {
+   "town": "Varnholz",
+   "postal_code": "35410",
+   "nuts": "DE72",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": {
+    "amount": 64900,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 60
+    },
+    {
+     "type": "quality",
+     "name": "Nachhaltigkeit",
+     "weight": 40
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Varnholz",
+    "postal_code": "35410",
+    "nuts": "DE72",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false
+  }
+ ],
+ "deadlines": {
+  "receipt_tenders": "2024-12-02T11:30",
+  "questions": "2024-11-25",
+  "tender_validity_days": 30
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/5cf5daca-0817-4f58-92b4-ffcf0a465967",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2024-005545",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

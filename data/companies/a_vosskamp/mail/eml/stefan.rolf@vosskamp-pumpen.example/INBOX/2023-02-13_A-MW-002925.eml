@@ -1,0 +1,66 @@
+Message-ID: <53c572855f7c7486.a-mw-002925@vosskamp-pumpen.example>
+Date: Mon, 13 Feb 2023 17:29:00 +0100
+From: Anette Klapp <anette.klapp@vosskamp-pumpen.example>
+To: Stefan Rolf <stefan.rolf@vosskamp-pumpen.example>
+Subject: AW: Kaffeemaschine entkalken + ein paar IT-Anliegen
+In-Reply-To: <dde307fc4f684061.a-mw-002924@vosskamp-pumpen.example>
+References: <dde307fc4f684061.a-mw-002924@vosskamp-pumpen.example>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+```markdown
+# Ticket: Kaffeemaschine Entkalken (Jura E8)
+- Status: In Bearbeitung
+- Geplanter Slot: 2023-02-20 09:00=E2=80=9310:00
+- Ma=C3=9Fnahmen: Entkalkung mit Jura-Entkalker A (5 min), Sp=C3=BClzyklus 3=
+=C3=97 (10 min)
+
+# ERP-Modul Update
+- Pr=C3=BCfe Kompatibilit=C3=A4t: SQL-Server 2019, Schema 7.1 =E2=9C=85
+- Vorbereitung: Backup (2023-02-14 22:15) =E2=86=92 `backup_erp_20230214.bak`
+- Hinweis: Nach Update ggf. Anpassung der Benutzer-Roles (RBAC v2.0)
+
+# Netzwerk-Monitor Logs
+```
+2023-02-13 14:32:07 WARN Latency spike: 250ms (threshold 120ms)
+2023-02-13 14:33:02 INFO  Ping to 10.0.0.45 OK
+2023-02-13 14:34:15 WARN Latency spike: 300ms
+```
+- Ursache: Vermutliche =C3=9Cberlastung des Switch-Ports 3/1. Empfehlung: Por=
+t-Rate-Limit auf 100 Mbps setzen.
+
+Beste Gr=C3=BC=C3=9Fe,
+Anette Klapp
+ERP-Betreuerin
+```
+
+-----Urspr=C3=BCngliche Nachricht-----
+Von: Stefan Rolf
+Gesendet: 13.02.2023
+Betreff: Kaffeemaschine entkalken + ein paar IT-Anliegen
+
+Hey Anette,
+
+ich hoffe, du hattest ein sch=C3=B6nes verl=C3=A4ngertes Wochenende =E2=80=93=
+ wie war dein Familienausflug? Ich war im letzten Monat in den Bergen wandern=
+, das war super erholsam.
+
+Zu den IT-Themen:
+- Die Kaffeemaschine in der Kantine (Modell: Jura E8) l=C3=A4uft seit letzter=
+ Woche sehr stark sprudelnd. Ich vermute Kalkablagerungen. Kannst du das bitt=
+e beim n=C3=A4chsten Wartungs-Slot entkalken?
+- Zus=C3=A4tzlich: Wir ben=C3=B6tigen ein Update des ERP-Moduls "Bestandsf=C3=
+=BChrung" auf Version 3.4.2 (Release-Notes vom 12.01.2023). Bitte pr=C3=BCfe,=
+ ob die Migration mit den aktuellen Datenbank-Schemas (SQL-Server 2019, Schem=
+a-Version 7.1) kompatibel ist.
+- Und noch eine Kleinigkeit: Die Netzwerk-Monitore (SNMP v2c, OID 1.3.6.1.2.1=
+.1.3) melden seit gestern ungew=C3=B6hnliche Latenzspitzen. Vielleicht ein Bl=
+ick in die Logs?
+
+Freue mich auf dein Feedback und ein Update, wann die Kaffeemaschine wieder e=
+insatzbereit ist.
+
+Viele Gr=C3=BC=C3=9Fe und ein sch=C3=B6nes Wochenende!
+Stefan Rolf
+IT-Leiter

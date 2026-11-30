@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2026-000008",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "E4",
+ "publication_date": "2026-01-02",
+ "language": "DEU",
+ "related_notice": "VPN-2025-006045",
+ "buyer": {
+  "org_id": "ORG-M-093",
+  "name": "Gemeinde Falkstadt",
+  "email": "i.bloch@falkstadt.example"
+ },
+ "procedure": {
+  "id": "25ac418d-9ae5-4f58-a6df-ffb99754e178",
+  "internal_id": "ZV25221",
+  "type": "beschr-tw",
+  "type_label": "Beschränkte Ausschreibung mit Teilnahmewettbewerb"
+ },
+ "contract": {
+  "title": "Ausschreibung 2025-08 – Nahwärme-Netz, Los 2, Lindenweg – Falkstadt",
+  "main_cpv": {
+   "code": "45232140",
+   "label": "Bauarbeiten für Fernheizungen"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2025-12-23",
+  "tenders_received": 12,
+  "winner": {
+   "org_id": "ORG-K-160",
+   "name": "Seidel Industrieservice e.K.",
+   "city": "Selfurt",
+   "sme": true
+  },
+  "contract_value": {
+   "amount": 4210000,
+   "currency": "EUR"
+  }
+ }
+}

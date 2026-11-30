@@ -1,0 +1,122 @@
+{
+ "notice_id": "VPN-2025-001132",
+ "notice_uuid": "d0ef663d-17f8-408c-c37f-1a9deeda0001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "16",
+ "legal_basis": {
+  "code": "32014L0024",
+  "national": "VgV"
+ },
+ "publication_date": "2025-03-03",
+ "dispatch_date": "2025-03-01",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-066",
+  "name": "Stadt Fellfeld",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Rathausplatz 119a",
+   "postal_code": "41538",
+   "city": "Fellfeld",
+   "nuts": "DEA1",
+   "country": "DEU"
+  },
+  "contact_point": "Zentrale Vergabestelle",
+  "contact_name": "Marvin Oderwald",
+  "email": "m.oderwald@fellfeld.example",
+  "phone": "+49 4188 149797",
+  "url": "https://www.fellfeld.example"
+ },
+ "procedure": {
+  "id": "d0ef663d-17f8-408c-c37f-1a9deeda4847",
+  "internal_id": "Az. 60-114/2025",
+  "type": "neg-w-call",
+  "type_label": "Verhandlungsverfahren mit Teilnahmewettbewerb",
+  "regime": "VgV",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "HOAI 2025 – Los 3: Feuerwehrhaus Fellfeld – VN 2025-11",
+  "description": "Objektplanung für ein neues Feuerwehrhaus mit Schulungs- und Technikräumen, Ausführungszeitraum 2025-2028.",
+  "nature": "services",
+  "main_cpv": {
+   "code": "71221000",
+   "label": "Dienstleistungen von Architekturbüros für Gebäude"
+  },
+  "additional_cpv": [
+   {
+    "code": "71220000",
+    "label": "Architekturentwurf"
+   }
+  ],
+  "estimated_value": {
+   "amount": 903000,
+   "currency": "EUR"
+  },
+  "place_of_performance": {
+   "town": "Fellfeld",
+   "postal_code": "41538",
+   "nuts": "DEA1",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": {
+    "amount": 903000,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 100
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Fellfeld",
+    "postal_code": "41538",
+    "nuts": "DEA1",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false,
+   "candidates": {
+    "min": 3,
+    "max": 4
+   }
+  }
+ ],
+ "deadlines": {
+  "receipt_requests": "2025-03-18T12:00",
+  "questions": "2025-03-07",
+  "tender_validity_days": 90
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/d0ef663d-17f8-408c-c37f-1a9deeda4847",
+  "languages": [
+   "DEU"
+  ],
+  "form": "elektronisch über die Vergabeplattform"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2025-001132",
+  "restricted": false
+ },
+ "review": {
+  "body": "Vergabekammer Westfalen, Münster"
+ }
+}

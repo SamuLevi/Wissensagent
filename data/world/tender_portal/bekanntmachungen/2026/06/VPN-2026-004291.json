@@ -1,0 +1,122 @@
+{
+ "notice_id": "VPN-2026-004291",
+ "notice_uuid": "71b21775-74b2-425a-8c98-dfcabe9a0001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "UVgO"
+ },
+ "publication_date": "2026-06-15",
+ "dispatch_date": "2026-06-14",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-U-111",
+  "name": "Stadtwerke Tiefeld GmbH",
+  "legal_type": "pub-undert",
+  "activity": "env",
+  "address": {
+   "street": "Brunnenweg 18a",
+   "postal_code": "95126",
+   "city": "Tiefeld",
+   "nuts": "DE24",
+   "country": "DEU"
+  },
+  "contact_point": "Einkauf",
+  "contact_name": "Alfredo Seidel",
+  "email": "a.seidel@stadtwerke-tiefeld.example",
+  "phone": "+49 8073 244132",
+  "url": "https://www.stadtwerke-tiefeld.example"
+ },
+ "procedure": {
+  "id": "71b21775-74b2-425a-8c98-dfcabe9a84cb",
+  "internal_id": "2026/239-V",
+  "type": "interesse",
+  "type_label": "Verhandlungsvergabe – Aufforderung zur Interessenbekundung",
+  "regime": "UVgO",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Baugrunderkundung – Los 4 – Brückenbau Tiefeld",
+  "description": "Geotechnische Untersuchungen für den Brückenbau über den Fluss Tiefeld. Bohrungen (8), Laboruntersuchungen, Bericht bis 20.07.2026.",
+  "nature": "services",
+  "main_cpv": {
+   "code": "71351000",
+   "label": "Geologische Dienstleistungen"
+  },
+  "additional_cpv": [],
+  "estimated_value": {
+   "amount": 31300,
+   "currency": "EUR"
+  },
+  "place_of_performance": {
+   "town": "Tiefeld",
+   "postal_code": "95126",
+   "nuts": "DE24",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": {
+    "amount": 31300,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 60
+    },
+    {
+     "type": "quality",
+     "name": "Lieferzeit und Service",
+     "weight": 40
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Tiefeld",
+    "postal_code": "95126",
+    "nuts": "DE24",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false,
+   "candidates": {
+    "min": 3,
+    "max": 5
+   }
+  }
+ ],
+ "deadlines": {
+  "receipt_requests": "2026-07-10T10:00",
+  "questions": "2026-07-03",
+  "tender_validity_days": 45
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/71b21775-74b2-425a-8c98-dfcabe9a84cb",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2026-004291",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

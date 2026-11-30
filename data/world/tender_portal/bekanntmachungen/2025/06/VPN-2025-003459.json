@@ -1,0 +1,112 @@
+{
+ "notice_id": "VPN-2025-003459",
+ "notice_uuid": "d5fe6afe-820f-4672-eef7-6157aeaa0001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "UVgO"
+ },
+ "publication_date": "2025-06-24",
+ "dispatch_date": "2025-06-22",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-115",
+  "name": "Stadt Gershof",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Im Gewerbepark 140",
+   "postal_code": "21514",
+   "city": "Gershof",
+   "nuts": "DE93",
+   "country": "DEU"
+  },
+  "contact_point": "Bauamt, Sachgebiet Tiefbau",
+  "contact_name": "Hellmut Heintze",
+  "email": "hellmut.heintze@gershof.example",
+  "phone": "+49 6205 436488",
+  "url": "https://www.gershof.example"
+ },
+ "procedure": {
+  "id": "d5fe6afe-820f-4672-eef7-6157aeaaa8c9",
+  "internal_id": "V 12/2025",
+  "type": "oeff",
+  "type_label": "Öffentliche Ausschreibung",
+  "regime": "UVgO",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Kita-Verpflegung Los 1 – Mittagessen für Kindertagesstätte Gershof (2025/004)",
+  "description": "Tägliche Bereitstellung von warmen Mahlzeiten für 120 Kinder, 5 Tage/Woche, Laufzeit 01.08.2025 bis 31.07.2026. Fokus auf ausgewogene Ernährung.",
+  "nature": "services",
+  "main_cpv": {
+   "code": "55524000",
+   "label": "Verpflegung von Schulen"
+  },
+  "additional_cpv": [
+   {
+    "code": "55523100",
+    "label": "Verpflegung von Schulen und Kitas"
+   }
+  ],
+  "estimated_value": null,
+  "place_of_performance": {
+   "town": "Gershof",
+   "postal_code": "21514",
+   "nuts": "DE93",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": null,
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 100
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Gershof",
+    "postal_code": "21514",
+    "nuts": "DE93",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false
+  }
+ ],
+ "deadlines": {
+  "receipt_tenders": "2025-07-14T11:30",
+  "questions": "2025-07-04",
+  "tender_validity_days": 45
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/d5fe6afe-820f-4672-eef7-6157aeaaa8c9",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2025-003459",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

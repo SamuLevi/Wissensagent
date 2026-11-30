@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2025-000647",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "29",
+ "publication_date": "2025-02-10",
+ "language": "DEU",
+ "related_notice": "VPN-2024-005128",
+ "buyer": {
+  "org_id": "ORG-V-105",
+  "name": "Trink- und Abwasserverband Tiesen",
+  "email": "a.benthin@trink--und-abwasserverband-tiesen.example"
+ },
+ "procedure": {
+  "id": "a282e1af-33c0-4283-ab49-a27065a2d645",
+  "internal_id": "VgSt-2024-030",
+  "type": "neg-w-call",
+  "type_label": "Verhandlungsverfahren mit Teilnahmewettbewerb"
+ },
+ "contract": {
+  "title": "Neubau Schlammbehandlung / Faulung Kläranlage Tiesen – Ingenieurleistungen",
+  "main_cpv": {
+   "code": "71322000",
+   "label": "Planung von Ingenieurbauwerken (Tiefbau)"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2025-01-20",
+  "tenders_received": 6,
+  "winner": {
+   "org_id": "ORG-CC-02",
+   "name": "Aquaplan Nord Ingenieure GmbH",
+   "city": "Dernlage",
+   "sme": true
+  },
+  "contract_value": {
+   "amount": 342000,
+   "currency": "EUR"
+  }
+ }
+}

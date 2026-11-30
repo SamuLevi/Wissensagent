@@ -1,0 +1,127 @@
+{
+ "notice_id": "VPN-2025-002371",
+ "notice_uuid": "073c7338-d4b1-4087-b34b-4c191d130001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "UVgO"
+ },
+ "publication_date": "2025-04-30",
+ "dispatch_date": "2025-04-27",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-070",
+  "name": "Stadt Riepstadt",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Borsigstraße 33b",
+   "postal_code": "50585",
+   "city": "Riepstadt",
+   "nuts": "DEA2",
+   "country": "DEU"
+  },
+  "contact_point": "Bauamt, Sachgebiet Tiefbau",
+  "contact_name": "Norman Tlustek",
+  "email": "n.tlustek@riepstadt.example",
+  "phone": "+49 3068 294698",
+  "url": "https://www.riepstadt.example"
+ },
+ "procedure": {
+  "id": "073c7338-d4b1-4087-b34b-4c191d1308ab",
+  "internal_id": "WV-2025-259",
+  "type": "verh-tw",
+  "type_label": "Verhandlungsvergabe mit Teilnahmewettbewerb",
+  "regime": "UVgO",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Vg.-Nr. 2025/09 – Rechtsberatung zum Mietrecht, Los 5, Flurweg – Riepstadt",
+  "description": "Rechtsberatung für die kommunale Wohnungsverwaltung in Riepstadt. 2 Sitzungen, Ergebnispräsentation bis 10.08.2025.",
+  "nature": "services",
+  "main_cpv": {
+   "code": "79100000",
+   "label": "Rechtsberatung"
+  },
+  "additional_cpv": [
+   {
+    "code": "79411000",
+    "label": "Allgemeine Managementberatung"
+   }
+  ],
+  "estimated_value": {
+   "amount": 15200,
+   "currency": "EUR"
+  },
+  "place_of_performance": {
+   "town": "Riepstadt",
+   "postal_code": "50585",
+   "nuts": "DEA2",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": {
+    "amount": 15200,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 50
+    },
+    {
+     "type": "quality",
+     "name": "Qualifikation des eingesetzten Personals",
+     "weight": 50
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Riepstadt",
+    "postal_code": "50585",
+    "nuts": "DEA2",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false,
+   "candidates": {
+    "min": 3,
+    "max": 3
+   }
+  }
+ ],
+ "deadlines": {
+  "receipt_requests": "2025-05-12T10:00",
+  "questions": "2025-05-02",
+  "tender_validity_days": 45
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/073c7338-d4b1-4087-b34b-4c191d1308ab",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2025-002371",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

@@ -1,0 +1,121 @@
+{
+ "notice_id": "VPN-2024-000072",
+ "notice_uuid": "dd8f3b11-44f5-4d13-c922-aac586dd0001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "UVgO"
+ },
+ "publication_date": "2024-01-03",
+ "dispatch_date": "2024-01-02",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-115",
+  "name": "Stadt Gershof",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Im Gewerbepark 140",
+   "postal_code": "21514",
+   "city": "Gershof",
+   "nuts": "DE93",
+   "country": "DEU"
+  },
+  "contact_point": "Bauamt, Sachgebiet Tiefbau",
+  "contact_name": "Hellmut Heintze",
+  "email": "hellmut.heintze@gershof.example",
+  "phone": "+49 6205 436488",
+  "url": "https://www.gershof.example"
+ },
+ "procedure": {
+  "id": "dd8f3b11-44f5-4d13-c922-aac586dd5494",
+  "internal_id": "V 144/2024",
+  "type": "beschr-tw",
+  "type_label": "Beschränkte Ausschreibung mit Teilnahmewettbewerb",
+  "regime": "UVgO",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Verfahren zur Umgestaltung der Ortsdurchfahrt Gershof – Los 1 (Vg-Nr. 2024-02)",
+  "description": "Planung einer verkehrsberuhigten Ortsdurchfahrt inkl. Entwurfs- und Ausführungsplanung. Gesamtvolumen ca. 120 000 €, Ausführungszeitraum 01.2024–06.2024.",
+  "nature": "services",
+  "main_cpv": {
+   "code": "71311200",
+   "label": "Beratung im Verkehrswesen"
+  },
+  "additional_cpv": [
+   {
+    "code": "71311210",
+    "label": "Beratung im Straßenbau"
+   }
+  ],
+  "estimated_value": null,
+  "place_of_performance": {
+   "town": "Gershof",
+   "postal_code": "21514",
+   "nuts": "DE93",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": null,
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 60
+    },
+    {
+     "type": "quality",
+     "name": "Qualität des Konzepts",
+     "weight": 40
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Gershof",
+    "postal_code": "21514",
+    "nuts": "DE93",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false,
+   "candidates": {
+    "min": 3,
+    "max": 5
+   }
+  }
+ ],
+ "deadlines": {
+  "receipt_requests": "2024-01-18T12:00",
+  "questions": "2024-01-12",
+  "tender_validity_days": 45
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/dd8f3b11-44f5-4d13-c922-aac586dd5494",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2024-000072",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

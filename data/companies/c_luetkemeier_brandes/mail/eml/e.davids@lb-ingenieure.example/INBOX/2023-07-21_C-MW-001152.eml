@@ -1,0 +1,64 @@
+Message-ID: <cd2f3772468701a5.c-mw-001152@lb-ingenieure.example>
+Date: Fri, 21 Jul 2023 12:45:00 +0200
+From: Xenia Weihmann <x.weihmann@lb-ingenieure.example>
+To: Eberhard Davids <e.davids@lb-ingenieure.example>
+Subject: AW: Neuer Auftrag LB-23-005 =?utf-8?q?=E2=80=93_Bau=C3=BCberwachung?=
+ Kanalbau Korshof (IT-Ticket)
+In-Reply-To: <aeb262c99e7ab89a.c-mw-001150@lb-ingenieure.example>
+References: <aeb262c99e7ab89a.c-mw-001150@lb-ingenieure.example>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Sehr geehrter Herr Davids,
+
+vielen Dank f=C3=BCr die detaillierte Ticket-Erstellung. Zur Vollst=C3=A4ndig=
+keit ben=C3=B6tige ich noch folgende Informationen:
+1. **Geplanter Projektstart** =E2=80=93 Bitte das konkrete Datum angeben.
+2. **Ressourcenplanung** =E2=80=93 Welche internen Kapazit=C3=A4ten sind bere=
+its reserviert?
+3. **Dokumentationsanforderungen** =E2=80=93 Gibt es spezielle Vorgaben des A=
+bwasserverbands (z. B. Reporting-Intervalle)?
+4. **Kostenrahmen** =E2=80=93 Gibt es eine vorl=C3=A4ufige Budgetierung, die =
+ich im ERP hinterlegen muss?
+
+Sobald diese Punkte gekl=C3=A4rt sind, kann ich den Auftrag final anlegen und=
+ die entsprechenden Teams informieren.
+
+Mit freundlichen Gr=C3=BC=C3=9Fen
+Xenia Weihmann
+Sekretariat
+L=C3=BCtkemeier + Brandes Ingenieurgesellschaft mbH
+
+-----Urspr=C3=BCngliche Nachricht-----
+Von: Eberhard Davids
+Gesendet: 21.07.2023
+Betreff: Neuer Auftrag LB-23-005 =E2=80=93 Bau=C3=BCberwachung Kanalbau Korsh=
+of (IT-Ticket)
+
+## Neuer Auftrag LB-23-005
+**Projekt:** Bau=C3=BCberwachung Kanalbau Korshof
+**Auftraggeber:** Trink- und Abwasserverband Korshof
+**Projektleitung:** Malte Eckbauer
+
+```json
+{
+  "order_id": "LB-23-005",
+  "status": "new",
+  "priority": "high",
+  "assigned_to": ""
+}
+```
+
+Bitte den Auftrag im ERP anlegen und den Status auf *in Planung* setzen. Bei =
+R=C3=BCckfragen bitte das Log-File unten anh=C3=A4ngen.
+
+---
+**Log-File (letzte 5 Zeilen)**
+```
+2023-07-21 08:15:32 INFO   Verbindung zum DB-Server hergestellt
+2023-07-21 08:15:34 DEBUG  Auftrag LB-23-005 empfangen
+2023-07-21 08:15:35 WARN   Fehlende Angabe: Startdatum
+2023-07-21 08:15:36 INFO   Anfrage an Projektleitung gesendet
+2023-07-21 08:15:38 INFO   Antwort von Malte Eckbauer erhalten
+```

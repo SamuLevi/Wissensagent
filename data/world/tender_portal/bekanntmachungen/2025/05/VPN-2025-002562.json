@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2025-002562",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "29",
+ "publication_date": "2025-05-12",
+ "language": "DEU",
+ "related_notice": "VPN-2025-000597",
+ "buyer": {
+  "org_id": "ORG-M-143",
+  "name": "Gemeinde Tannhorst",
+  "email": "birgitta.schlosser@tannhorst.example"
+ },
+ "procedure": {
+  "id": "b4778d29-1abf-4c9f-9a13-141c49e7e352",
+  "internal_id": "VgSt-2025-223",
+  "type": "neg-w-call",
+  "type_label": "Verhandlungsverfahren mit Teilnahmewettbewerb"
+ },
+ "contract": {
+  "title": "Objektplanung Ingenieurbauwerke und Technische Ausrüstung – Ausbau Kläranlage Tannhorst",
+  "main_cpv": {
+   "code": "71322000",
+   "label": "Planung von Ingenieurbauwerken (Tiefbau)"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2025-04-21",
+  "tenders_received": 5,
+  "winner": {
+   "org_id": "ORG-C_OPS-IB-T030",
+   "name": "Ingenieurbüro Kröger + Partner",
+   "city": "Lütingen",
+   "sme": true
+  },
+  "contract_value": {
+   "amount": 430000,
+   "currency": "EUR"
+  }
+ }
+}

@@ -1,0 +1,32 @@
+Message-ID: <00951ea5c704c8bc.c-kb-m-002898@lb-ingenieure.example>
+Date: Tue, 07 Mar 2023 13:30:00 +0100
+From: Sven Oltrogge <s.oltrogge@lb-ingenieure.example>
+To: Hanns Boucsein <h.boucsein@lb-ingenieure.example>
+Subject: AW: Magdeburg: Akquise Sachsen-Anhalt
+In-Reply-To: <51d687a75763e2c5.c-kb-m-002897@lb-ingenieure.example>
+References: <51d687a75763e2c5.c-kb-m-002897@lb-ingenieure.example>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hey Hanns,
+
+danke f=C3=BCr das Setup =E2=80=93 sieht gut aus! Ich habe das Skript lokal g=
+etestet und erg=C3=A4nze noch einen Branch-Filter, damit wir uns auf **Bau- u=
+nd Infrastruktur-Projekte** konzentrieren.
+
+```sql
+AND industry IN ('Bau', 'Infrastruktur')
+```
+
+Log-Output nach Anpassung (02.03.2023):
+```
+[INFO] 5 Datens=C3=A4tze nach Branchenfilter
+[DEBUG] Removed 7 non-relevant entries
+```
+
+K=C3=B6nntest du das in das zentrale Repository pushen? Dann kann ich die n=
+=C3=A4chsten Schritte (Kontaktaufnahme, Termin-planung) automatisieren.
+
+Beste Gr=C3=BC=C3=9Fe
+Sven

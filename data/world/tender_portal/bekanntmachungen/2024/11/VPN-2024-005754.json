@@ -1,0 +1,123 @@
+{
+ "notice_id": "VPN-2024-005754",
+ "notice_uuid": "fec7ce54-8d68-48d3-a1bf-c773c89e0001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "16",
+ "legal_basis": {
+  "code": "32014L0024",
+  "national": "VgV"
+ },
+ "publication_date": "2024-11-20",
+ "dispatch_date": "2024-11-18",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-010",
+  "name": "Stadt Querborn",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Rathausplatz 121",
+   "postal_code": "29459",
+   "city": "Querborn",
+   "nuts": "DE93",
+   "country": "DEU"
+  },
+  "contact_point": "Zentrale Vergabestelle",
+  "contact_name": "Friedemann Siering",
+  "email": "friedemann.siering@querborn.example",
+  "phone": "+49 3249 301283",
+  "url": "https://www.querborn.example"
+ },
+ "procedure": {
+  "id": "fec7ce54-8d68-48d3-a1bf-c773c89e82e3",
+  "internal_id": "ZV24129",
+  "type": "open",
+  "type_label": "Offenes Verfahren",
+  "regime": "VgV",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Vergabe 2024/022 – Müllfahrzeug Recycling-Modul Querborn – Los 1",
+  "description": "Nachrüstung von 3 Müllfahrzeugen mit Recycling-Kompression, Lieferzeitraum Juli-August 2024.",
+  "nature": "supplies",
+  "main_cpv": {
+   "code": "34144210",
+   "label": "Feuerwehrfahrzeuge"
+  },
+  "additional_cpv": [
+   {
+    "code": "34144710",
+    "label": "Radlader"
+   }
+  ],
+  "estimated_value": {
+   "amount": 584000,
+   "currency": "EUR"
+  },
+  "place_of_performance": {
+   "town": "Querborn",
+   "postal_code": "29459",
+   "nuts": "DE93",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": {
+    "amount": 584000,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 70
+    },
+    {
+     "type": "quality",
+     "name": "Nachhaltigkeit",
+     "weight": 30
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Querborn",
+    "postal_code": "29459",
+    "nuts": "DE93",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false
+  }
+ ],
+ "deadlines": {
+  "receipt_tenders": "2024-12-20T11:00",
+  "questions": "2024-12-10",
+  "tender_validity_days": 60
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/fec7ce54-8d68-48d3-a1bf-c773c89e82e3",
+  "languages": [
+   "DEU"
+  ],
+  "form": "elektronisch über die Vergabeplattform"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2024-005754",
+  "restricted": false
+ },
+ "review": {
+  "body": "Vergabekammer Niedersachsen, Lüneburg"
+ }
+}

@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2025-006008",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "29",
+ "publication_date": "2025-11-10",
+ "language": "DEU",
+ "related_notice": "VPN-2025-003781",
+ "buyer": {
+  "org_id": "ORG-U-115",
+  "name": "Stadtwerke Gershof GmbH",
+  "email": "miroslawa.drubin@stadtwerke-gershof.example"
+ },
+ "procedure": {
+  "id": "eb7d60cf-6eb2-4e69-a4ee-ed7fa3245a36",
+  "internal_id": "2025/109-V",
+  "type": "open",
+  "type_label": "Offenes Verfahren"
+ },
+ "contract": {
+  "title": "Vergabe Nr. 2025-01 – Abfallsammlung Straße Hauptweg – Los 1",
+  "main_cpv": {
+   "code": "90511000",
+   "label": "Abfuhr von Siedlungsabfällen"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2025-10-28",
+  "tenders_received": 3,
+  "winner": {
+   "org_id": "ORG-C_OPS-F-T971",
+   "name": "Thies Entsorgung GmbH",
+   "city": "Gershof",
+   "sme": true
+  },
+  "contract_value": {
+   "amount": 1650000,
+   "currency": "EUR"
+  }
+ }
+}

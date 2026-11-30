@@ -1,0 +1,107 @@
+{
+ "notice_id": "VPN-2025-002626",
+ "notice_uuid": "8df75116-2df4-4aba-f988-6dfece660001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "UVgO"
+ },
+ "publication_date": "2025-05-14",
+ "dispatch_date": "2025-05-11",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-U-106",
+  "name": "Stadtwerke Nieingen GmbH",
+  "legal_type": "pub-undert",
+  "activity": "env",
+  "address": {
+   "street": "Gewerbering 78b",
+   "postal_code": "06537",
+   "city": "Nieingen",
+   "nuts": "DEE0",
+   "country": "DEU"
+  },
+  "contact_point": "Einkauf",
+  "contact_name": "Sönke Karge",
+  "email": "soenke.karge@stadtwerke-nieingen.example",
+  "phone": "+49 7506 952519",
+  "url": "https://www.stadtwerke-nieingen.example"
+ },
+ "procedure": {
+  "id": "8df75116-2df4-4aba-f988-6dfece6632ac",
+  "internal_id": "2025/207-V",
+  "type": "oeff",
+  "type_label": "Öffentliche Ausschreibung",
+  "regime": "UVgO",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Vergabe 2025-18 – Unterhaltsreinigung Sporthalle Nieingen – Los 4C",
+  "description": "Unterhaltsreinigung von Hallenboden, Umkleiden und Sanitär der Sporthalle Nieingen für 2025/2026, wöchentliche Reinigung, 2.000 m².",
+  "nature": "services",
+  "main_cpv": {
+   "code": "90911200",
+   "label": "Gebäudereinigung"
+  },
+  "additional_cpv": [],
+  "estimated_value": null,
+  "place_of_performance": {
+   "town": "Nieingen",
+   "postal_code": "06537",
+   "nuts": "DEE0",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": null,
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 100
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Nieingen",
+    "postal_code": "06537",
+    "nuts": "DEE0",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false
+  }
+ ],
+ "deadlines": {
+  "receipt_tenders": "2025-05-27T10:00",
+  "questions": "2025-05-16",
+  "tender_validity_days": 60
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/8df75116-2df4-4aba-f988-6dfece6632ac",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2025-002626",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

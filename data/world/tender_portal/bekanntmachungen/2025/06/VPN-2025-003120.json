@@ -1,0 +1,111 @@
+{
+ "notice_id": "VPN-2025-003120",
+ "notice_uuid": "170cdb98-a054-4956-9bbf-3f9164260001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "VOB/A"
+ },
+ "publication_date": "2025-06-05",
+ "dispatch_date": "2025-06-02",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-141",
+  "name": "Gemeinde Tierode",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Siemensring 14",
+   "postal_code": "46397",
+   "city": "Tierode",
+   "nuts": "DEA3",
+   "country": "DEU"
+  },
+  "contact_point": "Zentrale Vergabestelle",
+  "contact_name": "Selim Gutknecht",
+  "email": "selim.gutknecht@tierode.example",
+  "phone": "+49 6163 564187",
+  "url": "https://www.tierode.example"
+ },
+ "procedure": {
+  "id": "170cdb98-a054-4956-9bbf-3f9164261568",
+  "internal_id": "Az. 60-150/2025",
+  "type": "beschr-tw",
+  "type_label": "Beschränkte Ausschreibung mit Teilnahmewettbewerb",
+  "regime": "VOB/A",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Auftrag 2025-201 – Dachsanierung Grundschule Tierode – Photovoltaik-Integration",
+  "description": "Integration einer PV-Anlage (30 kW) in die neue Dacheindeckung, Ausführung 02/2025–04/2025.",
+  "nature": "works",
+  "main_cpv": {
+   "code": "45210000",
+   "label": "Bauleistungen im Hochbau"
+  },
+  "additional_cpv": [],
+  "estimated_value": null,
+  "place_of_performance": {
+   "town": "Tierode",
+   "postal_code": "46397",
+   "nuts": "DEA3",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": null,
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 100
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Tierode",
+    "postal_code": "46397",
+    "nuts": "DEA3",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false,
+   "candidates": {
+    "min": 3,
+    "max": 5
+   }
+  }
+ ],
+ "deadlines": {
+  "receipt_requests": "2025-06-30T12:30",
+  "questions": "2025-06-23",
+  "tender_validity_days": 90
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/170cdb98-a054-4956-9bbf-3f9164261568",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2025-003120",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

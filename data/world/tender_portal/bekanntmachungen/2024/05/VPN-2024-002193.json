@@ -1,0 +1,127 @@
+{
+ "notice_id": "VPN-2024-002193",
+ "notice_uuid": "a622ecb4-b244-425a-fade-34095e6c0001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "16",
+ "legal_basis": {
+  "code": "32014L0024",
+  "national": "VgV"
+ },
+ "publication_date": "2024-05-02",
+ "dispatch_date": "2024-05-01",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-U-071",
+  "name": "Stadtwerke Grevheide GmbH",
+  "legal_type": "pub-undert",
+  "activity": "env",
+  "address": {
+   "street": "Am Wasserwerk 46",
+   "postal_code": "06463",
+   "city": "Grevheide",
+   "nuts": "DEE0",
+   "country": "DEU"
+  },
+  "contact_point": "Einkauf",
+  "contact_name": "Veronika Klingelhöfer",
+  "email": "veronika.klingelhoefer@stadtwerke-grevheide.example",
+  "phone": "+49 3582 303820",
+  "url": "https://www.stadtwerke-grevheide.example"
+ },
+ "procedure": {
+  "id": "a622ecb4-b244-425a-fade-34095e6c9184",
+  "internal_id": "66.4-2024-0005",
+  "type": "open",
+  "type_label": "Offenes Verfahren",
+  "regime": "VgV",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Vergabe Nr. 2024-12 – IT-Sicherheitsaudit – Verwaltung Grevheide",
+  "description": "Durchführung einer ISO-27001-Kompatibilitätsprüfung aller Verwaltungsstellen in Grevheide mit Ergebnisbericht bis 2024.",
+  "nature": "services",
+  "main_cpv": {
+   "code": "72000000",
+   "label": "IT-Dienste"
+  },
+  "additional_cpv": [
+   {
+    "code": "72611000",
+    "label": "Technische Computerunterstützung"
+   },
+   {
+    "code": "72222300",
+    "label": "IT-Dienstleistungen"
+   }
+  ],
+  "estimated_value": {
+   "amount": 248000,
+   "currency": "EUR"
+  },
+  "place_of_performance": {
+   "town": "Grevheide",
+   "postal_code": "06463",
+   "nuts": "DEE0",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": {
+    "amount": 248000,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 80
+    },
+    {
+     "type": "quality",
+     "name": "Qualität des Konzepts",
+     "weight": 20
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Grevheide",
+    "postal_code": "06463",
+    "nuts": "DEE0",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false
+  }
+ ],
+ "deadlines": {
+  "receipt_tenders": "2024-06-11T10:00",
+  "questions": "2024-06-03",
+  "tender_validity_days": 90
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/a622ecb4-b244-425a-fade-34095e6c9184",
+  "languages": [
+   "DEU"
+  ],
+  "form": "elektronisch über die Vergabeplattform"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2024-002193",
+  "restricted": false
+ },
+ "review": {
+  "body": "Vergabekammer des Landes Sachsen-Anhalt, Halle (Saale)"
+ }
+}

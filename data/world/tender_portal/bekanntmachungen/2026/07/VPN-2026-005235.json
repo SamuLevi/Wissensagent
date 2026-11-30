@@ -1,0 +1,124 @@
+{
+ "notice_id": "VPN-2026-005235",
+ "notice_uuid": "46d7551c-dbc6-4dc2-bfbd-1ea74c780001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "16",
+ "legal_basis": {
+  "code": "32014L0024",
+  "national": "VgV"
+ },
+ "publication_date": "2026-07-22",
+ "dispatch_date": "2026-07-20",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-021",
+  "name": "Stadt Lütfeld",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Zum Klärwerk 127",
+   "postal_code": "22949",
+   "city": "Lütfeld",
+   "nuts": "DEF0",
+   "country": "DEU"
+  },
+  "contact_point": "Zentrale Vergabestelle",
+  "contact_name": "Ada Hering",
+  "email": "ada.hering@luetfeld.example",
+  "phone": "+49 3380 102383",
+  "url": "https://www.luetfeld.example"
+ },
+ "procedure": {
+  "id": "46d7551c-dbc6-4dc2-bfbd-1ea74c78c2d9",
+  "internal_id": "WV-2026-41",
+  "type": "open",
+  "type_label": "Offenes Verfahren",
+  "regime": "VgV",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "2026/07 – IT-Hardware Beschaffung für Berufsschule Lütfeld – Teil B",
+  "description": "Lieferung von 120 Notebooks, 80 Tablets und zugehörigem Zubehör, Auslieferung in zwei Tranchen.",
+  "nature": "supplies",
+  "main_cpv": {
+   "code": "30213000",
+   "label": "Personalcomputer"
+  },
+  "additional_cpv": [
+   {
+    "code": "32420000",
+    "label": "Netzwerkausrüstung"
+   }
+  ],
+  "estimated_value": {
+   "amount": 797000,
+   "currency": "EUR"
+  },
+  "place_of_performance": {
+   "town": "Lütfeld",
+   "postal_code": "22949",
+   "nuts": "DEF0",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": {
+    "amount": 797000,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 60
+    },
+    {
+     "type": "quality",
+     "name": "Lieferzeit und Service",
+     "weight": 40
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Lütfeld",
+    "postal_code": "22949",
+    "nuts": "DEF0",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false
+  }
+ ],
+ "deadlines": {
+  "receipt_tenders": "2026-08-25T12:00",
+  "questions": "2026-08-18",
+  "tender_validity_days": 90
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/46d7551c-dbc6-4dc2-bfbd-1ea74c78c2d9",
+  "languages": [
+   "DEU"
+  ],
+  "form": "elektronisch über die Vergabeplattform"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2026-005235",
+  "restricted": false
+ },
+ "review": {
+  "body": "Vergabekammer Schleswig-Holstein, Kiel"
+ },
+ "additional_information": "Es gelten die vergaberechtlichen Vorschriften in der Fassung des Vergabebeschleunigungsgesetzes (in Kraft seit 01.07.2026). Zur Eignung sind zunächst Eigenerklärungen vorzulegen; Nachweise werden nur von dem Bieter angefordert, der für den Zuschlag vorgesehen ist."
+}

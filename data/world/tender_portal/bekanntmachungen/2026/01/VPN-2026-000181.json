@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2026-000181",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "29",
+ "publication_date": "2026-01-09",
+ "language": "DEU",
+ "related_notice": "VPN-2025-005850",
+ "buyer": {
+  "org_id": "ORG-M-057",
+  "name": "Stadt Zelllage",
+  "email": "a.huhn@zelllage.example"
+ },
+ "procedure": {
+  "id": "d7504085-4380-4933-cb3b-1256136e6c95",
+  "internal_id": "66.4-2025-0134",
+  "type": "neg-w-call",
+  "type_label": "Verhandlungsverfahren mit Teilnahmewettbewerb"
+ },
+ "contract": {
+  "title": "HOAI-Tragwerksplanung – Los 2 – Brücke über die Bundesstraße B-12, Zelllage",
+  "main_cpv": {
+   "code": "71327000",
+   "label": "Tragwerksplanung"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2025-12-27",
+  "tenders_received": 5,
+  "winner": {
+   "org_id": "ORG-C_OPS-F-T1089",
+   "name": "Ziemer Tragwerksplanung GmbH",
+   "city": "Zelllage",
+   "sme": true
+  },
+  "contract_value": {
+   "amount": 255000,
+   "currency": "EUR"
+  }
+ }
+}

@@ -1,0 +1,123 @@
+{
+ "notice_id": "VPN-2026-002000",
+ "notice_uuid": "0a10ccec-6ceb-4182-b5a0-b2a6761a0001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "UVgO"
+ },
+ "publication_date": "2026-03-23",
+ "dispatch_date": "2026-03-22",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-127",
+  "name": "Stadt Lüthagen",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Lindenallee 112",
+   "postal_code": "44782",
+   "city": "Lüthagen",
+   "nuts": "DEA5",
+   "country": "DEU"
+  },
+  "contact_point": "Bauamt, Sachgebiet Tiefbau",
+  "contact_name": "Abbas Harloff",
+  "email": "abbas.harloff@luethagen.example",
+  "phone": "+49 8255 392016",
+  "url": "https://www.luethagen.example"
+ },
+ "procedure": {
+  "id": "0a10ccec-6ceb-4182-b5a0-b2a6761a905c",
+  "internal_id": "VgSt-2026-210",
+  "type": "oeff",
+  "type_label": "Öffentliche Ausschreibung",
+  "regime": "UVgO",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Betriebsführung Kläranlage Lüthagen – Los E – 2026/035",
+  "description": "Gesamtheitliche Betriebsführung inkl. Berichtswesen und Qualitätskontrollen für die Anlage Lüthagen über 2 Jahre.",
+  "nature": "services",
+  "main_cpv": {
+   "code": "65100000",
+   "label": "Wasserverteilung und zugehörige Dienstleistungen"
+  },
+  "additional_cpv": [
+   {
+    "code": "90420000",
+    "label": "Abwasserbehandlung"
+   }
+  ],
+  "estimated_value": {
+   "amount": 135000,
+   "currency": "EUR"
+  },
+  "place_of_performance": {
+   "town": "Lüthagen",
+   "postal_code": "44782",
+   "nuts": "DEA5",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": {
+    "amount": 135000,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 60
+    },
+    {
+     "type": "quality",
+     "name": "Nachhaltigkeit",
+     "weight": 40
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Lüthagen",
+    "postal_code": "44782",
+    "nuts": "DEA5",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false
+  }
+ ],
+ "deadlines": {
+  "receipt_tenders": "2026-04-07T12:00",
+  "questions": "2026-03-27",
+  "tender_validity_days": 45
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/0a10ccec-6ceb-4182-b5a0-b2a6761a905c",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2026-002000",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

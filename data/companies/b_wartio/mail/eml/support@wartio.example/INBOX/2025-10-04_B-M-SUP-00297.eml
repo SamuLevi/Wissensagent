@@ -1,0 +1,45 @@
+Message-ID: <228739d8d145efb7.b-m-sup-00297@reuter-maschinenbau.example>
+Date: Sat, 04 Oct 2025 10:57:12 +0200
+From: Gunar Bohnbach <gunar.bohnbach@reuter-maschinenbau.example>
+To: Wartio Support <support@wartio.example>
+Subject: Probleme mit Dark Mode und Listenansicht in Wartio App 3.6.0
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Sehr geehrtes Wartio Support-Team,
+
+wir haben in der aktuellen Wartio App (Version: App 3.6.0) auf mehreren Ger=
+=C3=A4ten Probleme festgestellt.
+
+- Ger=C3=A4t/OS: Pellion P40, Android 13
+- Betroffene Nutzer/Assets: 12
+
+Erwartetes Verhalten: Im Dark Mode sollten alle Labels sichtbar sein und die =
+Auftragsliste auf Tablets vollst=C3=A4ndig dargestellt werden.
+Tats=C3=A4chliches Verhalten: Einige Labels sind im Dark Mode unsichtbar und =
+auf Tablets wird die Auftragsliste am unteren Rand abgeschnitten.
+
+Log-Auszug (10.10.2025 08:30-08:34):
+```
+2025-10-09 08:30:12.345 WARN  UIRenderer - Label visibility error in DarkMode=
+, viewId=3DlblStatus
+2025-10-09 08:31:07.891 ERROR ListAdapter - Truncate detected, itemCount=3D48=
+, maxHeight=3D720dp
+2025-10-09 08:32:03.112 INFO  ThemeManager - Applied dark theme, contrast=3D0=
+.85
+2025-10-09 08:33:45.567 WARN  LayoutEngine - View clipping on tablet, width=
+=3D1024dp
+2025-10-09 08:34:20.019 DEBUG UIUpdate - Refresh triggered for workOrderList
+```
+
+Bitte pr=C3=BCfen Sie die Darstellung im Dark Mode sowie die Listengr=C3=B6=
+=C3=9Fe auf Tablet-Formfaktoren.
+
+Vielen Dank f=C3=BCr Ihre Unterst=C3=BCtzung.
+
+Mit freundlichen Gr=C3=BC=C3=9Fen
+Gunar Bohnbach
+Technische Leitung
+Reuter Maschinenbau GmbH
+phone +49 8448 885515

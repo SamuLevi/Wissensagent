@@ -1,0 +1,118 @@
+{
+ "notice_id": "VPN-2023-000824",
+ "notice_uuid": "b7f359dc-f2ad-4226-c1d9-2e3a10b00001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "UVgO"
+ },
+ "publication_date": "2023-03-16",
+ "dispatch_date": "2023-03-13",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-080",
+  "name": "Stadt Hollfurt",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Schulstraße 4",
+   "postal_code": "15868",
+   "city": "Hollfurt",
+   "nuts": "DE40",
+   "country": "DEU"
+  },
+  "contact_point": "Bauamt, Sachgebiet Tiefbau",
+  "contact_name": "Damian Ring",
+  "email": "damian.ring@hollfurt.example",
+  "phone": "+49 5918 270283",
+  "url": "https://www.hollfurt.example"
+ },
+ "procedure": {
+  "id": "b7f359dc-f2ad-4226-c1d9-2e3a10b05ff0",
+  "internal_id": "Az. 60-228/2023",
+  "type": "oeff",
+  "type_label": "Öffentliche Ausschreibung",
+  "regime": "UVgO",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Vg. 2023-14 – Tablets für digitale Lernplattform, Objekt Hollfurt",
+  "description": "Beschaffung von 180 Tablets mit vorinstallierter Lernsoftware, Lieferzeit: Q3 2023.",
+  "nature": "supplies",
+  "main_cpv": {
+   "code": "30213000",
+   "label": "Personalcomputer"
+  },
+  "additional_cpv": [],
+  "estimated_value": {
+   "amount": 38900,
+   "currency": "EUR"
+  },
+  "place_of_performance": {
+   "town": "Hollfurt",
+   "postal_code": "15868",
+   "nuts": "DE40",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": {
+    "amount": 38900,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 80
+    },
+    {
+     "type": "quality",
+     "name": "Lieferzeit und Service",
+     "weight": 20
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Hollfurt",
+    "postal_code": "15868",
+    "nuts": "DE40",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false
+  }
+ ],
+ "deadlines": {
+  "receipt_tenders": "2023-03-30T10:00",
+  "questions": "2023-03-24",
+  "tender_validity_days": 60
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/b7f359dc-f2ad-4226-c1d9-2e3a10b05ff0",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2023-000824",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

@@ -1,0 +1,122 @@
+{
+ "notice_id": "VPN-2024-001334",
+ "notice_uuid": "ada7266d-6cad-4ec7-c7c4-35326cf90001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "VOB/A"
+ },
+ "publication_date": "2024-03-18",
+ "dispatch_date": "2024-03-15",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-063",
+  "name": "Stadt Rahlbach",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Bahnhofstraße 18a",
+   "postal_code": "45122",
+   "city": "Rahlbach",
+   "nuts": "DEA1",
+   "country": "DEU"
+  },
+  "contact_point": "Zentrale Vergabestelle",
+  "contact_name": "Hans-Ulrich Schottin",
+  "email": "hans-ulrich.schottin@rahlbach.example",
+  "phone": "+49 2748 239317",
+  "url": "https://www.rahlbach.example"
+ },
+ "procedure": {
+  "id": "ada7266d-6cad-4ec7-c7c4-35326cf9b791",
+  "internal_id": "2024/202-V",
+  "type": "oeff",
+  "type_label": "Öffentliche Ausschreibung",
+  "regime": "VOB/A",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Radweg-Projekt „Grüner Pfad“ Los 1 – Vg. 2024-15 – Rahlbach",
+  "description": "Aufbau eines 2,2 km langen Radwegs entlang der Ringstraße, Asphalt, Markierungen und Entwässerungsanlagen, Beginn 15.03.2024.",
+  "nature": "works",
+  "main_cpv": {
+   "code": "45233120",
+   "label": "Straßenbauarbeiten"
+  },
+  "additional_cpv": [
+   {
+    "code": "45233140",
+    "label": "Straßenarbeiten"
+   },
+   {
+    "code": "45233161",
+    "label": "Bau von Gehwegen"
+   }
+  ],
+  "estimated_value": {
+   "amount": 670000,
+   "currency": "EUR"
+  },
+  "place_of_performance": {
+   "town": "Rahlbach",
+   "postal_code": "45122",
+   "nuts": "DEA1",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": {
+    "amount": 670000,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 100
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Rahlbach",
+    "postal_code": "45122",
+    "nuts": "DEA1",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false
+  }
+ ],
+ "deadlines": {
+  "receipt_tenders": "2024-04-03T14:00",
+  "questions": "2024-03-26",
+  "tender_validity_days": 60
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/ada7266d-6cad-4ec7-c7c4-35326cf9b791",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2024-001334",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

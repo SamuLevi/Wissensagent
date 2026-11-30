@@ -1,0 +1,59 @@
+Message-ID: <69ca1dc3fcccaee0.c-aq-000370@lb-ingenieure.example>
+Date: Fri, 13 Jun 2025 14:35:00 +0200
+From: Leonie Schwertfeger <l.schwertfeger@lb-ingenieure.example>
+To: Claudia Meyerhoff <c.meyerhoff@lb-ingenieure.example>,
+ Thomas Heydrich <t.heydrich@lb-ingenieure.example>
+Subject: AW: AW: Ausschreibung Dernborn: =?utf-8?q?Regenr=C3=BCckhaltung?= An
+ der Aue =?utf-8?b?4oCT?= Objektplanung LPH 2-8
+In-Reply-To: <3e86344a2bd9922f.c-aq-000369@lb-ingenieure.example>
+References: <f5fcbd69c0e90244.c-aq-000368@lb-ingenieure.example>
+ <3e86344a2bd9922f.c-aq-000369@lb-ingenieure.example>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Moin zusammen,
+
+kurzes Feedback zum Bid f=C3=BCr VPN-2025-003151. Ich habe die Kennzahlen geg=
+en die Fact Sheet aufgemacht.
+
+**Status: GO (Bid)**
+
+**Warum:**
+- **Eignung:** Alle Hard-Facts sind erf=C3=BCllt (Umsatz, Versicherung, Perso=
+nal).
+- **Referenzen:** Keine H=C3=BCrde da keine Anforderung in den Docs.
+- **Region:** 96 km ist akzeptabel (Bestandskundefaktor: nein, aber Distanz O=
+K).
+- **Fachlich:** Thomas hat gr=C3=BCnes Licht gegeben (LPH 2-8 passt zum Core =
+Business).
+
+```json
+{
+  "bid_decision": "GO",
+  "reasons": [
+    "eignung_erfuellt",
+    "fachliche_passung_ja",
+    "regionale_nahe_ok",
+    "keine_referenz_huerde"
+  ],
+  "constraints": {
+    "deadline_days": 19,
+    "utilization_prognosis": "96%",
+    "price_weight": "40%"
+  }
+}
+```
+
+**Hinweis an Claudia:**
+Achtung bei der Preisbildung. Das Preisgewicht liegt bei 40%, aber die Auslas=
+tungsprognose bei 96% bedeutet, dass wir die Marge im Angebot konservativ hal=
+ten m=C3=BCssen, um das Risiko eines Personaleinsatzes aufzuholen, der die Ka=
+pazitsgrenze spreizen k=C3=B6nnte. Bitte kalkuliert mit dem internen Puffer.
+
+Beste Gr=C3=BC=C3=9Fe
+
+**Leonie Schwertfeger**
+Gesch=C3=A4ftsf=C3=BChrerin (Abwasser)
+Musterfirma Ingenieurb=C3=BCro GmbH
+*Security Level: Internal / Business Critical*

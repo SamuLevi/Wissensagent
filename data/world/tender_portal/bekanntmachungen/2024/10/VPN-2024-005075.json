@@ -1,0 +1,127 @@
+{
+ "notice_id": "VPN-2024-005075",
+ "notice_uuid": "5ffb77db-1937-4124-b12c-e41fb95b0001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "UVgO"
+ },
+ "publication_date": "2024-10-11",
+ "dispatch_date": "2024-10-09",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-016",
+  "name": "Stadt Hagkamp",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Werkstraße 130a",
+   "postal_code": "39326",
+   "city": "Hagkamp",
+   "nuts": "DEE0",
+   "country": "DEU"
+  },
+  "contact_point": "Zentrale Vergabestelle",
+  "contact_name": "Edwin Pruschke",
+  "email": "edwin.pruschke@hagkamp.example",
+  "phone": "+49 2800 489188",
+  "url": "https://www.hagkamp.example"
+ },
+ "procedure": {
+  "id": "5ffb77db-1937-4124-b12c-e41fb95bc805",
+  "internal_id": "WV-2024-183",
+  "type": "verh-tw",
+  "type_label": "Verhandlungsvergabe mit Teilnahmewettbewerb",
+  "regime": "UVgO",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Altlastenuntersuchung – Vergabe 2024/20 – Gewerbepark West Hagkamp",
+  "description": "Untersuchung auf Altlasten im Gewerbepark West in Hagkamp. 15 Stichproben, Laboranalysen, Bericht bis 15.07.2024.",
+  "nature": "services",
+  "main_cpv": {
+   "code": "71351000",
+   "label": "Geologische Dienstleistungen"
+  },
+  "additional_cpv": [
+   {
+    "code": "90722200",
+    "label": "Umweltsanierungsmanagement"
+   }
+  ],
+  "estimated_value": {
+   "amount": 39400,
+   "currency": "EUR"
+  },
+  "place_of_performance": {
+   "town": "Hagkamp",
+   "postal_code": "39326",
+   "nuts": "DEE0",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": {
+    "amount": 39400,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 80
+    },
+    {
+     "type": "quality",
+     "name": "Lieferzeit und Service",
+     "weight": 20
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Hagkamp",
+    "postal_code": "39326",
+    "nuts": "DEE0",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false,
+   "candidates": {
+    "min": 3,
+    "max": 6
+   }
+  }
+ ],
+ "deadlines": {
+  "receipt_requests": "2024-11-04T11:00",
+  "questions": "2024-10-25",
+  "tender_validity_days": 45
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/5ffb77db-1937-4124-b12c-e41fb95bc805",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2024-005075",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

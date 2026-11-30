@@ -1,0 +1,118 @@
+{
+ "notice_id": "VPN-2026-002392",
+ "notice_uuid": "47b96db3-0eb9-4d61-acae-8e01ab230001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "UVgO"
+ },
+ "publication_date": "2026-04-09",
+ "dispatch_date": "2026-04-08",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-033",
+  "name": "Stadt Marsen",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Brunnenweg 128",
+   "postal_code": "39448",
+   "city": "Marsen",
+   "nuts": "DEE0",
+   "country": "DEU"
+  },
+  "contact_point": "Bauamt, Sachgebiet Tiefbau",
+  "contact_name": "Hans-Wilhelm Rohleder",
+  "email": "hans-wilhelm.rohleder@marsen.example",
+  "phone": "+49 9620 517479",
+  "url": "https://www.marsen.example"
+ },
+ "procedure": {
+  "id": "47b96db3-0eb9-4d61-acae-8e01ab236d0a",
+  "internal_id": "V 135/2026",
+  "type": "oeff",
+  "type_label": "Öffentliche Ausschreibung",
+  "regime": "UVgO",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Vg-2026/299 – Ökostrom für kommunale Abnahmestellen, Objekt Rathaus Marsen",
+  "description": "Stromlieferung aus erneuerbaren Quellen für das Rathaus Marsen im Lieferjahr 2026, Menge 1 800 MWh.",
+  "nature": "supplies",
+  "main_cpv": {
+   "code": "09310000",
+   "label": "Elektrizität"
+  },
+  "additional_cpv": [],
+  "estimated_value": {
+   "amount": 123000,
+   "currency": "EUR"
+  },
+  "place_of_performance": {
+   "town": "Marsen",
+   "postal_code": "39448",
+   "nuts": "DEE0",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": {
+    "amount": 123000,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 60
+    },
+    {
+     "type": "quality",
+     "name": "Nachhaltigkeit",
+     "weight": 40
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Marsen",
+    "postal_code": "39448",
+    "nuts": "DEE0",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false
+  }
+ ],
+ "deadlines": {
+  "receipt_tenders": "2026-04-23T10:00",
+  "questions": "2026-04-16",
+  "tender_validity_days": 30
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/47b96db3-0eb9-4d61-acae-8e01ab236d0a",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2026-002392",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

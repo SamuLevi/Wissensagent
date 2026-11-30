@@ -1,0 +1,123 @@
+{
+ "notice_id": "VPN-2026-001638",
+ "notice_uuid": "60e9d5e2-07b5-43d2-b61e-8a76d51e0001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "16",
+ "legal_basis": {
+  "code": "32014L0024",
+  "national": "VgV"
+ },
+ "publication_date": "2026-03-09",
+ "dispatch_date": "2026-03-07",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-121",
+  "name": "Stadt Dernborn",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Schulstraße 129",
+   "postal_code": "38489",
+   "city": "Dernborn",
+   "nuts": "DE91",
+   "country": "DEU"
+  },
+  "contact_point": "Bauamt, Sachgebiet Tiefbau",
+  "contact_name": "Andrzej Reuter",
+  "email": "andrzej.reuter@dernborn.example",
+  "phone": "+49 8102 499369",
+  "url": "https://www.dernborn.example"
+ },
+ "procedure": {
+  "id": "60e9d5e2-07b5-43d2-b61e-8a76d51ea17a",
+  "internal_id": "VgSt-2026-237",
+  "type": "open",
+  "type_label": "Offenes Verfahren",
+  "regime": "VgV",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Mittagessen Kitas – Los M – Kita-Stadtteil Dernborn – Ausschreibung 2026",
+  "description": "Tägliche Bereitstellung von ausgewogenen Mahlzeiten für 200 Kinder, 5 Tage pro Woche, inkl. Lieferservice und Rückverfolgbarkeit der Zutaten.",
+  "nature": "services",
+  "main_cpv": {
+   "code": "55524000",
+   "label": "Verpflegung von Schulen"
+  },
+  "additional_cpv": [
+   {
+    "code": "55523100",
+    "label": "Verpflegung von Schulen und Kitas"
+   }
+  ],
+  "estimated_value": {
+   "amount": 1660000,
+   "currency": "EUR"
+  },
+  "place_of_performance": {
+   "town": "Dernborn",
+   "postal_code": "38489",
+   "nuts": "DE91",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": {
+    "amount": 1660000,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 80
+    },
+    {
+     "type": "quality",
+     "name": "Qualifikation des eingesetzten Personals",
+     "weight": 20
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Dernborn",
+    "postal_code": "38489",
+    "nuts": "DE91",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false
+  }
+ ],
+ "deadlines": {
+  "receipt_tenders": "2026-04-16T12:00",
+  "questions": "2026-04-09",
+  "tender_validity_days": 30
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/60e9d5e2-07b5-43d2-b61e-8a76d51ea17a",
+  "languages": [
+   "DEU"
+  ],
+  "form": "elektronisch über die Vergabeplattform"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2026-001638",
+  "restricted": false
+ },
+ "review": {
+  "body": "Vergabekammer Niedersachsen, Lüneburg"
+ }
+}

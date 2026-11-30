@@ -1,0 +1,45 @@
+Message-ID: <eb844f92ba09802e.c-kb-m-002134@lb-ingenieure.example>
+Date: Wed, 01 Oct 2025 18:56:00 +0200
+From: Emmy Stumpf <e.stumpf@lb-ingenieure.example>
+To: Oliver Winter <o.winter@lb-ingenieure.example>
+Subject: AW: DMS-Migration: Ordner fehlen nach Umzug
+In-Reply-To: <dd1505a2695b9faa.c-kb-m-002133@lb-ingenieure.example>
+References: <8feba10608b9ecf9.c-kb-m-002131@lb-ingenieure.example>
+ <c8b44750ffc0d0da.c-kb-m-002132@lb-ingenieure.example>
+ <dd1505a2695b9faa.c-kb-m-002133@lb-ingenieure.example>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Oliver,
+
+die ACLs wurden gem=C3=A4=C3=9F DIN EN 50135-2 angepasst und der Cron-Job l=
+=C3=A4uft jetzt ohne Fehlermeldungen. Die betroffenen Ordner sind wieder im Z=
+ielverzeichnis sichtbar und besitzen nun das Schreibschutz-Flag G.
+
+```
+2025-09-16 09:12:00 INFO  MigrationJob - Re-processing folder ID 1023
+2025-09-16 09:12:01 INFO  MigrationJob - Move successful, set G flag
+```
+Damit sollte die Migration abgeschlossen sein. Ich schlie=C3=9Fe das Ticket.
+
+Beste Gr=C3=BC=C3=9Fe,
+Emmy
+
+-----Urspr=C3=BCngliche Nachricht-----
+Von: Oliver Winter <o.winter@lb-ingenieure.example>
+Gesendet: 01.10.2025 11:16
+
+> Emmy,
+>=20
+> danke f=C3=BCr die Log-Ausgabe. Bitte achte bei der manuellen Rechtevergabe=
+ darauf, dass die ACLs gem=C3=A4=C3=9F DIN EN 50135-2 gesetzt werden:
+> - Lesen: Benutzergruppe "Projektteam"
+> - Schreiben: Benutzergruppe "Projektleiter"
+> - L=C3=B6schen: deaktiviert
+>=20
+> Falls das Problem weiterhin besteht, pr=C3=BCfe bitte den Cron-Job "docuvau=
+lt_migration" (intervall 15 min, letzter Lauf 2025-09-16 08:45). Gib mir Besc=
+heid, wenn die Ordner nach dem Setzen der Rechte im korrekten Pfad erscheinen.
+>=20
+> Oliversche Gr=C3=BC=C3=9Fe

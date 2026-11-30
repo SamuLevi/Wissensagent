@@ -1,0 +1,117 @@
+{
+ "notice_id": "VPN-2024-000898",
+ "notice_uuid": "37462b99-33dd-452d-ed4a-0bf053870001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "UVgO"
+ },
+ "publication_date": "2024-02-22",
+ "dispatch_date": "2024-02-21",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-034",
+  "name": "Stadt Eschhorst",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Uferstraße 66a",
+   "postal_code": "29614",
+   "city": "Eschhorst",
+   "nuts": "DE93",
+   "country": "DEU"
+  },
+  "contact_point": "Bauamt, Sachgebiet Tiefbau",
+  "contact_name": "Yasmin Hethur",
+  "email": "yasmin.hethur@eschhorst.example",
+  "phone": "+49 9225 326037",
+  "url": "https://www.eschhorst.example"
+ },
+ "procedure": {
+  "id": "37462b99-33dd-452d-ed4a-0bf05387b9b4",
+  "internal_id": "VgSt-2024-084",
+  "type": "oeff",
+  "type_label": "Öffentliche Ausschreibung",
+  "regime": "UVgO",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Vergabe-Nr. 2024-22 – Kopierpapier Recycling-Variante, Objekt Westpark Eschhorst",
+  "description": "180 000 Blatt, umweltzertifiziert, Lieferungen halbjährlich, Beginn sofort nach Auftragserteilung.",
+  "nature": "supplies",
+  "main_cpv": {
+   "code": "30192000",
+   "label": "Büroartikel"
+  },
+  "additional_cpv": [
+   {
+    "code": "30197630",
+    "label": "Druckpapier"
+   }
+  ],
+  "estimated_value": null,
+  "place_of_performance": {
+   "town": "Eschhorst",
+   "postal_code": "29614",
+   "nuts": "DE93",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": null,
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 60
+    },
+    {
+     "type": "quality",
+     "name": "Nachhaltigkeit",
+     "weight": 40
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Eschhorst",
+    "postal_code": "29614",
+    "nuts": "DE93",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false
+  }
+ ],
+ "deadlines": {
+  "receipt_tenders": "2024-03-21T14:00",
+  "questions": "2024-03-15",
+  "tender_validity_days": 60
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/37462b99-33dd-452d-ed4a-0bf05387b9b4",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2024-000898",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

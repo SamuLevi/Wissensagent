@@ -1,0 +1,42 @@
+Message-ID: <1f38b0192290e0bf.c-kb-m-002580@lb-ingenieure.example>
+Date: Fri, 22 Sep 2023 19:04:00 +0200
+From: Eberhard Davids <e.davids@lb-ingenieure.example>
+To: Niko Hering <n.hering@lb-ingenieure.example>
+Subject: AW: Kostenberechnung =?utf-8?q?pr=C3=BCfen?= (Vier-Augen)
+In-Reply-To: <0844434c965d984a.c-kb-m-002579@lb-ingenieure.example>
+References: <043969234ddb60a0.c-kb-m-002578@lb-ingenieure.example>
+ <0844434c965d984a.c-kb-m-002579@lb-ingenieure.example>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hallo Niko,
+
+super, dass die Zahlen stimmen. Ich habe die Pr=C3=BCfung bereits mit meinem =
+Kollegen durchgespielt, und wir sind zu dem Ergebnis gekommen, dass alles kor=
+rekt ist. Hier ein kurzes Log, das den Ablauf dokumentiert:
+
+```log
+2023-09-20 09:15:00,001 - INFO - Start Vier-Augen-Pr=C3=BCfung
+2023-09-20 09:15:12,345 - INFO - Eberhard: "Alles in Ordnung"
+2023-09-20 09:15:23,678 - INFO - Niko: "Keine Abweichungen"
+2023-09-20 09:15:30,000 - INFO - Pr=C3=BCfung abgeschlossen
+
+-----Urspr=C3=BCngliche Nachricht-----
+Von: Niko Hering <n.hering@lb-ingenieure.example>
+Gesendet: 22.09.2023 17:40
+
+> Hi Eberhard,
+>=20
+> danke f=C3=BCr die Datei! Ich habe mir die Zahlen angeschaut =E2=80=93 alle=
+s sieht plausibel aus. Die Materialkosten sind im erwarteten Bereich, und die=
+ Personalaufwendungen passen zu den geplanten Schichten.
+>=20
+> Wie sieht es bei dir aus? Ich war letzte Woche in der Toskana, das war echt=
+ erfrischend. Hast du schon Pl=C3=A4ne f=C3=BCr den Sommer? Vielleicht ein ge=
+meinsames Wochenende in den Alpen?
+>=20
+> Falls noch etwas fehlt, sag Bescheid. Ansonsten bin ich bereit, die Pr=C3=
+=BCfung zu =C3=BCbernehmen.
+>=20
+> LG Niko

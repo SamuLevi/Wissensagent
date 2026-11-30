@@ -1,0 +1,118 @@
+{
+ "notice_id": "VPN-2025-001518",
+ "notice_uuid": "8c3db81d-5185-48f3-e8d0-38ec28d60001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "UVgO"
+ },
+ "publication_date": "2025-03-20",
+ "dispatch_date": "2025-03-19",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-013",
+  "name": "Gemeinde Schwarzkamp",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Dieselstraße 119a",
+   "postal_code": "49659",
+   "city": "Schwarzkamp",
+   "nuts": "DE94",
+   "country": "DEU"
+  },
+  "contact_point": "Bauamt, Sachgebiet Tiefbau",
+  "contact_name": "Henny Wulf",
+  "email": "henny.wulf@schwarzkamp.example",
+  "phone": "+49 4172 195161",
+  "url": "https://www.schwarzkamp.example"
+ },
+ "procedure": {
+  "id": "8c3db81d-5185-48f3-e8d0-38ec28d6e155",
+  "internal_id": "2025/033-V",
+  "type": "oeff",
+  "type_label": "Öffentliche Ausschreibung",
+  "regime": "UVgO",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Vg. 2025-20 – Tablets für Lern-Apps, Objekt Schwarzkamp",
+  "description": "Beschaffung von 250 Tablets mit vorinstallierten Lern-Apps, Auslieferung in zwei Tranchen 2025.",
+  "nature": "supplies",
+  "main_cpv": {
+   "code": "30213000",
+   "label": "Personalcomputer"
+  },
+  "additional_cpv": [
+   {
+    "code": "30213200",
+    "label": "Tablet-Computer"
+   }
+  ],
+  "estimated_value": {
+   "amount": 37000,
+   "currency": "EUR"
+  },
+  "place_of_performance": {
+   "town": "Schwarzkamp",
+   "postal_code": "49659",
+   "nuts": "DE94",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": {
+    "amount": 37000,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 100
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Schwarzkamp",
+    "postal_code": "49659",
+    "nuts": "DE94",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false
+  }
+ ],
+ "deadlines": {
+  "receipt_tenders": "2025-04-09T10:00",
+  "questions": "2025-04-03",
+  "tender_validity_days": 30
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/8c3db81d-5185-48f3-e8d0-38ec28d6e155",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2025-001518",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

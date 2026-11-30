@@ -1,0 +1,50 @@
+Message-ID: <f6137d17998fc68f.c-mw-001388@lb-ingenieure.example>
+Date: Thu, 02 Jul 2026 12:31:00 +0200
+From: Erdal Hande <e.hande@lb-ingenieure.example>
+To: Sven Oltrogge <s.oltrogge@lb-ingenieure.example>
+Subject: AW: Kuchen in der =?utf-8?q?Kaffeek=C3=BCche?=
+In-Reply-To: <15cc687f459cb2b0.c-mw-001387@lb-ingenieure.example>
+References: <15cc687f459cb2b0.c-mw-001387@lb-ingenieure.example>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Erl=C3=A4uterungen:
+- Zutaten: 750 g, 180 =C2=B0C, 45 min
+- Norm: DIN  1500-1 f=C3=BCr Backtemperatur
+- Aufteilung: 5 =C3=97 150 g Portionen
+- Lagerung: 2 =C2=B0C bis 5 =C2=B0C
+- Ablauf: 15 min K=C3=BChlung
+
+Best=C3=A4tige bitte die Abnahme des Rezeptes.
+
+-----Urspr=C3=BCngliche Nachricht-----
+Von: Sven Oltrogge
+Gesendet: 02.07.2026
+Betreff: Kuchen in der Kaffeek=C3=BCche
+
+Hallo Erdal,
+
+
+dein Hinweis auf den Kuchen im Kaffee-bereich wurde in das Ticket #KAF-07 auf=
+genommen. Hier ein kurzer Code-Snippet f=C3=BCr die Zubereitung:
+
+```python
+# Rezept: Geburtstagsspecial
+kuchen =3D {
+    'form': 'Kuchen',
+    'masse': 750,  # g
+    'zeit': '45 min',
+    'temperatur': 180,  # =C2=B0C
+    'k=C3=BChlzeit': 15,  # min
+}
+```=20
+
+
+Logs:
+- 02.07.2026 09:15 Uhr: Zutatenliste gepr=C3=BCft
+- 02.07.2026 09:30 Uhr: Aufgabe im Ticket #KAF-07 zugewiesen
+
+
+Viele Gr=C3=BC=C3=9Fe,
+Sven

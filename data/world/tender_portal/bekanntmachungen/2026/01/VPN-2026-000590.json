@@ -1,0 +1,147 @@
+{
+ "notice_id": "VPN-2026-000590",
+ "notice_uuid": "28f8985b-80f5-411e-c60a-ae6524bc0001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "16",
+ "legal_basis": {
+  "code": "32014L0024",
+  "national": "VgV"
+ },
+ "publication_date": "2026-01-29",
+ "dispatch_date": "2026-01-27",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-V-105",
+  "name": "Trink- und Abwasserverband Tiesen",
+  "legal_type": "pub-undert",
+  "activity": "env",
+  "address": {
+   "street": "Kanalstraße 65",
+   "postal_code": "39217",
+   "city": "Tiesen",
+   "nuts": "DEE0",
+   "country": "DEU"
+  },
+  "contact_point": "Betriebsleiter/in",
+  "contact_name": "Agnieszka Benthin",
+  "email": "a.benthin@trink--und-abwasserverband-tiesen.example",
+  "phone": "+49 2255 548580",
+  "url": "https://www.trink--und-abwasserverband-tiesen.example"
+ },
+ "procedure": {
+  "id": "28f8985b-80f5-411e-c60a-ae6524bcbc8b",
+  "internal_id": "VgSt-2026-023",
+  "type": "neg-w-call",
+  "type_label": "Verhandlungsverfahren mit Teilnahmewettbewerb",
+  "regime": "VgV",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Ingenieurleistungen Erweiterung und Ertüchtigung der Kläranlage Tiesen",
+  "description": "Gegenstand: Objektplanung Ingenieurbauwerke (§§ 41 ff. HOAI) und Technische Ausrüstung (§§ 53 ff. HOAI, Anlagengruppen 4, 7 und 8). Die Kläranlage Tiesen ist für 18.000 EW ausgelegt. Leistungsphasen 2-8 HOAI; beauftragt werden zunächst die LPH 2-5, weitere Leistungsphasen stufenweise. Geplanter Leistungsbeginn: 04/2026.",
+  "nature": "services",
+  "main_cpv": {
+   "code": "71322000",
+   "label": "Planung von Ingenieurbauwerken (Tiefbau)"
+  },
+  "additional_cpv": [
+   {
+    "code": "71800000",
+    "label": "Beratung im Bereich Wasserversorgung und Abfallentsorgung"
+   },
+   {
+    "code": "71320000",
+    "label": "Planungsleistungen im Bauwesen"
+   }
+  ],
+  "estimated_value": {
+   "amount": 257000,
+   "currency": "EUR"
+  },
+  "place_of_performance": {
+   "town": "Tiesen",
+   "postal_code": "39217",
+   "nuts": "DEE0",
+   "country": "DEU"
+  },
+  "duration": {
+   "start": "2026-04-20",
+   "months": 24
+  }
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": {
+    "amount": 257000,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Honorar",
+     "weight": 40
+    },
+    {
+     "type": "quality",
+     "name": "Projektorganisation und Methodik der Auftragsdurchführung",
+     "weight": 55
+    },
+    {
+     "type": "quality",
+     "name": "Präsentation und Verhandlungsgespräch",
+     "weight": 5
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eintragung in das Berufs- oder Handelsregister bzw. Nachweis der Berufszulassung; Eigenerklärung zu Ausschlussgründen nach §§ 123, 124 GWB."
+    },
+    {
+     "type": "ef-stand",
+     "description": "Berufshaftpflichtversicherung mit Deckungssummen von mindestens 1.500.000 € für Personenschäden und 2.000.000 € für sonstige Schäden (Sach- und Vermögensschäden), mindestens zweifach maximiert pro Versicherungsjahr. Liegt die Deckung derzeit niedriger, genügt die Erklärung eines Versicherers, im Auftragsfall eine entsprechende Versicherung abzuschließen."
+    },
+    {
+     "type": "tp-abil",
+     "description": "Technische Leistungsfähigkeit: mindestens 1 vergleichbare Referenz(en) „Objektplanung Kläranlagen“ für Anlagen/Kommunen ab 20.000 EW, deren Leistungen innerhalb der letzten 3 Jahre vor Ablauf der Bewerbungsfrist abgeschlossen wurden (Referenzblatt mit Ansprechpartner des Auftraggebers)."
+    }
+   ],
+   "place_of_performance": {
+    "town": "Tiesen",
+    "postal_code": "39217",
+    "nuts": "DEE0",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false,
+   "candidates": {
+    "min": 3,
+    "max": 5
+   }
+  }
+ ],
+ "deadlines": {
+  "receipt_requests": "2026-03-09T10:00",
+  "questions": "2026-03-02",
+  "tender_validity_days": 60
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/28f8985b-80f5-411e-c60a-ae6524bcbc8b",
+  "languages": [
+   "DEU"
+  ],
+  "form": "elektronisch über die Vergabeplattform"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2026-000590",
+  "restricted": false
+ },
+ "review": {
+  "body": "Vergabekammer des Landes Sachsen-Anhalt, Halle (Saale)"
+ }
+}

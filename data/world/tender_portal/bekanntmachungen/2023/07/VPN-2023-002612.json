@@ -1,0 +1,160 @@
+{
+ "notice_id": "VPN-2023-002612",
+ "notice_uuid": "928195ce-797f-42c0-ca98-005c373f0001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "16",
+ "legal_basis": {
+  "code": "32014L0024",
+  "national": "VgV"
+ },
+ "publication_date": "2023-07-14",
+ "dispatch_date": "2023-07-12",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-122",
+  "name": "Stadt Ahnloh",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Borsigstraße 134",
+   "postal_code": "98708",
+   "city": "Ahnloh",
+   "nuts": "DEG0",
+   "country": "DEU"
+  },
+  "contact_point": "Bauamt, Sachgebiet Tiefbau",
+  "contact_name": "Bernd-Dieter Kohl",
+  "email": "bernd-dieter.kohl@ahnloh.example",
+  "phone": "+49 8001 348524",
+  "url": "https://www.ahnloh.example"
+ },
+ "procedure": {
+  "id": "928195ce-797f-42c0-ca98-005c373f87d1",
+  "internal_id": "WV-2023-39",
+  "type": "neg-w-call",
+  "type_label": "Verhandlungsverfahren mit Teilnahmewettbewerb",
+  "regime": "VgV",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Ingenieurleistungen Erweiterung und Ertüchtigung der Kläranlage Ahnloh",
+  "description": "Gegenstand: Objektplanung Ingenieurbauwerke (§§ 41 ff. HOAI) und Technische Ausrüstung (§§ 53 ff. HOAI, Anlagengruppen 4, 7 und 8). Die Kläranlage Ahnloh ist für 110.000 EW ausgelegt. Leistungsphasen 1-9 HOAI; beauftragt werden zunächst die LPH 1-4, weitere Leistungsphasen stufenweise. Geplanter Leistungsbeginn: 10/2023.",
+  "nature": "services",
+  "main_cpv": {
+   "code": "71322000",
+   "label": "Planung von Ingenieurbauwerken (Tiefbau)"
+  },
+  "additional_cpv": [
+   {
+    "code": "71800000",
+    "label": "Beratung im Bereich Wasserversorgung und Abfallentsorgung"
+   },
+   {
+    "code": "71320000",
+    "label": "Planungsleistungen im Bauwesen"
+   }
+  ],
+  "estimated_value": {
+   "amount": 249000,
+   "currency": "EUR"
+  },
+  "place_of_performance": {
+   "town": "Ahnloh",
+   "postal_code": "98708",
+   "nuts": "DEG0",
+   "country": "DEU"
+  },
+  "duration": {
+   "start": "2023-10-30",
+   "months": 48
+  }
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": {
+    "amount": 249000,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Honorar",
+     "weight": 40
+    },
+    {
+     "type": "quality",
+     "name": "Qualifikation und Erfahrung des Projektteams",
+     "weight": 15
+    },
+    {
+     "type": "quality",
+     "name": "Erreichbarkeit und Präsenz vor Ort",
+     "weight": 30
+    },
+    {
+     "type": "quality",
+     "name": "Projektorganisation und Methodik der Auftragsdurchführung",
+     "weight": 15
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eintragung in das Berufs- oder Handelsregister bzw. Nachweis der Berufszulassung; Eigenerklärung zu Ausschlussgründen nach §§ 123, 124 GWB."
+    },
+    {
+     "type": "ef-stand",
+     "description": "Wirtschaftliche Leistungsfähigkeit: Gesamtumsatz (netto) im Durchschnitt der letzten drei abgeschlossenen Geschäftsjahre mindestens 2.000.000 €."
+    },
+    {
+     "type": "ef-stand",
+     "description": "Berufshaftpflichtversicherung mit Deckungssummen von mindestens 1.500.000 € für Personenschäden und 1.000.000 € für sonstige Schäden (Sach- und Vermögensschäden), mindestens zweifach maximiert pro Versicherungsjahr. Nachzuweisen ist eine bestehende Versicherung durch aktuelle Versicherungsbestätigung; Absichtserklärungen werden nicht anerkannt."
+    },
+    {
+     "type": "tp-abil",
+     "description": "Technische Leistungsfähigkeit: mindestens 2 vergleichbare Referenz(en) „Objektplanung Kläranlagen“, deren Leistungen innerhalb der letzten 10 Jahre vor Ablauf der Bewerbungsfrist abgeschlossen wurden (Referenzblatt mit Ansprechpartner des Auftraggebers)."
+    },
+    {
+     "type": "tp-abil",
+     "description": "Projektleitung mit mindestens 10 Jahren Berufserfahrung im Bereich der Siedlungswasserwirtschaft (Abwasser) (Lebenslauf)."
+    }
+   ],
+   "place_of_performance": {
+    "town": "Ahnloh",
+    "postal_code": "98708",
+    "nuts": "DEG0",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false,
+   "candidates": {
+    "min": 3,
+    "max": 6
+   }
+  }
+ ],
+ "deadlines": {
+  "receipt_requests": "2023-08-18T12:30",
+  "questions": "2023-08-09",
+  "tender_validity_days": 30
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/928195ce-797f-42c0-ca98-005c373f87d1",
+  "languages": [
+   "DEU"
+  ],
+  "form": "elektronisch über die Vergabeplattform"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2023-002612",
+  "restricted": false
+ },
+ "review": {
+  "body": "Vergabekammer Freistaat Thüringen, Weimar"
+ }
+}

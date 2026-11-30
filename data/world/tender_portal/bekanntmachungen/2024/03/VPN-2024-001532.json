@@ -1,0 +1,131 @@
+{
+ "notice_id": "VPN-2024-001532",
+ "notice_uuid": "3be2efef-f368-4501-be60-284b4ee60001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "UVgO"
+ },
+ "publication_date": "2024-03-26",
+ "dispatch_date": "2024-03-25",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-129",
+  "name": "Stadt Frieingen",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Werkstraße 20",
+   "postal_code": "48480",
+   "city": "Frieingen",
+   "nuts": "DEA3",
+   "country": "DEU"
+  },
+  "contact_point": "Zentrale Vergabestelle",
+  "contact_name": "Miroslav Wähner",
+  "email": "miroslav.waehner@frieingen.example",
+  "phone": "+49 5716 167967",
+  "url": "https://www.frieingen.example"
+ },
+ "procedure": {
+  "id": "3be2efef-f368-4501-be60-284b4ee6a593",
+  "internal_id": "66.3-2024-0214",
+  "type": "verh-tw",
+  "type_label": "Verhandlungsvergabe mit Teilnahmewettbewerb",
+  "regime": "UVgO",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Mobilitätskonzept für Fachkräftemobilität Frieingen – Los B (Vg-Nr. 2024-08)",
+  "description": "Erarbeitung eines Konzepts zur Förderung von nachhaltiger Fachkräfte-Mobilität, inkl. Park- und Sharing-Lösungen, Laufzeit 5 Monate.",
+  "nature": "services",
+  "main_cpv": {
+   "code": "71311200",
+   "label": "Beratung im Verkehrswesen"
+  },
+  "additional_cpv": [
+   {
+    "code": "71311210",
+    "label": "Beratung im Straßenbau"
+   },
+   {
+    "code": "71311000",
+    "label": "Beratung im Bereich Tiefbau"
+   }
+  ],
+  "estimated_value": {
+   "amount": 34900,
+   "currency": "EUR"
+  },
+  "place_of_performance": {
+   "town": "Frieingen",
+   "postal_code": "48480",
+   "nuts": "DEA3",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": {
+    "amount": 34900,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 70
+    },
+    {
+     "type": "quality",
+     "name": "Qualität des Konzepts",
+     "weight": 30
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Frieingen",
+    "postal_code": "48480",
+    "nuts": "DEA3",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false,
+   "candidates": {
+    "min": 3,
+    "max": 6
+   }
+  }
+ ],
+ "deadlines": {
+  "receipt_requests": "2024-04-05T12:00",
+  "questions": "2024-03-28",
+  "tender_validity_days": 60
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/3be2efef-f368-4501-be60-284b4ee6a593",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2024-001532",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

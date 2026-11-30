@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2023-003441",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "E4",
+ "publication_date": "2023-09-12",
+ "language": "DEU",
+ "related_notice": "VPN-2023-002170",
+ "buyer": {
+  "org_id": "ORG-U-048",
+  "name": "Stadtwerke Elsstedt GmbH",
+  "email": "jaroslaw.rohleder@stadtwerke-elsstedt.example"
+ },
+ "procedure": {
+  "id": "acc91822-6be5-434d-e29b-f9ece8bcc155",
+  "internal_id": "ZV23051",
+  "type": "verh-tw",
+  "type_label": "Verhandlungsvergabe mit Teilnahmewettbewerb"
+ },
+ "contract": {
+  "title": "Rechengut-Verwertung, Los 6 – Ausschreibung 2024-14, Schulweg Elsstedt",
+  "main_cpv": {
+   "code": "90513000",
+   "label": "Behandlung und Beseitigung von ungefährlichen Abfällen"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2023-08-19",
+  "tenders_received": 2,
+  "winner": {
+   "org_id": "ORG-C_OPS-F-T191",
+   "name": "Gerdes Entsorgung KG",
+   "city": "Elsstedt",
+   "sme": true
+  },
+  "contract_value": {
+   "amount": 81700,
+   "currency": "EUR"
+  }
+ }
+}

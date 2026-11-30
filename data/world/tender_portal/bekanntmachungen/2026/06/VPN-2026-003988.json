@@ -1,0 +1,127 @@
+{
+ "notice_id": "VPN-2026-003988",
+ "notice_uuid": "d50fac18-2f0d-4d4e-eadb-31d53c7e0001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "16",
+ "legal_basis": {
+  "code": "32014L0024",
+  "national": "VgV"
+ },
+ "publication_date": "2026-06-03",
+ "dispatch_date": "2026-06-02",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-115",
+  "name": "Stadt Gershof",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Im Gewerbepark 140",
+   "postal_code": "21514",
+   "city": "Gershof",
+   "nuts": "DE93",
+   "country": "DEU"
+  },
+  "contact_point": "Bauamt, Sachgebiet Tiefbau",
+  "contact_name": "Hellmut Heintze",
+  "email": "hellmut.heintze@gershof.example",
+  "phone": "+49 6205 436488",
+  "url": "https://www.gershof.example"
+ },
+ "procedure": {
+  "id": "d50fac18-2f0d-4d4e-eadb-31d53c7e0fbf",
+  "internal_id": "V 229/2026",
+  "type": "neg-w-call",
+  "type_label": "Verhandlungsverfahren mit Teilnahmewettbewerb",
+  "regime": "VgV",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Catering für Schulmessen – 2026/020, Gershof",
+  "description": "Bereitstellung von Snacks, Getränken und warmen Gerichten für bis zu 5 000 Besucher, Leistungen nach Abruf, inkl. Personal.",
+  "nature": "services",
+  "main_cpv": {
+   "code": "55524000",
+   "label": "Verpflegung von Schulen"
+  },
+  "additional_cpv": [
+   {
+    "code": "55523100",
+    "label": "Verpflegung von Schulen und Kitas"
+   }
+  ],
+  "estimated_value": {
+   "amount": 417000,
+   "currency": "EUR"
+  },
+  "place_of_performance": {
+   "town": "Gershof",
+   "postal_code": "21514",
+   "nuts": "DE93",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": {
+    "amount": 417000,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 70
+    },
+    {
+     "type": "quality",
+     "name": "Qualifikation des eingesetzten Personals",
+     "weight": 30
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Gershof",
+    "postal_code": "21514",
+    "nuts": "DE93",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false,
+   "candidates": {
+    "min": 3,
+    "max": 5
+   }
+  }
+ ],
+ "deadlines": {
+  "receipt_requests": "2026-07-06T10:00",
+  "questions": "2026-06-30",
+  "tender_validity_days": 60
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/d50fac18-2f0d-4d4e-eadb-31d53c7e0fbf",
+  "languages": [
+   "DEU"
+  ],
+  "form": "elektronisch über die Vergabeplattform"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2026-003988",
+  "restricted": false
+ },
+ "review": {
+  "body": "Vergabekammer Niedersachsen, Lüneburg"
+ }
+}

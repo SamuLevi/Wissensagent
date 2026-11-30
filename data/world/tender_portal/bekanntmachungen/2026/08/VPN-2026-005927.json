@@ -1,0 +1,118 @@
+{
+ "notice_id": "VPN-2026-005927",
+ "notice_uuid": "b1d6eed5-91f2-484d-f587-6e6a11b20001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "UVgO"
+ },
+ "publication_date": "2026-08-19",
+ "dispatch_date": "2026-08-18",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-061",
+  "name": "Gemeinde Orbwald",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Bahnhofstraße 68b",
+   "postal_code": "86692",
+   "city": "Orbwald",
+   "nuts": "DE27",
+   "country": "DEU"
+  },
+  "contact_point": "Bauamt, Sachgebiet Tiefbau",
+  "contact_name": "Bartholomäus Wesack",
+  "email": "bartholomaeus.wesack@orbwald.example",
+  "phone": "+49 2680 176970",
+  "url": "https://www.orbwald.example"
+ },
+ "procedure": {
+  "id": "b1d6eed5-91f2-484d-f587-6e6a11b27614",
+  "internal_id": "ZV26133",
+  "type": "beschr-tw",
+  "type_label": "Beschränkte Ausschreibung mit Teilnahmewettbewerb",
+  "regime": "UVgO",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Ratsinformationssystem – Vg 2026-131, Los 6, Feldstraße – Orbwald",
+  "description": "Bereitstellung von 10 Lizenzen für das Ratsinformationssystem mit Updates bis 2026+3.",
+  "nature": "services",
+  "main_cpv": {
+   "code": "48000000",
+   "label": "Softwarepaket und Informationssysteme"
+  },
+  "additional_cpv": [],
+  "estimated_value": {
+   "amount": 81600,
+   "currency": "EUR"
+  },
+  "place_of_performance": {
+   "town": "Orbwald",
+   "postal_code": "86692",
+   "nuts": "DE27",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": {
+    "amount": 81600,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 100
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Orbwald",
+    "postal_code": "86692",
+    "nuts": "DE27",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false,
+   "candidates": {
+    "min": 3,
+    "max": 4
+   }
+  }
+ ],
+ "deadlines": {
+  "receipt_requests": "2026-09-14T12:00",
+  "questions": "2026-09-04",
+  "tender_validity_days": 60
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/b1d6eed5-91f2-484d-f587-6e6a11b27614",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2026-005927",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ },
+ "additional_information": "Es gelten die vergaberechtlichen Vorschriften in der Fassung des Vergabebeschleunigungsgesetzes (in Kraft seit 01.07.2026). Zur Eignung sind zunächst Eigenerklärungen vorzulegen; Nachweise werden nur von dem Bieter angefordert, der für den Zuschlag vorgesehen ist."
+}

@@ -1,0 +1,118 @@
+{
+ "notice_id": "VPN-2023-001951",
+ "notice_uuid": "b153ef5e-f560-4954-c667-92df09b20001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "UVgO"
+ },
+ "publication_date": "2023-06-01",
+ "dispatch_date": "2023-05-30",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-U-082",
+  "name": "Gemeindewerke Elsrode AöR",
+  "legal_type": "pub-undert",
+  "activity": "env",
+  "address": {
+   "street": "Marktplatz 60b",
+   "postal_code": "49843",
+   "city": "Elsrode",
+   "nuts": "DE94",
+   "country": "DEU"
+  },
+  "contact_point": "Technischer Leiter",
+  "contact_name": "Aloys Geisler",
+  "email": "aloys.geisler@gemeindewerke-elsrode-aoer.example",
+  "phone": "+49 8084 858127",
+  "url": "https://www.gemeindewerke-elsrode-aoer.example"
+ },
+ "procedure": {
+  "id": "b153ef5e-f560-4954-c667-92df09b2cfa7",
+  "internal_id": "Az. 60-081/2023",
+  "type": "oeff",
+  "type_label": "Öffentliche Ausschreibung",
+  "regime": "UVgO",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Auftrag 2023-11 – Netzwerkbetreuung – Sportamt Elsrode",
+  "description": "Wartung und Optimierung des Netzwerks im Sportamt Elsrode einschließlich WLAN-Ausbau und Security-Updates.",
+  "nature": "services",
+  "main_cpv": {
+   "code": "72000000",
+   "label": "IT-Dienste"
+  },
+  "additional_cpv": [
+   {
+    "code": "72222300",
+    "label": "IT-Dienstleistungen"
+   }
+  ],
+  "estimated_value": {
+   "amount": 108000,
+   "currency": "EUR"
+  },
+  "place_of_performance": {
+   "town": "Elsrode",
+   "postal_code": "49843",
+   "nuts": "DE94",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": {
+    "amount": 108000,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 100
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Elsrode",
+    "postal_code": "49843",
+    "nuts": "DE94",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false
+  }
+ ],
+ "deadlines": {
+  "receipt_tenders": "2023-06-27T10:30",
+  "questions": "2023-06-19",
+  "tender_validity_days": 90
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/b153ef5e-f560-4954-c667-92df09b2cfa7",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2023-001951",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

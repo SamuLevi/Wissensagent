@@ -1,0 +1,113 @@
+{
+ "notice_id": "VPN-2024-000225",
+ "notice_uuid": "63193740-8c41-4b48-9365-945fd90b0001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "UVgO"
+ },
+ "publication_date": "2024-01-11",
+ "dispatch_date": "2024-01-10",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-U-116",
+  "name": "Gemeindewerke Renlage AöR",
+  "legal_type": "pub-undert",
+  "activity": "env",
+  "address": {
+   "street": "Siemensring 73",
+   "postal_code": "33801",
+   "city": "Renlage",
+   "nuts": "DEA4",
+   "country": "DEU"
+  },
+  "contact_point": "Einkauf",
+  "contact_name": "Swantje Schuster",
+  "email": "swantje.schuster@gemeindewerke-renlage-aoer.example",
+  "phone": "+49 3200 26916",
+  "url": "https://www.gemeindewerke-renlage-aoer.example"
+ },
+ "procedure": {
+  "id": "63193740-8c41-4b48-9365-945fd90b2fda",
+  "internal_id": "Az. 60-192/2024",
+  "type": "oeff",
+  "type_label": "Öffentliche Ausschreibung",
+  "regime": "UVgO",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "DMS-Lizenzpaket – Vg 2024-206, Los 3, Kastanienweg – Renlage",
+  "description": "Jahreslizenz für Dokumenten-Management-Software mit 2-Jahres-Support für Renlage.",
+  "nature": "services",
+  "main_cpv": {
+   "code": "48000000",
+   "label": "Softwarepaket und Informationssysteme"
+  },
+  "additional_cpv": [],
+  "estimated_value": {
+   "amount": 205000,
+   "currency": "EUR"
+  },
+  "place_of_performance": {
+   "town": "Renlage",
+   "postal_code": "33801",
+   "nuts": "DEA4",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": {
+    "amount": 205000,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 100
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Renlage",
+    "postal_code": "33801",
+    "nuts": "DEA4",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false
+  }
+ ],
+ "deadlines": {
+  "receipt_tenders": "2024-02-05T14:00",
+  "questions": "2024-01-26",
+  "tender_validity_days": 30
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/63193740-8c41-4b48-9365-945fd90b2fda",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2024-000225",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

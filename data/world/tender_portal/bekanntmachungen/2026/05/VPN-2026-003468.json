@@ -1,0 +1,122 @@
+{
+ "notice_id": "VPN-2026-003468",
+ "notice_uuid": "9247d11e-3400-4161-ec60-82ed92540001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "16",
+ "legal_basis": {
+  "code": "32014L0024",
+  "national": "VgV"
+ },
+ "publication_date": "2026-05-18",
+ "dispatch_date": "2026-05-17",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-128",
+  "name": "Stadt Korshof",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Hafenstraße 11b",
+   "postal_code": "21762",
+   "city": "Korshof",
+   "nuts": "DE93",
+   "country": "DEU"
+  },
+  "contact_point": "Zentrale Vergabestelle",
+  "contact_name": "Christine Pohl",
+  "email": "c.pohl@korshof.example",
+  "phone": "+49 7745 486634",
+  "url": "https://www.korshof.example"
+ },
+ "procedure": {
+  "id": "9247d11e-3400-4161-ec60-82ed9254f3d5",
+  "internal_id": "WV-2026-212",
+  "type": "open",
+  "type_label": "Offenes Verfahren",
+  "regime": "VgV",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Softwarelizenz – Dokumentenmanagement – Los 4 – 2026/146 – Mühlenweg",
+  "description": "Anschaffung einer zusätzlichen Lizenz für das vorhandene DMS zur Ausweitung auf die Fachabteilung Korshof. Nutzung für 120 Mitarbeitende, Support 2 Jahre.",
+  "nature": "services",
+  "main_cpv": {
+   "code": "48000000",
+   "label": "Softwarepaket und Informationssysteme"
+  },
+  "additional_cpv": [
+   {
+    "code": "48311000",
+    "label": "Dokumentenverwaltungssoftware"
+   },
+   {
+    "code": "72268000",
+    "label": "Software-Lieferung"
+   }
+  ],
+  "estimated_value": {
+   "amount": 384000,
+   "currency": "EUR"
+  },
+  "place_of_performance": {
+   "town": "Korshof",
+   "postal_code": "21762",
+   "nuts": "DE93",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": {
+    "amount": 384000,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 100
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Korshof",
+    "postal_code": "21762",
+    "nuts": "DE93",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false
+  }
+ ],
+ "deadlines": {
+  "receipt_tenders": "2026-06-26T14:00",
+  "questions": "2026-06-18",
+  "tender_validity_days": 60
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/9247d11e-3400-4161-ec60-82ed9254f3d5",
+  "languages": [
+   "DEU"
+  ],
+  "form": "elektronisch über die Vergabeplattform"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2026-003468",
+  "restricted": false
+ },
+ "review": {
+  "body": "Vergabekammer Niedersachsen, Lüneburg"
+ }
+}

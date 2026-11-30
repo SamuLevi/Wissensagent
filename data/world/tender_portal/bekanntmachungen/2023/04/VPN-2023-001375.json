@@ -1,0 +1,151 @@
+{
+ "notice_id": "VPN-2023-001375",
+ "notice_uuid": "96197525-2f3b-41cd-8cd0-7bfb4e010001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "16",
+ "legal_basis": {
+  "code": "32014L0024",
+  "national": "VgV"
+ },
+ "publication_date": "2023-04-24",
+ "dispatch_date": "2023-04-21",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-118",
+  "name": "Stadt Kronstadt",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Carl-Benz-Straße 106",
+   "postal_code": "46348",
+   "city": "Kronstadt",
+   "nuts": "DEA3",
+   "country": "DEU"
+  },
+  "contact_point": "Bauamt, Sachgebiet Tiefbau",
+  "contact_name": "Carlos Ortmann",
+  "email": "carlos.ortmann@kronstadt.example",
+  "phone": "+49 4600 809825",
+  "url": "https://www.kronstadt.example"
+ },
+ "procedure": {
+  "id": "96197525-2f3b-41cd-8cd0-7bfb4e01c801",
+  "internal_id": "V 166/2023",
+  "type": "neg-w-call",
+  "type_label": "Verhandlungsverfahren mit Teilnahmewettbewerb",
+  "regime": "VgV",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Planung 4. Reinigungsstufe Kläranlage Kronstadt",
+  "description": "Gegenstand: Studien- und Planungsleistungen zur Spurenstoffelimination einschließlich Variantenvergleich und Kostenschätzung. Die Kläranlage Kronstadt ist für 12.000 EW ausgelegt. Geplanter Leistungsbeginn: 06/2023.",
+  "nature": "services",
+  "main_cpv": {
+   "code": "71241000",
+   "label": "Durchführbarkeitsstudie, Beratung, Analyse"
+  },
+  "additional_cpv": [],
+  "estimated_value": {
+   "amount": 840000,
+   "currency": "EUR"
+  },
+  "place_of_performance": {
+   "town": "Kronstadt",
+   "postal_code": "46348",
+   "nuts": "DEA3",
+   "country": "DEU"
+  },
+  "duration": {
+   "start": "2023-06-29",
+   "months": 30
+  }
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": {
+    "amount": 840000,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Honorar",
+     "weight": 40
+    },
+    {
+     "type": "quality",
+     "name": "Qualifikation und Erfahrung des Projektteams",
+     "weight": 20
+    },
+    {
+     "type": "quality",
+     "name": "Konzept zur Termin- und Kostensicherheit",
+     "weight": 5
+    },
+    {
+     "type": "quality",
+     "name": "Präsentation und Verhandlungsgespräch",
+     "weight": 35
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eintragung in das Berufs- oder Handelsregister bzw. Nachweis der Berufszulassung; Eigenerklärung zu Ausschlussgründen nach §§ 123, 124 GWB."
+    },
+    {
+     "type": "ef-stand",
+     "description": "Wirtschaftliche Leistungsfähigkeit: Gesamtumsatz (netto) im Durchschnitt der letzten drei abgeschlossenen Geschäftsjahre mindestens 2.000.000 €."
+    },
+    {
+     "type": "ef-stand",
+     "description": "Berufshaftpflichtversicherung mit Deckungssummen von mindestens 2.000.000 € für Personenschäden und 3.000.000 € für sonstige Schäden (Sach- und Vermögensschäden), mindestens zweifach maximiert pro Versicherungsjahr. Liegt die Deckung derzeit niedriger, genügt die Erklärung eines Versicherers, im Auftragsfall eine entsprechende Versicherung abzuschließen."
+    },
+    {
+     "type": "tp-abil",
+     "description": "Technische Leistungsfähigkeit: mindestens 2 vergleichbare Referenz(en) „Studien/Planung Spurenstoffelimination oder Kläranlagen“ für Anlagen/Kommunen ab 30.000 EW, deren Leistungen innerhalb der letzten 6 Jahre vor Ablauf der Bewerbungsfrist abgeschlossen wurden (Referenzblatt mit Ansprechpartner des Auftraggebers)."
+    },
+    {
+     "type": "tp-abil",
+     "description": "Projektleitung: Mitglied einer Ingenieurkammer als Beratende/r Ingenieur/in."
+    }
+   ],
+   "place_of_performance": {
+    "town": "Kronstadt",
+    "postal_code": "46348",
+    "nuts": "DEA3",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false,
+   "candidates": {
+    "min": 3,
+    "max": 4
+   }
+  }
+ ],
+ "deadlines": {
+  "receipt_requests": "2023-05-25T10:00",
+  "questions": "2023-05-17",
+  "tender_validity_days": 90
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/96197525-2f3b-41cd-8cd0-7bfb4e01c801",
+  "languages": [
+   "DEU"
+  ],
+  "form": "elektronisch über die Vergabeplattform"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2023-001375",
+  "restricted": false
+ },
+ "review": {
+  "body": "Vergabekammer Westfalen, Münster"
+ }
+}

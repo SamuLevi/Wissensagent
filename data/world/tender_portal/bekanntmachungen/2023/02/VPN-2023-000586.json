@@ -1,0 +1,122 @@
+{
+ "notice_id": "VPN-2023-000586",
+ "notice_uuid": "57b94efb-2fd4-426c-9353-bec52cbf0001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "UVgO"
+ },
+ "publication_date": "2023-02-22",
+ "dispatch_date": "2023-02-20",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-021",
+  "name": "Stadt Lütfeld",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Zum Klärwerk 127",
+   "postal_code": "22949",
+   "city": "Lütfeld",
+   "nuts": "DEF0",
+   "country": "DEU"
+  },
+  "contact_point": "Zentrale Vergabestelle",
+  "contact_name": "Ada Hering",
+  "email": "ada.hering@luetfeld.example",
+  "phone": "+49 3380 102383",
+  "url": "https://www.luetfeld.example"
+ },
+ "procedure": {
+  "id": "57b94efb-2fd4-426c-9353-bec52cbf05f7",
+  "internal_id": "WV-2023-193",
+  "type": "interesse",
+  "type_label": "Verhandlungsvergabe – Aufforderung zur Interessenbekundung",
+  "regime": "UVgO",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Altlastenuntersuchung – Los 2 – Altbauquartier Lütfeld",
+  "description": "Durchführung einer Altlastenprüfung im Altbauquartier Lütfeld. Probenahme an 20 Standorten, Abschlussbericht bis 31.10.2023.",
+  "nature": "services",
+  "main_cpv": {
+   "code": "71351000",
+   "label": "Geologische Dienstleistungen"
+  },
+  "additional_cpv": [
+   {
+    "code": "90722200",
+    "label": "Umweltsanierungsmanagement"
+   }
+  ],
+  "estimated_value": {
+   "amount": 73000,
+   "currency": "EUR"
+  },
+  "place_of_performance": {
+   "town": "Lütfeld",
+   "postal_code": "22949",
+   "nuts": "DEF0",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": {
+    "amount": 73000,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 100
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Lütfeld",
+    "postal_code": "22949",
+    "nuts": "DEF0",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false,
+   "candidates": {
+    "min": 3,
+    "max": 5
+   }
+  }
+ ],
+ "deadlines": {
+  "receipt_requests": "2023-03-16T11:00",
+  "questions": "2023-03-06",
+  "tender_validity_days": 45
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/57b94efb-2fd4-426c-9353-bec52cbf05f7",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2023-000586",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

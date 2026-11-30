@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2023-003637",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "29",
+ "publication_date": "2023-09-22",
+ "language": "DEU",
+ "related_notice": "VPN-2023-001359",
+ "buyer": {
+  "org_id": "ORG-M-119",
+  "name": "Stadt Wendfurt",
+  "email": "leander.vollbrecht@wendfurt.example"
+ },
+ "procedure": {
+  "id": "c801e6e5-da17-4a81-bef9-2050f9e054d4",
+  "internal_id": "VgSt-2023-047",
+  "type": "neg-w-call",
+  "type_label": "Verhandlungsverfahren mit Teilnahmewettbewerb"
+ },
+ "contract": {
+  "title": "Kläranlage Erweiterung Wendfurt – Planungsleistungen",
+  "main_cpv": {
+   "code": "71322000",
+   "label": "Planung von Ingenieurbauwerken (Tiefbau)"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2023-09-14",
+  "tenders_received": 9,
+  "winner": {
+   "org_id": "ORG-C",
+   "name": "Lütkemeier + Brandes Ingenieurgesellschaft mbH",
+   "city": "Hannover",
+   "sme": true
+  },
+  "contract_value": {
+   "amount": 422900.0,
+   "currency": "EUR"
+  }
+ }
+}

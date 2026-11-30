@@ -1,0 +1,41 @@
+Message-ID: <a387a32c8cd7feea.c-kb-m-002166@lb-ingenieure.example>
+Date: Thu, 12 Feb 2026 20:21:00 +0100
+From: Oliver Winter <o.winter@lb-ingenieure.example>
+To: Janette Davids <j.davids@lb-ingenieure.example>
+Subject: AW: Docuvault Suche findet nichts
+In-Reply-To: <2496fc97a027b6d8.c-kb-m-002165@lb-ingenieure.example>
+References: <eb6f9b9bc8a383a5.c-kb-m-002164@lb-ingenieure.example>
+ <2496fc97a027b6d8.c-kb-m-002165@lb-ingenieure.example>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hi Janette,
+
+Pr=C3=BCfe die Suchabfrage:
+SELECT * FROM DOCS WHERE STATUS=3D'MIGRATED' AND FULLTEXT LIKE '%Suchbegriff%=
+';
+
+Falls du alte Memos einbeziehen willst, erweitere die WHERE-Klausel:
+AND STATUS IN ('MIGRATED','OLD');
+
+Setze die Suche auf 1-2 Minuten Timeout, um Performance zu pr=C3=BCfen.
+
+Lass mich wissen, ob das Ergebnis stimmt.
+
+Gr=C3=BC=C3=9Fe,
+Oliver
+
+-----Urspr=C3=BCngliche Nachricht-----
+Von: Janette Davids <j.davids@lb-ingenieure.example>
+Gesendet: 12.02.2026 18:42
+
+> Hey Oliver,
+>=20
+> die Reindexierung habe ich gemacht, aber immer noch nichts.=20
+> Die Suche filtert nur migrierte Dateien, aber ich hab alte Memos auch im H:=
+\.
+> Vielleicht muss ich den Filter anpassen?=20
+>=20
+> Gru=C3=9F, Janette
+> Gesendet von meinem iPhone

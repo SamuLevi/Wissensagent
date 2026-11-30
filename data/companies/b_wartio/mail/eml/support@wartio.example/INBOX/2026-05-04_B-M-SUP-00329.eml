@@ -1,0 +1,40 @@
+Message-ID: <970f86bd3f5ccc65.b-m-sup-00329@stadtwerke-schwarzborn.example>
+Date: Mon, 04 May 2026 11:31:14 +0200
+From: Maximilian Hermann <maximilian.hermann@stadtwerke-schwarzborn.example>
+To: Wartio Support <support@wartio.example>
+Subject: Performanceprobleme bei Checklisten mit =?utf-8?q?=C3=BCber?= 100
+ Fragen
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Sehr geehrtes Wartio Support-Team,
+
+ich m=C3=B6chte ein Performance-Problem melden, das wir seit einiger Zeit beo=
+bachten.
+
+Instance URL / Tenant: sw-schwarzborn
+Version: App 4.1.0
+Device und OS: Tessra Tab 11, Android 16
+Anzahl betroffener Ger=C3=A4te/Benutzer: 8
+
+Schritte zur Reproduktion:
+1. Melden Sie sich mit einem der betroffenen Accounts an.
+2. =C3=96ffnen Sie die Wartio-App und navigieren Sie zu "Checklisten".
+3. W=C3=A4hlen Sie eine Checkliste aus, die mehr als 100 Fragen enth=C3=A4lt.
+4. Tippen Sie auf "Starten".
+5. Beobachten Sie, dass die App mehrere Sekunden (oft 15-30 s) ben=C3=B6tigt,=
+ bis die erste Frage angezeigt wird.
+6. Wiederholen Sie den Vorgang mit einer weiteren betroffenen Checkliste, um =
+das Verhalten zu verifizieren.
+7. Schalten Sie das Ger=C3=A4t aus und wieder ein, =C3=B6ffnen Sie die App er=
+neut und pr=C3=BCfen, ob das Problem weiterhin besteht.
+
+Bitte pr=C3=BCfen Sie, ob dieses Verhalten bereits in einer neueren Version b=
+ehoben wurde oder ob ein Patch erforderlich ist.
+
+Mit freundlichen Gr=C3=BC=C3=9Fen,
+Maximilian Hermann
+Meister Abwasser
+Stadtwerke Schwarzborn GmbH
+phone +49 2796 639643

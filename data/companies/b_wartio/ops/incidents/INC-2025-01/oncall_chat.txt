@@ -1,0 +1,48 @@
+09:59 Arjun: alarm sounding – rps metric spike on sync service 🚨
+ 10:00 Arjun: looking at Grafana, see sync_v2 RPS up ~5x, weird since no deploy today.
+ 10:01 Kevin: pulling DB stats… connections normal, no lock contention.
+ 10:02 Demiriz: mobile folks reporting “answers disappeared” in checklists after sync.
+ 10:03 Arjun: ok, is it the new attachment upload retry logic? that could inflate RPS.
+ 10:04 Kevin: checked upload queue, looks fine. No surge in S3 PUTs.
+ 10:05 Demiriz: also got a ticket from a customer (beta) saying their checklist answers are blank after sync.
+ 10:06 Arjun: any recent deploy?
+ 10:07 Kevin: last deploy was 2025-01-28 22:15 UTC – sync v2.0.4 rolled out.
+ 10:08 Arjun: 🤔 could be that.
+ 10:09 Demiriz: but the deploy didn't touch checklist logic.
+ 10:10 Kevin: pulling commit diff… only added attachment retry exponential backoff.
+ 10:11 Arjun: still weird that RPS is high. Could a noisy tenant be spamming sync?
+ 10:12 Demiriz: ran tenant filter, top tenant is “demo-company”. Not unusually active.
+ 10:13 Kevin: here's the sync logs tail (excerpt):
+ 10:13 Kevin: 2025-01-29T09:59:58Z INFO sync_v2 processing checklist_run id=1123 base_version=5 server_version=7
+ 10:14 Kevin: 2025-01-29T09:59:59Z WARN overwrite answers for checklist_run id=1123
+ 10:15 Arjun: that warning looks suspicious.
+ 10:16 Demiriz: does that mean we’re overwriting answers?
+ 10:17 Kevin: looks like we’re applying the whole payload, not merging per question.
+ 10:18 Arjun: could be a race condition – two devices syncing same checklist?
+ 10:19 Demiriz: we have a field tech and a manager on the same checklist today.
+ 10:20 Kevin: checking sync timestamps… yes, two syncs within 2 seconds, different base_version.
+ 10:21 Arjun: so the later sync has base_version < server_version, but we still accept it?
+ 10:22 Kevin: exactly, our last-write-wins logic is applied on the whole JSON blob.
+ 10:23 Demiriz: that would wipe out earlier answers – matches the reports.
+ 10:24 Arjun: also explains RPS spike – each retry re‑uploads the whole checklist JSON.
+ 10:25 Kevin: trying a quick rollback of sync_v2.4.5 (pre‑merge) to see if RPS normalizes.
+ 10:26 Arjun: rollback started, will take ~30s.
+ 10:27 Demiriz: any alerting we missed?
+ 10:28 Arjun: no alert, only the metric drift we saw.
+ 10:29 Kevin: rollback completed. RPS back to baseline.
+ 10:30 Demiriz: checklist answers restored on my test device.
+ 10:31 Arjun: good. We need a proper fix – merge per‑question and surface conflicts.
+ 10:32 Kevin: working on patch 4.6.1, will push to staging in 15min.
+ 10:33 Mira (CTO): joining – what’s the status?
+ 10:34 Arjun: we identified stale checklist_run overwrite as root cause, rolled back sync_v2.4.5.
+ 10:35 Mira: thanks. Please keep me posted on the patch rollout.
+ 10:36 Kevin: patch deployed to staging, running integration tests.
+ 10:37 Demiriz: tests passed, answers merge correctly, no overwrites.
+ 10:38 Kevin: pushing to prod now.
+ 10:39 Arjun: monitoring RPS… looks stable.
+ 10:40 Demiriz: customers confirming answers persist.
+ 10:41 Kevin: also added field‑patch ops to avoid full payload overwrites.
+ 10:42 Arjun: will add a guard: reject sync if base_version < server_version unless merge flag set.
+ 10:43 Mira: great work, team.
+ 10:44 Jonas (CEO): saw the alert on dashboard – glad it’s resolved.
+ 10:45 Arjun: thanks all – will write up a post‑mortem later.

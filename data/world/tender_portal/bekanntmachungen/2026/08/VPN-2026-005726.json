@@ -1,0 +1,117 @@
+{
+ "notice_id": "VPN-2026-005726",
+ "notice_uuid": "15b72912-0a0a-4d08-f5f8-382a829e0001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "VOB/A"
+ },
+ "publication_date": "2026-08-11",
+ "dispatch_date": "2026-08-08",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-118",
+  "name": "Stadt Kronstadt",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Carl-Benz-Straße 106",
+   "postal_code": "46348",
+   "city": "Kronstadt",
+   "nuts": "DEA3",
+   "country": "DEU"
+  },
+  "contact_point": "Bauamt, Sachgebiet Tiefbau",
+  "contact_name": "Carlos Ortmann",
+  "email": "carlos.ortmann@kronstadt.example",
+  "phone": "+49 4600 809825",
+  "url": "https://www.kronstadt.example"
+ },
+ "procedure": {
+  "id": "15b72912-0a0a-4d08-f5f8-382a829ee40c",
+  "internal_id": "V 168/2026",
+  "type": "beschr-tw",
+  "type_label": "Beschränkte Ausschreibung mit Teilnahmewettbewerb",
+  "regime": "VOB/A",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Los 5 – Gehweg-Erneuerung Friedensplatz – Vg 2026/119 – Kronstadt",
+  "description": "Erneuerung von 700 m Gehweg, inkl. Unterbau, Platten und taktile Leitstreifen, Bauzeit 3 Monate ab 01.06.2026.",
+  "nature": "works",
+  "main_cpv": {
+   "code": "45233120",
+   "label": "Straßenbauarbeiten"
+  },
+  "additional_cpv": [
+   {
+    "code": "45233161",
+    "label": "Bau von Gehwegen"
+   }
+  ],
+  "estimated_value": null,
+  "place_of_performance": {
+   "town": "Kronstadt",
+   "postal_code": "46348",
+   "nuts": "DEA3",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": null,
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 100
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Kronstadt",
+    "postal_code": "46348",
+    "nuts": "DEA3",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false,
+   "candidates": {
+    "min": 3,
+    "max": 4
+   }
+  }
+ ],
+ "deadlines": {
+  "receipt_requests": "2026-08-25T12:00",
+  "questions": "2026-08-18",
+  "tender_validity_days": 30
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/15b72912-0a0a-4d08-f5f8-382a829ee40c",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2026-005726",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ },
+ "additional_information": "Es gelten die vergaberechtlichen Vorschriften in der Fassung des Vergabebeschleunigungsgesetzes (in Kraft seit 01.07.2026). Zur Eignung sind zunächst Eigenerklärungen vorzulegen; Nachweise werden nur von dem Bieter angefordert, der für den Zuschlag vorgesehen ist."
+}

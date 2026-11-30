@@ -1,0 +1,122 @@
+{
+ "notice_id": "VPN-2023-005077",
+ "notice_uuid": "4db29290-7676-4c4e-8ba0-e89040240001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "VOB/A"
+ },
+ "publication_date": "2023-12-27",
+ "dispatch_date": "2023-12-24",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-140",
+  "name": "Gemeinde Fellmünde",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Kirchstraße 81",
+   "postal_code": "38667",
+   "city": "Fellmünde",
+   "nuts": "DE91",
+   "country": "DEU"
+  },
+  "contact_point": "Bauamt, Sachgebiet Tiefbau",
+  "contact_name": "Diethelm Heinz",
+  "email": "diethelm.heinz@fellmuende.example",
+  "phone": "+49 2692 765212",
+  "url": "https://www.fellmuende.example"
+ },
+ "procedure": {
+  "id": "4db29290-7676-4c4e-8ba0-e89040241ce1",
+  "internal_id": "2023/141-V",
+  "type": "beschr-tw",
+  "type_label": "Beschränkte Ausschreibung mit Teilnahmewettbewerb",
+  "regime": "VOB/A",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "VG-2023-038 – Hydrantenerneuerung Fellmünde – Los 4",
+  "description": "Erneuerung von 15 Hydranten inklusive neuer Oberflächen, Durchführung 01.06.–31.08.2023.",
+  "nature": "works",
+  "main_cpv": {
+   "code": "45231300",
+   "label": "Bauarbeiten für Wasser- und Abwasserrohrleitungen"
+  },
+  "additional_cpv": [
+   {
+    "code": "45232150",
+    "label": "Arbeiten an Wasserleitungen"
+   }
+  ],
+  "estimated_value": {
+   "amount": 499000,
+   "currency": "EUR"
+  },
+  "place_of_performance": {
+   "town": "Fellmünde",
+   "postal_code": "38667",
+   "nuts": "DE91",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": {
+    "amount": 499000,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 100
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Fellmünde",
+    "postal_code": "38667",
+    "nuts": "DE91",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false,
+   "candidates": {
+    "min": 3,
+    "max": 6
+   }
+  }
+ ],
+ "deadlines": {
+  "receipt_requests": "2024-01-15T12:00",
+  "questions": "2024-01-09",
+  "tender_validity_days": 45
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/4db29290-7676-4c4e-8ba0-e89040241ce1",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2023-005077",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

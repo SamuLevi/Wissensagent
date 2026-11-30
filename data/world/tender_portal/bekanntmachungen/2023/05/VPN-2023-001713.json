@@ -1,0 +1,118 @@
+{
+ "notice_id": "VPN-2023-001713",
+ "notice_uuid": "e6036b14-bba2-497e-86ca-db833b0b0001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "16",
+ "legal_basis": {
+  "code": "32014L0024",
+  "national": "VgV"
+ },
+ "publication_date": "2023-05-17",
+ "dispatch_date": "2023-05-15",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-U-121",
+  "name": "Stadtwerke Dernborn GmbH",
+  "legal_type": "pub-undert",
+  "activity": "env",
+  "address": {
+   "street": "Bahnhofstraße 60",
+   "postal_code": "38489",
+   "city": "Dernborn",
+   "nuts": "DE91",
+   "country": "DEU"
+  },
+  "contact_point": "Einkauf",
+  "contact_name": "Marco Putz",
+  "email": "marco.putz@stadtwerke-dernborn.example",
+  "phone": "+49 6725 719052",
+  "url": "https://www.stadtwerke-dernborn.example"
+ },
+ "procedure": {
+  "id": "e6036b14-bba2-497e-86ca-db833b0b48c2",
+  "internal_id": "ZV23111",
+  "type": "open",
+  "type_label": "Offenes Verfahren",
+  "regime": "VgV",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Vergabe Nr. 2023-01 – Schulsozialarbeit am Schulgelände Dernborn – Los 1",
+  "description": "Bereitstellung von schulsozialen Fachkräften für die Klassen 5-10, wöchentlich 10 Stunden, Laufzeit vom 01.09.2023 bis 31.08.2023.",
+  "nature": "services",
+  "main_cpv": {
+   "code": "85312000",
+   "label": "Sozialfürsorgeleistungen"
+  },
+  "additional_cpv": [
+   {
+    "code": "80400000",
+    "label": "Erwachsenenbildung"
+   }
+  ],
+  "estimated_value": {
+   "amount": 589000,
+   "currency": "EUR"
+  },
+  "place_of_performance": {
+   "town": "Dernborn",
+   "postal_code": "38489",
+   "nuts": "DE91",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": {
+    "amount": 589000,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 100
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Dernborn",
+    "postal_code": "38489",
+    "nuts": "DE91",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false
+  }
+ ],
+ "deadlines": {
+  "receipt_tenders": "2023-06-27T12:00",
+  "questions": "2023-06-20",
+  "tender_validity_days": 90
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/e6036b14-bba2-497e-86ca-db833b0b48c2",
+  "languages": [
+   "DEU"
+  ],
+  "form": "elektronisch über die Vergabeplattform"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2023-001713",
+  "restricted": false
+ },
+ "review": {
+  "body": "Vergabekammer Niedersachsen, Lüneburg"
+ }
+}

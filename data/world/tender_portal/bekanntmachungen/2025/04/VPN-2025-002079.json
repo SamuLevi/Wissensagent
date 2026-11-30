@@ -1,0 +1,122 @@
+{
+ "notice_id": "VPN-2025-002079",
+ "notice_uuid": "4e90c274-3e1b-4cb4-b9d6-51c77c990001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "VOB/A"
+ },
+ "publication_date": "2025-04-17",
+ "dispatch_date": "2025-04-16",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-110",
+  "name": "Stadt Woltsen",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Am Wasserwerk 88a",
+   "postal_code": "06774",
+   "city": "Woltsen",
+   "nuts": "DEE0",
+   "country": "DEU"
+  },
+  "contact_point": "Zentrale Vergabestelle",
+  "contact_name": "Notburga Scheel",
+  "email": "n.scheel@woltsen.example",
+  "phone": "+49 7238 148863",
+  "url": "https://www.woltsen.example"
+ },
+ "procedure": {
+  "id": "4e90c274-3e1b-4cb4-b9d6-51c77c991910",
+  "internal_id": "ZV25092",
+  "type": "beschr-tw",
+  "type_label": "Beschränkte Ausschreibung mit Teilnahmewettbewerb",
+  "regime": "VOB/A",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Los 5 – Gehweg-Erneuerung Friedensplatz – Vg 2025/119 – Woltsen",
+  "description": "Erneuerung von 700 m Gehweg, inkl. Unterbau, Platten und taktile Leitstreifen, Bauzeit 3 Monate ab 01.06.2025.",
+  "nature": "works",
+  "main_cpv": {
+   "code": "45233120",
+   "label": "Straßenbauarbeiten"
+  },
+  "additional_cpv": [
+   {
+    "code": "45233140",
+    "label": "Straßenarbeiten"
+   }
+  ],
+  "estimated_value": {
+   "amount": 199000,
+   "currency": "EUR"
+  },
+  "place_of_performance": {
+   "town": "Woltsen",
+   "postal_code": "06774",
+   "nuts": "DEE0",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": {
+    "amount": 199000,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 100
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Woltsen",
+    "postal_code": "06774",
+    "nuts": "DEE0",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false,
+   "candidates": {
+    "min": 3,
+    "max": 5
+   }
+  }
+ ],
+ "deadlines": {
+  "receipt_requests": "2025-05-05T11:00",
+  "questions": "2025-04-25",
+  "tender_validity_days": 90
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/4e90c274-3e1b-4cb4-b9d6-51c77c991910",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2025-002079",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

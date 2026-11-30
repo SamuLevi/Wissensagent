@@ -1,0 +1,111 @@
+{
+ "notice_id": "VPN-2024-004710",
+ "notice_uuid": "021eea42-d9ce-4bf2-cec9-90ab43390001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "VOB/A"
+ },
+ "publication_date": "2024-09-23",
+ "dispatch_date": "2024-09-22",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-026",
+  "name": "Gemeinde Sonnsiek",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Brunnenweg 15a",
+   "postal_code": "51369",
+   "city": "Sonnsiek",
+   "nuts": "DEA2",
+   "country": "DEU"
+  },
+  "contact_point": "Bauamt, Sachgebiet Tiefbau",
+  "contact_name": "Miodrag Mans",
+  "email": "m.mans@sonnsiek.example",
+  "phone": "+49 6719 667959",
+  "url": "https://www.sonnsiek.example"
+ },
+ "procedure": {
+  "id": "021eea42-d9ce-4bf2-cec9-90ab43395348",
+  "internal_id": "WV-2024-176",
+  "type": "beschr-tw",
+  "type_label": "Beschränkte Ausschreibung mit Teilnahmewettbewerb",
+  "regime": "VOB/A",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Heizungs-Modernisierung, Neubau Sporthalle Sonnsiek – Vg-2024-14/Los 5",
+  "description": "Installation einer Brennwertheizung (600 kW), Integration in Gebäudeleittechnik, Fertigstellung Q3 2024.",
+  "nature": "works",
+  "main_cpv": {
+   "code": "45330000",
+   "label": "Klempner- und Installationsarbeiten"
+  },
+  "additional_cpv": [],
+  "estimated_value": null,
+  "place_of_performance": {
+   "town": "Sonnsiek",
+   "postal_code": "51369",
+   "nuts": "DEA2",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": null,
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 100
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Sonnsiek",
+    "postal_code": "51369",
+    "nuts": "DEA2",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false,
+   "candidates": {
+    "min": 3,
+    "max": 5
+   }
+  }
+ ],
+ "deadlines": {
+  "receipt_requests": "2024-10-18T12:00",
+  "questions": "2024-10-08",
+  "tender_validity_days": 60
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/021eea42-d9ce-4bf2-cec9-90ab43395348",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2024-004710",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

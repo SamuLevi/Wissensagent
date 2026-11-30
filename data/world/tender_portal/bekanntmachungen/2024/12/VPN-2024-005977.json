@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2024-005977",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "E4",
+ "publication_date": "2024-12-02",
+ "language": "DEU",
+ "related_notice": "VPN-2024-003797",
+ "buyer": {
+  "org_id": "ORG-M-110",
+  "name": "Stadt Woltsen",
+  "email": "n.scheel@woltsen.example"
+ },
+ "procedure": {
+  "id": "64b547ff-7e41-4a09-ed34-afd0da74d29c",
+  "internal_id": "ZV24162",
+  "type": "verh-tw",
+  "type_label": "Verhandlungsvergabe mit Teilnahmewettbewerb"
+ },
+ "contract": {
+  "title": "Ausschreibung 2024-15 – Server für Forschungsabteilung Woltsen – Los 3",
+  "main_cpv": {
+   "code": "30213000",
+   "label": "Personalcomputer"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2024-11-08",
+  "tenders_received": 12,
+  "winner": {
+   "org_id": "ORG-C_OPS-F-T608",
+   "name": "Rüter IT-Systemhaus GmbH",
+   "city": "Woltsen",
+   "sme": true
+  },
+  "contract_value": {
+   "amount": 52900,
+   "currency": "EUR"
+  }
+ }
+}

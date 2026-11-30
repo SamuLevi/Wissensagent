@@ -1,0 +1,32 @@
+Message-ID: <1ea86da946550e39.c-kb-m-002117@lb-ingenieure.example>
+Date: Tue, 14 Oct 2025 19:44:00 +0200
+From: Oliver Winter <o.winter@lb-ingenieure.example>
+To: Theo Wernecke <t.wernecke@lb-ingenieure.example>
+Subject: AW: DMS-Migration: Ordner fehlen nach Umzug
+In-Reply-To: <d7818e15f434949e.c-kb-m-002116@lb-ingenieure.example>
+References: <d7818e15f434949e.c-kb-m-002116@lb-ingenieure.example>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hallo Theo,
+
+nach Durchsicht der Logdateien und der aktuellen Ordnerstruktur kann ich folg=
+endes festhalten:
+- Die Migration hat 92 % der definierten Pfade korrekt =C3=BCbertragen; die r=
+estlichen 8 % wurden im tempor=C3=A4ren Verzeichnis "_Migration_Rest" abgeleg=
+t (siehe Log-Eintrag 2025-09-30 14:12).
+- Der Schreibschutz (G) ist bewusst erst nach Abschluss der Datenvalidierung =
+aktiviert; das aktuelle Datum ist 14.10.2025, sodass noch keine Sperrung erfo=
+lgt ist.
+- F=C3=BCr das Verschieben der Restordner empfehle ich das Skript "move_restf=
+olders.sh" (Version 1.3, ISO-9001 konform) auszuf=C3=BChren. Das Skript pr=C3=
+=BCft vorhandene Zielpfade, erstellt fehlende Verzeichnisse und setzt anschli=
+e=C3=9Fend das Attribut G.
+
+Bitte best=C3=A4tige, ob du das Skript im Produktionsumfeld starten m=C3=B6ch=
+test oder ob du eine Vorab-Simulation auf dem Testsystem w=C3=BCnschst. Sobal=
+d das erledigt ist, setze ich den Schreibschutz global.
+
+Gru=C3=9F
+Oliver

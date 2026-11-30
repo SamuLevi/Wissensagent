@@ -1,0 +1,107 @@
+{
+ "notice_id": "VPN-2023-003772",
+ "notice_uuid": "6f5b2124-0aa4-4cc4-c16a-e07e8db00001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "VOB/A"
+ },
+ "publication_date": "2023-10-02",
+ "dispatch_date": "2023-10-01",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-U-103",
+  "name": "Stadtwerke Uttrode GmbH",
+  "legal_type": "pub-undert",
+  "activity": "env",
+  "address": {
+   "street": "Brunnenweg 45",
+   "postal_code": "49699",
+   "city": "Uttrode",
+   "nuts": "DE94",
+   "country": "DEU"
+  },
+  "contact_point": "Einkauf",
+  "contact_name": "Sabine Kramer",
+  "email": "sabine.kramer@stadtwerke-uttrode.example",
+  "phone": "+49 6639 298163",
+  "url": "https://www.stadtwerke-uttrode.example"
+ },
+ "procedure": {
+  "id": "6f5b2124-0aa4-4cc4-c16a-e07e8db06a12",
+  "internal_id": "ZV23151",
+  "type": "oeff",
+  "type_label": "Öffentliche Ausschreibung",
+  "regime": "VOB/A",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Los 2 – Schmutzwasserleitungen Neubau KITA Uttrode – Vg-2023-07",
+  "description": "Verlegung von Schmutzwasserleitungen im Neubau der Kita, Gesamtlänge 2,2 km, Ausführung 01.07.–30.09.2023.",
+  "nature": "works",
+  "main_cpv": {
+   "code": "45330000",
+   "label": "Klempner- und Installationsarbeiten"
+  },
+  "additional_cpv": [],
+  "estimated_value": null,
+  "place_of_performance": {
+   "town": "Uttrode",
+   "postal_code": "49699",
+   "nuts": "DE94",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": null,
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 100
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Uttrode",
+    "postal_code": "49699",
+    "nuts": "DE94",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false
+  }
+ ],
+ "deadlines": {
+  "receipt_tenders": "2023-10-30T12:30",
+  "questions": "2023-10-24",
+  "tender_validity_days": 30
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/6f5b2124-0aa4-4cc4-c16a-e07e8db06a12",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2023-003772",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

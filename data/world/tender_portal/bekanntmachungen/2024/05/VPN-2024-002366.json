@@ -1,0 +1,123 @@
+{
+ "notice_id": "VPN-2024-002366",
+ "notice_uuid": "81a61893-21ae-433d-b45e-e9997f410001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "16",
+ "legal_basis": {
+  "code": "32014L0024",
+  "national": "VgV"
+ },
+ "publication_date": "2024-05-13",
+ "dispatch_date": "2024-05-12",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-097",
+  "name": "Gemeinde Hagborn",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Bahnhofstraße 76b",
+   "postal_code": "27336",
+   "city": "Hagborn",
+   "nuts": "DE93",
+   "country": "DEU"
+  },
+  "contact_point": "Bauamt, Sachgebiet Tiefbau",
+  "contact_name": "Heinrich Schacht",
+  "email": "heinrich.schacht@hagborn.example",
+  "phone": "+49 9627 617316",
+  "url": "https://www.hagborn.example"
+ },
+ "procedure": {
+  "id": "81a61893-21ae-433d-b45e-e9997f41e0ea",
+  "internal_id": "Az. 60-185/2024",
+  "type": "open",
+  "type_label": "Offenes Verfahren",
+  "regime": "VgV",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Los 1 – Mittagessen für Kita Hagborn – Vergabe 2024/008",
+  "description": "Tägliche Bereitstellung von warmen Mahlzeiten für 90 Kinder, 5-mal wöchentlich, Laufzeit 01.09.2024 bis 31.08.2025.",
+  "nature": "services",
+  "main_cpv": {
+   "code": "55524000",
+   "label": "Verpflegung von Schulen"
+  },
+  "additional_cpv": [
+   {
+    "code": "55523100",
+    "label": "Verpflegung von Schulen und Kitas"
+   }
+  ],
+  "estimated_value": {
+   "amount": 1030000,
+   "currency": "EUR"
+  },
+  "place_of_performance": {
+   "town": "Hagborn",
+   "postal_code": "27336",
+   "nuts": "DE93",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": {
+    "amount": 1030000,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 80
+    },
+    {
+     "type": "quality",
+     "name": "Nachhaltigkeit",
+     "weight": 20
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Hagborn",
+    "postal_code": "27336",
+    "nuts": "DE93",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false
+  }
+ ],
+ "deadlines": {
+  "receipt_tenders": "2024-05-28T14:30",
+  "questions": "2024-05-17",
+  "tender_validity_days": 60
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/81a61893-21ae-433d-b45e-e9997f41e0ea",
+  "languages": [
+   "DEU"
+  ],
+  "form": "elektronisch über die Vergabeplattform"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2024-002366",
+  "restricted": false
+ },
+ "review": {
+  "body": "Vergabekammer Niedersachsen, Lüneburg"
+ }
+}

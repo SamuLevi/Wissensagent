@@ -1,0 +1,155 @@
+{
+ "notice_id": "VPN-2026-003144",
+ "notice_uuid": "863150c8-1495-4461-94aa-a52e3ae50001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "VOB/A"
+ },
+ "publication_date": "2026-05-06",
+ "dispatch_date": "2026-05-05",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-019",
+  "name": "Stadt Ostmünde",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Hauptstraße 73",
+   "postal_code": "25333",
+   "city": "Ostmünde",
+   "nuts": "DEF0",
+   "country": "DEU"
+  },
+  "contact_point": "Bauamt, Sachgebiet Tiefbau",
+  "contact_name": "Klaus-Günter Beyer",
+  "email": "klaus-guenter.beyer@ostmuende.example",
+  "phone": "+49 6702 717442",
+  "url": "https://www.ostmuende.example"
+ },
+ "procedure": {
+  "id": "863150c8-1495-4461-94aa-a52e3ae57d2e",
+  "internal_id": "VgSt-2026-054",
+  "type": "beschr-tw",
+  "type_label": "Beschränkte Ausschreibung mit Teilnahmewettbewerb",
+  "regime": "VOB/A",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Offene Bauweise Kanal Ostmünde – Los 2 – Vg-2026-021",
+  "description": "Bau von 800 m offener Kanal mit Betonprofilen, Laufzeit 5 Monate, Beginn 01. Sept. 2026.",
+  "nature": "works",
+  "main_cpv": {
+   "code": "45232410",
+   "label": "Kanalisationsarbeiten"
+  },
+  "additional_cpv": [
+   {
+    "code": "45232411",
+    "label": "Abwasserleitungsbau"
+   }
+  ],
+  "estimated_value": {
+   "amount": 2530000,
+   "currency": "EUR"
+  },
+  "place_of_performance": {
+   "town": "Ostmünde",
+   "postal_code": "25333",
+   "nuts": "DEF0",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Los 1",
+   "estimated_value": {
+    "amount": 563000,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 100
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Ostmünde",
+    "postal_code": "25333",
+    "nuts": "DEF0",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false,
+   "candidates": {
+    "min": 3,
+    "max": 5
+   }
+  },
+  {
+   "lot_id": "LOT-0002",
+   "title": "Los 2",
+   "estimated_value": {
+    "amount": 1970000,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 100
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Ostmünde",
+    "postal_code": "25333",
+    "nuts": "DEF0",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false,
+   "candidates": {
+    "min": 3,
+    "max": 5
+   }
+  }
+ ],
+ "deadlines": {
+  "receipt_requests": "2026-05-18T10:00",
+  "questions": "2026-05-08",
+  "tender_validity_days": 90
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/863150c8-1495-4461-94aa-a52e3ae57d2e",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2026-003144",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

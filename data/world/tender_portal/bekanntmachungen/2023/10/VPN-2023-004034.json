@@ -1,0 +1,127 @@
+{
+ "notice_id": "VPN-2023-004034",
+ "notice_uuid": "84ecf323-3ba2-403a-b874-b61a64c10001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "UVgO"
+ },
+ "publication_date": "2023-10-18",
+ "dispatch_date": "2023-10-16",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-033",
+  "name": "Stadt Marsen",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Brunnenweg 128",
+   "postal_code": "39448",
+   "city": "Marsen",
+   "nuts": "DEE0",
+   "country": "DEU"
+  },
+  "contact_point": "Bauamt, Sachgebiet Tiefbau",
+  "contact_name": "Hans-Wilhelm Rohleder",
+  "email": "hans-wilhelm.rohleder@marsen.example",
+  "phone": "+49 9620 517479",
+  "url": "https://www.marsen.example"
+ },
+ "procedure": {
+  "id": "84ecf323-3ba2-403a-b874-b61a64c19c0e",
+  "internal_id": "V 218/2023",
+  "type": "verh-tw",
+  "type_label": "Verhandlungsvergabe mit Teilnahmewettbewerb",
+  "regime": "UVgO",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "HOAI-Leistungsphase 5 – Fachplanung Technische Ausrüstung – Schulgebäude Marsen, Vergabe-Nr 2023-88",
+  "description": "Erstellung der Ausführungs- und Genehmigungsunterlagen für Heizung, Lüftung und Elektro, Ausführungsbeginn 01.04.2023.",
+  "nature": "services",
+  "main_cpv": {
+   "code": "71321000",
+   "label": "Technische Planungsleistungen für maschinen- und elektrotechnische Gebäudeanlagen"
+  },
+  "additional_cpv": [
+   {
+    "code": "71321200",
+    "label": "Planung von Heizungsanlagen"
+   }
+  ],
+  "estimated_value": {
+   "amount": 103000,
+   "currency": "EUR"
+  },
+  "place_of_performance": {
+   "town": "Marsen",
+   "postal_code": "39448",
+   "nuts": "DEE0",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": {
+    "amount": 103000,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 60
+    },
+    {
+     "type": "quality",
+     "name": "Qualifikation des eingesetzten Personals",
+     "weight": 40
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Marsen",
+    "postal_code": "39448",
+    "nuts": "DEE0",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false,
+   "candidates": {
+    "min": 3,
+    "max": 4
+   }
+  }
+ ],
+ "deadlines": {
+  "receipt_requests": "2023-11-13T14:00",
+  "questions": "2023-11-03",
+  "tender_validity_days": 45
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/84ecf323-3ba2-403a-b874-b61a64c19c0e",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2023-004034",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

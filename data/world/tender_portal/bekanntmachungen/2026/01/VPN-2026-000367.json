@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2026-000367",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "29",
+ "publication_date": "2026-01-19",
+ "language": "DEU",
+ "related_notice": "VPN-2025-005219",
+ "buyer": {
+  "org_id": "ORG-M-082",
+  "name": "Gemeinde Elsrode",
+  "email": "ernest.neureuther@elsrode.example"
+ },
+ "procedure": {
+  "id": "4c81fb22-f079-440a-81c1-eff9c872c2e1",
+  "internal_id": "V 23/2025",
+  "type": "neg-w-call",
+  "type_label": "Verhandlungsverfahren mit Teilnahmewettbewerb"
+ },
+ "contract": {
+  "title": "Planung 4. Reinigungsstufe Kläranlage Elsrode",
+  "main_cpv": {
+   "code": "71241000",
+   "label": "Durchführbarkeitsstudie, Beratung, Analyse"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2025-12-28",
+  "tenders_received": 2,
+  "winner": {
+   "org_id": "ORG-CC-02",
+   "name": "Aquaplan Nord Ingenieure GmbH",
+   "city": "Dernlage",
+   "sme": true
+  },
+  "contract_value": {
+   "amount": 363000,
+   "currency": "EUR"
+  }
+ }
+}

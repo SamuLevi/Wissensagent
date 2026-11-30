@@ -1,0 +1,26 @@
+Message-ID: <4c711611e1a07fbe.c-kb-m-002169@lb-ingenieure.example>
+Date: Wed, 06 May 2026 15:38:00 +0200
+From: Oliver Winter <o.winter@lb-ingenieure.example>
+To: Alexei Henck <a.henck@lb-ingenieure.example>
+Subject: Docuvault Suche findet nichts
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hallo Alexei,
+
+bei der aktuellen Volltextsuche im Docuvault-System wird kein Ergebnis angeze=
+igt. Bitte pr=C3=BCfe die folgenden Punkte:
+1. Nur migrierte Dokumente werden von der Volltextsuche erfasst (vgl. Vorgabe=
+ nach DIN 82045).
+2. =C3=84ltere Memos liegen weiterhin auf dem Laufwerk H: und sind nicht inde=
+xiert.
+3. Die Suchabfrage muss das Dateiformat .pdf/.docx ber=C3=BCcksichtigen; .txt=
+-Dateien werden aktuell nicht unterst=C3=BCtzt.
+4. Pr=C3=BCfe, ob die Index-Datenbank zuletzt am 01.04.2026 aktualisiert wurd=
+e (Log-Eintrag 2026-04-30, ID 4521).
+5. Falls die Indexierung fehlschlug, starte den Dienst "DocuVaultIndexer" neu=
+ und f=C3=BChre einen Re-Index f=C3=BCr das Verzeichnis H:\Memos durch.
+
+Bitte melde dich, sobald du die Punkte abgearbeitet hast, damit wir den Vorga=
+ng abschlie=C3=9Fen k=C3=B6nnen.

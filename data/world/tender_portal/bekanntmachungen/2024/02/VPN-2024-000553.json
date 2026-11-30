@@ -1,0 +1,118 @@
+{
+ "notice_id": "VPN-2024-000553",
+ "notice_uuid": "dca96f5d-db45-4db9-c390-b9f6e2f50001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "16",
+ "legal_basis": {
+  "code": "32014L0024",
+  "national": "VgV"
+ },
+ "publication_date": "2024-02-05",
+ "dispatch_date": "2024-02-02",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-097",
+  "name": "Gemeinde Hagborn",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Bahnhofstraße 76b",
+   "postal_code": "27336",
+   "city": "Hagborn",
+   "nuts": "DE93",
+   "country": "DEU"
+  },
+  "contact_point": "Bauamt, Sachgebiet Tiefbau",
+  "contact_name": "Heinrich Schacht",
+  "email": "heinrich.schacht@hagborn.example",
+  "phone": "+49 9627 617316",
+  "url": "https://www.hagborn.example"
+ },
+ "procedure": {
+  "id": "dca96f5d-db45-4db9-c390-b9f6e2f5bb82",
+  "internal_id": "Az. 60-167/2024",
+  "type": "open",
+  "type_label": "Offenes Verfahren",
+  "regime": "VgV",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Los 2 – Beschaffung von Feuerwehrschutzkleidung, Straße Hauptstraße 12, Hagborn",
+  "description": "Lieferung von 120 Schutzjacken und 200 Helmen nach DIN EN 469 im Zeitraum Q3–Q4 2024.",
+  "nature": "supplies",
+  "main_cpv": {
+   "code": "18100000",
+   "label": "Berufskleidung"
+  },
+  "additional_cpv": [],
+  "estimated_value": {
+   "amount": 263000,
+   "currency": "EUR"
+  },
+  "place_of_performance": {
+   "town": "Hagborn",
+   "postal_code": "27336",
+   "nuts": "DE93",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": {
+    "amount": 263000,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 70
+    },
+    {
+     "type": "quality",
+     "name": "Lieferzeit und Service",
+     "weight": 30
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Hagborn",
+    "postal_code": "27336",
+    "nuts": "DE93",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false
+  }
+ ],
+ "deadlines": {
+  "receipt_tenders": "2024-03-14T10:30",
+  "questions": "2024-03-06",
+  "tender_validity_days": 60
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/dca96f5d-db45-4db9-c390-b9f6e2f5bb82",
+  "languages": [
+   "DEU"
+  ],
+  "form": "elektronisch über die Vergabeplattform"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2024-000553",
+  "restricted": false
+ },
+ "review": {
+  "body": "Vergabekammer Niedersachsen, Lüneburg"
+ }
+}

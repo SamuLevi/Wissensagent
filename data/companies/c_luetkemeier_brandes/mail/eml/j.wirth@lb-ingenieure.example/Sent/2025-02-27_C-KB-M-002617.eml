@@ -1,0 +1,30 @@
+Message-ID: <a9f61ec722f078d2.c-kb-m-002617@lb-ingenieure.example>
+Date: Thu, 27 Feb 2025 08:23:00 +0100
+From: =?utf-8?q?J=C3=B6rg-Peter?= Wirth <j.wirth@lb-ingenieure.example>
+To: Matthias Tegeler <m.tegeler@lb-ingenieure.example>
+Subject: AW: Telemetrie im Betriebskonzept (Wartio Connect)
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hi Matthias,
+
+wie im letzten Projekt-Review besprochen, pr=C3=BCfen wir die Integration von=
+ Telemetrie-Daten in unser Wartio Connect-Framework. Die Vorgabe **BG-AW-01**=
+ empfiehlt dabei eine Cloud-basierte Alarmierung.
+
+```json
+{
+  "sensorId": "WT-12345",
+  "value": 7.8,
+  "unit": "m=C2=B3/h",
+  "timestamp": "2025-02-27T08:15:00Z"
+}
+```
+
+Bitte pr=C3=BCfe, ob das aktuelle Datenmodell das Feld `alarmLevel` unterst=
+=C3=BCtzt (0-3). Wenn nicht, erstelle einen Pull-Request auf `git@repo:l+b/wa=
+rtio-connect.git` mit dem Branch `feature/telemetry-alarm`.=20
+
+LG,
+J=C3=B6rg-Peter

@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2025-002109",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "29",
+ "publication_date": "2025-04-22",
+ "language": "DEU",
+ "related_notice": "VPN-2024-006204",
+ "buyer": {
+  "org_id": "ORG-M-048",
+  "name": "Stadt Elsstedt",
+  "email": "r.koch-ii@elsstedt.example"
+ },
+ "procedure": {
+  "id": "eb0762a3-897f-4284-d1c5-faa5f5132e2e",
+  "internal_id": "VgSt-2024-228",
+  "type": "neg-w-call",
+  "type_label": "Verhandlungsverfahren mit Teilnahmewettbewerb"
+ },
+ "contract": {
+  "title": "Auftrag 2024-20 – Rechengutentsorgung – Objekt Nord Elsstedt",
+  "main_cpv": {
+   "code": "90513000",
+   "label": "Behandlung und Beseitigung von ungefährlichen Abfällen"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2025-04-08",
+  "tenders_received": 3,
+  "winner": {
+   "org_id": "ORG-C_OPS-F-T749",
+   "name": "Rehbein Entsorgung GmbH",
+   "city": "Elsstedt",
+   "sme": true
+  },
+  "contract_value": {
+   "amount": 380000,
+   "currency": "EUR"
+  }
+ }
+}

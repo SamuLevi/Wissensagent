@@ -1,0 +1,147 @@
+{
+ "notice_id": "VPN-2024-002594",
+ "notice_uuid": "f3325e2c-6b5e-43a4-cc0b-db7162590001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "UVgO"
+ },
+ "publication_date": "2024-05-27",
+ "dispatch_date": "2024-05-24",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-074",
+  "name": "Stadt Oldensen",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Borsigstraße 58",
+   "postal_code": "27419",
+   "city": "Oldensen",
+   "nuts": "DE93",
+   "country": "DEU"
+  },
+  "contact_point": "Bauamt, Sachgebiet Tiefbau",
+  "contact_name": "Cilli Eimer",
+  "email": "cilli.eimer@oldensen.example",
+  "phone": "+49 7701 388735",
+  "url": "https://www.oldensen.example"
+ },
+ "procedure": {
+  "id": "f3325e2c-6b5e-43a4-cc0b-db71625928a8",
+  "internal_id": "V 98/2024",
+  "type": "verh-tw",
+  "type_label": "Verhandlungsvergabe mit Teilnahmewettbewerb",
+  "regime": "UVgO",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Sanierung Hochbehälter Birkenkamp, Oldensen",
+  "description": "Gegenstand: Objektplanung Ingenieurbauwerke und Technische Ausrüstung für den Trinkwasserbehälter. Nutzinhalt des Behälters ca. 500 m³. Leistungsphasen 2-8 HOAI; beauftragt werden zunächst die LPH 2-5, weitere Leistungsphasen stufenweise. Geplanter Leistungsbeginn: 08/2024.",
+  "nature": "services",
+  "main_cpv": {
+   "code": "71322000",
+   "label": "Planung von Ingenieurbauwerken (Tiefbau)"
+  },
+  "additional_cpv": [
+   {
+    "code": "71320000",
+    "label": "Planungsleistungen im Bauwesen"
+   }
+  ],
+  "estimated_value": {
+   "amount": 51500,
+   "currency": "EUR"
+  },
+  "place_of_performance": {
+   "town": "Oldensen",
+   "postal_code": "27419",
+   "nuts": "DE93",
+   "country": "DEU"
+  },
+  "duration": {
+   "start": "2024-08-11",
+   "months": 36
+  }
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": {
+    "amount": 51500,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Honorar",
+     "weight": 30
+    },
+    {
+     "type": "quality",
+     "name": "Konzept zur Termin- und Kostensicherheit",
+     "weight": 50
+    },
+    {
+     "type": "quality",
+     "name": "Präsentation und Verhandlungsgespräch",
+     "weight": 20
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eintragung in das Berufs- oder Handelsregister bzw. Nachweis der Berufszulassung; Eigenerklärung zu Ausschlussgründen nach §§ 123, 124 GWB."
+    },
+    {
+     "type": "ef-stand",
+     "description": "Berufshaftpflichtversicherung mit Deckungssummen von mindestens 3.000.000 € für Personenschäden und 1.500.000 € für sonstige Schäden (Sach- und Vermögensschäden), mindestens zweifach maximiert pro Versicherungsjahr. Liegt die Deckung derzeit niedriger, genügt die Erklärung eines Versicherers, im Auftragsfall eine entsprechende Versicherung abzuschließen."
+    },
+    {
+     "type": "tp-abil",
+     "description": "Technische Leistungsfähigkeit: mindestens 1 vergleichbare Referenz(en) „Planung Trinkwasserbehälter“ mit mindestens 2000 m³, deren Leistungen innerhalb der letzten 3 Jahre vor Ablauf der Bewerbungsfrist abgeschlossen wurden (Referenzblatt mit Ansprechpartner des Auftraggebers)."
+    },
+    {
+     "type": "tp-abil",
+     "description": "Projektleitung mit mindestens 10 Jahren Berufserfahrung im Bereich der Wasserversorgung (Lebenslauf)."
+    }
+   ],
+   "place_of_performance": {
+    "town": "Oldensen",
+    "postal_code": "27419",
+    "nuts": "DE93",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false,
+   "candidates": {
+    "min": 3,
+    "max": 5
+   }
+  }
+ ],
+ "deadlines": {
+  "receipt_requests": "2024-06-10T12:00",
+  "questions": "2024-06-04",
+  "tender_validity_days": 45
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/f3325e2c-6b5e-43a4-cc0b-db71625928a8",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2024-002594",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

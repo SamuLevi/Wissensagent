@@ -1,0 +1,123 @@
+{
+ "notice_id": "VPN-2026-000914",
+ "notice_uuid": "ae70dfd7-796c-4df3-fb26-e84c51b80001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "16",
+ "legal_basis": {
+  "code": "32014L0024",
+  "national": "VgV"
+ },
+ "publication_date": "2026-02-11",
+ "dispatch_date": "2026-02-09",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-048",
+  "name": "Stadt Elsstedt",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Hauptstraße 115b",
+   "postal_code": "31552",
+   "city": "Elsstedt",
+   "nuts": "DE92",
+   "country": "DEU"
+  },
+  "contact_point": "Bauamt, Sachgebiet Tiefbau",
+  "contact_name": "Ralf-Dieter Koch II",
+  "email": "r.koch-ii@elsstedt.example",
+  "phone": "+49 4829 181937",
+  "url": "https://www.elsstedt.example"
+ },
+ "procedure": {
+  "id": "ae70dfd7-796c-4df3-fb26-e84c51b8c4f8",
+  "internal_id": "VgSt-2026-077",
+  "type": "open",
+  "type_label": "Offenes Verfahren",
+  "regime": "VgV",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Catering – Los O – Sportfest-Catering – Elsstedt – 2026/24",
+  "description": "Versorgung von Sportveranstaltungen mit energiereichen Snacks, Getränken und kühlen Erfrischungen, 8 Tage im Jahr, inkl. Logistik.",
+  "nature": "services",
+  "main_cpv": {
+   "code": "55524000",
+   "label": "Verpflegung von Schulen"
+  },
+  "additional_cpv": [
+   {
+    "code": "55523100",
+    "label": "Verpflegung von Schulen und Kitas"
+   }
+  ],
+  "estimated_value": {
+   "amount": 216000,
+   "currency": "EUR"
+  },
+  "place_of_performance": {
+   "town": "Elsstedt",
+   "postal_code": "31552",
+   "nuts": "DE92",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": {
+    "amount": 216000,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 60
+    },
+    {
+     "type": "quality",
+     "name": "Qualität des Konzepts",
+     "weight": 40
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Elsstedt",
+    "postal_code": "31552",
+    "nuts": "DE92",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false
+  }
+ ],
+ "deadlines": {
+  "receipt_tenders": "2026-03-20T14:00",
+  "questions": "2026-03-13",
+  "tender_validity_days": 30
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/ae70dfd7-796c-4df3-fb26-e84c51b8c4f8",
+  "languages": [
+   "DEU"
+  ],
+  "form": "elektronisch über die Vergabeplattform"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2026-000914",
+  "restricted": false
+ },
+ "review": {
+  "body": "Vergabekammer Niedersachsen, Lüneburg"
+ }
+}

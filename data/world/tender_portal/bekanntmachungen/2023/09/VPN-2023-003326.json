@@ -1,0 +1,117 @@
+{
+ "notice_id": "VPN-2023-003326",
+ "notice_uuid": "76556ad8-5291-45ee-84a8-19eb2c650001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "UVgO"
+ },
+ "publication_date": "2023-09-05",
+ "dispatch_date": "2023-09-02",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-U-136",
+  "name": "Gemeindewerke Immfurt AöR",
+  "legal_type": "pub-undert",
+  "activity": "env",
+  "address": {
+   "street": "Borsigstraße 16",
+   "postal_code": "87432",
+   "city": "Immfurt",
+   "nuts": "DE27",
+   "country": "DEU"
+  },
+  "contact_point": "Einkauf",
+  "contact_name": "Geza Eimer",
+  "email": "g.eimer@gemeindewerke-immfurt-aoer.example",
+  "phone": "+49 3869 168183",
+  "url": "https://www.gemeindewerke-immfurt-aoer.example"
+ },
+ "procedure": {
+  "id": "76556ad8-5291-45ee-84a8-19eb2c6541b6",
+  "internal_id": "66.4-2023-0017",
+  "type": "oeff",
+  "type_label": "Öffentliche Ausschreibung",
+  "regime": "UVgO",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Ausschreibung 2024-21 – Schneeräumung Sportstätten Immfurt",
+  "description": "Räum- und Streuarbeiten auf allen kommunalen Sportanlagen von Immfurt während der Wintermonate 2024/25.",
+  "nature": "supplies",
+  "main_cpv": {
+   "code": "34927100",
+   "label": "Streusalz"
+  },
+  "additional_cpv": [
+   {
+    "code": "90620000",
+    "label": "Schneeräumung"
+   }
+  ],
+  "estimated_value": null,
+  "place_of_performance": {
+   "town": "Immfurt",
+   "postal_code": "87432",
+   "nuts": "DE27",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": null,
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 70
+    },
+    {
+     "type": "quality",
+     "name": "Nachhaltigkeit",
+     "weight": 30
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Immfurt",
+    "postal_code": "87432",
+    "nuts": "DE27",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false
+  }
+ ],
+ "deadlines": {
+  "receipt_tenders": "2023-09-18T12:00",
+  "questions": "2023-09-08",
+  "tender_validity_days": 90
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/76556ad8-5291-45ee-84a8-19eb2c6541b6",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2023-003326",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

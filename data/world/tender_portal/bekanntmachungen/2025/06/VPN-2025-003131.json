@@ -1,0 +1,116 @@
+{
+ "notice_id": "VPN-2025-003131",
+ "notice_uuid": "627f3f76-6b62-4244-963b-bcd795fe0001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "UVgO"
+ },
+ "publication_date": "2025-06-06",
+ "dispatch_date": "2025-06-04",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-026",
+  "name": "Gemeinde Sonnsiek",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Brunnenweg 15a",
+   "postal_code": "51369",
+   "city": "Sonnsiek",
+   "nuts": "DEA2",
+   "country": "DEU"
+  },
+  "contact_point": "Bauamt, Sachgebiet Tiefbau",
+  "contact_name": "Miodrag Mans",
+  "email": "m.mans@sonnsiek.example",
+  "phone": "+49 6719 667959",
+  "url": "https://www.sonnsiek.example"
+ },
+ "procedure": {
+  "id": "627f3f76-6b62-4244-963b-bcd795fec05b",
+  "internal_id": "WV-2025-255",
+  "type": "interesse",
+  "type_label": "Verhandlungsvergabe – Aufforderung zur Interessenbekundung",
+  "regime": "UVgO",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Ausschreibung 2025-03/03 – Altlastenuntersuchung – Gewerbepark Süd Sonnsiek",
+  "description": "Ermittlung von kontaminierten Flächen, Probenahme und Analyse gem. BImSchG. Zeitraum: 01.07.–31.08.2025.",
+  "nature": "services",
+  "main_cpv": {
+   "code": "71351000",
+   "label": "Geologische Dienstleistungen"
+  },
+  "additional_cpv": [],
+  "estimated_value": null,
+  "place_of_performance": {
+   "town": "Sonnsiek",
+   "postal_code": "51369",
+   "nuts": "DEA2",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": null,
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 50
+    },
+    {
+     "type": "quality",
+     "name": "Nachhaltigkeit",
+     "weight": 50
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Sonnsiek",
+    "postal_code": "51369",
+    "nuts": "DEA2",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false,
+   "candidates": {
+    "min": 3,
+    "max": 3
+   }
+  }
+ ],
+ "deadlines": {
+  "receipt_requests": "2025-06-27T10:00",
+  "questions": "2025-06-18",
+  "tender_validity_days": 30
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/627f3f76-6b62-4244-963b-bcd795fec05b",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2025-003131",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

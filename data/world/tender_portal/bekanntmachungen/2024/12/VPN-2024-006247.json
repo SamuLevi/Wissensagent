@@ -1,0 +1,113 @@
+{
+ "notice_id": "VPN-2024-006247",
+ "notice_uuid": "aa020ff2-d5e0-4467-e1c7-ac7d557b0001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "VOB/A"
+ },
+ "publication_date": "2024-12-19",
+ "dispatch_date": "2024-12-17",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-031",
+  "name": "Gemeinde Hollsiek",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Gewerbering 136",
+   "postal_code": "72589",
+   "city": "Hollsiek",
+   "nuts": "DE14",
+   "country": "DEU"
+  },
+  "contact_point": "Bauamt, Sachgebiet Tiefbau",
+  "contact_name": "Daniel Textor",
+  "email": "daniel.textor@hollsiek.example",
+  "phone": "+49 4884 10147",
+  "url": "https://www.hollsiek.example"
+ },
+ "procedure": {
+  "id": "aa020ff2-d5e0-4467-e1c7-ac7d557b5845",
+  "internal_id": "66.4-2024-0149",
+  "type": "oeff",
+  "type_label": "Öffentliche Ausschreibung",
+  "regime": "VOB/A",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Vergabe 2024-168 – Trockenbau Kita Hollsiek – Büroflächen",
+  "description": "Errichtung von Trockenbauwänden für neue Büroeinheiten, Gesamtfläche 350 m², Ausführung 06/2024–08/2024.",
+  "nature": "works",
+  "main_cpv": {
+   "code": "45210000",
+   "label": "Bauleistungen im Hochbau"
+  },
+  "additional_cpv": [],
+  "estimated_value": {
+   "amount": 637000,
+   "currency": "EUR"
+  },
+  "place_of_performance": {
+   "town": "Hollsiek",
+   "postal_code": "72589",
+   "nuts": "DE14",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": {
+    "amount": 637000,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 100
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Hollsiek",
+    "postal_code": "72589",
+    "nuts": "DE14",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false
+  }
+ ],
+ "deadlines": {
+  "receipt_tenders": "2025-01-06T10:00",
+  "questions": "2024-12-27",
+  "tender_validity_days": 30
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/aa020ff2-d5e0-4467-e1c7-ac7d557b5845",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2024-006247",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

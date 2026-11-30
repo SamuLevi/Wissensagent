@@ -1,0 +1,133 @@
+{
+ "notice_id": "VPN-2025-000697",
+ "notice_uuid": "c466a4ab-d2c0-4778-9173-dfe525090001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "UVgO"
+ },
+ "publication_date": "2025-02-10",
+ "dispatch_date": "2025-02-07",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-074",
+  "name": "Stadt Oldensen",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Borsigstraße 58",
+   "postal_code": "27419",
+   "city": "Oldensen",
+   "nuts": "DE93",
+   "country": "DEU"
+  },
+  "contact_point": "Bauamt, Sachgebiet Tiefbau",
+  "contact_name": "Cilli Eimer",
+  "email": "cilli.eimer@oldensen.example",
+  "phone": "+49 7701 388735",
+  "url": "https://www.oldensen.example"
+ },
+ "procedure": {
+  "id": "c466a4ab-d2c0-4778-9173-dfe52509c15e",
+  "internal_id": "V 165/2025",
+  "type": "verh-tw",
+  "type_label": "Verhandlungsvergabe mit Teilnahmewettbewerb",
+  "regime": "UVgO",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Versorgungsleitungen Erneuerung Oldensen",
+  "description": "Gegenstand: Objektplanung Ingenieurbauwerke für Trinkwasserleitungen einschließlich Trassenplanung und Genehmigungen. Leistungsphasen 1-9 HOAI; beauftragt werden zunächst die LPH 1-4, weitere Leistungsphasen stufenweise. Geplanter Leistungsbeginn: 05/2025.",
+  "nature": "services",
+  "main_cpv": {
+   "code": "71322000",
+   "label": "Planung von Ingenieurbauwerken (Tiefbau)"
+  },
+  "additional_cpv": [
+   {
+    "code": "71320000",
+    "label": "Planungsleistungen im Bauwesen"
+   }
+  ],
+  "estimated_value": {
+   "amount": 83200,
+   "currency": "EUR"
+  },
+  "place_of_performance": {
+   "town": "Oldensen",
+   "postal_code": "27419",
+   "nuts": "DE93",
+   "country": "DEU"
+  },
+  "duration": {
+   "start": "2025-05-29",
+   "months": 48
+  }
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": {
+    "amount": 83200,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Honorar",
+     "weight": 100
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eintragung in das Berufs- oder Handelsregister bzw. Nachweis der Berufszulassung; Eigenerklärung zu Ausschlussgründen nach §§ 123, 124 GWB."
+    },
+    {
+     "type": "ef-stand",
+     "description": "Wirtschaftliche Leistungsfähigkeit: Gesamtumsatz (netto) im Durchschnitt der letzten drei abgeschlossenen Geschäftsjahre mindestens 300.000 €."
+    },
+    {
+     "type": "tp-abil",
+     "description": "Technische Leistungsfähigkeit: mindestens 1 vergleichbare Referenz(en) „Planung Trinkwasserleitungen“, deren Leistungen innerhalb der letzten 8 Jahre vor Ablauf der Bewerbungsfrist abgeschlossen wurden (Referenzblatt mit Ansprechpartner des Auftraggebers)."
+    }
+   ],
+   "place_of_performance": {
+    "town": "Oldensen",
+    "postal_code": "27419",
+    "nuts": "DE93",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false,
+   "candidates": {
+    "min": 3,
+    "max": 6
+   }
+  }
+ ],
+ "deadlines": {
+  "receipt_requests": "2025-03-10T11:00",
+  "questions": "2025-02-18",
+  "tender_validity_days": 60
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/c466a4ab-d2c0-4778-9173-dfe52509c15e",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2025-000697",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

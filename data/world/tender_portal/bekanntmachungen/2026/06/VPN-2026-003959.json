@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2026-003959",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "29",
+ "publication_date": "2026-06-03",
+ "language": "DEU",
+ "related_notice": "VPN-2026-001929",
+ "buyer": {
+  "org_id": "ORG-M-112",
+  "name": "Gemeinde Eschsen",
+  "email": "aribert.zaenker@eschsen.example"
+ },
+ "procedure": {
+  "id": "76530e3f-fc33-43b3-d0f7-42bb6d26e586",
+  "internal_id": "ZV26253",
+  "type": "neg-w-call",
+  "type_label": "Verhandlungsverfahren mit Teilnahmewettbewerb"
+ },
+ "contract": {
+  "title": "Verkehrsgutachten für Logistikzentrum Eschsen (Vg-Nr. 2026-15)",
+  "main_cpv": {
+   "code": "71311200",
+   "label": "Beratung im Verkehrswesen"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2026-05-14",
+  "tenders_received": 9,
+  "winner": {
+   "org_id": "ORG-C_OPS-F-T1262",
+   "name": "Ebeling Verkehrsplanung KG",
+   "city": "Eschsen",
+   "sme": true
+  },
+  "contract_value": {
+   "amount": 291000,
+   "currency": "EUR"
+  }
+ }
+}

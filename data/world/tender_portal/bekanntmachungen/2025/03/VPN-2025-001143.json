@@ -1,0 +1,118 @@
+{
+ "notice_id": "VPN-2025-001143",
+ "notice_uuid": "506803f4-e48c-4383-cdd0-d34a5c130001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "VOB/A"
+ },
+ "publication_date": "2025-03-03",
+ "dispatch_date": "2025-03-01",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-149",
+  "name": "Stadt Dernrode",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "An der Pumpstation 134",
+   "postal_code": "65388",
+   "city": "Dernrode",
+   "nuts": "DE71",
+   "country": "DEU"
+  },
+  "contact_point": "Zentrale Vergabestelle",
+  "contact_name": "Laila Trub",
+  "email": "l.trub@dernrode.example",
+  "phone": "+49 7104 336556",
+  "url": "https://www.dernrode.example"
+ },
+ "procedure": {
+  "id": "506803f4-e48c-4383-cdd0-d34a5c13cb3d",
+  "internal_id": "V 79/2025",
+  "type": "oeff",
+  "type_label": "Öffentliche Ausschreibung",
+  "regime": "VOB/A",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Auftrag 2025-091 – Fliesenarbeiten Badbereich Pflegeheim Dernrode – Los 2",
+  "description": "Fliesenverlegung in den Sanitärräumen des Pflegeheims Dernrode, Gesamtfläche 650 m², Ausführungszeitraum 08/2025–10/2025.",
+  "nature": "works",
+  "main_cpv": {
+   "code": "45210000",
+   "label": "Bauleistungen im Hochbau"
+  },
+  "additional_cpv": [
+   {
+    "code": "45421000",
+    "label": "Bautischlerarbeiten"
+   }
+  ],
+  "estimated_value": {
+   "amount": 2040000,
+   "currency": "EUR"
+  },
+  "place_of_performance": {
+   "town": "Dernrode",
+   "postal_code": "65388",
+   "nuts": "DE71",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": {
+    "amount": 2040000,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 100
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Dernrode",
+    "postal_code": "65388",
+    "nuts": "DE71",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false
+  }
+ ],
+ "deadlines": {
+  "receipt_tenders": "2025-03-24T12:00",
+  "questions": "2025-03-14",
+  "tender_validity_days": 60
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/506803f4-e48c-4383-cdd0-d34a5c13cb3d",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2025-001143",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

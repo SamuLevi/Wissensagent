@@ -1,0 +1,118 @@
+{
+ "notice_id": "VPN-2023-005111",
+ "notice_uuid": "daf44375-d6ad-4dc0-aca4-b0bc7cb00001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "UVgO"
+ },
+ "publication_date": "2023-12-29",
+ "dispatch_date": "2023-12-26",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-U-103",
+  "name": "Stadtwerke Uttrode GmbH",
+  "legal_type": "pub-undert",
+  "activity": "env",
+  "address": {
+   "street": "Brunnenweg 45",
+   "postal_code": "49699",
+   "city": "Uttrode",
+   "nuts": "DE94",
+   "country": "DEU"
+  },
+  "contact_point": "Einkauf",
+  "contact_name": "Sabine Kramer",
+  "email": "sabine.kramer@stadtwerke-uttrode.example",
+  "phone": "+49 6639 298163",
+  "url": "https://www.stadtwerke-uttrode.example"
+ },
+ "procedure": {
+  "id": "daf44375-d6ad-4dc0-aca4-b0bc7cb0fbd8",
+  "internal_id": "ZV23226",
+  "type": "oeff",
+  "type_label": "Öffentliche Ausschreibung",
+  "regime": "UVgO",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "VgV 2024/01 – Lieferung Arbeitskleidung für Feuerwehr, Los 1, Hauptstraße – Uttrode",
+  "description": "Beschaffung von 150 Stück Einsatzschutzbekleidung für das Feuerwehrpersonal in Uttrode für das Jahr 2023 inkl. Zubehör.",
+  "nature": "supplies",
+  "main_cpv": {
+   "code": "18100000",
+   "label": "Berufskleidung"
+  },
+  "additional_cpv": [
+   {
+    "code": "35113400",
+    "label": "Schutzkleidung"
+   }
+  ],
+  "estimated_value": {
+   "amount": 58700,
+   "currency": "EUR"
+  },
+  "place_of_performance": {
+   "town": "Uttrode",
+   "postal_code": "49699",
+   "nuts": "DE94",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": {
+    "amount": 58700,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 100
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Uttrode",
+    "postal_code": "49699",
+    "nuts": "DE94",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false
+  }
+ ],
+ "deadlines": {
+  "receipt_tenders": "2024-01-22T12:00",
+  "questions": "2024-01-16",
+  "tender_validity_days": 60
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/daf44375-d6ad-4dc0-aca4-b0bc7cb0fbd8",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2023-005111",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

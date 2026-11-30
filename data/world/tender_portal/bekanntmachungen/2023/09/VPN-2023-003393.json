@@ -1,0 +1,118 @@
+{
+ "notice_id": "VPN-2023-003393",
+ "notice_uuid": "e21d579b-b344-47e8-ffb9-89042ffb0001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "VOB/A"
+ },
+ "publication_date": "2023-09-08",
+ "dispatch_date": "2023-09-05",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-U-082",
+  "name": "Gemeindewerke Elsrode AöR",
+  "legal_type": "pub-undert",
+  "activity": "env",
+  "address": {
+   "street": "Marktplatz 60b",
+   "postal_code": "49843",
+   "city": "Elsrode",
+   "nuts": "DE94",
+   "country": "DEU"
+  },
+  "contact_point": "Technischer Leiter",
+  "contact_name": "Aloys Geisler",
+  "email": "aloys.geisler@gemeindewerke-elsrode-aoer.example",
+  "phone": "+49 8084 858127",
+  "url": "https://www.gemeindewerke-elsrode-aoer.example"
+ },
+ "procedure": {
+  "id": "e21d579b-b344-47e8-ffb9-89042ffbaf77",
+  "internal_id": "Az. 60-093/2023",
+  "type": "oeff",
+  "type_label": "Öffentliche Ausschreibung",
+  "regime": "VOB/A",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Fliesenarbeiten Verwaltung Elsrode – Sanierungsmaßnahme, Vg. 2023/158, Los H",
+  "description": "Erneuerung von Bodenfliesen in 5 Verwaltungsabteilungen, Gesamtfläche 420 m², Ausführungszeit 2 Wochen.",
+  "nature": "works",
+  "main_cpv": {
+   "code": "45210000",
+   "label": "Bauleistungen im Hochbau"
+  },
+  "additional_cpv": [
+   {
+    "code": "45261000",
+    "label": "Dachdeckerarbeiten"
+   }
+  ],
+  "estimated_value": {
+   "amount": 104000,
+   "currency": "EUR"
+  },
+  "place_of_performance": {
+   "town": "Elsrode",
+   "postal_code": "49843",
+   "nuts": "DE94",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": {
+    "amount": 104000,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 100
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Elsrode",
+    "postal_code": "49843",
+    "nuts": "DE94",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false
+  }
+ ],
+ "deadlines": {
+  "receipt_tenders": "2023-09-15T10:00",
+  "questions": "2023-09-07",
+  "tender_validity_days": 45
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/e21d579b-b344-47e8-ffb9-89042ffbaf77",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2023-003393",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

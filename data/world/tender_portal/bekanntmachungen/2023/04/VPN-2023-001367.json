@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2023-001367",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "29",
+ "publication_date": "2023-04-24",
+ "language": "DEU",
+ "related_notice": "VPN-2023-000525",
+ "buyer": {
+  "org_id": "ORG-U-054",
+  "name": "Stadtwerke Eckmühlen GmbH",
+  "email": "lambert.buchholz@stadtwerke-eckmuehlen.example"
+ },
+ "procedure": {
+  "id": "6c1ed87a-6106-45c0-be33-4f48a82c9979",
+  "internal_id": "VgSt-2023-220",
+  "type": "neg-w-call",
+  "type_label": "Verhandlungsverfahren mit Teilnahmewettbewerb"
+ },
+ "contract": {
+  "title": "Ausschreibung 2023-09 – Server-Upgrade für Verwaltungsgebäude Eckmühlen – Los 2",
+  "main_cpv": {
+   "code": "30213000",
+   "label": "Personalcomputer"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2023-04-16",
+  "tenders_received": 6,
+  "winner": {
+   "org_id": "ORG-C_OPS-F-T049",
+   "name": "Wittkopp IT-Systemhaus GmbH",
+   "city": "Eckmühlen",
+   "sme": true
+  },
+  "contract_value": {
+   "amount": 331000,
+   "currency": "EUR"
+  }
+ }
+}

@@ -1,0 +1,138 @@
+{
+ "notice_id": "VPN-2025-001908",
+ "notice_uuid": "bcc7424b-ee0a-468a-91ac-b650a1c60001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "VOB/A"
+ },
+ "publication_date": "2025-04-08",
+ "dispatch_date": "2025-04-05",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-073",
+  "name": "Gemeinde Zellrode",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Borsigstraße 28b",
+   "postal_code": "57645",
+   "city": "Zellrode",
+   "nuts": "DEA5",
+   "country": "DEU"
+  },
+  "contact_point": "Zentrale Vergabestelle",
+  "contact_name": "Mijo Meyer",
+  "email": "m.meyer@zellrode.example",
+  "phone": "+49 4377 443417",
+  "url": "https://www.zellrode.example"
+ },
+ "procedure": {
+  "id": "bcc7424b-ee0a-468a-91ac-b650a1c608e5",
+  "internal_id": "V 153/2025",
+  "type": "oeff",
+  "type_label": "Öffentliche Ausschreibung",
+  "regime": "VOB/A",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Vergabe Nr. 2025-08 – Glasfaser-Leerrohr, Los 4, Zellrode Süd",
+  "description": "Installation von 10 km Leerrohr in Wohngebieten, Frist: Q2–Q4 2025, mit Nachweis der Dichtheitsprüfung.",
+  "nature": "works",
+  "main_cpv": {
+   "code": "45231600",
+   "label": "Bauarbeiten für Kommunikationsleitungen"
+  },
+  "additional_cpv": [
+   {
+    "code": "45314300",
+    "label": "Installation von Kabelinfrastruktur"
+   }
+  ],
+  "estimated_value": null,
+  "place_of_performance": {
+   "town": "Zellrode",
+   "postal_code": "57645",
+   "nuts": "DEA5",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Los 1",
+   "estimated_value": null,
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 100
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Zellrode",
+    "postal_code": "57645",
+    "nuts": "DEA5",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false
+  },
+  {
+   "lot_id": "LOT-0002",
+   "title": "Los 2",
+   "estimated_value": null,
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 100
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Zellrode",
+    "postal_code": "57645",
+    "nuts": "DEA5",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false
+  }
+ ],
+ "deadlines": {
+  "receipt_tenders": "2025-05-02T10:00",
+  "questions": "2025-04-24",
+  "tender_validity_days": 45
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/bcc7424b-ee0a-468a-91ac-b650a1c608e5",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2025-001908",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

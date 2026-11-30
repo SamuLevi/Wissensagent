@@ -1,0 +1,25 @@
+Message-ID: <c2c6ef537da49299.c-kb-m-002792@lb-ingenieure.example>
+Date: Fri, 21 Feb 2025 20:37:00 +0100
+From: Eberhard Davids <e.davids@lb-ingenieure.example>
+To: Hanns Boucsein <h.boucsein@lb-ingenieure.example>
+Subject: AW: Magdeburg: =?utf-8?q?Bau=C3=BCberwachung?= Vertretung
+In-Reply-To: <00e0e954dd0d4f7f.c-kb-m-002791@lb-ingenieure.example>
+References: <00e0e954dd0d4f7f.c-kb-m-002791@lb-ingenieure.example>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hey Hanns,
+
+
+```bash
+# Cron-Job f=C3=BCr Report-Versand
+0 8 * * 1-5 /usr/local/bin/send_report.sh magdeburg
+```
+
+Falls du noch Zugriff auf die aktuelle Zeichnungsbibliothek brauchst, melde d=
+ich einfach =E2=80=93 ich habe die Berechtigung bereits auf `read-only` geset=
+zt. Lass mich wissen, wenn du vor Ort weitere Ressourcen ben=C3=B6tigst.
+
+Beste Gr=C3=BC=C3=9Fe,
+Eberhard

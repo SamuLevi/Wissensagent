@@ -1,0 +1,31 @@
+2024-06-28 18:02:38 INFO  [migrate] Start Migration Kolibri -> WAVE, Lauf PROD-3 (Freigabe S. Rolf)
+2024-06-28 18:03:09 INFO  [migrate] Quelle: Kolibri 7.4 Export vom 28.06.2024 17:30, Zeichensatz CP1252
+2024-06-28 18:03:24 INFO  [migrate] Kundenstamm: 574 Datensätze gelesen
+2024-06-28 18:03:56 INFO  [migrate] Kunde K-11844 als Dublette von K-10319 erkannt, zusammengeführt -> 110319
+2024-06-28 18:04:08 WARN  [migrate] Kunde K-11635: Matchcode ähnlich K-10354 (Score 0.81) - unter Schwelle 0.85, neu angelegt als 111635
+2024-06-28 18:04:30 WARN  [migrate] Kunde K-10838: Zeichensatzkonvertierung Feld NAME1/STR mit Ersatzzeichen
+2024-06-28 18:05:00 WARN  [migrate] Kunde K-11828: Zeichensatzkonvertierung Feld NAME1/STR mit Ersatzzeichen
+2024-06-28 18:05:27 WARN  [migrate] Kunde K-11958: Zeichensatzkonvertierung Feld NAME1/STR mit Ersatzzeichen
+2024-06-28 18:05:56 WARN  [migrate] Kunde K-12412: Zeichensatzkonvertierung Feld NAME1/STR mit Ersatzzeichen
+2024-06-28 18:06:17 WARN  [migrate] Kunde K-12483: Zeichensatzkonvertierung Feld NAME1/STR mit Ersatzzeichen
+2024-06-28 18:06:57 WARN  [migrate] Kunde K-12810: Zeichensatzkonvertierung Feld NAME1/STR mit Ersatzzeichen
+2024-06-28 18:07:16 INFO  [migrate] Kundenstamm: übernommen, Nummernkreis 1xxxxx (K-Nummer mit führender 1)
+2024-06-28 18:07:26 INFO  [migrate] Zahlungsbedingungen: Mapping Z1->ZB01, Z2->ZB02, Z3->ZB01 (!), Z4->ZB04, VK->ZB05, Z6->ZB06, Z7->ZB07
+2024-06-28 18:08:00 INFO  [migrate] Artikelstamm: 472 Artikel, Ersatzteile neu nummeriert (41xxxxx)
+2024-06-28 18:08:32 WARN  [migrate] Mappingtabelle Ersatzteile: Altnummer ET-1188 mehrfach (4100886, 4100897) - erster Treffer verwendet
+2024-06-28 18:09:01 WARN  [migrate] Mappingtabelle Ersatzteile: Altnummer ET-4709 mehrfach (4100456, 4100761) - erster Treffer verwendet
+2024-06-28 18:09:25 WARN  [migrate] Mappingtabelle Ersatzteile: Altnummer ET-6478 mehrfach (4100518, 4100674) - erster Treffer verwendet
+2024-06-28 18:09:40 INFO  [migrate] Offene Aufträge: 237 übernommen (neue Nummern AU24-1xxxx)
+2024-06-28 18:09:45 INFO  [migrate] Offene Bestellungen: 197 übernommen
+2024-06-28 18:10:15 INFO  [migrate] OP Debitoren: 463 Posten, Summe 4.391.179,28 EUR
+2024-06-28 18:10:52 WARN  [migrate] OP 2442368: Debitor über Matchcode zugeordnet -> 111014
+2024-06-28 18:11:03 WARN  [migrate] OP 2442363: Debitor über Matchcode zugeordnet -> 111695
+2024-06-28 18:11:20 WARN  [migrate] OP 2442261: Debitor über Matchcode zugeordnet -> 110345
+2024-06-28 18:11:57 INFO  [migrate] Abstimmung OP-Liste Debitoren gegen Saldenliste Kolibri: Differenz 0,00 EUR
+2024-06-28 18:12:18 INFO  [migrate] OP Kreditoren übernommen, Abstimmung Differenz 0,00 EUR
+2024-06-28 18:12:25 INFO  [migrate] Sachkontensalden 30.06.2024 übernommen (Buchung UEB-9000)
+2024-06-28 18:12:47 INFO  [migrate] Seriennummern: Lieferungen ab 01.01.2023 übernommen; ältere nur im Kolibri-Archiv
+2024-06-28 18:12:53 INFO  [migrate] Angebote: nicht migriert (Entscheidung Projektteam 14.05.2024)
+2024-06-28 18:13:01 INFO  [migrate] Lagerbestände übernommen (Bewegungsart UE, Stichtag 30.06.2024)
+2024-06-28 18:13:36 ERROR [migrate] Import Lieferadressen: 322 Baustellenadressen mit Gültigkeit < 30.06.2024 übersprungen
+2024-06-28 18:13:44 INFO  [migrate] Ende Migration, Dauer 27:41 min

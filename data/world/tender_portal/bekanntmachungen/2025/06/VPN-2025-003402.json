@@ -1,0 +1,118 @@
+{
+ "notice_id": "VPN-2025-003402",
+ "notice_uuid": "2d2c008b-8fe2-4a3c-d11f-952722490001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "UVgO"
+ },
+ "publication_date": "2025-06-23",
+ "dispatch_date": "2025-06-20",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-094",
+  "name": "Stadt Holllage",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Dieselstraße 101",
+   "postal_code": "38379",
+   "city": "Holllage",
+   "nuts": "DE91",
+   "country": "DEU"
+  },
+  "contact_point": "Zentrale Vergabestelle",
+  "contact_name": "Eckart Heinrich",
+  "email": "eckart.heinrich@holllage.example",
+  "phone": "+49 3843 35175",
+  "url": "https://www.holllage.example"
+ },
+ "procedure": {
+  "id": "2d2c008b-8fe2-4a3c-d11f-95272249d17b",
+  "internal_id": "66.1-2025-0141",
+  "type": "oeff",
+  "type_label": "Öffentliche Ausschreibung",
+  "regime": "UVgO",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Los 3 – LED-Umrüstung Hauptbahnhof Holllage (2025)",
+  "description": "Erneuerung von 120 Leuchten im Außenbereich, Ausführungszeitraum 3 Monate, Abschluss bis 30.10.2025.",
+  "nature": "supplies",
+  "main_cpv": {
+   "code": "34928500",
+   "label": "Straßenbeleuchtungsausrüstung"
+  },
+  "additional_cpv": [],
+  "estimated_value": {
+   "amount": 80100,
+   "currency": "EUR"
+  },
+  "place_of_performance": {
+   "town": "Holllage",
+   "postal_code": "38379",
+   "nuts": "DE91",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": {
+    "amount": 80100,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 80
+    },
+    {
+     "type": "quality",
+     "name": "Qualifikation des eingesetzten Personals",
+     "weight": 20
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Holllage",
+    "postal_code": "38379",
+    "nuts": "DE91",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false
+  }
+ ],
+ "deadlines": {
+  "receipt_tenders": "2025-07-18T12:00",
+  "questions": "2025-07-11",
+  "tender_validity_days": 60
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/2d2c008b-8fe2-4a3c-d11f-95272249d17b",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2025-003402",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

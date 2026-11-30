@@ -1,0 +1,130 @@
+{
+ "notice_id": "VPN-2026-002116",
+ "notice_uuid": "2da86148-5265-4e53-9979-860d436e0001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "UVgO"
+ },
+ "publication_date": "2026-03-26",
+ "dispatch_date": "2026-03-25",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-U-094",
+  "name": "Stadtwerke Holllage GmbH",
+  "legal_type": "pub-undert",
+  "activity": "env",
+  "address": {
+   "street": "Kirchstraße 18a",
+   "postal_code": "38379",
+   "city": "Holllage",
+   "nuts": "DE91",
+   "country": "DEU"
+  },
+  "contact_point": "Einkauf",
+  "contact_name": "Gotthard Hentschel",
+  "email": "gotthard.hentschel@stadtwerke-holllage.example",
+  "phone": "+49 8603 496752",
+  "url": "https://www.stadtwerke-holllage.example"
+ },
+ "procedure": {
+  "id": "2da86148-5265-4e53-9979-860d436ece82",
+  "internal_id": "WV-2026-101",
+  "type": "oeff",
+  "type_label": "Öffentliche Ausschreibung",
+  "regime": "UVgO",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "GIS-Datenerfassung – Projekt Holllage – Los 1",
+  "description": "Digitalisierung von Bestandsdaten, 500 km Netz, Datenvalidierung nach ISO 19115, Laufzeit 6 Monate.",
+  "nature": "services",
+  "main_cpv": {
+   "code": "71354000",
+   "label": "Kartierungsdienste"
+  },
+  "additional_cpv": [
+   {
+    "code": "72319000",
+    "label": "Datenbereitstellung"
+   }
+  ],
+  "estimated_value": null,
+  "place_of_performance": {
+   "town": "Holllage",
+   "postal_code": "38379",
+   "nuts": "DE91",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": null,
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Honorar",
+     "weight": 30
+    },
+    {
+     "type": "quality",
+     "name": "Projektorganisation und Methodik der Auftragsdurchführung",
+     "weight": 10
+    },
+    {
+     "type": "quality",
+     "name": "Erreichbarkeit und Präsenz vor Ort",
+     "weight": 60
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eintragung in das Berufs- oder Handelsregister bzw. Nachweis der Berufszulassung; Eigenerklärung zu Ausschlussgründen nach §§ 123, 124 GWB."
+    },
+    {
+     "type": "ef-stand",
+     "description": "Wirtschaftliche Leistungsfähigkeit: Gesamtumsatz (netto) in jedem der letzten drei abgeschlossenen Geschäftsjahre mindestens 5.000.000 €."
+    },
+    {
+     "type": "tp-abil",
+     "description": "Technische Leistungsfähigkeit: mindestens 1 vergleichbare Referenz(en) „Kanalnetzdokumentation / Generalentwässerungsplanung“, deren Leistungen innerhalb der letzten 5 Jahre vor Ablauf der Angebotsfrist abgeschlossen wurden (Referenzblatt mit Ansprechpartner des Auftraggebers)."
+    }
+   ],
+   "place_of_performance": {
+    "town": "Holllage",
+    "postal_code": "38379",
+    "nuts": "DE91",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false
+  }
+ ],
+ "deadlines": {
+  "receipt_tenders": "2026-04-13T11:00",
+  "questions": "2026-04-02",
+  "tender_validity_days": 60
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/2da86148-5265-4e53-9979-860d436ece82",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2026-002116",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

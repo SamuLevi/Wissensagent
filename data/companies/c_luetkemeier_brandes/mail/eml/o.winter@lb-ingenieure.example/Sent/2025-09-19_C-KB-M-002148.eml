@@ -1,0 +1,31 @@
+Message-ID: <b97373ed69261113.c-kb-m-002148@lb-ingenieure.example>
+Date: Fri, 19 Sep 2025 16:46:00 +0200
+From: Oliver Winter <o.winter@lb-ingenieure.example>
+To: Siegmar Stadelmann <s.stadelmann@lb-ingenieure.example>
+Subject: DMS-Migration: Fehlende Ordner nach Go-live
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hallo Siegmund,
+
+nach dem Go-live von Docuvault am 15.09.2025 habe ich die Projektordner gepr=
+=C3=BCft. Folgende Punkte sind aufgefallen:
+
+1. Die erwarteten Ordner "Projekt_X", "Projekt_Y" und "Projekt_Z" sind nicht =
+im Hauptverzeichnis zu finden.
+2. In \_Migration_Rest liegen mehrere Unterordner, darunter "Projekt_X_Backup=
+" und "Projekt_Y_Backup".
+3. Die Schreibrechte (Attribute G) sind noch nicht schreibgesch=C3=BCtzt, was=
+ unbeabsichtigte =C3=84nderungen zul=C3=A4sst.
+
+Bitte pr=C3=BCfe, ob die fehlenden Ordner bewusst in den Restordner verschobe=
+n wurden oder ob ein Fehler im Migrationsskript vorliegt. F=C3=BCr die weiter=
+e Analyse ben=C3=B6tige ich:
+- Die aktuelle Zugriffsberechtigungsliste (ACL) des Hauptverzeichnisses.
+- Protokoll des Migrationsjobs (Logfile) vom 14./15.09.2025.
+
+Danke f=C3=BCr die R=C3=BCckmeldung.
+
+Viele Gr=C3=BC=C3=9Fe
+Oliver Winter

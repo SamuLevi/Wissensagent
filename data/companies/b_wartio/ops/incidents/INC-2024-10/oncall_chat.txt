@@ -1,0 +1,101 @@
+13:10 Arjun: 🚨 Dashboard shows a spike in query latency + mem usage. Looks like DB might be choking.
+
+13:11 Henni: Konnte noch nicht. Kannst du mir die genaue Fehlermeldung schicken?
+ 13:11 Arjun: Sure, here's the snippet from the logs:
+ 2024-10-08 13:09:58 UTC ERROR: timescaledb: could not compress chunk: disk full (code: 14)
+
+13:12 Kevin: 4.4.1 was just released yesterday. Maybe the new query planner is killing us?
+ 13:13 Henni: Let's check the pg_stat_user_tables.
+ 13:13 Arjun: SELECT relname, pg_total_relation_size(relid) FROM pg_catalog.pg_class WHERE relname='telemetry'
+ telemetry: 23 GB
+
+13:14 Kevin: 23 GB? We used to keep it under 5. That sounds off.  
+
+13:15 Arjun: Did we drop any policies?
+ 13:15 Henni: I don't recall.
+ 13:15 Kevin: I can grep the migrations.
+ 13:16 Kevin: grep -R "compress" -n migrations → found nothing.  
+
+13:17 Arjun: Ok, maybe the tenant just spiked traffic?
+ 13:17 Henni: The gateway onboarding was last week. 400 new devices.
+ 13:18 Kevin: 400 gateways -> ~200k rows per day? Maybe the data rate is higher than we thought.  
+
+13:19 Arjun: Let's look at the disk usage.
+ 13:20 Henni: df -h /var/lib/postgresql/data → 92% full on the /data partition.  
+
+13:21 Arjun: So it's really full. We need to free up space.
+ 13:22 Kevin: Can we just do a quick VACUUM FREEZE?
+ 13:23 Henni: That won't reclaim disk, only mark tuples.  
+
+13:24 Arjun: We might have to truncate old chunks.
+ 13:25 Kevin: How many chunks do we have?
+ 13:25 Henni: SELECT count(*) FROM timescaledb_information.chunks WHERE table_name='telemetry' → 432 chunks.  
+
+13:26 Arjun: 432 chunks * 50MB = 21GB. That's the size we see.
+ 13:27 Kevin: Maybe we can run DROP TABLE ... for the oldest?  
+
+13:28 Henni: We shouldn't risk data loss.
+ 13:29 Arjun: @Mira, need to decide: rollback 4.4.1 or roll forward with volume extension?  
+
+13:31 Mira: Hey, what's happening?
+ 13:31 Arjun: DB is full, no new inserts.
+ 13:31 Mira: Was 4.4.1 a big change?
+ 13:32 Mira: I'll ping Jonas later, let's get more info.  
+
+13:33 Kevin: I just ran SELECT pg_size_pretty(pg_total_relation_size('telemetry')); → 23 GB.  
+
+13:34 Henni: That’s the whole table?
+ 13:35 Arjun: Yeah.
+ 13:36 Kevin: We might have a compression issue. Did we enable the Timescale compression policy?
+ 13:37 Henni: We had one before. Not sure if it's still there.  
+
+13:38 Kevin: Let's check SELECT * FROM timescaledb_information.compress_policies;
+ 13:39 Kevin: No rows returned. So the policy is gone!  
+
+13:40 Arjun: That explains the growth. The policy was dropped in migration 0012 on 2024-09-10.
+ 13:41 Henni: Oh wow. So we never re-added it.
+ 13:42 Arjun: So we’ve been accumulating uncompressed telemetry for a month. That’s why disk is full.  
+
+13:43 Kevin: The 400 new gateways also added extra volume, but that’s secondary.  
+
+13:44 Arjun: Time to reapply the policy. I’ll create migration 0013.
+ 13:45 Kevin: While you do that, I’ll start compressing the oldest chunks manually.  
+
+13:46 Henni: Good idea. Also, maybe we should bump the volume size.  
+
+13:47 Arjun: I’ll do ALTER TABLE telemetry SET (timescaledb.compress=true, timescaledb.compress_segmentby='tenant_id');
+ 13:48 Kevin: Running SELECT compress_chunk('telemetry', '2024-09-01 00:00:00'::timestamptz); – it’s still allocating space!
+ 13:49 Henni: The chunk is huge, maybe we need more space first.  
+
+13:50 Arjun: We’re at 92%… I’ll request a temporary mount extension from Ops.  
+
+13:51 Kevin: Ops has a 1TB spare, good.  
+
+13:52 Arjun: While we wait, let's kill the stuck inserts: SELECT pg_terminate_backend(pid) FROM pg_stat_activity WHERE state='idle in transaction';  
+
+13:53 Henni: Done. No more errors.  
+
+13:54 Arjun: The compression is running again. Progress?
+ 13:55 Kevin: SELECT chunk_start, compression_status FROM timescaledb_information.compress_chunks WHERE table_name='telemetry'; → 95% done.  
+
+13:56 Arjun: Great. Once finished, we should vacuum.  
+
+13:57 Kevin: VACUUM (VERBOSE, ANALYZE) telemetry; – took 5 minutes.  
+
+13:58 Henni: Disk usage now at 80%.  
+
+13:59 Arjun: I’ll monitor the metrics.
+ 14:00 Henni: Still 80%, maybe we need more space for the next month.  
+
+14:01 Mira: Keep me posted.  
+
+14:02 Kevin: I think the real culprit was the missing compression policy, not the 4.4.1 release.  
+
+14:03 Arjun: Agreed. The tenant spike just accelerated the growth.  
+
+14:04 Henni: Next steps: re-add policy to migration 0013, update docs, notify Ops to extend the volume permanently.  
+
+14:05 Arjun: Done with that. All good. Incident closed.  
+
+14:06 Kevin: 👍
+ 14:07 Henni: Danke, team.  

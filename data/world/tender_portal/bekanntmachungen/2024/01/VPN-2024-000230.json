@@ -1,0 +1,121 @@
+{
+ "notice_id": "VPN-2024-000230",
+ "notice_uuid": "c21f2b5d-586a-405a-caea-0576fce80001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "UVgO"
+ },
+ "publication_date": "2024-01-11",
+ "dispatch_date": "2024-01-08",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-071",
+  "name": "Stadt Grevheide",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Robert-Bosch-Straße 111",
+   "postal_code": "06463",
+   "city": "Grevheide",
+   "nuts": "DEE0",
+   "country": "DEU"
+  },
+  "contact_point": "Zentrale Vergabestelle",
+  "contact_name": "Leszek Linke",
+  "email": "leszek.linke@grevheide.example",
+  "phone": "+49 7264 117880",
+  "url": "https://www.grevheide.example"
+ },
+ "procedure": {
+  "id": "c21f2b5d-586a-405a-caea-0576fce82090",
+  "internal_id": "ZV24028",
+  "type": "beschr-tw",
+  "type_label": "Beschränkte Ausschreibung mit Teilnahmewettbewerb",
+  "regime": "UVgO",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Abfall-Service 2024-13 – Wohnungsbau Grevheide Ost",
+  "description": "Einrichtung von Sammelstellen für Rest- und Bioabfall, wöchentliche Leerung, Projektzeitraum 01.03.–31.12. 2024.",
+  "nature": "services",
+  "main_cpv": {
+   "code": "90511000",
+   "label": "Abfuhr von Siedlungsabfällen"
+  },
+  "additional_cpv": [
+   {
+    "code": "90512000",
+    "label": "Abfalltransport"
+   }
+  ],
+  "estimated_value": null,
+  "place_of_performance": {
+   "town": "Grevheide",
+   "postal_code": "06463",
+   "nuts": "DEE0",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": null,
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 70
+    },
+    {
+     "type": "quality",
+     "name": "Qualifikation des eingesetzten Personals",
+     "weight": 30
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Grevheide",
+    "postal_code": "06463",
+    "nuts": "DEE0",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false,
+   "candidates": {
+    "min": 3,
+    "max": 4
+   }
+  }
+ ],
+ "deadlines": {
+  "receipt_requests": "2024-01-29T10:30",
+  "questions": "2024-01-19",
+  "tender_validity_days": 45
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/c21f2b5d-586a-405a-caea-0576fce82090",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2024-000230",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2024-006300",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "E4",
+ "publication_date": "2024-12-23",
+ "language": "DEU",
+ "related_notice": "VPN-2024-004354",
+ "buyer": {
+  "org_id": "ORG-U-115",
+  "name": "Stadtwerke Gershof GmbH",
+  "email": "miroslawa.drubin@stadtwerke-gershof.example"
+ },
+ "procedure": {
+  "id": "04be7e3d-4290-4035-df69-75a94d55d98a",
+  "internal_id": "2024/119-V",
+  "type": "interesse",
+  "type_label": "Verhandlungsvergabe – Aufforderung zur Interessenbekundung"
+ },
+ "contract": {
+  "title": "Vergabe Nr. 2024-01/Los 1 – Kanalkataster Erstellung in Gershof",
+  "main_cpv": {
+   "code": "71354000",
+   "label": "Kartierungsdienste"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2024-11-30",
+  "tenders_received": 7,
+  "winner": {
+   "org_id": "ORG-CC-05",
+   "name": "Ingenieurgesellschaft Nordwasser mbH",
+   "city": "Dörrode",
+   "sme": true
+  },
+  "contract_value": {
+   "amount": 48500,
+   "currency": "EUR"
+  }
+ }
+}

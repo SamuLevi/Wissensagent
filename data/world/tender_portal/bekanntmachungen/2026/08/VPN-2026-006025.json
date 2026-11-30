@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2026-006025",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "29",
+ "publication_date": "2026-08-25",
+ "language": "DEU",
+ "related_notice": "VPN-2026-002613",
+ "buyer": {
+  "org_id": "ORG-M-064",
+  "name": "Stadt Grevborn",
+  "email": "ayten.mude@grevborn.example"
+ },
+ "procedure": {
+  "id": "889abe72-b93e-4bfd-a6f2-7064b4d7a2ec",
+  "internal_id": "VgSt-2026-033",
+  "type": "neg-w-call",
+  "type_label": "Verhandlungsverfahren mit Teilnahmewettbewerb"
+ },
+ "contract": {
+  "title": "Bauüberwachung Kanal- und Straßenbau Wiesenweg, Grevborn",
+  "main_cpv": {
+   "code": "71520000",
+   "label": "Bauaufsicht"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2026-08-09",
+  "tenders_received": 5,
+  "winner": {
+   "org_id": "ORG-CC-04",
+   "name": "Kessel + Rohlfing Beratende Ingenieure PartGmbB",
+   "city": "Wesfeld",
+   "sme": false
+  },
+  "contract_value": {
+   "amount": 240000,
+   "currency": "EUR"
+  }
+ }
+}

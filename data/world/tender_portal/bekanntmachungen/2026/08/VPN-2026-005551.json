@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2026-005551",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "E4",
+ "publication_date": "2026-08-04",
+ "language": "DEU",
+ "related_notice": "VPN-2026-001792",
+ "buyer": {
+  "org_id": "ORG-M-117",
+  "name": "Gemeinde Brethof",
+  "email": "diethelm.gotthard@brethof.example"
+ },
+ "procedure": {
+  "id": "8cfdfe2c-860c-4591-984f-00468530418c",
+  "internal_id": "ZV26221",
+  "type": "oeff",
+  "type_label": "Öffentliche Ausschreibung"
+ },
+ "contract": {
+  "title": "Los 3 – Trinkwasser-Upgrade, Grundschule Brethof (Vg-2026-15)",
+  "main_cpv": {
+   "code": "45330000",
+   "label": "Klempner- und Installationsarbeiten"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2026-07-19",
+  "tenders_received": 5,
+  "winner": {
+   "org_id": "ORG-K-162",
+   "name": "Klemt Anlagenbau e.K.",
+   "city": "Ahlburg",
+   "sme": true
+  },
+  "contract_value": {
+   "amount": 153000,
+   "currency": "EUR"
+  }
+ }
+}

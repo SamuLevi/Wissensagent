@@ -1,0 +1,141 @@
+{
+ "notice_id": "VPN-2023-002271",
+ "notice_uuid": "7729639d-3196-43fa-f5c0-7e8614970001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "UVgO"
+ },
+ "publication_date": "2023-06-21",
+ "dispatch_date": "2023-06-20",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-115",
+  "name": "Stadt Gershof",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Im Gewerbepark 140",
+   "postal_code": "21514",
+   "city": "Gershof",
+   "nuts": "DE93",
+   "country": "DEU"
+  },
+  "contact_point": "Bauamt, Sachgebiet Tiefbau",
+  "contact_name": "Hellmut Heintze",
+  "email": "hellmut.heintze@gershof.example",
+  "phone": "+49 6205 436488",
+  "url": "https://www.gershof.example"
+ },
+ "procedure": {
+  "id": "7729639d-3196-43fa-f5c0-7e861497096d",
+  "internal_id": "V 202/2023",
+  "type": "oeff",
+  "type_label": "Öffentliche Ausschreibung",
+  "regime": "UVgO",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Starkregenvorsorge – Gefährdungs- und Risikoanalyse Gershof",
+  "description": "Gegenstand: Starkregengefahrenanalyse (2D-Oberflächenabflussmodell), Risikoanalyse und Handlungskonzept. Geplanter Leistungsbeginn: 10/2023.",
+  "nature": "services",
+  "main_cpv": {
+   "code": "71800000",
+   "label": "Beratung im Bereich Wasserversorgung und Abfallentsorgung"
+  },
+  "additional_cpv": [
+   {
+    "code": "90712000",
+    "label": "Umweltplanung"
+   },
+   {
+    "code": "71241000",
+    "label": "Durchführbarkeitsstudie, Beratung, Analyse"
+   }
+  ],
+  "estimated_value": null,
+  "place_of_performance": {
+   "town": "Gershof",
+   "postal_code": "21514",
+   "nuts": "DE93",
+   "country": "DEU"
+  },
+  "duration": {
+   "start": "2023-10-05",
+   "months": 48
+  }
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": null,
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Honorar",
+     "weight": 30
+    },
+    {
+     "type": "quality",
+     "name": "Erreichbarkeit und Präsenz vor Ort",
+     "weight": 30
+    },
+    {
+     "type": "quality",
+     "name": "Präsentation und Verhandlungsgespräch",
+     "weight": 40
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eintragung in das Berufs- oder Handelsregister bzw. Nachweis der Berufszulassung; Eigenerklärung zu Ausschlussgründen nach §§ 123, 124 GWB."
+    },
+    {
+     "type": "ef-stand",
+     "description": "Berufshaftpflichtversicherung mit Deckungssummen von mindestens 2.000.000 € für Personenschäden und 1.500.000 € für sonstige Schäden (Sach- und Vermögensschäden), mindestens zweifach maximiert pro Versicherungsjahr. Nachzuweisen ist eine bestehende Versicherung durch aktuelle Versicherungsbestätigung; Absichtserklärungen werden nicht anerkannt."
+    },
+    {
+     "type": "tp-abil",
+     "description": "Technische Leistungsfähigkeit: mindestens 2 vergleichbare Referenz(en) „Starkregenrisikomanagement / Starkregengefahrenkarten“, deren Leistungen innerhalb der letzten 6 Jahre vor Ablauf der Angebotsfrist abgeschlossen wurden (Referenzblatt mit Ansprechpartner des Auftraggebers)."
+    },
+    {
+     "type": "tp-abil",
+     "description": "Projektleitung mit mindestens 10 Jahren Berufserfahrung im Bereich der Regenwasserbewirtschaftung (Lebenslauf)."
+    }
+   ],
+   "place_of_performance": {
+    "town": "Gershof",
+    "postal_code": "21514",
+    "nuts": "DE93",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false
+  }
+ ],
+ "deadlines": {
+  "receipt_tenders": "2023-07-11T12:30",
+  "questions": "2023-07-03",
+  "tender_validity_days": 90
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/7729639d-3196-43fa-f5c0-7e861497096d",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2023-002271",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

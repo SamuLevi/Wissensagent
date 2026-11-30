@@ -1,0 +1,116 @@
+{
+ "notice_id": "VPN-2025-005709",
+ "notice_uuid": "f1afb3c7-80d2-47a1-e553-c48c569a0001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "VOB/A"
+ },
+ "publication_date": "2025-10-22",
+ "dispatch_date": "2025-10-21",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-122",
+  "name": "Stadt Ahnloh",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Borsigstraße 134",
+   "postal_code": "98708",
+   "city": "Ahnloh",
+   "nuts": "DEG0",
+   "country": "DEU"
+  },
+  "contact_point": "Bauamt, Sachgebiet Tiefbau",
+  "contact_name": "Bernd-Dieter Kohl",
+  "email": "bernd-dieter.kohl@ahnloh.example",
+  "phone": "+49 8001 348524",
+  "url": "https://www.ahnloh.example"
+ },
+ "procedure": {
+  "id": "f1afb3c7-80d2-47a1-e553-c48c569a1aa6",
+  "internal_id": "WV-2025-108",
+  "type": "oeff",
+  "type_label": "Öffentliche Ausschreibung",
+  "regime": "VOB/A",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Fliesenarbeiten Verwaltung Ahnloh – Sanierungsmaßnahme, Vg. 2025/158, Los H",
+  "description": "Erneuerung von Bodenfliesen in 5 Verwaltungsabteilungen, Gesamtfläche 420 m², Ausführungszeit 2 Wochen.",
+  "nature": "works",
+  "main_cpv": {
+   "code": "45210000",
+   "label": "Bauleistungen im Hochbau"
+  },
+  "additional_cpv": [
+   {
+    "code": "45261000",
+    "label": "Dachdeckerarbeiten"
+   },
+   {
+    "code": "45421000",
+    "label": "Bautischlerarbeiten"
+   }
+  ],
+  "estimated_value": null,
+  "place_of_performance": {
+   "town": "Ahnloh",
+   "postal_code": "98708",
+   "nuts": "DEG0",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": null,
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 100
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Ahnloh",
+    "postal_code": "98708",
+    "nuts": "DEG0",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false
+  }
+ ],
+ "deadlines": {
+  "receipt_tenders": "2025-11-03T12:00",
+  "questions": "2025-10-24",
+  "tender_validity_days": 60
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/f1afb3c7-80d2-47a1-e553-c48c569a1aa6",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2025-005709",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

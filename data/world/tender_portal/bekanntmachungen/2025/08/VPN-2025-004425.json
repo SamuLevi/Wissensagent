@@ -1,0 +1,107 @@
+{
+ "notice_id": "VPN-2025-004425",
+ "notice_uuid": "af5f54ef-a3dd-4cac-bde9-db2920630001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "UVgO"
+ },
+ "publication_date": "2025-08-14",
+ "dispatch_date": "2025-08-12",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-019",
+  "name": "Stadt Ostmünde",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Hauptstraße 73",
+   "postal_code": "25333",
+   "city": "Ostmünde",
+   "nuts": "DEF0",
+   "country": "DEU"
+  },
+  "contact_point": "Bauamt, Sachgebiet Tiefbau",
+  "contact_name": "Klaus-Günter Beyer",
+  "email": "klaus-guenter.beyer@ostmuende.example",
+  "phone": "+49 6702 717442",
+  "url": "https://www.ostmuende.example"
+ },
+ "procedure": {
+  "id": "af5f54ef-a3dd-4cac-bde9-db292063f535",
+  "internal_id": "VgSt-2025-116",
+  "type": "oeff",
+  "type_label": "Öffentliche Ausschreibung",
+  "regime": "UVgO",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Vergabe Nr. 2025-11 – Monitore für Fachräume Ostmünde – Teil I",
+  "description": "Beschaffung von 150 hochauflösenden Monitoren für Labore, inkl. Wandhalterungen, Lieferfrist 31. August 2025.",
+  "nature": "supplies",
+  "main_cpv": {
+   "code": "30213000",
+   "label": "Personalcomputer"
+  },
+  "additional_cpv": [],
+  "estimated_value": null,
+  "place_of_performance": {
+   "town": "Ostmünde",
+   "postal_code": "25333",
+   "nuts": "DEF0",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": null,
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 100
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Ostmünde",
+    "postal_code": "25333",
+    "nuts": "DEF0",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false
+  }
+ ],
+ "deadlines": {
+  "receipt_tenders": "2025-09-08T10:30",
+  "questions": "2025-09-01",
+  "tender_validity_days": 45
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/af5f54ef-a3dd-4cac-bde9-db292063f535",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2025-004425",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

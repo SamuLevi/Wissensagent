@@ -1,0 +1,18 @@
+Message-ID: <4ec50d1baa7c55e6.b-mw-001309@wartio.example>
+Date: Fri, 17 Mar 2023 12:11:00 +0100
+From: Bianka Bracha <bianka.bracha@wartio.example>
+To: Tobias Lang <tobias.lang@wartio.example>
+Subject: Coffee machine outage on floor 2
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hey Tobias,
+
+The coffee machine on the 2nd floor keeps spitting out foam and then dies. Lo=
+oks like the PID controller is flaking out after the latest firmware bump (se=
+e commit a1b2c3). Could you flag this as a SRE ticket? I've opened #4523 and =
+linked the log dump.
+
+Cheers,
+Bianka

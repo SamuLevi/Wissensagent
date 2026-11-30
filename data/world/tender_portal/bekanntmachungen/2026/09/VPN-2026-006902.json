@@ -1,0 +1,138 @@
+{
+ "notice_id": "VPN-2026-006902",
+ "notice_uuid": "b82b7ccb-cd76-4cc4-d614-99fc6a020001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "UVgO"
+ },
+ "publication_date": "2026-09-24",
+ "dispatch_date": "2026-09-23",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-002",
+  "name": "Stadt Hollensiek",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Feldweg 18",
+   "postal_code": "51578",
+   "city": "Hollensiek",
+   "nuts": "DEA2",
+   "country": "DEU"
+  },
+  "contact_point": "Zentrale Vergabestelle",
+  "contact_name": "Christopher Patberg",
+  "email": "christopher.patberg@hollensiek.example",
+  "phone": "+49 9569 580462",
+  "url": "https://www.hollensiek.example"
+ },
+ "procedure": {
+  "id": "b82b7ccb-cd76-4cc4-d614-99fc6a0236ab",
+  "internal_id": "VgSt-2026-048",
+  "type": "interesse",
+  "type_label": "Verhandlungsvergabe – Aufforderung zur Interessenbekundung",
+  "regime": "UVgO",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Trinkwasserversorgungskonzept und Resilienzbetrachtung Hollensiek",
+  "description": "Gegenstand: Analyse Bestand und Bedarf, Prognose bis 2040/2050, Resilienz- und Variantenbetrachtung der Trinkwasserversorgung. Geplanter Leistungsbeginn: 12/2026.",
+  "nature": "services",
+  "main_cpv": {
+   "code": "71800000",
+   "label": "Beratung im Bereich Wasserversorgung und Abfallentsorgung"
+  },
+  "additional_cpv": [
+   {
+    "code": "71241000",
+    "label": "Durchführbarkeitsstudie, Beratung, Analyse"
+   }
+  ],
+  "estimated_value": {
+   "amount": 27500,
+   "currency": "EUR"
+  },
+  "place_of_performance": {
+   "town": "Hollensiek",
+   "postal_code": "51578",
+   "nuts": "DEA2",
+   "country": "DEU"
+  },
+  "duration": {
+   "start": "2026-12-01",
+   "months": 24
+  }
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": {
+    "amount": 27500,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Honorar",
+     "weight": 100
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eintragung in das Berufs- oder Handelsregister bzw. Nachweis der Berufszulassung; Eigenerklärung zu Ausschlussgründen nach §§ 123, 124 GWB."
+    },
+    {
+     "type": "ef-stand",
+     "description": "Wirtschaftliche Leistungsfähigkeit: Gesamtumsatz (netto) im Durchschnitt der letzten drei abgeschlossenen Geschäftsjahre mindestens 1.000.000 €."
+    },
+    {
+     "type": "ef-stand",
+     "description": "Berufshaftpflichtversicherung mit Deckungssummen von mindestens 2.000.000 € für Personenschäden und 2.000.000 € für sonstige Schäden (Sach- und Vermögensschäden), mindestens zweifach maximiert pro Versicherungsjahr. Liegt die Deckung derzeit niedriger, genügt die Erklärung eines Versicherers, im Auftragsfall eine entsprechende Versicherung abzuschließen."
+    },
+    {
+     "type": "tp-abil",
+     "description": "Technische Leistungsfähigkeit: mindestens 2 vergleichbare Referenz(en) „Planungen in der Trinkwasserversorgung“, deren Leistungen innerhalb der letzten 5 Jahre vor Ablauf der Bewerbungsfrist abgeschlossen wurden (Referenzblatt mit Ansprechpartner des Auftraggebers)."
+    }
+   ],
+   "place_of_performance": {
+    "town": "Hollensiek",
+    "postal_code": "51578",
+    "nuts": "DEA2",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false,
+   "candidates": {
+    "min": 3,
+    "max": 3
+   }
+  }
+ ],
+ "deadlines": {
+  "receipt_requests": "2026-10-06T12:00",
+  "questions": "2026-09-30",
+  "tender_validity_days": 60
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/b82b7ccb-cd76-4cc4-d614-99fc6a0236ab",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2026-006902",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ },
+ "additional_information": "Es gelten die vergaberechtlichen Vorschriften in der Fassung des Vergabebeschleunigungsgesetzes (in Kraft seit 01.07.2026). Zur Eignung sind zunächst Eigenerklärungen vorzulegen; Nachweise werden nur von dem Bieter angefordert, der für den Zuschlag vorgesehen ist."
+}

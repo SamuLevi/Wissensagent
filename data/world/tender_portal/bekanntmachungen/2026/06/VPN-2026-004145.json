@@ -1,0 +1,116 @@
+{
+ "notice_id": "VPN-2026-004145",
+ "notice_uuid": "9d5a9690-b67f-4002-d5a8-ccc2f7840001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "UVgO"
+ },
+ "publication_date": "2026-06-09",
+ "dispatch_date": "2026-06-07",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-051",
+  "name": "Stadt Bretmünde",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Schulstraße 35",
+   "postal_code": "06780",
+   "city": "Bretmünde",
+   "nuts": "DEE0",
+   "country": "DEU"
+  },
+  "contact_point": "Zentrale Vergabestelle",
+  "contact_name": "Oskar Hänel",
+  "email": "o.haenel@bretmuende.example",
+  "phone": "+49 3016 807952",
+  "url": "https://www.bretmuende.example"
+ },
+ "procedure": {
+  "id": "9d5a9690-b67f-4002-d5a8-ccc2f784307f",
+  "internal_id": "Az. 60-203/2026",
+  "type": "verh-tw",
+  "type_label": "Verhandlungsvergabe mit Teilnahmewettbewerb",
+  "regime": "UVgO",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Los 6 – Kita-Ausstattung für Außenbereich, Spielplatzweg Bretmünde (Vg.-Nr. 2026/041)",
+  "description": "Wetterfeste Tische, Sitzgruppen und Aufbewahrungen für Outdoor-Lernbereiche, Liefertermin 15.05.2026.",
+  "nature": "supplies",
+  "main_cpv": {
+   "code": "39160000",
+   "label": "Schulmöbel"
+  },
+  "additional_cpv": [
+   {
+    "code": "39130000",
+    "label": "Büromöbel"
+   }
+  ],
+  "estimated_value": null,
+  "place_of_performance": {
+   "town": "Bretmünde",
+   "postal_code": "06780",
+   "nuts": "DEE0",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": null,
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 100
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Bretmünde",
+    "postal_code": "06780",
+    "nuts": "DEE0",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false,
+   "candidates": {
+    "min": 3,
+    "max": 4
+   }
+  }
+ ],
+ "deadlines": {
+  "receipt_requests": "2026-06-29T10:00",
+  "questions": "2026-06-19",
+  "tender_validity_days": 60
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/9d5a9690-b67f-4002-d5a8-ccc2f784307f",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2026-004145",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

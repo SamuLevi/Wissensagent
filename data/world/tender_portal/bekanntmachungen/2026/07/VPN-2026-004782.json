@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2026-004782",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "29",
+ "publication_date": "2026-07-03",
+ "language": "DEU",
+ "related_notice": "VPN-2026-001436",
+ "buyer": {
+  "org_id": "ORG-M-057",
+  "name": "Stadt Zelllage",
+  "email": "a.huhn@zelllage.example"
+ },
+ "procedure": {
+  "id": "a8421f6d-16d6-49cc-9821-5d4a3bb97eaf",
+  "internal_id": "66.4-2026-0065",
+  "type": "neg-w-call",
+  "type_label": "Verhandlungsverfahren mit Teilnahmewettbewerb"
+ },
+ "contract": {
+  "title": "Bauüberwachung Kanal- und Straßenbau Gartenstraße, Zelllage",
+  "main_cpv": {
+   "code": "71520000",
+   "label": "Bauaufsicht"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2026-06-09",
+  "tenders_received": 6,
+  "winner": {
+   "org_id": "ORG-CC-04",
+   "name": "Kessel + Rohlfing Beratende Ingenieure PartGmbB",
+   "city": "Wesfeld",
+   "sme": false
+  },
+  "contract_value": {
+   "amount": 305000,
+   "currency": "EUR"
+  }
+ }
+}

@@ -1,0 +1,142 @@
+{
+ "notice_id": "VPN-2024-005757",
+ "notice_uuid": "3ccd7ad8-10ff-4c34-bd97-03df2c8c0001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "UVgO"
+ },
+ "publication_date": "2024-11-20",
+ "dispatch_date": "2024-11-18",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-041",
+  "name": "Stadt Zellholz",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Bahnhofstraße 84",
+   "postal_code": "34112",
+   "city": "Zellholz",
+   "nuts": "DE73",
+   "country": "DEU"
+  },
+  "contact_point": "Bauamt, Sachgebiet Tiefbau",
+  "contact_name": "Gertrud Neureuther",
+  "email": "gertrud.neureuther@zellholz.example",
+  "phone": "+49 6015 418643",
+  "url": "https://www.zellholz.example"
+ },
+ "procedure": {
+  "id": "3ccd7ad8-10ff-4c34-bd97-03df2c8c601c",
+  "internal_id": "66.4-2024-0020",
+  "type": "oeff",
+  "type_label": "Öffentliche Ausschreibung",
+  "regime": "UVgO",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Kommunale Wärmeplanung für die Stadt Zellholz",
+  "description": "Gegenstand: Bestands- und Potenzialanalyse, Zielszenario, Einteilung in Wärmeversorgungsgebiete und Umsetzungsstrategie nach WPG. Erstellung eines Wärmeplans gemäß Wärmeplanungsgesetz für das Gemeindegebiet (ca. 18.000 Einwohner). Geplanter Leistungsbeginn: 03/2025.",
+  "nature": "services",
+  "main_cpv": {
+   "code": "71314000",
+   "label": "Energie und zugehörige Leistungen"
+  },
+  "additional_cpv": [
+   {
+    "code": "71241000",
+    "label": "Durchführbarkeitsstudie, Beratung, Analyse"
+   }
+  ],
+  "estimated_value": null,
+  "place_of_performance": {
+   "town": "Zellholz",
+   "postal_code": "34112",
+   "nuts": "DE73",
+   "country": "DEU"
+  },
+  "duration": {
+   "start": "2025-03-06",
+   "months": 30
+  }
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": null,
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Honorar",
+     "weight": 70
+    },
+    {
+     "type": "quality",
+     "name": "Qualifikation und Erfahrung des Projektteams",
+     "weight": 5
+    },
+    {
+     "type": "quality",
+     "name": "Qualifikation und Erfahrung des Projektleiters",
+     "weight": 5
+    },
+    {
+     "type": "quality",
+     "name": "Konzept zur Termin- und Kostensicherheit",
+     "weight": 20
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eintragung in das Berufs- oder Handelsregister bzw. Nachweis der Berufszulassung; Eigenerklärung zu Ausschlussgründen nach §§ 123, 124 GWB."
+    },
+    {
+     "type": "ef-stand",
+     "description": "Berufshaftpflichtversicherung mit Deckungssummen von mindestens 3.000.000 € für Personenschäden und 500.000 € für sonstige Schäden (Sach- und Vermögensschäden), mindestens zweifach maximiert pro Versicherungsjahr. Liegt die Deckung derzeit niedriger, genügt die Erklärung eines Versicherers, im Auftragsfall eine entsprechende Versicherung abzuschließen."
+    },
+    {
+     "type": "tp-abil",
+     "description": "Technische Leistungsfähigkeit: mindestens 1 vergleichbare Referenz(en) „Kommunale Wärmeplanung“ für Anlagen/Kommunen ab 10.000 EW, deren Leistungen innerhalb der letzten 3 Jahre vor Ablauf der Angebotsfrist abgeschlossen wurden (Referenzblatt mit Ansprechpartner des Auftraggebers)."
+    },
+    {
+     "type": "tp-abil",
+     "description": "Projektleitung mit mindestens 10 Jahren Berufserfahrung im Bereich der kommunalen Wärme-/Energieplanung (Lebenslauf)."
+    }
+   ],
+   "place_of_performance": {
+    "town": "Zellholz",
+    "postal_code": "34112",
+    "nuts": "DE73",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false
+  }
+ ],
+ "deadlines": {
+  "receipt_tenders": "2024-12-17T12:00",
+  "questions": "2024-12-11",
+  "tender_validity_days": 60
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/3ccd7ad8-10ff-4c34-bd97-03df2c8c601c",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2024-005757",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

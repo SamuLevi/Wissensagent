@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2023-001716",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "30",
+ "publication_date": "2023-05-19",
+ "language": "DEU",
+ "related_notice": "VPN-2023-000332",
+ "buyer": {
+  "org_id": "ORG-U-103",
+  "name": "Stadtwerke Uttrode GmbH",
+  "email": "sabine.kramer@stadtwerke-uttrode.example"
+ },
+ "procedure": {
+  "id": "2c68746f-e082-4446-fa46-44a384ea6597",
+  "internal_id": "ZV23035",
+  "type": "open",
+  "type_label": "Offenes Verfahren"
+ },
+ "contract": {
+  "title": "Erweiterung der Aufbereitung (Enthärtung) Wasserwerk Uttrode",
+  "main_cpv": {
+   "code": "71322000",
+   "label": "Planung von Ingenieurbauwerken (Tiefbau)"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2023-05-08",
+  "tenders_received": 4,
+  "winner": {
+   "org_id": "ORG-CC-03",
+   "name": "IWS Ingenieure Wasser Siedlung GmbH",
+   "city": "Vellhagen",
+   "sme": true
+  },
+  "contract_value": {
+   "amount": 620000,
+   "currency": "EUR"
+  }
+ }
+}

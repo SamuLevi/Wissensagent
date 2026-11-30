@@ -1,0 +1,47 @@
+Message-ID: <03f60d495f2bc6d7.b-m-sup-00761@stadtwerke-schwarzborn.example>
+Date: Mon, 04 Dec 2023 11:55:31 +0100
+From: Heinfried Jessel <heinfried.jessel@stadtwerke-schwarzborn.example>
+To: Wartio Support <support@wartio.example>
+Subject: Fehler: Pumpstation ohne Daten trotz Verbindung
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Sehr geehrtes Wartio Support-Team,
+
+ich habe ein Problem mit einer meiner Pumpstationen. Die Station meldet im Co=
+ntroller, dass sie verbunden ist, aber in Wartio erscheinen keine Daten. Das =
+betrifft insgesamt vier Benutzer/Assets.
+
+version: Wartio 3.6.1
+
+**Schritte zum Reproduzieren:**
+1. =C3=96ffnen des Wartio Dashboards.
+2. Auswahl der betroffenen Pumpstation.
+3. =C3=9Cberpr=C3=BCfen des Datenstroms in Echtzeit.
+4. Beobachten des Fehlers.
+
+**Erwartetes Ergebnis:**
+Daten sollten in Echtzeit angezeigt werden.
+
+**Tats=C3=A4chliches Ergebnis:**
+Keine Daten, obwohl der Controller die Verbindung anzeigt.
+
+**Logauszug (Ticketdatum 2023-12-04):**
+```
+2023-12-04T10:15:32Z: Controller Status: CONNECTED
+2023-12-04T10:15:33Z: Wartio: Datenstrom initiiert
+2023-12-04T10:15:35Z: Wartio: Keine Daten empfangen
+2023-12-04T10:15:36Z: Wartio: Timeout bei Datenabruf
+2023-12-04T10:15:37Z: Wartio: Fehler 504 Gateway Timeout
+2023-12-04T10:15:38Z: Wartio: Wiederholung des Abrufs
+```
+
+Ich bitte um schnelle R=C3=BCckmeldung.
+
+Mit freundlichen Gr=C3=BC=C3=9Fen,
+
+Heinfried Jessel
+Wartio-Administrator
+Stadtwerke Schwarzborn GmbH
+Telefon +49 2796 639668

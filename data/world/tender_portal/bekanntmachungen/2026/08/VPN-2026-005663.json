@@ -1,0 +1,124 @@
+{
+ "notice_id": "VPN-2026-005663",
+ "notice_uuid": "d7d71d76-cf22-4dad-952a-10afb90b0001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "UVgO"
+ },
+ "publication_date": "2026-08-07",
+ "dispatch_date": "2026-08-04",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-043",
+  "name": "Gemeinde Ilmingen",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Am Bauhof 82",
+   "postal_code": "52391",
+   "city": "Ilmingen",
+   "nuts": "DEA2",
+   "country": "DEU"
+  },
+  "contact_point": "Vergabestelle",
+  "contact_name": null,
+  "email": "rathaus@ilmingen.example",
+  "phone": "+49 7373 413527",
+  "url": "https://www.ilmingen.example"
+ },
+ "procedure": {
+  "id": "d7d71d76-cf22-4dad-952a-10afb90b4f49",
+  "internal_id": "ZV26192",
+  "type": "oeff",
+  "type_label": "Öffentliche Ausschreibung",
+  "regime": "UVgO",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Vergabe Nr. 2026-042 – Fachraumeinrichtung für das Labor Ilmingen",
+  "description": "Bereitstellung von Labortischen, Stühlen und Aufbewahrungslösungen für 10 Fachräume, Liefertermin: 15.08.2026.",
+  "nature": "supplies",
+  "main_cpv": {
+   "code": "39160000",
+   "label": "Schulmöbel"
+  },
+  "additional_cpv": [
+   {
+    "code": "39130000",
+    "label": "Büromöbel"
+   }
+  ],
+  "estimated_value": {
+   "amount": 24600,
+   "currency": "EUR"
+  },
+  "place_of_performance": {
+   "town": "Ilmingen",
+   "postal_code": "52391",
+   "nuts": "DEA2",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": {
+    "amount": 24600,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 80
+    },
+    {
+     "type": "quality",
+     "name": "Qualifikation des eingesetzten Personals",
+     "weight": 20
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Ilmingen",
+    "postal_code": "52391",
+    "nuts": "DEA2",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false
+  }
+ ],
+ "deadlines": {
+  "receipt_tenders": "2026-08-19T10:30",
+  "questions": "2026-08-10",
+  "tender_validity_days": 45
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/d7d71d76-cf22-4dad-952a-10afb90b4f49",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2026-005663",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ },
+ "additional_information": "Es gelten die vergaberechtlichen Vorschriften in der Fassung des Vergabebeschleunigungsgesetzes (in Kraft seit 01.07.2026). Zur Eignung sind zunächst Eigenerklärungen vorzulegen; Nachweise werden nur von dem Bieter angefordert, der für den Zuschlag vorgesehen ist."
+}

@@ -1,0 +1,48 @@
+Message-ID: <1307f18b7d156fcd.c-kb-m-001039@lb-ingenieure.example>
+Date: Fri, 31 Jul 2026 13:49:00 +0200
+From: Emmy Stumpf <e.stumpf@lb-ingenieure.example>
+To: James =?utf-8?q?Gie=C3=9F?= <j.giess@tschentscher-umwelttechnik.example>
+Subject: AW: Bauzeitenplan aktualisiert
+In-Reply-To:
+ <761f3ba2f71ae8d5.c-kb-m-001038@tschentscher-umwelttechnik.example>
+References: <975c04303d51487d.c-kb-m-001037@lb-ingenieure.example>
+ <761f3ba2f71ae8d5.c-kb-m-001038@tschentscher-umwelttechnik.example>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hi James,
+
+hier die Details zu deinen Punkten:
+
+- **Pufferzeit**: Ich habe die Fundament-Pufferzeit auf **7 Tage** erweitert =
+(22.08.=E2=80=9312.09.2026). Das ist im JSON-Block unten aktualisiert.
+- **Stahltr=C3=A4ger-Lieferung**: Best=C3=A4tigung erhalten, Ankunft am **20.=
+08.2026** um 09:00 Uhr.
+- **Kostenaufschl=C3=BCsselung**: Siehe Anhang `Kosten_2026.xlsx` (nur als Hi=
+nweis, da ich hier keine Dateien einbinden kann, aber das Dokument ist im Pro=
+jektordner verf=C3=BCgbar).
+
+```json
+{
+  "Fundament_Puffer": 7,
+  "Stahltraeger_Lieferung": "2026-08-20T09:00:00",
+  "Ansprechpartner_Stadt": {
+    "Name": "Markus Klein",
+    "Telefon": "01234-56789",
+  }
+}
+```
+
+Lass mich wissen, falls noch etwas fehlt.
+
+Viele Gr=C3=BC=C3=9Fe
+
+--=20
+Emmy Stumpf
+Bauleiterin
+L=C3=BCtkemeier + Brandes Ingenieurgesellschaft mbH
+Am Sparrenhang 4, 33602 Bielefeld
+Tel. +49 511 338620-55
+e.stumpf@lb-ingenieure.example
+www.lb-ingenieure.example

@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2025-004646",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "29",
+ "publication_date": "2025-08-29",
+ "language": "DEU",
+ "related_notice": "VPN-2025-003500",
+ "buyer": {
+  "org_id": "ORG-U-044",
+  "name": "Gemeindewerke Hammstedt AöR",
+  "email": "kordula.scholz@gemeindewerke-hammstedt-aoer.example"
+ },
+ "procedure": {
+  "id": "95f6f378-37ff-4d66-a4b6-730590f75921",
+  "internal_id": "V 31/2025",
+  "type": "neg-w-call",
+  "type_label": "Verhandlungsverfahren mit Teilnahmewettbewerb"
+ },
+ "contract": {
+  "title": "HOAI-Tragwerksplanung Nr. 14/2025 – Los 2 – Brücke über den Kanal, Hammstedt",
+  "main_cpv": {
+   "code": "71327000",
+   "label": "Tragwerksplanung"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2025-08-09",
+  "tenders_received": 5,
+  "winner": {
+   "org_id": "ORG-C_OPS-F-T958",
+   "name": "Sievers Tragwerksplanung KG",
+   "city": "Hammstedt",
+   "sme": true
+  },
+  "contract_value": {
+   "amount": 260000,
+   "currency": "EUR"
+  }
+ }
+}

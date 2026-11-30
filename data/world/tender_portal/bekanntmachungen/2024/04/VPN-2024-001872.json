@@ -1,0 +1,118 @@
+{
+ "notice_id": "VPN-2024-001872",
+ "notice_uuid": "aec152a0-6024-44c9-e8ad-e0e7be670001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "UVgO"
+ },
+ "publication_date": "2024-04-15",
+ "dispatch_date": "2024-04-13",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-U-021",
+  "name": "Stadtwerke Lütfeld GmbH",
+  "legal_type": "pub-undert",
+  "activity": "env",
+  "address": {
+   "street": "Carl-Benz-Straße 62",
+   "postal_code": "22949",
+   "city": "Lütfeld",
+   "nuts": "DEF0",
+   "country": "DEU"
+  },
+  "contact_point": "Einkauf",
+  "contact_name": "Alfred Ebert",
+  "email": "alfred.ebert@stadtwerke-luetfeld.example",
+  "phone": "+49 9785 760585",
+  "url": "https://www.stadtwerke-luetfeld.example"
+ },
+ "procedure": {
+  "id": "aec152a0-6024-44c9-e8ad-e0e7be6716a4",
+  "internal_id": "66.1-2024-0258",
+  "type": "oeff",
+  "type_label": "Öffentliche Ausschreibung",
+  "regime": "UVgO",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Kantinenbetrieb – Rathaus Lütfeld, Los 2 (2024/022)",
+  "description": "Betrieb einer Kantine für 350 Angestellte, 5 Tage/Woche, inkl. Personal, Warenlogistik, Reinigung und Wartung, Vertragsdauer 01.01.2024 – 31.12.2024.",
+  "nature": "services",
+  "main_cpv": {
+   "code": "55524000",
+   "label": "Verpflegung von Schulen"
+  },
+  "additional_cpv": [],
+  "estimated_value": {
+   "amount": 212000,
+   "currency": "EUR"
+  },
+  "place_of_performance": {
+   "town": "Lütfeld",
+   "postal_code": "22949",
+   "nuts": "DEF0",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": {
+    "amount": 212000,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 50
+    },
+    {
+     "type": "quality",
+     "name": "Lieferzeit und Service",
+     "weight": 50
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Lütfeld",
+    "postal_code": "22949",
+    "nuts": "DEF0",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false
+  }
+ ],
+ "deadlines": {
+  "receipt_tenders": "2024-05-03T12:00",
+  "questions": "2024-04-26",
+  "tender_validity_days": 60
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/aec152a0-6024-44c9-e8ad-e0e7be6716a4",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2024-001872",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

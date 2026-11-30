@@ -1,0 +1,112 @@
+{
+ "notice_id": "VPN-2024-005285",
+ "notice_uuid": "7be4453f-0c14-4b2d-9086-45c0c6d80001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "VOB/A"
+ },
+ "publication_date": "2024-10-23",
+ "dispatch_date": "2024-10-22",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-035",
+  "name": "Gemeinde Ilmholz",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Kanalstraße 76",
+   "postal_code": "06268",
+   "city": "Ilmholz",
+   "nuts": "DEE0",
+   "country": "DEU"
+  },
+  "contact_point": "Zentrale Vergabestelle",
+  "contact_name": "Cosimo Nette",
+  "email": "cosimo.nette@ilmholz.example",
+  "phone": "+49 5448 956194",
+  "url": "https://www.ilmholz.example"
+ },
+ "procedure": {
+  "id": "7be4453f-0c14-4b2d-9086-45c0c6d86989",
+  "internal_id": "2024/164-V",
+  "type": "oeff",
+  "type_label": "Öffentliche Ausschreibung",
+  "regime": "VOB/A",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Los 3 – Hydranteneinbau, Bürgerpark Ilmholz (Vg 2024/214)",
+  "description": "Einbau von vier neuen Hydranten mit Schnellschlusseinrichtungen, Anschluss an das bestehende Netz, Fertigstellung bis 15. Dezember 2024.",
+  "nature": "works",
+  "main_cpv": {
+   "code": "45231300",
+   "label": "Bauarbeiten für Wasser- und Abwasserrohrleitungen"
+  },
+  "additional_cpv": [
+   {
+    "code": "45232150",
+    "label": "Arbeiten an Wasserleitungen"
+   }
+  ],
+  "estimated_value": null,
+  "place_of_performance": {
+   "town": "Ilmholz",
+   "postal_code": "06268",
+   "nuts": "DEE0",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": null,
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 100
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Ilmholz",
+    "postal_code": "06268",
+    "nuts": "DEE0",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false
+  }
+ ],
+ "deadlines": {
+  "receipt_tenders": "2024-11-20T10:00",
+  "questions": "2024-11-12",
+  "tender_validity_days": 90
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/7be4453f-0c14-4b2d-9086-45c0c6d86989",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2024-005285",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

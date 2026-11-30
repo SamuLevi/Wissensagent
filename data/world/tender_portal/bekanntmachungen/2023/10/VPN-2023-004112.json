@@ -1,0 +1,122 @@
+{
+ "notice_id": "VPN-2023-004112",
+ "notice_uuid": "5245c76c-e22d-44f5-bd5d-e32dabd00001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "VOB/A"
+ },
+ "publication_date": "2023-10-23",
+ "dispatch_date": "2023-10-21",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-130",
+  "name": "Stadt Langborn",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Schulstraße 68",
+   "postal_code": "31867",
+   "city": "Langborn",
+   "nuts": "DE92",
+   "country": "DEU"
+  },
+  "contact_point": "Zentrale Vergabestelle",
+  "contact_name": "Lucia Hettner",
+  "email": "l.hettner@langborn.example",
+  "phone": "+49 4349 816937",
+  "url": "https://www.langborn.example"
+ },
+ "procedure": {
+  "id": "5245c76c-e22d-44f5-bd5d-e32dabd095d4",
+  "internal_id": "VgSt-2023-019",
+  "type": "beschr-tw",
+  "type_label": "Beschränkte Ausschreibung mit Teilnahmewettbewerb",
+  "regime": "VOB/A",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "2023/142 – Erneuerung Trinkwasser-Leitung, Hauptstraße Langborn – Los 4",
+  "description": "Erneuerung von 1 300 m Trinkwasserleitung, inkl. Verlegung neuer Rohre, Rückverfüllung und Abnahme, Bauzeit 5 Monate ab Auftragsbeginn 2023.",
+  "nature": "works",
+  "main_cpv": {
+   "code": "45231300",
+   "label": "Bauarbeiten für Wasser- und Abwasserrohrleitungen"
+  },
+  "additional_cpv": [
+   {
+    "code": "45232150",
+    "label": "Arbeiten an Wasserleitungen"
+   }
+  ],
+  "estimated_value": {
+   "amount": 2690000,
+   "currency": "EUR"
+  },
+  "place_of_performance": {
+   "town": "Langborn",
+   "postal_code": "31867",
+   "nuts": "DE92",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": {
+    "amount": 2690000,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 100
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Langborn",
+    "postal_code": "31867",
+    "nuts": "DE92",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false,
+   "candidates": {
+    "min": 3,
+    "max": 3
+   }
+  }
+ ],
+ "deadlines": {
+  "receipt_requests": "2023-11-09T10:30",
+  "questions": "2023-10-30",
+  "tender_validity_days": 30
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/5245c76c-e22d-44f5-bd5d-e32dabd095d4",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2023-004112",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

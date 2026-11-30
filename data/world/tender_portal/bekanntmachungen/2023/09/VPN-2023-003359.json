@@ -1,0 +1,122 @@
+{
+ "notice_id": "VPN-2023-003359",
+ "notice_uuid": "492382df-f9f8-4167-dbe6-612b45400001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "VOB/A"
+ },
+ "publication_date": "2023-09-06",
+ "dispatch_date": "2023-09-05",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-066",
+  "name": "Stadt Fellfeld",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Rathausplatz 119a",
+   "postal_code": "41538",
+   "city": "Fellfeld",
+   "nuts": "DEA1",
+   "country": "DEU"
+  },
+  "contact_point": "Zentrale Vergabestelle",
+  "contact_name": "Marvin Oderwald",
+  "email": "m.oderwald@fellfeld.example",
+  "phone": "+49 4188 149797",
+  "url": "https://www.fellfeld.example"
+ },
+ "procedure": {
+  "id": "492382df-f9f8-4167-dbe6-612b4540f3d4",
+  "internal_id": "Az. 60-239/2023",
+  "type": "beschr-tw",
+  "type_label": "Beschränkte Ausschreibung mit Teilnahmewettbewerb",
+  "regime": "VOB/A",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Ausschreibung 2023-04/005 – Gehwegarbeiten \"Kirchweg\" Los II",
+  "description": "Erneuerung von 2,3 km Gehwegen, Anlegen von Bordsteinen und Lichtsignalanlagen, Ausführungszeitraum 01.05.–31.07. 2023.",
+  "nature": "works",
+  "main_cpv": {
+   "code": "45233120",
+   "label": "Straßenbauarbeiten"
+  },
+  "additional_cpv": [
+   {
+    "code": "45233140",
+    "label": "Straßenarbeiten"
+   }
+  ],
+  "estimated_value": {
+   "amount": 4290000,
+   "currency": "EUR"
+  },
+  "place_of_performance": {
+   "town": "Fellfeld",
+   "postal_code": "41538",
+   "nuts": "DEA1",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": {
+    "amount": 4290000,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 100
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Fellfeld",
+    "postal_code": "41538",
+    "nuts": "DEA1",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false,
+   "candidates": {
+    "min": 3,
+    "max": 4
+   }
+  }
+ ],
+ "deadlines": {
+  "receipt_requests": "2023-09-25T10:30",
+  "questions": "2023-09-15",
+  "tender_validity_days": 90
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/492382df-f9f8-4167-dbe6-612b4540f3d4",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2023-003359",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

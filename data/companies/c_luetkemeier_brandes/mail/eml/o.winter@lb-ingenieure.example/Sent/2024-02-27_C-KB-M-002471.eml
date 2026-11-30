@@ -1,0 +1,38 @@
+Message-ID: <912086bdd8f1bc2e.c-kb-m-002471@lb-ingenieure.example>
+Date: Tue, 27 Feb 2024 09:52:00 +0100
+From: Oliver Winter <o.winter@lb-ingenieure.example>
+To: Janette Davids <j.davids@lb-ingenieure.example>
+Subject: AW: IT: Passwortwechsel und VPN
+In-Reply-To: <e85b3b89c2a85c32.c-kb-m-002470@lb-ingenieure.example>
+References: <e85b3b89c2a85c32.c-kb-m-002470@lb-ingenieure.example>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hallo Janette,
+
+zur Umsetzung des Passwortwechsels und zur Stabilisierung des VPN folgen die =
+Schritte nach DIN EN 301 549:
+
+1. Passwortpolicy pr=C3=BCfen =E2=80=93 Mindestl=C3=A4nge 12, Gro=C3=9Fbuchst=
+aben, Sonderzeichen, keine Wiederholungen der letzten 5 Passw=C3=B6rter.
+3. Neues Passwort setzen und per 2-Faktor-Authentifizierung best=C3=A4tigen.
+4. VPN-Client auf Version 5.3.2 aktualisieren, um Kompatibilit=C3=A4tsproblem=
+e zu vermeiden.
+5. Verbindungstest durchf=C3=BChren (Ping 10.0.0.1, Traceroute bis zum Edge-R=
+outer).
+
+Bitte nach Abschluss eine kurze R=C3=BCckmeldung geben, damit ich die Logfile=
+s pr=C3=BCfen kann.
+
+Viele Gr=C3=BC=C3=9Fe
+Oliver
+
+-----Urspr=C3=BCngliche Nachricht-----
+Von: Janette Davids <j.davids@lb-ingenieure.example>
+Gesendet: 27.02.2024 09:19
+
+> Bitte das Passwort f=C3=BCr das VPN-Portal =C3=A4ndern. Aktuelle Richtlinie=
+ verlangt mindestens 12 Zeichen, 1 Gro=C3=9Fbuchstabe, 2 Sonderzeichen. Meine=
+ Verbindung bricht seit heute fr=C3=BCh immer wieder ab, vermutlich wegen abg=
+elaufenem Token. Kann das zeitnah erledigt werden? Gesendet von meinem iPhone

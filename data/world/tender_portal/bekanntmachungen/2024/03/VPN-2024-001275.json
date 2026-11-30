@@ -1,0 +1,118 @@
+{
+ "notice_id": "VPN-2024-001275",
+ "notice_uuid": "6739e0bd-04ab-4238-c4a5-8b47d1460001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "UVgO"
+ },
+ "publication_date": "2024-03-13",
+ "dispatch_date": "2024-03-11",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-U-079",
+  "name": "Stadtwerke Gersrode GmbH",
+  "legal_type": "pub-undert",
+  "activity": "env",
+  "address": {
+   "street": "Schulstraße 79",
+   "postal_code": "46446",
+   "city": "Gersrode",
+   "nuts": "DEA3",
+   "country": "DEU"
+  },
+  "contact_point": "Leitung Wasserversorgung",
+  "contact_name": "Hans-Rudolf Schuchhardt",
+  "email": "hans-rudolf.schuchhardt@stadtwerke-gersrode.example",
+  "phone": "+49 8390 466959",
+  "url": "https://www.stadtwerke-gersrode.example"
+ },
+ "procedure": {
+  "id": "6739e0bd-04ab-4238-c4a5-8b47d14664d1",
+  "internal_id": "ZV24164",
+  "type": "oeff",
+  "type_label": "Öffentliche Ausschreibung",
+  "regime": "UVgO",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Los 5 – Betreuung von Flüchtlingsunterkunft am Bahnhof Gersrode – 2024-12",
+  "description": "Bereitstellung von Betreuungs- und Integrationsleistungen, 7 Stunden täglich, für 100 Personen, Laufzeit 01.06.2024 bis 31.12.2024.",
+  "nature": "services",
+  "main_cpv": {
+   "code": "85312000",
+   "label": "Sozialfürsorgeleistungen"
+  },
+  "additional_cpv": [],
+  "estimated_value": {
+   "amount": 60900,
+   "currency": "EUR"
+  },
+  "place_of_performance": {
+   "town": "Gersrode",
+   "postal_code": "46446",
+   "nuts": "DEA3",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": {
+    "amount": 60900,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 60
+    },
+    {
+     "type": "quality",
+     "name": "Qualität des Konzepts",
+     "weight": 40
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Gersrode",
+    "postal_code": "46446",
+    "nuts": "DEA3",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false
+  }
+ ],
+ "deadlines": {
+  "receipt_tenders": "2024-04-02T14:00",
+  "questions": "2024-03-22",
+  "tender_validity_days": 90
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/6739e0bd-04ab-4238-c4a5-8b47d14664d1",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2024-001275",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

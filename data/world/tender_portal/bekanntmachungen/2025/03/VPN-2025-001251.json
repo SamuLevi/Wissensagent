@@ -1,0 +1,152 @@
+{
+ "notice_id": "VPN-2025-001251",
+ "notice_uuid": "4d9228f3-a7e1-45fb-b87b-505327830001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "UVgO"
+ },
+ "publication_date": "2025-03-07",
+ "dispatch_date": "2025-03-06",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-079",
+  "name": "Stadt Gersrode",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Carl-Benz-Straße 87",
+   "postal_code": "46446",
+   "city": "Gersrode",
+   "nuts": "DEA3",
+   "country": "DEU"
+  },
+  "contact_point": "Zentrale Vergabestelle",
+  "contact_name": "Arnulf Dietz",
+  "email": "arnulf.dietz@gersrode.example",
+  "phone": "+49 8763 755485",
+  "url": "https://www.gersrode.example"
+ },
+ "procedure": {
+  "id": "4d9228f3-a7e1-45fb-b87b-50532783d774",
+  "internal_id": "2025/223-V",
+  "type": "verh-tw",
+  "type_label": "Verhandlungsvergabe mit Teilnahmewettbewerb",
+  "regime": "UVgO",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "GIS-Datenerfassung Wasser/Abwasser – Los 1 – Gersrode – Ref-2025-21",
+  "description": "Erfassung von 500 km kombinierten Leitungsnetzen, Erstellung von Topologie-Modellen, Abschluss Q4 2025.",
+  "nature": "services",
+  "main_cpv": {
+   "code": "71354000",
+   "label": "Kartierungsdienste"
+  },
+  "additional_cpv": [
+   {
+    "code": "72319000",
+    "label": "Datenbereitstellung"
+   }
+  ],
+  "estimated_value": null,
+  "place_of_performance": {
+   "town": "Gersrode",
+   "postal_code": "46446",
+   "nuts": "DEA3",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": null,
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Honorar",
+     "weight": 80
+    },
+    {
+     "type": "quality",
+     "name": "Erreichbarkeit und Präsenz vor Ort",
+     "weight": 5
+    },
+    {
+     "type": "quality",
+     "name": "Präsentation und Verhandlungsgespräch",
+     "weight": 5
+    },
+    {
+     "type": "quality",
+     "name": "Konzept zur Termin- und Kostensicherheit",
+     "weight": 5
+    },
+    {
+     "type": "quality",
+     "name": "Qualifikation und Erfahrung des Projektleiters",
+     "weight": 5
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eintragung in das Berufs- oder Handelsregister bzw. Nachweis der Berufszulassung; Eigenerklärung zu Ausschlussgründen nach §§ 123, 124 GWB."
+    },
+    {
+     "type": "ef-stand",
+     "description": "Berufshaftpflichtversicherung mit Deckungssummen von mindestens 3.000.000 € für Personenschäden und 1.000.000 € für sonstige Schäden (Sach- und Vermögensschäden), mindestens zweifach maximiert pro Versicherungsjahr. Liegt die Deckung derzeit niedriger, genügt die Erklärung eines Versicherers, im Auftragsfall eine entsprechende Versicherung abzuschließen."
+    },
+    {
+     "type": "tp-abil",
+     "description": "Technische Leistungsfähigkeit: mindestens 3 vergleichbare Referenz(en) „Kanalnetzdokumentation / Generalentwässerungsplanung“, deren Leistungen innerhalb der letzten 6 Jahre vor Ablauf der Bewerbungsfrist abgeschlossen wurden (Referenzblatt mit Ansprechpartner des Auftraggebers)."
+    },
+    {
+     "type": "tp-abil",
+     "description": "Projektleitung mit mindestens 8 Jahren Berufserfahrung im Bereich der Siedlungswasserwirtschaft (Abwasser) (Lebenslauf)."
+    },
+    {
+     "type": "tp-abil",
+     "description": "Projektleitung: Mitglied einer Ingenieurkammer als Beratende/r Ingenieur/in."
+    }
+   ],
+   "place_of_performance": {
+    "town": "Gersrode",
+    "postal_code": "46446",
+    "nuts": "DEA3",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false,
+   "candidates": {
+    "min": 3,
+    "max": 6
+   }
+  }
+ ],
+ "deadlines": {
+  "receipt_requests": "2025-03-24T10:30",
+  "questions": "2025-03-14",
+  "tender_validity_days": 90
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/4d9228f3-a7e1-45fb-b87b-50532783d774",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2025-001251",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

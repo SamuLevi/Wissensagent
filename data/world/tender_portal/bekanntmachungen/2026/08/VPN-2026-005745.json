@@ -1,0 +1,118 @@
+{
+ "notice_id": "VPN-2026-005745",
+ "notice_uuid": "d2694d52-16d3-4471-8378-af9b6e710001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "UVgO"
+ },
+ "publication_date": "2026-08-12",
+ "dispatch_date": "2026-08-10",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-103",
+  "name": "Stadt Uttrode",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Robert-Bosch-Straße 39",
+   "postal_code": "49699",
+   "city": "Uttrode",
+   "nuts": "DE94",
+   "country": "DEU"
+  },
+  "contact_point": "Zentrale Vergabestelle",
+  "contact_name": "Tony Franke",
+  "email": "tony.franke@uttrode.example",
+  "phone": "+49 9102 741479",
+  "url": "https://www.uttrode.example"
+ },
+ "procedure": {
+  "id": "d2694d52-16d3-4471-8378-af9b6e71e800",
+  "internal_id": "66.1-2026-0219",
+  "type": "oeff",
+  "type_label": "Öffentliche Ausschreibung",
+  "regime": "UVgO",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Vg-Nr. 2026-022 – Trinkwasser-Labor, Los 2, Bahnhofsgelände Uttrode",
+  "description": "Durchführung von Laboranalysen zur Trinkwasserqualität an öffentlichen Einrichtungen, 20 Proben, Analyse nach Vorgaben der Trinkwasserverordnung, Bericht 2026.",
+  "nature": "services",
+  "main_cpv": {
+   "code": "71900000",
+   "label": "Laborleistungen"
+  },
+  "additional_cpv": [
+   {
+    "code": "71610000",
+    "label": "Prüfung und Analyse von Zusammensetzung und Reinheit"
+   }
+  ],
+  "estimated_value": null,
+  "place_of_performance": {
+   "town": "Uttrode",
+   "postal_code": "49699",
+   "nuts": "DE94",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": null,
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 80
+    },
+    {
+     "type": "quality",
+     "name": "Nachhaltigkeit",
+     "weight": 20
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Uttrode",
+    "postal_code": "49699",
+    "nuts": "DE94",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false
+  }
+ ],
+ "deadlines": {
+  "receipt_tenders": "2026-08-28T12:00",
+  "questions": "2026-08-21",
+  "tender_validity_days": 45
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/d2694d52-16d3-4471-8378-af9b6e71e800",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2026-005745",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ },
+ "additional_information": "Es gelten die vergaberechtlichen Vorschriften in der Fassung des Vergabebeschleunigungsgesetzes (in Kraft seit 01.07.2026). Zur Eignung sind zunächst Eigenerklärungen vorzulegen; Nachweise werden nur von dem Bieter angefordert, der für den Zuschlag vorgesehen ist."
+}

@@ -1,0 +1,118 @@
+{
+ "notice_id": "VPN-2025-004013",
+ "notice_uuid": "c7201a3e-48ec-4697-e1ec-fb5dddca0001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "VOB/A"
+ },
+ "publication_date": "2025-07-21",
+ "dispatch_date": "2025-07-18",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-087",
+  "name": "Stadt Osterrode",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Gewerbering 129",
+   "postal_code": "49163",
+   "city": "Osterrode",
+   "nuts": "DE94",
+   "country": "DEU"
+  },
+  "contact_point": "Zentrale Vergabestelle",
+  "contact_name": "Konstanze Gertz",
+  "email": "konstanze.gertz@osterrode.example",
+  "phone": "+49 3832 945616",
+  "url": "https://www.osterrode.example"
+ },
+ "procedure": {
+  "id": "c7201a3e-48ec-4697-e1ec-fb5dddca5450",
+  "internal_id": "VgSt-2025-215",
+  "type": "oeff",
+  "type_label": "Öffentliche Ausschreibung",
+  "regime": "VOB/A",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Los 3 – Schmutzwasserleitungen KITA Osterrode – Vg-2025-16",
+  "description": "Verlegung neuer Schmutzwasserleitungen im Bestandsgebäude, 1,5 km, Ausführung 01.06.–31.08.2025.",
+  "nature": "works",
+  "main_cpv": {
+   "code": "45330000",
+   "label": "Klempner- und Installationsarbeiten"
+  },
+  "additional_cpv": [
+   {
+    "code": "45331000",
+    "label": "Installation von Heizungs-, Lüftungs- und Klimaanlagen"
+   }
+  ],
+  "estimated_value": {
+   "amount": 1770000,
+   "currency": "EUR"
+  },
+  "place_of_performance": {
+   "town": "Osterrode",
+   "postal_code": "49163",
+   "nuts": "DE94",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": {
+    "amount": 1770000,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 100
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Osterrode",
+    "postal_code": "49163",
+    "nuts": "DE94",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false
+  }
+ ],
+ "deadlines": {
+  "receipt_tenders": "2025-08-06T12:00",
+  "questions": "2025-07-29",
+  "tender_validity_days": 30
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/c7201a3e-48ec-4697-e1ec-fb5dddca5450",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2025-004013",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

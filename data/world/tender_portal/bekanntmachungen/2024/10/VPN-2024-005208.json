@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2024-005208",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "E4",
+ "publication_date": "2024-10-21",
+ "language": "DEU",
+ "related_notice": "VPN-2024-003165",
+ "buyer": {
+  "org_id": "ORG-M-111",
+  "name": "Stadt Tiefeld",
+  "email": "tanja.hoffmann@tiefeld.example"
+ },
+ "procedure": {
+  "id": "19954bf9-77f3-4e6d-a913-6efa6bcc8cb8",
+  "internal_id": "2024/210-V",
+  "type": "verh-tw",
+  "type_label": "Verhandlungsvergabe mit Teilnahmewettbewerb"
+ },
+ "contract": {
+  "title": "A-2024-012 – IT-Sicherheitsaudit für das Bildungsministerium Tiefeld – Los F",
+  "main_cpv": {
+   "code": "72000000",
+   "label": "IT-Dienste"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2024-10-01",
+  "tenders_received": 11,
+  "winner": {
+   "org_id": "ORG-C_OPS-F-T570",
+   "name": "Wessels IT-Service GmbH & Co. KG",
+   "city": "Tiefeld",
+   "sme": true
+  },
+  "contract_value": {
+   "amount": 30700,
+   "currency": "EUR"
+  }
+ }
+}

@@ -1,0 +1,140 @@
+{
+ "notice_id": "VPN-2023-003196",
+ "notice_uuid": "164d4e1c-6181-4af4-fb92-4f96fa010001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "UVgO"
+ },
+ "publication_date": "2023-08-28",
+ "dispatch_date": "2023-08-26",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-079",
+  "name": "Stadt Gersrode",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Carl-Benz-Straße 87",
+   "postal_code": "46446",
+   "city": "Gersrode",
+   "nuts": "DEA3",
+   "country": "DEU"
+  },
+  "contact_point": "Zentrale Vergabestelle",
+  "contact_name": "Arnulf Dietz",
+  "email": "arnulf.dietz@gersrode.example",
+  "phone": "+49 8763 755485",
+  "url": "https://www.gersrode.example"
+ },
+ "procedure": {
+  "id": "164d4e1c-6181-4af4-fb92-4f96fa01364e",
+  "internal_id": "2023/144-V",
+  "type": "oeff",
+  "type_label": "Öffentliche Ausschreibung",
+  "regime": "UVgO",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Deichverstärkung Gersrode – Los 4 – Auftragsnummer 2023-04",
+  "description": "Verstärkung von Deichkämmen, Einbau von Geotextilien und Drainage. Bauzeitraum 01.07.–30.11.2024, Auftragswert 420 000 €.",
+  "nature": "services",
+  "main_cpv": {
+   "code": "71311000",
+   "label": "Beratung im Bereich Tiefbau"
+  },
+  "additional_cpv": [
+   {
+    "code": "45246400",
+    "label": "Hochwasserschutzarbeiten"
+   }
+  ],
+  "estimated_value": null,
+  "place_of_performance": {
+   "town": "Gersrode",
+   "postal_code": "46446",
+   "nuts": "DEA3",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": null,
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Honorar",
+     "weight": 40
+    },
+    {
+     "type": "quality",
+     "name": "Qualifikation und Erfahrung des Projektleiters",
+     "weight": 15
+    },
+    {
+     "type": "quality",
+     "name": "Qualifikation und Erfahrung des Projektteams",
+     "weight": 10
+    },
+    {
+     "type": "quality",
+     "name": "Präsentation und Verhandlungsgespräch",
+     "weight": 5
+    },
+    {
+     "type": "quality",
+     "name": "Projektorganisation und Methodik der Auftragsdurchführung",
+     "weight": 30
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eintragung in das Berufs- oder Handelsregister bzw. Nachweis der Berufszulassung; Eigenerklärung zu Ausschlussgründen nach §§ 123, 124 GWB."
+    },
+    {
+     "type": "ef-stand",
+     "description": "Wirtschaftliche Leistungsfähigkeit: Gesamtumsatz (netto) in jedem der letzten drei abgeschlossenen Geschäftsjahre mindestens 1.500.000 €."
+    },
+    {
+     "type": "ef-stand",
+     "description": "Berufshaftpflichtversicherung mit Deckungssummen von mindestens 2.000.000 € für Personenschäden und 1.000.000 € für sonstige Schäden (Sach- und Vermögensschäden), mindestens zweifach maximiert pro Versicherungsjahr. Liegt die Deckung derzeit niedriger, genügt die Erklärung eines Versicherers, im Auftragsfall eine entsprechende Versicherung abzuschließen."
+    }
+   ],
+   "place_of_performance": {
+    "town": "Gersrode",
+    "postal_code": "46446",
+    "nuts": "DEA3",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false
+  }
+ ],
+ "deadlines": {
+  "receipt_tenders": "2023-09-15T11:30",
+  "questions": "2023-09-08",
+  "tender_validity_days": 45
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/164d4e1c-6181-4af4-fb92-4f96fa01364e",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2023-003196",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

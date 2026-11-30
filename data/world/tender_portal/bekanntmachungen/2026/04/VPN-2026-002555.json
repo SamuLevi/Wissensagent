@@ -1,0 +1,112 @@
+{
+ "notice_id": "VPN-2026-002555",
+ "notice_uuid": "55c42581-a814-4ae3-e6a1-1e7d14ce0001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "UVgO"
+ },
+ "publication_date": "2026-04-15",
+ "dispatch_date": "2026-04-12",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-U-120",
+  "name": "Gemeindewerke Oldenborn AöR",
+  "legal_type": "pub-undert",
+  "activity": "env",
+  "address": {
+   "street": "Lindenallee 11b",
+   "postal_code": "06925",
+   "city": "Oldenborn",
+   "nuts": "DEE0",
+   "country": "DEU"
+  },
+  "contact_point": "Leitung Wasserversorgung",
+  "contact_name": "Anne Karz",
+  "email": "a.karz@gemeindewerke-oldenborn-aoer.example",
+  "phone": "+49 3224 348940",
+  "url": "https://www.gemeindewerke-oldenborn-aoer.example"
+ },
+ "procedure": {
+  "id": "55c42581-a814-4ae3-e6a1-1e7d14ce8bf7",
+  "internal_id": "VgSt-2026-019",
+  "type": "oeff",
+  "type_label": "Öffentliche Ausschreibung",
+  "regime": "UVgO",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "VgV 2026-14 – Arbeitskleidung, Los F, Straßenmeisterei – Oldenborn",
+  "description": "Lieferung von 220 Arbeitsjacken, 200 Sicherheitspants und 150 Handschuhen für die Straßenmeisterei Oldenborn, Lieferzeit Q4 2026.",
+  "nature": "supplies",
+  "main_cpv": {
+   "code": "18100000",
+   "label": "Berufskleidung"
+  },
+  "additional_cpv": [],
+  "estimated_value": null,
+  "place_of_performance": {
+   "town": "Oldenborn",
+   "postal_code": "06925",
+   "nuts": "DEE0",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": null,
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 80
+    },
+    {
+     "type": "quality",
+     "name": "Qualifikation des eingesetzten Personals",
+     "weight": 20
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Oldenborn",
+    "postal_code": "06925",
+    "nuts": "DEE0",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false
+  }
+ ],
+ "deadlines": {
+  "receipt_tenders": "2026-05-08T14:00",
+  "questions": "2026-04-30",
+  "tender_validity_days": 90
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/55c42581-a814-4ae3-e6a1-1e7d14ce8bf7",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2026-002555",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

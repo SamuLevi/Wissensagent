@@ -1,0 +1,123 @@
+{
+ "notice_id": "VPN-2026-002121",
+ "notice_uuid": "23e1ec5c-4038-4455-d1fe-e49808aa0001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "UVgO"
+ },
+ "publication_date": "2026-03-26",
+ "dispatch_date": "2026-03-24",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-113",
+  "name": "Stadt Tielage",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Am Wasserwerk 54",
+   "postal_code": "52445",
+   "city": "Tielage",
+   "nuts": "DEA2",
+   "country": "DEU"
+  },
+  "contact_point": "Bauamt, Sachgebiet Tiefbau",
+  "contact_name": "Wolf-Dietrich Bien",
+  "email": "wolf-dietrich.bien@tielage.example",
+  "phone": "+49 5726 569131",
+  "url": "https://www.tielage.example"
+ },
+ "procedure": {
+  "id": "23e1ec5c-4038-4455-d1fe-e49808aac2c8",
+  "internal_id": "VgSt-2026-030",
+  "type": "oeff",
+  "type_label": "Öffentliche Ausschreibung",
+  "regime": "UVgO",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Los 5 – Gebäudereinigung KITA Tielage – Vg-2026-188",
+  "description": "Tägliche Unterhaltsreinigung inkl. Desinfektion von Sanitär- und Küchenbereichen in allen Kitas von Tielage für 2026.",
+  "nature": "services",
+  "main_cpv": {
+   "code": "90911200",
+   "label": "Gebäudereinigung"
+  },
+  "additional_cpv": [
+   {
+    "code": "90911300",
+    "label": "Fensterreinigung"
+   }
+  ],
+  "estimated_value": {
+   "amount": 52400,
+   "currency": "EUR"
+  },
+  "place_of_performance": {
+   "town": "Tielage",
+   "postal_code": "52445",
+   "nuts": "DEA2",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": {
+    "amount": 52400,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 60
+    },
+    {
+     "type": "quality",
+     "name": "Lieferzeit und Service",
+     "weight": 40
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Tielage",
+    "postal_code": "52445",
+    "nuts": "DEA2",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false
+  }
+ ],
+ "deadlines": {
+  "receipt_tenders": "2026-04-21T11:00",
+  "questions": "2026-04-10",
+  "tender_validity_days": 60
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/23e1ec5c-4038-4455-d1fe-e49808aac2c8",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2026-002121",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

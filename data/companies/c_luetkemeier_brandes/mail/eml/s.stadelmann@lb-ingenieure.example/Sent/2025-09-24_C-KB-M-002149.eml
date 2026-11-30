@@ -1,0 +1,59 @@
+Message-ID: <7302498d3825d6b2.c-kb-m-002149@lb-ingenieure.example>
+Date: Wed, 24 Sep 2025 13:17:00 +0200
+From: Siegmar Stadelmann <s.stadelmann@lb-ingenieure.example>
+To: Oliver Winter <o.winter@lb-ingenieure.example>
+Subject: AW: DMS-Migration: Fehlende Ordner nach Go-live
+In-Reply-To: <b97373ed69261113.c-kb-m-002148@lb-ingenieure.example>
+References: <b97373ed69261113.c-kb-m-002148@lb-ingenieure.example>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hallo Oliver,
+
+vielen Dank f=C3=BCr die detaillierte Auflistung. Ich gehe die Punkte systema=
+tisch durch und habe dazu folgende Fragen:
+
+1. Wurden die Ordner "Projekt_X" und "Projekt_Y" im Rahmen des geplanten Roll=
+backs bewusst nach \_Migration_Rest verschoben, oder handelt es sich um ein u=
+nerwartetes Ergebnis des Migrationsscripts?
+2. Gibt es einen Hinweis im Logfile, dass die Schreibrechte (G) w=C3=A4hrend =
+des Kopiervorgangs nicht gesetzt wurden? Bitte pr=C3=BCfe, ob dort Fehlermeld=
+ungen zu "chmod" oder "setfacl" auftauchen.
+3. Welche Benutzergruppen ben=C3=B6tigen aktuell Schreibrechte auf die Projek=
+tordner? Wir m=C3=BCssen sicherstellen, dass nach dem Setzen des Schreibschut=
+zes keine notwendigen Prozesse blockiert werden.
+
+Ich bitte dich, mir das ACL-Listing und das Logfile bis sp=C3=A4testens 22.09=
+.2025 zukommen zu lassen, damit wir die Ursache isolieren und die Schreibrech=
+te korrekt setzen k=C3=B6nnen.
+
+Beste Gr=C3=BC=C3=9Fe
+Siegmar Stadelmann
+
+-----Urspr=C3=BCngliche Nachricht-----
+Von: Oliver Winter <o.winter@lb-ingenieure.example>
+Gesendet: 19.09.2025 16:46
+
+> Hallo Siegmund,
+>=20
+> nach dem Go-live von Docuvault am 15.09.2025 habe ich die Projektordner gep=
+r=C3=BCft. Folgende Punkte sind aufgefallen:
+>=20
+> 1. Die erwarteten Ordner "Projekt_X", "Projekt_Y" und "Projekt_Z" sind nich=
+t im Hauptverzeichnis zu finden.
+> 2. In \_Migration_Rest liegen mehrere Unterordner, darunter "Projekt_X_Back=
+up" und "Projekt_Y_Backup".
+> 3. Die Schreibrechte (Attribute G) sind noch nicht schreibgesch=C3=BCtzt, w=
+as unbeabsichtigte =C3=84nderungen zul=C3=A4sst.
+>=20
+> Bitte pr=C3=BCfe, ob die fehlenden Ordner bewusst in den Restordner verscho=
+ben wurden oder ob ein Fehler im Migrationsskript vorliegt. F=C3=BCr die weit=
+ere Analyse ben=C3=B6tige ich:
+> - Die aktuelle Zugriffsberechtigungsliste (ACL) des Hauptverzeichnisses.
+> - Protokoll des Migrationsjobs (Logfile) vom 14./15.09.2025.
+>=20
+> Danke f=C3=BCr die R=C3=BCckmeldung.
+>=20
+> Viele Gr=C3=BC=C3=9Fe
+> Oliver Winter

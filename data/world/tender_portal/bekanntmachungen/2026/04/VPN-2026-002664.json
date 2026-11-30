@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2026-002664",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "29",
+ "publication_date": "2026-04-20",
+ "language": "DEU",
+ "related_notice": "VPN-2025-006902",
+ "buyer": {
+  "org_id": "ORG-M-098",
+  "name": "Stadt Niemünde",
+  "email": "german.jaekel@niemuende.example"
+ },
+ "procedure": {
+  "id": "5fd07cc0-f863-42ab-da24-8a2f5c40db8a",
+  "internal_id": "VgSt-2025-073",
+  "type": "neg-w-call",
+  "type_label": "Verhandlungsverfahren mit Teilnahmewettbewerb"
+ },
+ "contract": {
+  "title": "Vergabe Nr. 2025-15 – Ökostrom für kommunale Einrichtungen in Niemünde",
+  "main_cpv": {
+   "code": "09310000",
+   "label": "Elektrizität"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2026-04-12",
+  "tenders_received": 2,
+  "winner": {
+   "org_id": "ORG-C_OPS-F-T051",
+   "name": "Wolters Handel und Service GmbH & Co. KG",
+   "city": "Oldenbeck",
+   "sme": true
+  },
+  "contract_value": {
+   "amount": 465000,
+   "currency": "EUR"
+  }
+ }
+}

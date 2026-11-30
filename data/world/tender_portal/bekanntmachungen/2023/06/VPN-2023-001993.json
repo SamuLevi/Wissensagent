@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2023-001993",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "29",
+ "publication_date": "2023-06-06",
+ "language": "DEU",
+ "related_notice": "VPN-2023-000654",
+ "buyer": {
+  "org_id": "ORG-M-087",
+  "name": "Stadt Osterrode",
+  "email": "konstanze.gertz@osterrode.example"
+ },
+ "procedure": {
+  "id": "11046d0f-23a8-42a4-9d5a-4368b0bd11db",
+  "internal_id": "VgSt-2023-045",
+  "type": "neg-w-call",
+  "type_label": "Verhandlungsverfahren mit Teilnahmewettbewerb"
+ },
+ "contract": {
+  "title": "Planung Kanalsanierung Osterrode, Bauabschnitt 5 (LPH 5-8)",
+  "main_cpv": {
+   "code": "71322000",
+   "label": "Planung von Ingenieurbauwerken (Tiefbau)"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2023-05-13",
+  "tenders_received": 8,
+  "winner": {
+   "org_id": "ORG-CC-10",
+   "name": "Bauer Kühn Partner Ingenieure",
+   "city": "Hammdorf",
+   "sme": true
+  },
+  "contract_value": {
+   "amount": 422000,
+   "currency": "EUR"
+  }
+ }
+}

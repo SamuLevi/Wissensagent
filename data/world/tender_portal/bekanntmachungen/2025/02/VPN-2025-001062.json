@@ -1,0 +1,127 @@
+{
+ "notice_id": "VPN-2025-001062",
+ "notice_uuid": "891b8985-8bb9-4ee2-e0fc-2ce70a270001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "16",
+ "legal_basis": {
+  "code": "32014L0024",
+  "national": "VgV"
+ },
+ "publication_date": "2025-02-27",
+ "dispatch_date": "2025-02-25",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-066",
+  "name": "Stadt Fellfeld",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Rathausplatz 119a",
+   "postal_code": "41538",
+   "city": "Fellfeld",
+   "nuts": "DEA1",
+   "country": "DEU"
+  },
+  "contact_point": "Zentrale Vergabestelle",
+  "contact_name": "Marvin Oderwald",
+  "email": "m.oderwald@fellfeld.example",
+  "phone": "+49 4188 149797",
+  "url": "https://www.fellfeld.example"
+ },
+ "procedure": {
+  "id": "891b8985-8bb9-4ee2-e0fc-2ce70a272b0f",
+  "internal_id": "Az. 60-165/2025",
+  "type": "open",
+  "type_label": "Offenes Verfahren",
+  "regime": "VgV",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Vergabe 2025-13 – HLF-Fahrzeug, Einsatzbereich Fellfeld",
+  "description": "Ein HLF mit zusätzlicher Wasserversorgung, Lieferfrist bis 31.10.2025.",
+  "nature": "supplies",
+  "main_cpv": {
+   "code": "34144210",
+   "label": "Feuerwehrfahrzeuge"
+  },
+  "additional_cpv": [
+   {
+    "code": "34144511",
+    "label": "Müllsammelfahrzeuge"
+   },
+   {
+    "code": "34144710",
+    "label": "Radlader"
+   }
+  ],
+  "estimated_value": {
+   "amount": 250000,
+   "currency": "EUR"
+  },
+  "place_of_performance": {
+   "town": "Fellfeld",
+   "postal_code": "41538",
+   "nuts": "DEA1",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": {
+    "amount": 250000,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 70
+    },
+    {
+     "type": "quality",
+     "name": "Qualität des Konzepts",
+     "weight": 30
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Fellfeld",
+    "postal_code": "41538",
+    "nuts": "DEA1",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false
+  }
+ ],
+ "deadlines": {
+  "receipt_tenders": "2025-04-02T10:00",
+  "questions": "2025-03-21",
+  "tender_validity_days": 45
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/891b8985-8bb9-4ee2-e0fc-2ce70a272b0f",
+  "languages": [
+   "DEU"
+  ],
+  "form": "elektronisch über die Vergabeplattform"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2025-001062",
+  "restricted": false
+ },
+ "review": {
+  "body": "Vergabekammer Westfalen, Münster"
+ }
+}

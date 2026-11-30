@@ -1,0 +1,131 @@
+{
+ "notice_id": "VPN-2025-002049",
+ "notice_uuid": "ebdae02f-755d-4e4d-ce41-18e02e3c0001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "UVgO"
+ },
+ "publication_date": "2025-04-16",
+ "dispatch_date": "2025-04-15",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-116",
+  "name": "Gemeinde Renlage",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Rathausplatz 18b",
+   "postal_code": "33801",
+   "city": "Renlage",
+   "nuts": "DEA4",
+   "country": "DEU"
+  },
+  "contact_point": "Zentrale Vergabestelle",
+  "contact_name": "Reimund Ring",
+  "email": "reimund.ring@renlage.example",
+  "phone": "+49 5318 464680",
+  "url": "https://www.renlage.example"
+ },
+ "procedure": {
+  "id": "ebdae02f-755d-4e4d-ce41-18e02e3c9344",
+  "internal_id": "V 109/2025",
+  "type": "beschr-tw",
+  "type_label": "Beschränkte Ausschreibung mit Teilnahmewettbewerb",
+  "regime": "UVgO",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Vg-Nr. 2025/03 – Los 3: Hydranten – Erneuerung und Wartung, Ringstraße, Renlage",
+  "description": "Austausch von 45 Hydranten inkl. Prüfungszertifikaten, Ausführungszeitraum von März bis Juni 2025.",
+  "nature": "supplies",
+  "main_cpv": {
+   "code": "38421100",
+   "label": "Wasserzähler"
+  },
+  "additional_cpv": [
+   {
+    "code": "44163000",
+    "label": "Rohre und Zubehör"
+   },
+   {
+    "code": "42131000",
+    "label": "Hähne, Ventile und ähnliche Armaturen"
+   }
+  ],
+  "estimated_value": {
+   "amount": 162000,
+   "currency": "EUR"
+  },
+  "place_of_performance": {
+   "town": "Renlage",
+   "postal_code": "33801",
+   "nuts": "DEA4",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": {
+    "amount": 162000,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 50
+    },
+    {
+     "type": "quality",
+     "name": "Qualifikation des eingesetzten Personals",
+     "weight": 50
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Renlage",
+    "postal_code": "33801",
+    "nuts": "DEA4",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false,
+   "candidates": {
+    "min": 3,
+    "max": 5
+   }
+  }
+ ],
+ "deadlines": {
+  "receipt_requests": "2025-04-28T10:00",
+  "questions": "2025-04-17",
+  "tender_validity_days": 60
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/ebdae02f-755d-4e4d-ce41-18e02e3c9344",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2025-002049",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

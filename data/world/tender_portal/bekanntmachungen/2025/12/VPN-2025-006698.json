@@ -1,0 +1,116 @@
+{
+ "notice_id": "VPN-2025-006698",
+ "notice_uuid": "a5c0e1a8-fe34-4937-e707-3f0cb0620001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "UVgO"
+ },
+ "publication_date": "2025-12-12",
+ "dispatch_date": "2025-12-10",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-U-109",
+  "name": "Gemeindewerke Kettkamp AöR",
+  "legal_type": "pub-undert",
+  "activity": "env",
+  "address": {
+   "street": "Lindenallee 28a",
+   "postal_code": "31867",
+   "city": "Kettkamp",
+   "nuts": "DE92",
+   "country": "DEU"
+  },
+  "contact_point": "Einkauf",
+  "contact_name": "Irmtraud Söding",
+  "email": "irmtraud.soeding@gemeindewerke-kettkamp-aoer.example",
+  "phone": "+49 7949 779032",
+  "url": "https://www.gemeindewerke-kettkamp-aoer.example"
+ },
+ "procedure": {
+  "id": "a5c0e1a8-fe34-4937-e707-3f0cb062ecc8",
+  "internal_id": "WV-2025-145",
+  "type": "beschr-tw",
+  "type_label": "Beschränkte Ausschreibung mit Teilnahmewettbewerb",
+  "regime": "UVgO",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Broschüren für Tourismusinfo – Los 2 – Kettkamp 2025",
+  "description": "Druck und Auflage von 5.000 farbigen Broschüren zur Förderung des Tourismus, Lieferfrist bis 30.06.2025.",
+  "nature": "services",
+  "main_cpv": {
+   "code": "79800000",
+   "label": "Druckereidienste"
+  },
+  "additional_cpv": [
+   {
+    "code": "79810000",
+    "label": "Druckdienste"
+   }
+  ],
+  "estimated_value": null,
+  "place_of_performance": {
+   "town": "Kettkamp",
+   "postal_code": "31867",
+   "nuts": "DE92",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": null,
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 100
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Kettkamp",
+    "postal_code": "31867",
+    "nuts": "DE92",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false,
+   "candidates": {
+    "min": 3,
+    "max": 4
+   }
+  }
+ ],
+ "deadlines": {
+  "receipt_requests": "2026-01-05T11:30",
+  "questions": "2025-12-29",
+  "tender_validity_days": 30
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/a5c0e1a8-fe34-4937-e707-3f0cb062ecc8",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2025-006698",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

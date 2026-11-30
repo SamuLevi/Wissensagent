@@ -1,0 +1,122 @@
+{
+ "notice_id": "VPN-2026-003269",
+ "notice_uuid": "257e3078-98d3-48f1-ae2f-7dd9f2020001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "VOB/A"
+ },
+ "publication_date": "2026-05-11",
+ "dispatch_date": "2026-05-09",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-007",
+  "name": "Stadt Brunstadt",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Am Wasserwerk 117",
+   "postal_code": "45475",
+   "city": "Brunstadt",
+   "nuts": "DEA1",
+   "country": "DEU"
+  },
+  "contact_point": "Zentrale Vergabestelle",
+  "contact_name": "Ferdi Patberg",
+  "email": "ferdi.patberg@brunstadt.example",
+  "phone": "+49 6365 40154",
+  "url": "https://www.brunstadt.example"
+ },
+ "procedure": {
+  "id": "257e3078-98d3-48f1-ae2f-7dd9f20219b6",
+  "internal_id": "66.3-2026-0160",
+  "type": "oeff",
+  "type_label": "Öffentliche Ausschreibung",
+  "regime": "VOB/A",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Gebäudetechnik-Bauleistungen – KITA Brunstadt – Los 2 – Vg-2026-22",
+  "description": "Komplette Sanitär- und Heizungsinstallation, 250 m², Ausführungszeitraum 01.09.–31.10.2026.",
+  "nature": "works",
+  "main_cpv": {
+   "code": "45330000",
+   "label": "Klempner- und Installationsarbeiten"
+  },
+  "additional_cpv": [
+   {
+    "code": "45331000",
+    "label": "Installation von Heizungs-, Lüftungs- und Klimaanlagen"
+   },
+   {
+    "code": "45332000",
+    "label": "Wasser- und Abwasserinstallationsarbeiten"
+   }
+  ],
+  "estimated_value": {
+   "amount": 380000,
+   "currency": "EUR"
+  },
+  "place_of_performance": {
+   "town": "Brunstadt",
+   "postal_code": "45475",
+   "nuts": "DEA1",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": {
+    "amount": 355000,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 100
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Brunstadt",
+    "postal_code": "45475",
+    "nuts": "DEA1",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false
+  }
+ ],
+ "deadlines": {
+  "receipt_tenders": "2026-05-20T11:00",
+  "questions": "2026-05-11",
+  "tender_validity_days": 45
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/257e3078-98d3-48f1-ae2f-7dd9f20219b6",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2026-003269",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

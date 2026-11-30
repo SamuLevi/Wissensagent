@@ -1,0 +1,47 @@
+Message-ID: <8d007e6cd6f68eec.c-kb-m-000727@lb-ingenieure.example>
+Date: Thu, 13 Jul 2023 16:59:00 +0200
+From: =?utf-8?q?J=C3=B6rg-Peter?= Wirth <j.wirth@lb-ingenieure.example>
+To: Betti Hellwig <b.hellwig@kreis-bergisch-oberland.example>
+Subject: AW: Aktenzeichen 66.46-979/23: =?utf-8?q?R=C3=BCckfrage?= zum
+ Genehmigungsantrag =?utf-8?q?f=C3=BCr_Projekt_LB-23-018_Wasserwerk_Ert?=
+ =?utf-8?q?=C3=BCchtigung?= Hollensiek
+In-Reply-To: <d48f3a7dab395b33.c-kb-m-000726@kreis-bergisch-oberland.example>
+References: <d48f3a7dab395b33.c-kb-m-000726@kreis-bergisch-oberland.example>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hallo Betti,
+
+ich habe deine R=C3=BCckfrage gepr=C3=BCft und f=C3=BCge hier die relevanten =
+Log-Ausz=C3=BCge sowie ein kurzes Python-Snippet ein, das die Simulation mit =
+den aktuellen Vorgaben reproduziert:
+
+```python
+import pandas as pd
+from hydro_model import simulate
+
+data =3D pd.read_csv('messwerte_2022.csv')
+result =3D simulate(data, compliance=3D'LB-2023')
+print(result.head())
+```
+
+Die Log-Datei (siehe Anhang) zeigt, dass alle Messwerte vom 01.01.2022 bis 31=
+.12.2022 verarbeitet wurden und die Modellparameter an die landesspezifischen=
+ Umweltstandards angepasst sind. Dar=C3=BCber hinaus best=C3=A4tigt das Ergeb=
+nis, dass die geplanten Ma=C3=9Fnahmen den wasserrechtlichen Vorgaben des Kre=
+ises entsprechen.
+
+Falls noch weitere Details ben=C3=B6tigt werden, melde dich gern.
+
+Viele Gr=C3=BC=C3=9Fe
+J=C3=B6rg-Peter Wirth
+
+--=20
+J=C3=B6rg-Peter Wirth
+Projektingenieur
+L=C3=BCtkemeier + Brandes Ingenieurgesellschaft mbH
+Am Leineufer 17, 30159 Hannover
+Tel. +49 511 338620-31
+j.wirth@lb-ingenieure.example
+www.lb-ingenieure.example

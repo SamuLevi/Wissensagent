@@ -1,0 +1,118 @@
+{
+ "notice_id": "VPN-2024-004483",
+ "notice_uuid": "0d61138d-d87e-47ea-89e1-1493a4cb0001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "16",
+ "legal_basis": {
+  "code": "32014L0024",
+  "national": "VgV"
+ },
+ "publication_date": "2024-09-12",
+ "dispatch_date": "2024-09-10",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-U-044",
+  "name": "Gemeindewerke Hammstedt AöR",
+  "legal_type": "pub-undert",
+  "activity": "env",
+  "address": {
+   "street": "Robert-Bosch-Straße 71b",
+   "postal_code": "31629",
+   "city": "Hammstedt",
+   "nuts": "DE92",
+   "country": "DEU"
+  },
+  "contact_point": "Einkauf",
+  "contact_name": "Kordula Scholz",
+  "email": "kordula.scholz@gemeindewerke-hammstedt-aoer.example",
+  "phone": "+49 8561 981131",
+  "url": "https://www.gemeindewerke-hammstedt-aoer.example"
+ },
+ "procedure": {
+  "id": "0d61138d-d87e-47ea-89e1-1493a4cbe95e",
+  "internal_id": "V 59/2024",
+  "type": "open",
+  "type_label": "Offenes Verfahren",
+  "regime": "VgV",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Catering – Los O – Sportfest-Catering – Hammstedt – 2024/24",
+  "description": "Versorgung von Sportveranstaltungen mit energiereichen Snacks, Getränken und kühlen Erfrischungen, 8 Tage im Jahr, inkl. Logistik.",
+  "nature": "services",
+  "main_cpv": {
+   "code": "55524000",
+   "label": "Verpflegung von Schulen"
+  },
+  "additional_cpv": [
+   {
+    "code": "55523100",
+    "label": "Verpflegung von Schulen und Kitas"
+   }
+  ],
+  "estimated_value": {
+   "amount": 591000,
+   "currency": "EUR"
+  },
+  "place_of_performance": {
+   "town": "Hammstedt",
+   "postal_code": "31629",
+   "nuts": "DE92",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": {
+    "amount": 591000,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 100
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Hammstedt",
+    "postal_code": "31629",
+    "nuts": "DE92",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false
+  }
+ ],
+ "deadlines": {
+  "receipt_tenders": "2024-09-27T14:30",
+  "questions": "2024-09-19",
+  "tender_validity_days": 90
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/0d61138d-d87e-47ea-89e1-1493a4cbe95e",
+  "languages": [
+   "DEU"
+  ],
+  "form": "elektronisch über die Vergabeplattform"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2024-004483",
+  "restricted": false
+ },
+ "review": {
+  "body": "Vergabekammer Niedersachsen, Lüneburg"
+ }
+}

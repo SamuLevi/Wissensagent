@@ -1,0 +1,113 @@
+{
+ "notice_id": "VPN-2025-004352",
+ "notice_uuid": "1d5c28db-27a4-4aa1-8e0f-6b582f0d0001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "VOB/A"
+ },
+ "publication_date": "2025-08-11",
+ "dispatch_date": "2025-08-10",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-001",
+  "name": "Stadt Brunsmühlen",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "An der Pumpstation 65a",
+   "postal_code": "37355",
+   "city": "Brunsmühlen",
+   "nuts": "DE91",
+   "country": "DEU"
+  },
+  "contact_point": "Zentrale Vergabestelle",
+  "contact_name": "Alexandra Sölzer",
+  "email": "a.soelzer@brunsmuehlen.example",
+  "phone": "+49 3817 901936",
+  "url": "https://www.brunsmuehlen.example"
+ },
+ "procedure": {
+  "id": "1d5c28db-27a4-4aa1-8e0f-6b582f0d342b",
+  "internal_id": "VgSt-2025-112",
+  "type": "oeff",
+  "type_label": "Öffentliche Ausschreibung",
+  "regime": "VOB/A",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Radweg-Erweiterung „Rücker Straße“ Los 2 – Vg-Nr. 2025-080 – Brunsmühlen",
+  "description": "Aufstockung des bestehenden Radwegs um 1,5 km, neue Asphaltlage, Markierungen und Regenwasserableitung, Start 10.02.2025.",
+  "nature": "works",
+  "main_cpv": {
+   "code": "45233120",
+   "label": "Straßenbauarbeiten"
+  },
+  "additional_cpv": [],
+  "estimated_value": {
+   "amount": 343000,
+   "currency": "EUR"
+  },
+  "place_of_performance": {
+   "town": "Brunsmühlen",
+   "postal_code": "37355",
+   "nuts": "DE91",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": {
+    "amount": 343000,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 100
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Brunsmühlen",
+    "postal_code": "37355",
+    "nuts": "DE91",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false
+  }
+ ],
+ "deadlines": {
+  "receipt_tenders": "2025-08-28T12:00",
+  "questions": "2025-08-22",
+  "tender_validity_days": 30
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/1d5c28db-27a4-4aa1-8e0f-6b582f0d342b",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2025-004352",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

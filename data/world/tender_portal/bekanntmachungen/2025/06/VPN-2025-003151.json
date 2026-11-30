@@ -1,0 +1,136 @@
+{
+ "notice_id": "VPN-2025-003151",
+ "notice_uuid": "791de268-51fb-47a8-addc-a29f95590001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "UVgO"
+ },
+ "publication_date": "2025-06-10",
+ "dispatch_date": "2025-06-09",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-U-121",
+  "name": "Stadtwerke Dernborn GmbH",
+  "legal_type": "pub-undert",
+  "activity": "env",
+  "address": {
+   "street": "Bahnhofstraße 60",
+   "postal_code": "38489",
+   "city": "Dernborn",
+   "nuts": "DE91",
+   "country": "DEU"
+  },
+  "contact_point": "Einkauf",
+  "contact_name": "Marco Putz",
+  "email": "marco.putz@stadtwerke-dernborn.example",
+  "phone": "+49 6725 719052",
+  "url": "https://www.stadtwerke-dernborn.example"
+ },
+ "procedure": {
+  "id": "791de268-51fb-47a8-addc-a29f9559e549",
+  "internal_id": "ZV25247",
+  "type": "oeff",
+  "type_label": "Öffentliche Ausschreibung",
+  "regime": "UVgO",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Regenrückhaltung An der Aue – Objektplanung LPH 2-8",
+  "description": "Gegenstand: Objektplanung Ingenieurbauwerke und Freianlagen für Regenrückhaltung und Regenwasserbehandlung. Leistungsphasen 2-8 HOAI; beauftragt werden zunächst die LPH 2-5, weitere Leistungsphasen stufenweise. Geplanter Leistungsbeginn: 10/2025.",
+  "nature": "services",
+  "main_cpv": {
+   "code": "71322000",
+   "label": "Planung von Ingenieurbauwerken (Tiefbau)"
+  },
+  "additional_cpv": [],
+  "estimated_value": null,
+  "place_of_performance": {
+   "town": "Dernborn",
+   "postal_code": "38489",
+   "nuts": "DE91",
+   "country": "DEU"
+  },
+  "duration": {
+   "start": "2025-10-07",
+   "months": 30
+  }
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": null,
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Honorar",
+     "weight": 40
+    },
+    {
+     "type": "quality",
+     "name": "Qualifikation und Erfahrung des Projektteams",
+     "weight": 35
+    },
+    {
+     "type": "quality",
+     "name": "Konzept zur Termin- und Kostensicherheit",
+     "weight": 25
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eintragung in das Berufs- oder Handelsregister bzw. Nachweis der Berufszulassung; Eigenerklärung zu Ausschlussgründen nach §§ 123, 124 GWB."
+    },
+    {
+     "type": "ef-stand",
+     "description": "Wirtschaftliche Leistungsfähigkeit: Umsatz mit vergleichbaren Leistungen (netto) im Durchschnitt der letzten drei abgeschlossenen Geschäftsjahre mindestens 250.000 €."
+    },
+    {
+     "type": "ef-stand",
+     "description": "Berufshaftpflichtversicherung mit Deckungssummen von mindestens 2.000.000 € für Personenschäden und 2.000.000 € für sonstige Schäden (Sach- und Vermögensschäden), mindestens zweifach maximiert pro Versicherungsjahr. Liegt die Deckung derzeit niedriger, genügt die Erklärung eines Versicherers, im Auftragsfall eine entsprechende Versicherung abzuschließen."
+    },
+    {
+     "type": "tp-abil",
+     "description": "Projektleitung mit mindestens 15 Jahren Berufserfahrung im Bereich der Regenwasserbewirtschaftung (Lebenslauf)."
+    },
+    {
+     "type": "tp-abil",
+     "description": "Projektleitung: Mitglied einer Ingenieurkammer als Beratende/r Ingenieur/in."
+    }
+   ],
+   "place_of_performance": {
+    "town": "Dernborn",
+    "postal_code": "38489",
+    "nuts": "DE91",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false
+  }
+ ],
+ "deadlines": {
+  "receipt_tenders": "2025-07-08T12:00",
+  "questions": "2025-06-27",
+  "tender_validity_days": 45
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/791de268-51fb-47a8-addc-a29f9559e549",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2025-003151",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

@@ -1,0 +1,119 @@
+{
+ "notice_id": "VPN-2026-006459",
+ "notice_uuid": "cfeaab2e-428a-4f04-bd50-f068e8380001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "16",
+ "legal_basis": {
+  "code": "32014L0024",
+  "national": "VgV"
+ },
+ "publication_date": "2026-09-10",
+ "dispatch_date": "2026-09-08",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-129",
+  "name": "Stadt Frieingen",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Werkstraße 20",
+   "postal_code": "48480",
+   "city": "Frieingen",
+   "nuts": "DEA3",
+   "country": "DEU"
+  },
+  "contact_point": "Zentrale Vergabestelle",
+  "contact_name": "Miroslav Wähner",
+  "email": "miroslav.waehner@frieingen.example",
+  "phone": "+49 5716 167967",
+  "url": "https://www.frieingen.example"
+ },
+ "procedure": {
+  "id": "cfeaab2e-428a-4f04-bd50-f068e8385a5c",
+  "internal_id": "66.4-2026-0007",
+  "type": "open",
+  "type_label": "Offenes Verfahren",
+  "regime": "VgV",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Vg-Nr. 2026/10 – Los 6: Absperrarmaturen – Kupfer, Lärchenweg, Frieingen",
+  "description": "Beschaffung von 150 Kupfer-Absperrventilen (DN 25) mit CE-Kennzeichnung, Lieferung bis 15.11.2026.",
+  "nature": "supplies",
+  "main_cpv": {
+   "code": "38421100",
+   "label": "Wasserzähler"
+  },
+  "additional_cpv": [],
+  "estimated_value": {
+   "amount": 560000,
+   "currency": "EUR"
+  },
+  "place_of_performance": {
+   "town": "Frieingen",
+   "postal_code": "48480",
+   "nuts": "DEA3",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": {
+    "amount": 560000,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 50
+    },
+    {
+     "type": "quality",
+     "name": "Lieferzeit und Service",
+     "weight": 50
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Frieingen",
+    "postal_code": "48480",
+    "nuts": "DEA3",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false
+  }
+ ],
+ "deadlines": {
+  "receipt_tenders": "2026-10-21T12:00",
+  "questions": "2026-10-15",
+  "tender_validity_days": 90
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/cfeaab2e-428a-4f04-bd50-f068e8385a5c",
+  "languages": [
+   "DEU"
+  ],
+  "form": "elektronisch über die Vergabeplattform"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2026-006459",
+  "restricted": false
+ },
+ "review": {
+  "body": "Vergabekammer Westfalen, Münster"
+ },
+ "additional_information": "Es gelten die vergaberechtlichen Vorschriften in der Fassung des Vergabebeschleunigungsgesetzes (in Kraft seit 01.07.2026). Zur Eignung sind zunächst Eigenerklärungen vorzulegen; Nachweise werden nur von dem Bieter angefordert, der für den Zuschlag vorgesehen ist."
+}

@@ -1,0 +1,118 @@
+{
+ "notice_id": "VPN-2026-003683",
+ "notice_uuid": "eeae3f3f-9971-4b3b-da9d-d13c3efa0001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "VOB/A"
+ },
+ "publication_date": "2026-05-26",
+ "dispatch_date": "2026-05-24",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-131",
+  "name": "Gemeinde Lütingen",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Mühlenweg 133a",
+   "postal_code": "44285",
+   "city": "Lütingen",
+   "nuts": "DEA5",
+   "country": "DEU"
+  },
+  "contact_point": "Zentrale Vergabestelle",
+  "contact_name": "Cornelius Käster",
+  "email": "c.kaester@luetingen.example",
+  "phone": "+49 2025 329516",
+  "url": "https://www.luetingen.example"
+ },
+ "procedure": {
+  "id": "eeae3f3f-9971-4b3b-da9d-d13c3efacb76",
+  "internal_id": "WV-2026-78",
+  "type": "oeff",
+  "type_label": "Öffentliche Ausschreibung",
+  "regime": "VOB/A",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Rohbau Feuerwehrgerätehaus Lütingen – Vg. 2026/058, Los I",
+  "description": "Errichtung des Rohbaus eines neuen Gerätehauses, 1 200 m³ Beton, 8 000 m² Geschossfläche, Bauzeit 12 Monate.",
+  "nature": "works",
+  "main_cpv": {
+   "code": "45210000",
+   "label": "Bauleistungen im Hochbau"
+  },
+  "additional_cpv": [
+   {
+    "code": "45442100",
+    "label": "Anstricharbeiten"
+   }
+  ],
+  "estimated_value": {
+   "amount": 71400,
+   "currency": "EUR"
+  },
+  "place_of_performance": {
+   "town": "Lütingen",
+   "postal_code": "44285",
+   "nuts": "DEA5",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": {
+    "amount": 71400,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 100
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Lütingen",
+    "postal_code": "44285",
+    "nuts": "DEA5",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false
+  }
+ ],
+ "deadlines": {
+  "receipt_tenders": "2026-06-16T12:00",
+  "questions": "2026-06-08",
+  "tender_validity_days": 90
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/eeae3f3f-9971-4b3b-da9d-d13c3efacb76",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2026-003683",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

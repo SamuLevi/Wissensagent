@@ -1,0 +1,35 @@
+Message-ID: <7b5816da7a06f4d9.c-mw-001242@lb-ingenieure.example>
+Date: Thu, 12 Mar 2026 16:22:00 +0100
+From: Carolina =?utf-8?q?H=C3=A4nel?= <c.haenel@lb-ingenieure.example>
+To: Friedrich-Wilhelm Adolph <f.adolph@lb-ingenieure.example>
+Subject: Neuer Auftrag LB-26-013: Transportleitung Neubau Oldensen
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hi Friedrich-Wilhelm,
+
+ich habe gerade den Auftrag LB-26-013 im System angelegt =E2=80=93 Transportl=
+eitung Neubau Oldensen f=C3=BCr die Stadtwerke Oldensen GmbH. Projektleitung =
+liegt bei Mohamed Beckmann.
+
+```json
+{
+  "project_id": "LB-26-013",
+  "client": "Stadtwerke Oldensen GmbH",
+  "status": "new",
+  "lead": "Mohamed Beckmann"
+}
+```
+
+Bitte pr=C3=BCfe die initialen CAD-Daten und f=C3=BCge sie in das zentrale Gi=
+t-Repo (`git@repo:luektemeier/oldensen_transport.git`).
+
+Log-Auszug vom System:
+```
+2026-03-12 08:15:32 INFO  Auftrag erstellt
+2026-03-12 08:15:35 DEBUG Validierung abgeschlossen
+```
+
+Danke & viele Gr=C3=BC=C3=9Fe
+Carolina

@@ -1,0 +1,47 @@
+Message-ID: <2d45371f5c9e330f.b-m-sup-01650@stadtwerke-dernborn.example>
+Date: Fri, 05 Sep 2025 09:29:18 +0200
+From: Augusta Etzold <augusta.etzold@stadtwerke-dernborn.example>
+To: Wartio Support <support@wartio.example>
+Subject: Issue: Time Entries Missing After Day End in Wartio App
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hi Support Team,
+
+We are experiencing a critical issue where time entries stop recording after =
+the day ends.
+
+- Tenant URL: sw-dernborn.app.wartio.example
+- App Version: 3.4.3
+- Device/OS: iPhone running iOS 17.5
+- Number affected: 4 users
+
+Steps to reproduce:
+1. Open Wartio app (App 3.4.3) on iPhone iOS 17.5.
+2. Log in as a user in the sw-dernborn tenant.
+3. Create a time entry at 23:45.
+4. Wait until the next day (00:00) and attempt to edit or create a new entry.
+5. Observe that the app throws an error and the previous entry is not saved.
+
+Expected: Time entries should persist across days and allow editing.
+Actual: Entries after midnight are lost; app shows =E2=80=9CUnexpected error=
+=E2=80=9D.
+
+Log excerpt:
+```
+2025-09-05 23:55:12.001  INFO  Session started for user 123
+2025-09-05 23:56:01.234  INFO  Time entry created: 2025-09-05 23:45
+2025-09-06 00:01:05.678  ERROR  Time entry persistence failed: DB timeout
+2025-09-06 00:01:05.679  INFO  User 123 attempted to edit entry 987
+2025-09-06 00:01:05.680  WARN  Session terminated unexpectedly
+```
+
+Please investigate ASAP.
+
+Thanks,
+
+Augusta Etzold
+Wartio-Administratorin
+Stadtwerke Dernborn GmbH
++49 6725 719084

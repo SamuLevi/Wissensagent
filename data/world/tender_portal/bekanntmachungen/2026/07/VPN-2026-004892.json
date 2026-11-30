@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2026-004892",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "29",
+ "publication_date": "2026-07-08",
+ "language": "DEU",
+ "related_notice": "VPN-2026-001459",
+ "buyer": {
+  "org_id": "ORG-M-127",
+  "name": "Stadt Lüthagen",
+  "email": "abbas.harloff@luethagen.example"
+ },
+ "procedure": {
+  "id": "96488f94-dd2f-441b-9917-e30f3c9df747",
+  "internal_id": "VgSt-2026-178",
+  "type": "neg-w-call",
+  "type_label": "Verhandlungsverfahren mit Teilnahmewettbewerb"
+ },
+ "contract": {
+  "title": "Aufbereitung Enthärtung Lüthagen",
+  "main_cpv": {
+   "code": "71322000",
+   "label": "Planung von Ingenieurbauwerken (Tiefbau)"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2026-06-13",
+  "tenders_received": 9,
+  "winner": {
+   "org_id": "ORG-C",
+   "name": "Lütkemeier + Brandes Ingenieurgesellschaft mbH",
+   "city": "Hannover",
+   "sme": true
+  },
+  "contract_value": {
+   "amount": 424600.0,
+   "currency": "EUR"
+  }
+ }
+}

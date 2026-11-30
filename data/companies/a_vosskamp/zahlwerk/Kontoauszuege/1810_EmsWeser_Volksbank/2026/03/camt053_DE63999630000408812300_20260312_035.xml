@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Document xmlns="urn:iso:std:iso:20022:tech:xsd:camt.053.001.08" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+<BkToCstmrStmt>
+<GrpHdr><MsgId>999630002026031200035</MsgId><CreDtTm>2026-03-12T21:47:00+01:00</CreDtTm></GrpHdr>
+<Stmt><Id>202600035</Id><ElctrncSeqNb>35</ElctrncSeqNb><CreDtTm>2026-03-12T21:47:00+01:00</CreDtTm>
+<FrToDt><FrDtTm>2026-03-12T00:00:00+01:00</FrDtTm><ToDtTm>2026-03-12T23:59:59+01:00</ToDtTm></FrToDt>
+<Acct><Id><IBAN>DE63999630000408812300</IBAN></Id><Ccy>EUR</Ccy><Ownr><Nm>Voßkamp Pumpenwerk GmbH &amp; Co. KG</Nm></Ownr><Svcr><FinInstnId><BICFI>EWVBDE3MXXX</BICFI><Nm>Ems-Weser Volksbank eG</Nm></FinInstnId></Svcr></Acct>
+<Bal><Tp><CdOrPrtry><Cd>PRCD</Cd></CdOrPrtry></Tp><Amt Ccy="EUR">442249.78</Amt><CdtDbtInd>CRDT</CdtDbtInd><Dt><Dt>2026-03-11</Dt></Dt></Bal>
+<Bal><Tp><CdOrPrtry><Cd>CLBD</Cd></CdOrPrtry></Tp><Amt Ccy="EUR">460718.98</Amt><CdtDbtInd>CRDT</CdtDbtInd><Dt><Dt>2026-03-12</Dt></Dt></Bal>
+<TxsSummry><TtlNtries><NbOfNtries>1</NbOfNtries></TtlNtries></TxsSummry>
+<Ntry><Amt Ccy="EUR">18469.20</Amt><CdtDbtInd>CRDT</CdtDbtInd><Sts><Cd>BOOK</Cd></Sts><BookgDt><Dt>2026-03-12</Dt></BookgDt><ValDt><Dt>2026-03-12</Dt></ValDt><AcctSvcrRef>260312400001</AcctSvcrRef><BkTxCd><Domn><Cd>PMNT</Cd><Fmly><Cd>RCDT</Cd><SubFmlyCd>ESCT</SubFmlyCd></Fmly></Domn><Prtry><Cd>NTRF+166+00931</Cd><Issr>DK</Issr></Prtry></BkTxCd>
+<NtryDtls><TxDtls><Refs><EndToEndId>PAY9258265009</EndToEndId></Refs><Amt Ccy="EUR">18469.20</Amt><CdtDbtInd>CRDT</CdtDbtInd><RltdPties><Dbtr><Pty><Nm>Stadtwerke Frieingen GmbH</Nm></Pty></Dbtr><DbtrAcct><Id><IBAN>DE17999360008279173537</IBAN></Id></DbtrAcct></RltdPties><RltdAgts><DbtrAgt><FinInstnId><BICFI>RRKBDE3DXXX</BICFI></FinInstnId></DbtrAgt></RltdAgts><RmtInf><Ustrd>Kd 10484 RE26-10903</Ustrd></RmtInf></TxDtls></NtryDtls>
+<AddtlNtryInf>GUTSCHR. UEBERWEISUNG</AddtlNtryInf></Ntry>
+</Stmt>
+</BkToCstmrStmt>
+</Document>

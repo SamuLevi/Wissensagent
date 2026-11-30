@@ -1,0 +1,117 @@
+{
+ "notice_id": "VPN-2025-003811",
+ "notice_uuid": "1132d4d3-f8be-4d9b-ee1f-c910d76a0001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "UVgO"
+ },
+ "publication_date": "2025-07-10",
+ "dispatch_date": "2025-07-08",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-099",
+  "name": "Stadt Eschburg",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Werkstraße 45a",
+   "postal_code": "32255",
+   "city": "Eschburg",
+   "nuts": "DEA4",
+   "country": "DEU"
+  },
+  "contact_point": "Zentrale Vergabestelle",
+  "contact_name": "Marisa Neuschäfer",
+  "email": "marisa.neuschaefer@eschburg.example",
+  "phone": "+49 3320 224236",
+  "url": "https://www.eschburg.example"
+ },
+ "procedure": {
+  "id": "1132d4d3-f8be-4d9b-ee1f-c910d76acb41",
+  "internal_id": "66.3-2025-0208",
+  "type": "oeff",
+  "type_label": "Öffentliche Ausschreibung",
+  "regime": "UVgO",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Abfallsammlung Straße Linden – Vergabe 2025-13 – Eschburg",
+  "description": "Wöchentliche Abholung von Rest- und Bioabfall entlang der Lindenstraße in Eschburg für das gesamte Jahr 2025.",
+  "nature": "services",
+  "main_cpv": {
+   "code": "90511000",
+   "label": "Abfuhr von Siedlungsabfällen"
+  },
+  "additional_cpv": [
+   {
+    "code": "90512000",
+    "label": "Abfalltransport"
+   }
+  ],
+  "estimated_value": null,
+  "place_of_performance": {
+   "town": "Eschburg",
+   "postal_code": "32255",
+   "nuts": "DEA4",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": null,
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 60
+    },
+    {
+     "type": "quality",
+     "name": "Nachhaltigkeit",
+     "weight": 40
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Eschburg",
+    "postal_code": "32255",
+    "nuts": "DEA4",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false
+  }
+ ],
+ "deadlines": {
+  "receipt_tenders": "2025-08-04T12:30",
+  "questions": "2025-07-25",
+  "tender_validity_days": 45
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/1132d4d3-f8be-4d9b-ee1f-c910d76acb41",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2025-003811",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

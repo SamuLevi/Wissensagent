@@ -1,0 +1,117 @@
+{
+ "notice_id": "VPN-2024-002037",
+ "notice_uuid": "f10ea834-e093-434b-fd8d-5fe849ca0001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "UVgO"
+ },
+ "publication_date": "2024-04-23",
+ "dispatch_date": "2024-04-20",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-141",
+  "name": "Gemeinde Tierode",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Siemensring 14",
+   "postal_code": "46397",
+   "city": "Tierode",
+   "nuts": "DEA3",
+   "country": "DEU"
+  },
+  "contact_point": "Zentrale Vergabestelle",
+  "contact_name": "Selim Gutknecht",
+  "email": "selim.gutknecht@tierode.example",
+  "phone": "+49 6163 564187",
+  "url": "https://www.tierode.example"
+ },
+ "procedure": {
+  "id": "f10ea834-e093-434b-fd8d-5fe849cabc87",
+  "internal_id": "Az. 60-013/2024",
+  "type": "oeff",
+  "type_label": "Öffentliche Ausschreibung",
+  "regime": "UVgO",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Kantinenbewirtschaftung – Los D – Gesamtschule Tierode – Auftrags-ID 2024-09",
+  "description": "Betrieb einer Selbstbedienungs-Kantine mit vegetarischen und veganen Optionen, 300 Mitarbeiter- und Schüler*innen, Vertragsdauer 36 Monate.",
+  "nature": "services",
+  "main_cpv": {
+   "code": "55524000",
+   "label": "Verpflegung von Schulen"
+  },
+  "additional_cpv": [
+   {
+    "code": "55523100",
+    "label": "Verpflegung von Schulen und Kitas"
+   }
+  ],
+  "estimated_value": null,
+  "place_of_performance": {
+   "town": "Tierode",
+   "postal_code": "46397",
+   "nuts": "DEA3",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": null,
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 50
+    },
+    {
+     "type": "quality",
+     "name": "Lieferzeit und Service",
+     "weight": 50
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Tierode",
+    "postal_code": "46397",
+    "nuts": "DEA3",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false
+  }
+ ],
+ "deadlines": {
+  "receipt_tenders": "2024-05-13T11:00",
+  "questions": "2024-05-03",
+  "tender_validity_days": 60
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/f10ea834-e093-434b-fd8d-5fe849cabc87",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2024-002037",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

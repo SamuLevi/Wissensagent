@@ -1,0 +1,118 @@
+{
+ "notice_id": "VPN-2024-001959",
+ "notice_uuid": "4bc772c3-0430-4739-ffaf-7d4cbd400001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "16",
+ "legal_basis": {
+  "code": "32014L0024",
+  "national": "VgV"
+ },
+ "publication_date": "2024-04-19",
+ "dispatch_date": "2024-04-18",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-004",
+  "name": "Gemeinde Trebstedt",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Marktplatz 44",
+   "postal_code": "21709",
+   "city": "Trebstedt",
+   "nuts": "DE93",
+   "country": "DEU"
+  },
+  "contact_point": "Bauamt, Sachgebiet Tiefbau",
+  "contact_name": "Kurt Fröhlich",
+  "email": "k.froehlich@trebstedt.example",
+  "phone": "+49 9284 362664",
+  "url": "https://www.trebstedt.example"
+ },
+ "procedure": {
+  "id": "4bc772c3-0430-4739-ffaf-7d4cbd40afb3",
+  "internal_id": "66.1-2024-0112",
+  "type": "open",
+  "type_label": "Offenes Verfahren",
+  "regime": "VgV",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Auftrag 2024-02 – Unterhaltsreinigung Grundschule Trebstedt – Los A",
+  "description": "Unterhaltsreinigung von Klassenräumen, Fluren und Mensa der Grundschule Trebstedt für das Schuljahr 2024/2025, ca. 1.800 m², 5-mal wöchentlich.",
+  "nature": "services",
+  "main_cpv": {
+   "code": "90911200",
+   "label": "Gebäudereinigung"
+  },
+  "additional_cpv": [
+   {
+    "code": "90911300",
+    "label": "Fensterreinigung"
+   }
+  ],
+  "estimated_value": {
+   "amount": 257000,
+   "currency": "EUR"
+  },
+  "place_of_performance": {
+   "town": "Trebstedt",
+   "postal_code": "21709",
+   "nuts": "DE93",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": {
+    "amount": 257000,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 100
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Trebstedt",
+    "postal_code": "21709",
+    "nuts": "DE93",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false
+  }
+ ],
+ "deadlines": {
+  "receipt_tenders": "2024-05-24T11:00",
+  "questions": "2024-05-17",
+  "tender_validity_days": 60
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/4bc772c3-0430-4739-ffaf-7d4cbd40afb3",
+  "languages": [
+   "DEU"
+  ],
+  "form": "elektronisch über die Vergabeplattform"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2024-001959",
+  "restricted": false
+ },
+ "review": {
+  "body": "Vergabekammer Niedersachsen, Lüneburg"
+ }
+}

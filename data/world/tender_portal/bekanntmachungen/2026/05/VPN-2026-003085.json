@@ -1,0 +1,123 @@
+{
+ "notice_id": "VPN-2026-003085",
+ "notice_uuid": "e36a4127-111d-4cd3-9637-bd4237950001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "16",
+ "legal_basis": {
+  "code": "32014L0024",
+  "national": "VgV"
+ },
+ "publication_date": "2026-05-05",
+ "dispatch_date": "2026-05-04",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-129",
+  "name": "Stadt Frieingen",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Werkstraße 20",
+   "postal_code": "48480",
+   "city": "Frieingen",
+   "nuts": "DEA3",
+   "country": "DEU"
+  },
+  "contact_point": "Zentrale Vergabestelle",
+  "contact_name": "Miroslav Wähner",
+  "email": "miroslav.waehner@frieingen.example",
+  "phone": "+49 5716 167967",
+  "url": "https://www.frieingen.example"
+ },
+ "procedure": {
+  "id": "e36a4127-111d-4cd3-9637-bd423795fce7",
+  "internal_id": "66.2-2026-0256",
+  "type": "open",
+  "type_label": "Offenes Verfahren",
+  "regime": "VgV",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Baumkontrolle – Industriegebiet Frieingen – Los 2 – 2026-11",
+  "description": "Inspektion von 95 Baumbeständen, Erfassung von Schadensbildern, Erstellung von Sanierungsplänen, Abschlussbericht bis 31.12.2026.",
+  "nature": "services",
+  "main_cpv": {
+   "code": "77310000",
+   "label": "Pflanz- und Pflegearbeiten an Grünflächen"
+  },
+  "additional_cpv": [
+   {
+    "code": "77211500",
+    "label": "Baumpflege"
+   }
+  ],
+  "estimated_value": {
+   "amount": 218000,
+   "currency": "EUR"
+  },
+  "place_of_performance": {
+   "town": "Frieingen",
+   "postal_code": "48480",
+   "nuts": "DEA3",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": {
+    "amount": 218000,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 60
+    },
+    {
+     "type": "quality",
+     "name": "Qualifikation des eingesetzten Personals",
+     "weight": 40
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Frieingen",
+    "postal_code": "48480",
+    "nuts": "DEA3",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false
+  }
+ ],
+ "deadlines": {
+  "receipt_tenders": "2026-06-05T12:00",
+  "questions": "2026-05-27",
+  "tender_validity_days": 30
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/e36a4127-111d-4cd3-9637-bd423795fce7",
+  "languages": [
+   "DEU"
+  ],
+  "form": "elektronisch über die Vergabeplattform"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2026-003085",
+  "restricted": false
+ },
+ "review": {
+  "body": "Vergabekammer Westfalen, Münster"
+ }
+}

@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2023-002018",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "29",
+ "publication_date": "2023-06-07",
+ "language": "DEU",
+ "related_notice": "VPN-2023-000934",
+ "buyer": {
+  "org_id": "ORG-U-108",
+  "name": "Stadtwerke Frieberg GmbH",
+  "email": "therese.hoelzenbecher@stadtwerke-frieberg.example"
+ },
+ "procedure": {
+  "id": "5c8906b9-5c00-433b-aa34-1b7ec3a89e67",
+  "internal_id": "V 87/2023",
+  "type": "open",
+  "type_label": "Offenes Verfahren"
+ },
+ "contract": {
+  "title": "Auftrag 2023-217 – Glasreinigung Rathaus Frieberg",
+  "main_cpv": {
+   "code": "90911200",
+   "label": "Gebäudereinigung"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2023-05-16",
+  "tenders_received": 8,
+  "winner": {
+   "org_id": "ORG-C_OPS-F-T087",
+   "name": "Fricke Gebäudeservice KG",
+   "city": "Frieberg",
+   "sme": true
+  },
+  "contract_value": {
+   "amount": 297000,
+   "currency": "EUR"
+  }
+ }
+}

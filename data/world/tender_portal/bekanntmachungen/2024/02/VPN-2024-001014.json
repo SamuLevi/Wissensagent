@@ -1,0 +1,122 @@
+{
+ "notice_id": "VPN-2024-001014",
+ "notice_uuid": "e96f9591-baf3-4b2b-9b4f-e3fc70400001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "UVgO"
+ },
+ "publication_date": "2024-02-29",
+ "dispatch_date": "2024-02-28",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-008",
+  "name": "Stadt Ullborn",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Hauptstraße 90",
+   "postal_code": "94312",
+   "city": "Ullborn",
+   "nuts": "DE22",
+   "country": "DEU"
+  },
+  "contact_point": "Zentrale Vergabestelle",
+  "contact_name": "Heinz-Joachim Drewes",
+  "email": "heinz-joachim.drewes@ullborn.example",
+  "phone": "+49 3698 742523",
+  "url": "https://www.ullborn.example"
+ },
+ "procedure": {
+  "id": "e96f9591-baf3-4b2b-9b4f-e3fc70402e86",
+  "internal_id": "WV-2024-240",
+  "type": "verh-tw",
+  "type_label": "Verhandlungsvergabe mit Teilnahmewettbewerb",
+  "regime": "UVgO",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "HOAI-Tragwerksplanung Nr. 01/2024 – Los 1 – Schulgebäude am Hauptweg – Ullborn",
+  "description": "Planung von Tragwerken für das neue Schulgebäude inklusive Statik, Bemessung und Bauüberwachung. Ausführungszeitraum: 01.2025–12.2026.",
+  "nature": "services",
+  "main_cpv": {
+   "code": "71327000",
+   "label": "Tragwerksplanung"
+  },
+  "additional_cpv": [],
+  "estimated_value": {
+   "amount": 39800,
+   "currency": "EUR"
+  },
+  "place_of_performance": {
+   "town": "Ullborn",
+   "postal_code": "94312",
+   "nuts": "DE22",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": {
+    "amount": 39800,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 50
+    },
+    {
+     "type": "quality",
+     "name": "Lieferzeit und Service",
+     "weight": 50
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Ullborn",
+    "postal_code": "94312",
+    "nuts": "DE22",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false,
+   "candidates": {
+    "min": 3,
+    "max": 6
+   }
+  }
+ ],
+ "deadlines": {
+  "receipt_requests": "2024-03-15T10:30",
+  "questions": "2024-03-05",
+  "tender_validity_days": 45
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/e96f9591-baf3-4b2b-9b4f-e3fc70402e86",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2024-001014",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

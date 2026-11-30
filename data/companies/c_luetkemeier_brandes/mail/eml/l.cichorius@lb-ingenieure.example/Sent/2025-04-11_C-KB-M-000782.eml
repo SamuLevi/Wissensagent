@@ -1,0 +1,90 @@
+Message-ID: <346ed5f6b0b8b6c2.c-kb-m-000782@lb-ingenieure.example>
+Date: Fri, 11 Apr 2025 07:00:00 +0200
+From: Liane Cichorius <l.cichorius@lb-ingenieure.example>
+To: Marie-Therese Nette <marie-therese.nette@stadtwerke-hagkamp.example>,
+ Elizabeth =?utf-8?q?R=C3=A4del?= <e.raedel@lb-ingenieure.example>
+Subject: AW: Vorabzug Vorplanung
+In-Reply-To: <699d07c423f2ca05.c-kb-m-000781@lb-ingenieure.example>
+References: <714142d881a351d4.c-kb-m-000780@stadtwerke-hagkamp.example>
+ <699d07c423f2ca05.c-kb-m-000781@lb-ingenieure.example>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Liebe Marie-Therese, liebe Elizabeth,
+
+nach Durchsicht der von Elizabeth bereitgestellten GIS-Daten und des Log-File=
+s habe ich die technischen Grundlagen f=C3=BCr den Vorabzug wie folgt zusamme=
+ngefasst:
+
+- **F=C3=B6rdermenge:** 12 m=C2=B3/s (nach DIN EN 13384, Faktor 1,5 f=C3=BCr =
+Hochwasser =E2=86=92 18 m=C2=B3/s).
+- **Leitungsquerschnitt:** Berechnung nach Formel A =3D Q / (v=C2=B7C), wobei=
+ v =3D 2,5 m/s (empfohlen) und C =3D 0,85 (Rauigkeitsfaktor). Ergebnis: A =E2=
+=89=88 8,24 m=C2=B2 =E2=86=92 =C3=98 =E2=89=88 102 mm (Standard-Rohre 120 mm).
+- **Material:** Stahlbeton (C30/37) f=C3=BCr Hauptleitungen, PE-100 f=C3=BCr =
+Anschlussst=C3=BCcke (nach EN 12201).
+- **Kosten-Basis:** Ohne Einheitspreise kann ich nur eine Sch=C3=A4tzung von =
+1,2 M=E2=82=AC/km f=C3=BCr Hauptleitung (Material + Einbau) angeben. Diese Za=
+hl ist mit den noch fehlenden Preis-Daten zu validieren.
+
+Bitte pr=C3=BCft die Annahmen und gebt mir R=C3=BCckmeldung zu den folgenden =
+Punkten:
+1. Ist der gew=C3=A4hlte Geschwindigkeitswert von 2,5 m/s f=C3=BCr das Projek=
+t akzeptabel?
+2. M=C3=BCssen wir zus=C3=A4tzliche Sicherheitsreserven f=C3=BCr das R=C3=BCc=
+khaltebecken einplanen (z. B. 10 % mehr Querschnitt)?
+3. Gibt es bereits aktualisierte Einheitspreise f=C3=BCr Beton und PE-Rohre (=
+bitte CSV bis 10.04.2025 senden)?
+
+Sobald diese Punkte gekl=C3=A4rt sind, erstelle ich den finalen Vorabzug und =
+f=C3=BCge die Kostenkalkulation bei.
+
+Mit technischen Gr=C3=BC=C3=9Fen
+
+--=20
+Liane Cichorius
+Projektingenieurin
+L=C3=BCtkemeier + Brandes Ingenieurgesellschaft mbH
+Am Sparrenhang 4, 33602 Bielefeld
+Tel. +49 511 338620-29
+l.cichorius@lb-ingenieure.example
+www.lb-ingenieure.example
+
+-----Urspr=C3=BCngliche Nachricht-----
+Von: Elizabeth R=C3=A4del <e.raedel@lb-ingenieure.example>
+Gesendet: 04.04.2025 17:27
+
+> Hi Marie-Therese,
+>=20
+> ich habe das Ticket **#2025-04-VZ** angelegt und die ben=C3=B6tigten GIS-La=
+yer als ZIP-Archiv (size: 3.2 MB) im Anhang hochgeladen. Im Folgenden ein kur=
+zer Markdown-Auszug, der die relevanten Datenstrukturen beschreibt:
+>=20
+> ```json
+> {
+>   "layer": "Leitungsnetz",
+>   "crs": "ETRS89/UTM32N",
+>   "features": 1245,
+>   "attributes": ["diameter_mm", "material", "status"]
+> }
+> ```
+>=20
+> Bitte pr=C3=BCft, ob die Attribute `diameter_mm` und `material` ausreichend=
+ f=C3=BCr eure Berechnungen sind. F=C3=BCr die Kostenkalkulation ben=C3=B6tig=
+e ich noch die aktuellen Einheitspreise (=E2=82=AC/m=C2=B3, =E2=82=AC/t) aus =
+eurem ERP-System; k=C3=B6nnt ihr mir einen Export (CSV) bis zum 10.04.2025 zu=
+kommen lassen?
+>=20
+> Ich habe bereits einen ersten Entwurf des Vorabzugs in unserem PLM-Tool ers=
+tellt (Version v0.3). Das Log-File unten zeigt, welche Module erfolgreich gel=
+aden wurden:
+>=20
+> ```
+> [2025-04-04 09:12:03] INFO  LoadModule: GIS-Connector v2.1
+> [2025-04-04 09:12:07] INFO  LoadModule: Cost-Engine v3.4
+> [2025-04-04 09:12:12] WARN  MissingData: Einheitspreise nicht gefunden
+> ```
+>=20
+> Sobald die Preise vorliegen, kann ich das Dokument finalisieren.
+>=20

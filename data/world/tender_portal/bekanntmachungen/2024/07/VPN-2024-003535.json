@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2024-003535",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "29",
+ "publication_date": "2024-07-16",
+ "language": "DEU",
+ "related_notice": "VPN-2024-001906",
+ "buyer": {
+  "org_id": "ORG-M-082",
+  "name": "Gemeinde Elsrode",
+  "email": "ernest.neureuther@elsrode.example"
+ },
+ "procedure": {
+  "id": "a4400642-2113-4f74-be44-b6aff926dc28",
+  "internal_id": "V 257/2024",
+  "type": "neg-w-call",
+  "type_label": "Verhandlungsverfahren mit Teilnahmewettbewerb"
+ },
+ "contract": {
+  "title": "Sperrmüll-Entsorgung – Los F – Neubaugebiet – Elsrode",
+  "main_cpv": {
+   "code": "90511000",
+   "label": "Abfuhr von Siedlungsabfällen"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2024-07-05",
+  "tenders_received": 10,
+  "winner": {
+   "org_id": "ORG-C_OPS-F-T488",
+   "name": "Pieper Entsorgung KG",
+   "city": "Elsrode",
+   "sme": true
+  },
+  "contract_value": {
+   "amount": 257000,
+   "currency": "EUR"
+  }
+ }
+}

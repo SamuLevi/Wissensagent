@@ -1,0 +1,123 @@
+{
+ "notice_id": "VPN-2024-001718",
+ "notice_uuid": "aa04bbd5-3838-425e-d8a8-e0dcd1880001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "16",
+ "legal_basis": {
+  "code": "32014L0024",
+  "national": "VgV"
+ },
+ "publication_date": "2024-04-08",
+ "dispatch_date": "2024-04-06",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-127",
+  "name": "Stadt Lüthagen",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Lindenallee 112",
+   "postal_code": "44782",
+   "city": "Lüthagen",
+   "nuts": "DEA5",
+   "country": "DEU"
+  },
+  "contact_point": "Bauamt, Sachgebiet Tiefbau",
+  "contact_name": "Abbas Harloff",
+  "email": "abbas.harloff@luethagen.example",
+  "phone": "+49 8255 392016",
+  "url": "https://www.luethagen.example"
+ },
+ "procedure": {
+  "id": "aa04bbd5-3838-425e-d8a8-e0dcd1886a56",
+  "internal_id": "VgSt-2024-104",
+  "type": "open",
+  "type_label": "Offenes Verfahren",
+  "regime": "VgV",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Auftrag 2024-17 – Gebäudereinigung KITA Lüthagen – Los 3A",
+  "description": "Unterhaltsreinigung von Gruppenräumen, Sanitär und Küchen der KITA Lüthagen für das Kalenderjahr 2024, 3-mal wöchentlich, 1.300 m².",
+  "nature": "services",
+  "main_cpv": {
+   "code": "90911200",
+   "label": "Gebäudereinigung"
+  },
+  "additional_cpv": [
+   {
+    "code": "90911300",
+    "label": "Fensterreinigung"
+   }
+  ],
+  "estimated_value": {
+   "amount": 270000,
+   "currency": "EUR"
+  },
+  "place_of_performance": {
+   "town": "Lüthagen",
+   "postal_code": "44782",
+   "nuts": "DEA5",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": {
+    "amount": 270000,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 50
+    },
+    {
+     "type": "quality",
+     "name": "Qualität des Konzepts",
+     "weight": 50
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Lüthagen",
+    "postal_code": "44782",
+    "nuts": "DEA5",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false
+  }
+ ],
+ "deadlines": {
+  "receipt_tenders": "2024-05-23T12:30",
+  "questions": "2024-05-16",
+  "tender_validity_days": 45
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/aa04bbd5-3838-425e-d8a8-e0dcd1886a56",
+  "languages": [
+   "DEU"
+  ],
+  "form": "elektronisch über die Vergabeplattform"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2024-001718",
+  "restricted": false
+ },
+ "review": {
+  "body": "Vergabekammer Westfalen, Münster"
+ }
+}

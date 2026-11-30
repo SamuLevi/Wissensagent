@@ -1,0 +1,118 @@
+{
+ "notice_id": "VPN-2026-001362",
+ "notice_uuid": "d13584b8-1269-44d6-b83e-cc6ef68d0001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "UVgO"
+ },
+ "publication_date": "2026-02-26",
+ "dispatch_date": "2026-02-24",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-130",
+  "name": "Stadt Langborn",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Schulstraße 68",
+   "postal_code": "31867",
+   "city": "Langborn",
+   "nuts": "DE92",
+   "country": "DEU"
+  },
+  "contact_point": "Zentrale Vergabestelle",
+  "contact_name": "Lucia Hettner",
+  "email": "l.hettner@langborn.example",
+  "phone": "+49 4349 816937",
+  "url": "https://www.langborn.example"
+ },
+ "procedure": {
+  "id": "d13584b8-1269-44d6-b83e-cc6ef68d2eff",
+  "internal_id": "VgSt-2026-119",
+  "type": "oeff",
+  "type_label": "Öffentliche Ausschreibung",
+  "regime": "UVgO",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Kantinenbewirtschaftung – Fachhochschule Langborn, Los 3 (2026/011)",
+  "description": "Betrieb einer Mensa mit 1 200 Sitzplätzen, Bereitstellung von Tagesgerichten, vegetarisch/vegan, 12-Monatsvertrag ab 01.10.2026.",
+  "nature": "services",
+  "main_cpv": {
+   "code": "55524000",
+   "label": "Verpflegung von Schulen"
+  },
+  "additional_cpv": [
+   {
+    "code": "55523100",
+    "label": "Verpflegung von Schulen und Kitas"
+   }
+  ],
+  "estimated_value": {
+   "amount": 98500,
+   "currency": "EUR"
+  },
+  "place_of_performance": {
+   "town": "Langborn",
+   "postal_code": "31867",
+   "nuts": "DE92",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": {
+    "amount": 98500,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 100
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Langborn",
+    "postal_code": "31867",
+    "nuts": "DE92",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false
+  }
+ ],
+ "deadlines": {
+  "receipt_tenders": "2026-03-16T11:00",
+  "questions": "2026-03-06",
+  "tender_validity_days": 30
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/d13584b8-1269-44d6-b83e-cc6ef68d2eff",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2026-001362",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

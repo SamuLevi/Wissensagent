@@ -1,0 +1,118 @@
+{
+ "notice_id": "VPN-2023-001843",
+ "notice_uuid": "0e112b62-174c-4742-9816-cbf95f3f0001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "16",
+ "legal_basis": {
+  "code": "32014L0024",
+  "national": "VgV"
+ },
+ "publication_date": "2023-05-25",
+ "dispatch_date": "2023-05-22",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-099",
+  "name": "Stadt Eschburg",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Werkstraße 45a",
+   "postal_code": "32255",
+   "city": "Eschburg",
+   "nuts": "DEA4",
+   "country": "DEU"
+  },
+  "contact_point": "Zentrale Vergabestelle",
+  "contact_name": "Marisa Neuschäfer",
+  "email": "marisa.neuschaefer@eschburg.example",
+  "phone": "+49 3320 224236",
+  "url": "https://www.eschburg.example"
+ },
+ "procedure": {
+  "id": "0e112b62-174c-4742-9816-cbf95f3f85fd",
+  "internal_id": "66.2-2023-0240",
+  "type": "open",
+  "type_label": "Offenes Verfahren",
+  "regime": "VgV",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Los 3 – Glasreinigung Sporthalle Eschburg – Vergabe 2023-03",
+  "description": "Glasreinigung von Tribünen- und Fensterflächen (ca. 450 m²) der Sporthalle Eschburg im Zeitraum 2023 bis 2024, halbjährlich.",
+  "nature": "services",
+  "main_cpv": {
+   "code": "90911200",
+   "label": "Gebäudereinigung"
+  },
+  "additional_cpv": [
+   {
+    "code": "90911300",
+    "label": "Fensterreinigung"
+   }
+  ],
+  "estimated_value": {
+   "amount": 510000,
+   "currency": "EUR"
+  },
+  "place_of_performance": {
+   "town": "Eschburg",
+   "postal_code": "32255",
+   "nuts": "DEA4",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": {
+    "amount": 510000,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 100
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Eschburg",
+    "postal_code": "32255",
+    "nuts": "DEA4",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false
+  }
+ ],
+ "deadlines": {
+  "receipt_tenders": "2023-07-03T10:00",
+  "questions": "2023-06-23",
+  "tender_validity_days": 90
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/0e112b62-174c-4742-9816-cbf95f3f85fd",
+  "languages": [
+   "DEU"
+  ],
+  "form": "elektronisch über die Vergabeplattform"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2023-001843",
+  "restricted": false
+ },
+ "review": {
+  "body": "Vergabekammer Westfalen, Münster"
+ }
+}

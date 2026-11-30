@@ -1,0 +1,127 @@
+{
+ "notice_id": "VPN-2024-005760",
+ "notice_uuid": "f95fb3e8-4c5d-4f21-95d9-85bc1ec20001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "UVgO"
+ },
+ "publication_date": "2024-11-20",
+ "dispatch_date": "2024-11-17",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-074",
+  "name": "Stadt Oldensen",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Borsigstraße 58",
+   "postal_code": "27419",
+   "city": "Oldensen",
+   "nuts": "DE93",
+   "country": "DEU"
+  },
+  "contact_point": "Bauamt, Sachgebiet Tiefbau",
+  "contact_name": "Cilli Eimer",
+  "email": "cilli.eimer@oldensen.example",
+  "phone": "+49 7701 388735",
+  "url": "https://www.oldensen.example"
+ },
+ "procedure": {
+  "id": "f95fb3e8-4c5d-4f21-95d9-85bc1ec21f3f",
+  "internal_id": "V 254/2024",
+  "type": "beschr-tw",
+  "type_label": "Beschränkte Ausschreibung mit Teilnahmewettbewerb",
+  "regime": "UVgO",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Lüftungs- und Klimaplan – Schule Oldensen – VN-2024-21, Los 5",
+  "description": "Entwurf eines Lüftungs- und Klimasystems nach aktuellen Umweltstandards.",
+  "nature": "services",
+  "main_cpv": {
+   "code": "71321000",
+   "label": "Technische Planungsleistungen für maschinen- und elektrotechnische Gebäudeanlagen"
+  },
+  "additional_cpv": [
+   {
+    "code": "71321200",
+    "label": "Planung von Heizungsanlagen"
+   }
+  ],
+  "estimated_value": {
+   "amount": 62100,
+   "currency": "EUR"
+  },
+  "place_of_performance": {
+   "town": "Oldensen",
+   "postal_code": "27419",
+   "nuts": "DE93",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": {
+    "amount": 62100,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 60
+    },
+    {
+     "type": "quality",
+     "name": "Qualifikation des eingesetzten Personals",
+     "weight": 40
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Oldensen",
+    "postal_code": "27419",
+    "nuts": "DE93",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false,
+   "candidates": {
+    "min": 3,
+    "max": 3
+   }
+  }
+ ],
+ "deadlines": {
+  "receipt_requests": "2024-12-03T12:00",
+  "questions": "2024-11-25",
+  "tender_validity_days": 45
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/f95fb3e8-4c5d-4f21-95d9-85bc1ec21f3f",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2024-005760",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

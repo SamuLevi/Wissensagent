@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2023-001436",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "29",
+ "publication_date": "2023-04-27",
+ "language": "DEU",
+ "related_notice": "VPN-2023-000459",
+ "buyer": {
+  "org_id": "ORG-U-109",
+  "name": "Gemeindewerke Kettkamp AöR",
+  "email": "irmtraud.soeding@gemeindewerke-kettkamp-aoer.example"
+ },
+ "procedure": {
+  "id": "629d6760-eb3c-48a8-f14b-1146d9f45cb8",
+  "internal_id": "WV-2023-227",
+  "type": "neg-w-call",
+  "type_label": "Verhandlungsverfahren mit Teilnahmewettbewerb"
+ },
+ "contract": {
+  "title": "Kita-Verpflegung Los 1 – Mittagessen für Kindertagesstätte Kettkamp (2024/004)",
+  "main_cpv": {
+   "code": "55524000",
+   "label": "Verpflegung von Schulen"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2023-04-18",
+  "tenders_received": 6,
+  "winner": {
+   "org_id": "ORG-C_OPS-F-T041",
+   "name": "Kröger Catering AG",
+   "city": "Kettkamp",
+   "sme": true
+  },
+  "contract_value": {
+   "amount": 548000,
+   "currency": "EUR"
+  }
+ }
+}

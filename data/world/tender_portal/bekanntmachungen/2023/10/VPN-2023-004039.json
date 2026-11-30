@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2023-004039",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "E4",
+ "publication_date": "2023-10-19",
+ "language": "DEU",
+ "related_notice": "VPN-2023-002410",
+ "buyer": {
+  "org_id": "ORG-U-007",
+  "name": "Stadtwerke Brunstadt GmbH",
+  "email": "a.mielcarek@stadtwerke-brunstadt.example"
+ },
+ "procedure": {
+  "id": "702e17f2-f867-4d8a-e05b-3f679ca1a0de",
+  "internal_id": "Az. 60-176/2023",
+  "type": "oeff",
+  "type_label": "Öffentliche Ausschreibung"
+ },
+ "contract": {
+  "title": "Vergabe Nr. 2023-06 – Netzwerkbetreuung – Fachbereich Soziales Brunstadt",
+  "main_cpv": {
+   "code": "72000000",
+   "label": "IT-Dienste"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2023-09-24",
+  "tenders_received": 2,
+  "winner": {
+   "org_id": "ORG-C_OPS-F-T202",
+   "name": "Wittkopp IT-Service AG",
+   "city": "Brunstadt",
+   "sme": true
+  },
+  "contract_value": {
+   "amount": 28800,
+   "currency": "EUR"
+  }
+ }
+}

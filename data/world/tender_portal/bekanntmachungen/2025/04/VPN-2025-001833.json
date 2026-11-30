@@ -1,0 +1,123 @@
+{
+ "notice_id": "VPN-2025-001833",
+ "notice_uuid": "24ba2ca1-7643-441d-f153-4421ee7a0001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "16",
+ "legal_basis": {
+  "code": "32014L0024",
+  "national": "VgV"
+ },
+ "publication_date": "2025-04-04",
+ "dispatch_date": "2025-04-01",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-028",
+  "name": "Gemeinde Oldenbeck",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Schulstraße 115a",
+   "postal_code": "27386",
+   "city": "Oldenbeck",
+   "nuts": "DE93",
+   "country": "DEU"
+  },
+  "contact_point": "Zentrale Vergabestelle",
+  "contact_name": "Hans-Gerd Löffler",
+  "email": "hans-gerd.loeffler@oldenbeck.example",
+  "phone": "+49 2249 366064",
+  "url": "https://www.oldenbeck.example"
+ },
+ "procedure": {
+  "id": "24ba2ca1-7643-441d-f153-4421ee7aa4fc",
+  "internal_id": "V 169/2025",
+  "type": "open",
+  "type_label": "Offenes Verfahren",
+  "regime": "VgV",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Los 4 – Rechenzentrumsbetrieb – Backup-Lösungen Oldenbeck",
+  "description": "Implementierung und Betrieb einer automatisierten Backup-Strategie für alle städtischen Server mit 7-Tage-Retention.",
+  "nature": "services",
+  "main_cpv": {
+   "code": "72000000",
+   "label": "IT-Dienste"
+  },
+  "additional_cpv": [
+   {
+    "code": "72222300",
+    "label": "IT-Dienstleistungen"
+   }
+  ],
+  "estimated_value": {
+   "amount": 888000,
+   "currency": "EUR"
+  },
+  "place_of_performance": {
+   "town": "Oldenbeck",
+   "postal_code": "27386",
+   "nuts": "DE93",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": {
+    "amount": 888000,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 60
+    },
+    {
+     "type": "quality",
+     "name": "Lieferzeit und Service",
+     "weight": 40
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Oldenbeck",
+    "postal_code": "27386",
+    "nuts": "DE93",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false
+  }
+ ],
+ "deadlines": {
+  "receipt_tenders": "2025-04-22T11:30",
+  "questions": "2025-04-15",
+  "tender_validity_days": 90
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/24ba2ca1-7643-441d-f153-4421ee7aa4fc",
+  "languages": [
+   "DEU"
+  ],
+  "form": "elektronisch über die Vergabeplattform"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2025-001833",
+  "restricted": false
+ },
+ "review": {
+  "body": "Vergabekammer Niedersachsen, Lüneburg"
+ }
+}

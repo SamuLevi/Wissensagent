@@ -1,0 +1,122 @@
+{
+ "notice_id": "VPN-2025-006580",
+ "notice_uuid": "b27b746e-826e-4f0b-db70-5a1489ca0001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "UVgO"
+ },
+ "publication_date": "2025-12-08",
+ "dispatch_date": "2025-12-06",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-044",
+  "name": "Gemeinde Hammstedt",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Kirchstraße 79",
+   "postal_code": "31629",
+   "city": "Hammstedt",
+   "nuts": "DE92",
+   "country": "DEU"
+  },
+  "contact_point": "Zentrale Vergabestelle",
+  "contact_name": "Hassan Rogner",
+  "email": "h.rogner@hammstedt.example",
+  "phone": "+49 3412 879329",
+  "url": "https://www.hammstedt.example"
+ },
+ "procedure": {
+  "id": "b27b746e-826e-4f0b-db70-5a1489caee95",
+  "internal_id": "VgSt-2025-131",
+  "type": "verh-tw",
+  "type_label": "Verhandlungsvergabe mit Teilnahmewettbewerb",
+  "regime": "UVgO",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Vergabe 2025/001 – Tragwerksplanung Hauptgebäude Straße A, Los 1",
+  "description": "Erstellung von statischen Berechnungen und Ausführungsplänen für das neue Rathaus in Hammstedt. Ausführungszeitraum: 01.01.2025 bis 31.12.2025.",
+  "nature": "services",
+  "main_cpv": {
+   "code": "71327000",
+   "label": "Tragwerksplanung"
+  },
+  "additional_cpv": [],
+  "estimated_value": {
+   "amount": 57400,
+   "currency": "EUR"
+  },
+  "place_of_performance": {
+   "town": "Hammstedt",
+   "postal_code": "31629",
+   "nuts": "DE92",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": {
+    "amount": 57400,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 60
+    },
+    {
+     "type": "quality",
+     "name": "Qualität des Konzepts",
+     "weight": 40
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Hammstedt",
+    "postal_code": "31629",
+    "nuts": "DE92",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false,
+   "candidates": {
+    "min": 3,
+    "max": 5
+   }
+  }
+ ],
+ "deadlines": {
+  "receipt_requests": "2025-12-29T10:00",
+  "questions": "2025-12-22",
+  "tender_validity_days": 45
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/b27b746e-826e-4f0b-db70-5a1489caee95",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2025-006580",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

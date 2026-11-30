@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2026-005642",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "E4",
+ "publication_date": "2026-08-07",
+ "language": "DEU",
+ "related_notice": "VPN-2026-002050",
+ "buyer": {
+  "org_id": "ORG-M-140",
+  "name": "Gemeinde Fellmünde",
+  "email": "diethelm.heinz@fellmuende.example"
+ },
+ "procedure": {
+  "id": "9ecaf1c0-2151-4b83-b63a-9bfaec7f956e",
+  "internal_id": "2026/167-V",
+  "type": "verh-tw",
+  "type_label": "Verhandlungsvergabe mit Teilnahmewettbewerb"
+ },
+ "contract": {
+  "title": "Bauabsteckung – Brückenbau Fellmünde – Los D",
+  "main_cpv": {
+   "code": "71355000",
+   "label": "Vermessungsarbeiten"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2026-07-23",
+  "tenders_received": 12,
+  "winner": {
+   "org_id": "ORG-C_OPS-F-T1268",
+   "name": "Meinert Vermessung GmbH & Co. KG",
+   "city": "Fellmünde",
+   "sme": true
+  },
+  "contract_value": {
+   "amount": 20100,
+   "currency": "EUR"
+  }
+ }
+}

@@ -1,0 +1,119 @@
+{
+ "notice_id": "VPN-2026-005923",
+ "notice_uuid": "34c2ae90-47b8-404a-f688-a54f58f50001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "VOB/A"
+ },
+ "publication_date": "2026-08-19",
+ "dispatch_date": "2026-08-17",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-034",
+  "name": "Stadt Eschhorst",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Uferstraße 66a",
+   "postal_code": "29614",
+   "city": "Eschhorst",
+   "nuts": "DE93",
+   "country": "DEU"
+  },
+  "contact_point": "Bauamt, Sachgebiet Tiefbau",
+  "contact_name": "Yasmin Hethur",
+  "email": "yasmin.hethur@eschhorst.example",
+  "phone": "+49 9225 326037",
+  "url": "https://www.eschhorst.example"
+ },
+ "procedure": {
+  "id": "34c2ae90-47b8-404a-f688-a54f58f5dce8",
+  "internal_id": "VgSt-2026-182",
+  "type": "oeff",
+  "type_label": "Öffentliche Ausschreibung",
+  "regime": "VOB/A",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Ausschreibung 2026-06/009 – Gehweg \"Poststraße\" Modernisierung Los III",
+  "description": "Erneuerung von 1,8 km Gehweg, inkl. Barrierefreiheit, Beleuchtung und Oberflächenmarkierung, Ausführung 01.06.–31. August 2027.",
+  "nature": "works",
+  "main_cpv": {
+   "code": "45233120",
+   "label": "Straßenbauarbeiten"
+  },
+  "additional_cpv": [
+   {
+    "code": "45233140",
+    "label": "Straßenarbeiten"
+   }
+  ],
+  "estimated_value": {
+   "amount": 1510000,
+   "currency": "EUR"
+  },
+  "place_of_performance": {
+   "town": "Eschhorst",
+   "postal_code": "29614",
+   "nuts": "DE93",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": {
+    "amount": 1510000,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 100
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Eschhorst",
+    "postal_code": "29614",
+    "nuts": "DE93",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false
+  }
+ ],
+ "deadlines": {
+  "receipt_tenders": "2026-09-14T12:00",
+  "questions": "2026-09-07",
+  "tender_validity_days": 60
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/34c2ae90-47b8-404a-f688-a54f58f5dce8",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2026-005923",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ },
+ "additional_information": "Es gelten die vergaberechtlichen Vorschriften in der Fassung des Vergabebeschleunigungsgesetzes (in Kraft seit 01.07.2026). Zur Eignung sind zunächst Eigenerklärungen vorzulegen; Nachweise werden nur von dem Bieter angefordert, der für den Zuschlag vorgesehen ist."
+}

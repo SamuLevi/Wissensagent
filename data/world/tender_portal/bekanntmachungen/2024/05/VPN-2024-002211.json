@@ -1,0 +1,107 @@
+{
+ "notice_id": "VPN-2024-002211",
+ "notice_uuid": "cb78f1c1-8326-43c9-d71b-f8df1e900001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "16",
+ "legal_basis": {
+  "code": "32014L0024",
+  "national": "VgV"
+ },
+ "publication_date": "2024-05-03",
+ "dispatch_date": "2024-04-30",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-U-094",
+  "name": "Stadtwerke Holllage GmbH",
+  "legal_type": "pub-undert",
+  "activity": "env",
+  "address": {
+   "street": "Kirchstraße 18a",
+   "postal_code": "38379",
+   "city": "Holllage",
+   "nuts": "DE91",
+   "country": "DEU"
+  },
+  "contact_point": "Einkauf",
+  "contact_name": "Gotthard Hentschel",
+  "email": "gotthard.hentschel@stadtwerke-holllage.example",
+  "phone": "+49 8603 496752",
+  "url": "https://www.stadtwerke-holllage.example"
+ },
+ "procedure": {
+  "id": "cb78f1c1-8326-43c9-d71b-f8df1e90df05",
+  "internal_id": "WV-2024-218",
+  "type": "open",
+  "type_label": "Offenes Verfahren",
+  "regime": "VgV",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Abfall-Service 2024-13 – Wohnungsbau Holllage Ost",
+  "description": "Einrichtung von Sammelstellen für Rest- und Bioabfall, wöchentliche Leerung, Projektzeitraum 01.03.–31.12. 2024.",
+  "nature": "services",
+  "main_cpv": {
+   "code": "90511000",
+   "label": "Abfuhr von Siedlungsabfällen"
+  },
+  "additional_cpv": [],
+  "estimated_value": null,
+  "place_of_performance": {
+   "town": "Holllage",
+   "postal_code": "38379",
+   "nuts": "DE91",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": null,
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 100
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Holllage",
+    "postal_code": "38379",
+    "nuts": "DE91",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false
+  }
+ ],
+ "deadlines": {
+  "receipt_tenders": "2024-06-17T10:30",
+  "questions": "2024-06-07",
+  "tender_validity_days": 60
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/cb78f1c1-8326-43c9-d71b-f8df1e90df05",
+  "languages": [
+   "DEU"
+  ],
+  "form": "elektronisch über die Vergabeplattform"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2024-002211",
+  "restricted": false
+ },
+ "review": {
+  "body": "Vergabekammer Niedersachsen, Lüneburg"
+ }
+}

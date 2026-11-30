@@ -1,0 +1,146 @@
+{
+ "notice_id": "VPN-2024-003699",
+ "notice_uuid": "13d75d04-bc89-49d3-de80-1a741d0e0001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "Sektorenauftraggeber (unterschwellig)"
+ },
+ "publication_date": "2024-07-25",
+ "dispatch_date": "2024-07-24",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-U-018",
+  "name": "Gemeindewerke Marwald AöR",
+  "legal_type": "pub-undert",
+  "activity": "water",
+  "address": {
+   "street": "Siemensring 57",
+   "postal_code": "04095",
+   "city": "Marwald",
+   "nuts": "DED5",
+   "country": "DEU"
+  },
+  "contact_point": "Leitung Wasserversorgung",
+  "contact_name": "Regina Peukert",
+  "email": "r.peukert@gemeindewerke-marwald-aoer.example",
+  "phone": "+49 7348 98247",
+  "url": "https://www.gemeindewerke-marwald-aoer.example"
+ },
+ "procedure": {
+  "id": "13d75d04-bc89-49d3-de80-1a741d0e6fda",
+  "internal_id": "VgSt-2024-227",
+  "type": "sekt-neg",
+  "type_label": "Verhandlungsverfahren mit Teilnahmewettbewerb (Sektorenauftraggeber, unterhalb EU-Schwellenwert)",
+  "regime": "Sektorenauftraggeber (unterschwellig)",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Wasserversorgungskonzept Marwald 2024",
+  "description": "Gegenstand: Analyse Bestand und Bedarf, Prognose bis 2040/2050, Resilienz- und Variantenbetrachtung der Trinkwasserversorgung. Geplanter Leistungsbeginn: 10/2024.",
+  "nature": "services",
+  "main_cpv": {
+   "code": "71800000",
+   "label": "Beratung im Bereich Wasserversorgung und Abfallentsorgung"
+  },
+  "additional_cpv": [],
+  "estimated_value": {
+   "amount": 46900,
+   "currency": "EUR"
+  },
+  "place_of_performance": {
+   "town": "Marwald",
+   "postal_code": "04095",
+   "nuts": "DED5",
+   "country": "DEU"
+  },
+  "duration": {
+   "start": "2024-10-24",
+   "months": 12
+  }
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": {
+    "amount": 46900,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Honorar",
+     "weight": 60
+    },
+    {
+     "type": "quality",
+     "name": "Konzept zur Termin- und Kostensicherheit",
+     "weight": 35
+    },
+    {
+     "type": "quality",
+     "name": "Qualifikation und Erfahrung des Projektteams",
+     "weight": 5
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eintragung in das Berufs- oder Handelsregister bzw. Nachweis der Berufszulassung; Eigenerklärung zu Ausschlussgründen nach §§ 123, 124 GWB."
+    },
+    {
+     "type": "ef-stand",
+     "description": "Berufshaftpflichtversicherung mit Deckungssummen von mindestens 2.000.000 € für Personenschäden und 1.000.000 € für sonstige Schäden (Sach- und Vermögensschäden), mindestens zweifach maximiert pro Versicherungsjahr. Nachzuweisen ist eine bestehende Versicherung durch aktuelle Versicherungsbestätigung; Absichtserklärungen werden nicht anerkannt."
+    },
+    {
+     "type": "tp-abil",
+     "description": "Technische Leistungsfähigkeit: mindestens 2 vergleichbare Referenz(en) „Planungen in der Trinkwasserversorgung“, deren Leistungen innerhalb der letzten 3 Jahre vor Ablauf der Bewerbungsfrist abgeschlossen wurden (Referenzblatt mit Ansprechpartner des Auftraggebers)."
+    },
+    {
+     "type": "tp-abil",
+     "description": "Projektleitung mit mindestens 20 Jahren Berufserfahrung im Bereich der Wasserversorgung (Lebenslauf)."
+    },
+    {
+     "type": "tp-abil",
+     "description": "Projektleitung: Mitglied einer Ingenieurkammer als Beratende/r Ingenieur/in."
+    }
+   ],
+   "place_of_performance": {
+    "town": "Marwald",
+    "postal_code": "04095",
+    "nuts": "DED5",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false,
+   "candidates": {
+    "min": 3,
+    "max": 5
+   }
+  }
+ ],
+ "deadlines": {
+  "receipt_requests": "2024-08-08T10:00",
+  "questions": "2024-07-30",
+  "tender_validity_days": 60
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/13d75d04-bc89-49d3-de80-1a741d0e6fda",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2024-003699",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

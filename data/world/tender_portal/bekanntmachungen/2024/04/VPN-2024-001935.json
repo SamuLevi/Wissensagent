@@ -1,0 +1,113 @@
+{
+ "notice_id": "VPN-2024-001935",
+ "notice_uuid": "9c6b47dc-90b5-4e63-d3b1-75f7de540001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "VOB/A"
+ },
+ "publication_date": "2024-04-18",
+ "dispatch_date": "2024-04-16",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-097",
+  "name": "Gemeinde Hagborn",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Bahnhofstraße 76b",
+   "postal_code": "27336",
+   "city": "Hagborn",
+   "nuts": "DE93",
+   "country": "DEU"
+  },
+  "contact_point": "Bauamt, Sachgebiet Tiefbau",
+  "contact_name": "Heinrich Schacht",
+  "email": "heinrich.schacht@hagborn.example",
+  "phone": "+49 9627 617316",
+  "url": "https://www.hagborn.example"
+ },
+ "procedure": {
+  "id": "9c6b47dc-90b5-4e63-d3b1-75f7de54e948",
+  "internal_id": "Az. 60-175/2024",
+  "type": "oeff",
+  "type_label": "Öffentliche Ausschreibung",
+  "regime": "VOB/A",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Vergabe Nr. 2024-08 – Glasfaser-Leerrohr, Los 4, Hagborn Süd",
+  "description": "Installation von 10 km Leerrohr in Wohngebieten, Frist: Q2–Q4 2024, mit Nachweis der Dichtheitsprüfung.",
+  "nature": "works",
+  "main_cpv": {
+   "code": "45231600",
+   "label": "Bauarbeiten für Kommunikationsleitungen"
+  },
+  "additional_cpv": [],
+  "estimated_value": {
+   "amount": 1480000,
+   "currency": "EUR"
+  },
+  "place_of_performance": {
+   "town": "Hagborn",
+   "postal_code": "27336",
+   "nuts": "DE93",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": {
+    "amount": 1480000,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 100
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Hagborn",
+    "postal_code": "27336",
+    "nuts": "DE93",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false
+  }
+ ],
+ "deadlines": {
+  "receipt_tenders": "2024-05-16T14:00",
+  "questions": "2024-05-10",
+  "tender_validity_days": 45
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/9c6b47dc-90b5-4e63-d3b1-75f7de54e948",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2024-001935",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

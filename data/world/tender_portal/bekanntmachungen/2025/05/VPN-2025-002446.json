@@ -1,0 +1,112 @@
+{
+ "notice_id": "VPN-2025-002446",
+ "notice_uuid": "5c1b471d-5bf6-4e9a-ef40-54a9cb7d0001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "UVgO"
+ },
+ "publication_date": "2025-05-05",
+ "dispatch_date": "2025-05-02",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-134",
+  "name": "Stadt Kaltrode",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Carl-Benz-Straße 8",
+   "postal_code": "50171",
+   "city": "Kaltrode",
+   "nuts": "DEA2",
+   "country": "DEU"
+  },
+  "contact_point": "Zentrale Vergabestelle",
+  "contact_name": "Angela Kitzmann",
+  "email": "angela.kitzmann@kaltrode.example",
+  "phone": "+49 2639 180454",
+  "url": "https://www.kaltrode.example"
+ },
+ "procedure": {
+  "id": "5c1b471d-5bf6-4e9a-ef40-54a9cb7d0daa",
+  "internal_id": "Az. 60-228/2025",
+  "type": "oeff",
+  "type_label": "Öffentliche Ausschreibung",
+  "regime": "UVgO",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Ausschreibung 2025-15/15 – Altlastenuntersuchung – Werksgelände Kaltrode",
+  "description": "Bodenuntersuchung auf Altlasten, Probenahme an 12 Punkten, Analyse bis 30.2025.",
+  "nature": "services",
+  "main_cpv": {
+   "code": "71351000",
+   "label": "Geologische Dienstleistungen"
+  },
+  "additional_cpv": [
+   {
+    "code": "90722200",
+    "label": "Umweltsanierungsmanagement"
+   }
+  ],
+  "estimated_value": null,
+  "place_of_performance": {
+   "town": "Kaltrode",
+   "postal_code": "50171",
+   "nuts": "DEA2",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": null,
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 100
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Kaltrode",
+    "postal_code": "50171",
+    "nuts": "DEA2",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false
+  }
+ ],
+ "deadlines": {
+  "receipt_tenders": "2025-05-12T10:00",
+  "questions": "2025-05-02",
+  "tender_validity_days": 30
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/5c1b471d-5bf6-4e9a-ef40-54a9cb7d0daa",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2025-002446",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

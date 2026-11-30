@@ -1,0 +1,118 @@
+{
+ "notice_id": "VPN-2024-002052",
+ "notice_uuid": "32f20369-1bd4-464c-fa9a-c3a7f2dc0001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "VOB/A"
+ },
+ "publication_date": "2024-04-24",
+ "dispatch_date": "2024-04-21",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-V-003",
+  "name": "Trink- und Abwasserverband Wendelstedt",
+  "legal_type": "pub-undert",
+  "activity": "env",
+  "address": {
+   "street": "Rathausplatz 9a",
+   "postal_code": "26524",
+   "city": "Wendelstedt",
+   "nuts": "DE94",
+   "country": "DEU"
+  },
+  "contact_point": "Betriebsleiter/in",
+  "contact_name": "Olga Lorch",
+  "email": "olga.lorch@trink--und-abwasserverband-wendelstedt.example",
+  "phone": "+49 6382 602880",
+  "url": "https://www.trink--und-abwasserverband-wendelstedt.example"
+ },
+ "procedure": {
+  "id": "32f20369-1bd4-464c-fa9a-c3a7f2dc91a1",
+  "internal_id": "66.1-2024-0053",
+  "type": "oeff",
+  "type_label": "Öffentliche Ausschreibung",
+  "regime": "VOB/A",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Los 3 – Versorgungsleitung Trinkwasser Wendelstedt – 2024/060",
+  "description": "Erneuerung von 300 m Trinkwasserleitung, inkl. Materiallieferung, Ausführungszeitraum 01.03.–31.05.2024.",
+  "nature": "works",
+  "main_cpv": {
+   "code": "45231300",
+   "label": "Bauarbeiten für Wasser- und Abwasserrohrleitungen"
+  },
+  "additional_cpv": [
+   {
+    "code": "45232150",
+    "label": "Arbeiten an Wasserleitungen"
+   }
+  ],
+  "estimated_value": {
+   "amount": 1480000,
+   "currency": "EUR"
+  },
+  "place_of_performance": {
+   "town": "Wendelstedt",
+   "postal_code": "26524",
+   "nuts": "DE94",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": {
+    "amount": 1480000,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 100
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Wendelstedt",
+    "postal_code": "26524",
+    "nuts": "DE94",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false
+  }
+ ],
+ "deadlines": {
+  "receipt_tenders": "2024-05-08T11:00",
+  "questions": "2024-04-30",
+  "tender_validity_days": 45
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/32f20369-1bd4-464c-fa9a-c3a7f2dc91a1",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2024-002052",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

@@ -1,0 +1,112 @@
+{
+ "notice_id": "VPN-2025-000242",
+ "notice_uuid": "85bb97f5-cce5-43f0-a54c-6c2486500001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "VOB/A"
+ },
+ "publication_date": "2025-01-14",
+ "dispatch_date": "2025-01-13",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-017",
+  "name": "Gemeinde Elsborn",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Werkstraße 62",
+   "postal_code": "59061",
+   "city": "Elsborn",
+   "nuts": "DEA5",
+   "country": "DEU"
+  },
+  "contact_point": "Zentrale Vergabestelle",
+  "contact_name": "Hellmuth Kobelt",
+  "email": "h.kobelt@elsborn.example",
+  "phone": "+49 3709 752574",
+  "url": "https://www.elsborn.example"
+ },
+ "procedure": {
+  "id": "85bb97f5-cce5-43f0-a54c-6c248650a943",
+  "internal_id": "VgSt-2025-050",
+  "type": "oeff",
+  "type_label": "Öffentliche Ausschreibung",
+  "regime": "VOB/A",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Radweg-Erweiterung „Rücker Straße“ Los 2 – Vg-Nr. 2025-080 – Elsborn",
+  "description": "Aufstockung des bestehenden Radwegs um 1,5 km, neue Asphaltlage, Markierungen und Regenwasserableitung, Start 10.02.2025.",
+  "nature": "works",
+  "main_cpv": {
+   "code": "45233120",
+   "label": "Straßenbauarbeiten"
+  },
+  "additional_cpv": [
+   {
+    "code": "45233140",
+    "label": "Straßenarbeiten"
+   }
+  ],
+  "estimated_value": null,
+  "place_of_performance": {
+   "town": "Elsborn",
+   "postal_code": "59061",
+   "nuts": "DEA5",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": null,
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 100
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Elsborn",
+    "postal_code": "59061",
+    "nuts": "DEA5",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false
+  }
+ ],
+ "deadlines": {
+  "receipt_tenders": "2025-01-30T11:00",
+  "questions": "2025-01-24",
+  "tender_validity_days": 60
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/85bb97f5-cce5-43f0-a54c-6c248650a943",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2025-000242",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

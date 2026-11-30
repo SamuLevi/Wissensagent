@@ -1,0 +1,127 @@
+{
+ "notice_id": "VPN-2026-003357",
+ "notice_uuid": "fefb0fc0-c115-47e4-d38a-a91807aa0001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "16",
+ "legal_basis": {
+  "code": "32014L0024",
+  "national": "VgV"
+ },
+ "publication_date": "2026-05-13",
+ "dispatch_date": "2026-05-10",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-127",
+  "name": "Stadt Lüthagen",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Lindenallee 112",
+   "postal_code": "44782",
+   "city": "Lüthagen",
+   "nuts": "DEA5",
+   "country": "DEU"
+  },
+  "contact_point": "Bauamt, Sachgebiet Tiefbau",
+  "contact_name": "Abbas Harloff",
+  "email": "abbas.harloff@luethagen.example",
+  "phone": "+49 8255 392016",
+  "url": "https://www.luethagen.example"
+ },
+ "procedure": {
+  "id": "fefb0fc0-c115-47e4-d38a-a91807aaf52c",
+  "internal_id": "VgSt-2026-005",
+  "type": "neg-w-call",
+  "type_label": "Verhandlungsverfahren mit Teilnahmewettbewerb",
+  "regime": "VgV",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Verkehrsgutachten für Neubau-Wohngebiet Lüthagen – Teil 1",
+  "description": "Erstellung eines Verkehrsgutachtens für das geplante Wohngebiet, Prognose bis 2030, Bericht fällig 15.10.2026.",
+  "nature": "services",
+  "main_cpv": {
+   "code": "71311200",
+   "label": "Beratung im Verkehrswesen"
+  },
+  "additional_cpv": [
+   {
+    "code": "71311000",
+    "label": "Beratung im Bereich Tiefbau"
+   }
+  ],
+  "estimated_value": {
+   "amount": 342000,
+   "currency": "EUR"
+  },
+  "place_of_performance": {
+   "town": "Lüthagen",
+   "postal_code": "44782",
+   "nuts": "DEA5",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": {
+    "amount": 342000,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 60
+    },
+    {
+     "type": "quality",
+     "name": "Qualität des Konzepts",
+     "weight": 40
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Lüthagen",
+    "postal_code": "44782",
+    "nuts": "DEA5",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false,
+   "candidates": {
+    "min": 3,
+    "max": 4
+   }
+  }
+ ],
+ "deadlines": {
+  "receipt_requests": "2026-06-15T10:00",
+  "questions": "2026-06-05",
+  "tender_validity_days": 90
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/fefb0fc0-c115-47e4-d38a-a91807aaf52c",
+  "languages": [
+   "DEU"
+  ],
+  "form": "elektronisch über die Vergabeplattform"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2026-003357",
+  "restricted": false
+ },
+ "review": {
+  "body": "Vergabekammer Westfalen, Münster"
+ }
+}

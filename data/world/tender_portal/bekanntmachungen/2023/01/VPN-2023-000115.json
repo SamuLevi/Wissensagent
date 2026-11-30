@@ -1,0 +1,117 @@
+{
+ "notice_id": "VPN-2023-000115",
+ "notice_uuid": "c4d9f968-5053-4769-fbba-253c116c0001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "16",
+ "legal_basis": {
+  "code": "32014L0024",
+  "national": "VgV"
+ },
+ "publication_date": "2023-01-12",
+ "dispatch_date": "2023-01-11",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-010",
+  "name": "Stadt Querborn",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Rathausplatz 121",
+   "postal_code": "29459",
+   "city": "Querborn",
+   "nuts": "DE93",
+   "country": "DEU"
+  },
+  "contact_point": "Zentrale Vergabestelle",
+  "contact_name": "Friedemann Siering",
+  "email": "friedemann.siering@querborn.example",
+  "phone": "+49 3249 301283",
+  "url": "https://www.querborn.example"
+ },
+ "procedure": {
+  "id": "c4d9f968-5053-4769-fbba-253c116c61c7",
+  "internal_id": "ZV23046",
+  "type": "open",
+  "type_label": "Offenes Verfahren",
+  "regime": "VgV",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Vergabe Nr. 2023-01 – Los 1: Klärschlammentsorgung in Querborn",
+  "description": "Entsorgung von ca. 1200 m³ Klärschlamm jährlich, Laufzeit 01/2024-12/2026.",
+  "nature": "services",
+  "main_cpv": {
+   "code": "90513000",
+   "label": "Behandlung und Beseitigung von ungefährlichen Abfällen"
+  },
+  "additional_cpv": [
+   {
+    "code": "90513600",
+    "label": "Schlammbeseitigung"
+   }
+  ],
+  "estimated_value": null,
+  "place_of_performance": {
+   "town": "Querborn",
+   "postal_code": "29459",
+   "nuts": "DE93",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": null,
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 80
+    },
+    {
+     "type": "quality",
+     "name": "Qualität des Konzepts",
+     "weight": 20
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Querborn",
+    "postal_code": "29459",
+    "nuts": "DE93",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false
+  }
+ ],
+ "deadlines": {
+  "receipt_tenders": "2023-02-20T11:00",
+  "questions": "2023-02-10",
+  "tender_validity_days": 90
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/c4d9f968-5053-4769-fbba-253c116c61c7",
+  "languages": [
+   "DEU"
+  ],
+  "form": "elektronisch über die Vergabeplattform"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2023-000115",
+  "restricted": false
+ },
+ "review": {
+  "body": "Vergabekammer Niedersachsen, Lüneburg"
+ }
+}

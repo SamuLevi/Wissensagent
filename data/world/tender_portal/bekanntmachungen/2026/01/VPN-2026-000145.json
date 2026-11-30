@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2026-000145",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "30",
+ "publication_date": "2026-01-08",
+ "language": "DEU",
+ "related_notice": "VPN-2025-005858",
+ "buyer": {
+  "org_id": "ORG-U-128",
+  "name": "Stadtwerke Korshof GmbH",
+  "email": "roberto.ehlert@stadtwerke-korshof.example"
+ },
+ "procedure": {
+  "id": "4e5e5d43-a614-49b4-cc8f-466b17389d55",
+  "internal_id": "ZV25198",
+  "type": "neg-w-call",
+  "type_label": "Verhandlungsverfahren mit Teilnahmewettbewerb"
+ },
+ "contract": {
+  "title": "2025/013 – Funkwasserzähler, Los 5, Korshof – Neubauprojekt",
+  "main_cpv": {
+   "code": "38421100",
+   "label": "Wasserzähler"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2025-12-22",
+  "tenders_received": 12,
+  "winner": {
+   "org_id": "ORG-W-001",
+   "name": "RohrDepot Mosemann GmbH",
+   "city": "Varndorf",
+   "sme": true
+  },
+  "contract_value": {
+   "amount": 706000,
+   "currency": "EUR"
+  }
+ }
+}

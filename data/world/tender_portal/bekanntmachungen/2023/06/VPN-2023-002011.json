@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2023-002011",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "29",
+ "publication_date": "2023-06-07",
+ "language": "DEU",
+ "related_notice": "VPN-2023-000349",
+ "buyer": {
+  "org_id": "ORG-M-131",
+  "name": "Gemeinde Lütingen",
+  "email": "a.lachmann@luetingen.example"
+ },
+ "procedure": {
+  "id": "72ddf374-a185-43d3-c59d-f398a633927f",
+  "internal_id": "WV-2023-131",
+  "type": "open",
+  "type_label": "Offenes Verfahren"
+ },
+ "contract": {
+  "title": "Objektplanung Ingenieurbauwerke und Technische Ausrüstung – Ausbau Kläranlage Lütingen",
+  "main_cpv": {
+   "code": "71322000",
+   "label": "Planung von Ingenieurbauwerken (Tiefbau)"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2023-05-16",
+  "tenders_received": 8,
+  "winner": {
+   "org_id": "ORG-C_OPS-IB-T002",
+   "name": "Ingenieurbüro Dreyer + Partner",
+   "city": "Lütingen",
+   "sme": true
+  },
+  "contract_value": {
+   "amount": 780000,
+   "currency": "EUR"
+  }
+ }
+}

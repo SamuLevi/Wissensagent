@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2026-005588",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "E4",
+ "publication_date": "2026-08-05",
+ "language": "DEU",
+ "related_notice": "VPN-2026-002048",
+ "buyer": {
+  "org_id": "ORG-M-125",
+  "name": "Stadt Rahlholz",
+  "email": "jana.huhn@rahlholz.example"
+ },
+ "procedure": {
+  "id": "42df29da-ea71-4d8e-f4a1-82a22c9efd7c",
+  "internal_id": "WV-2026-71",
+  "type": "beschr-tw",
+  "type_label": "Beschränkte Ausschreibung mit Teilnahmewettbewerb"
+ },
+ "contract": {
+  "title": "Vergabe 2026/01 – Dachsanierung Grundschule Rahlholz – Los 1",
+  "main_cpv": {
+   "code": "45210000",
+   "label": "Bauleistungen im Hochbau"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2026-07-26",
+  "tenders_received": 2,
+  "winner": {
+   "org_id": "ORG-C_OPS-F-T1267",
+   "name": "Oltmann Bau AG",
+   "city": "Rahlholz",
+   "sme": true
+  },
+  "contract_value": {
+   "amount": 354000,
+   "currency": "EUR"
+  }
+ }
+}

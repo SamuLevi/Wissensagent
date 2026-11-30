@@ -1,0 +1,123 @@
+{
+ "notice_id": "VPN-2026-001537",
+ "notice_uuid": "556dfafc-4212-44bb-b7fa-788956320001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "UVgO"
+ },
+ "publication_date": "2026-03-04",
+ "dispatch_date": "2026-03-03",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-U-115",
+  "name": "Stadtwerke Gershof GmbH",
+  "legal_type": "pub-undert",
+  "activity": "env",
+  "address": {
+   "street": "Otto-Hahn-Straße 5a",
+   "postal_code": "21514",
+   "city": "Gershof",
+   "nuts": "DE93",
+   "country": "DEU"
+  },
+  "contact_point": "Einkauf",
+  "contact_name": "Miroslawa Drubin",
+  "email": "miroslawa.drubin@stadtwerke-gershof.example",
+  "phone": "+49 4519 661446",
+  "url": "https://www.stadtwerke-gershof.example"
+ },
+ "procedure": {
+  "id": "556dfafc-4212-44bb-b7fa-78895632a47d",
+  "internal_id": "2026/220-V",
+  "type": "oeff",
+  "type_label": "Öffentliche Ausschreibung",
+  "regime": "UVgO",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Vergabenummer 2026-04 – Reinigung KITA Gershof – Los 2",
+  "description": "Unterhaltsreinigung von Gruppenräumen, Sanitär und Küchen der Kindertagesstätte Gershof für das Jahr 2026, 4-mal wöchentlich, 1.200 m².",
+  "nature": "services",
+  "main_cpv": {
+   "code": "90911200",
+   "label": "Gebäudereinigung"
+  },
+  "additional_cpv": [
+   {
+    "code": "90911300",
+    "label": "Fensterreinigung"
+   }
+  ],
+  "estimated_value": {
+   "amount": 119000,
+   "currency": "EUR"
+  },
+  "place_of_performance": {
+   "town": "Gershof",
+   "postal_code": "21514",
+   "nuts": "DE93",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": {
+    "amount": 119000,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 70
+    },
+    {
+     "type": "quality",
+     "name": "Qualität des Konzepts",
+     "weight": 30
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Gershof",
+    "postal_code": "21514",
+    "nuts": "DE93",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false
+  }
+ ],
+ "deadlines": {
+  "receipt_tenders": "2026-03-11T11:00",
+  "questions": "2026-02-27",
+  "tender_validity_days": 60
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/556dfafc-4212-44bb-b7fa-78895632a47d",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2026-001537",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

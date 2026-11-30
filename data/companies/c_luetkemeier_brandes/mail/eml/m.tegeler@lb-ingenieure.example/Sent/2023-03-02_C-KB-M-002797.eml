@@ -1,0 +1,36 @@
+Message-ID: <f6d4bd51bba04f0d.c-kb-m-002797@lb-ingenieure.example>
+Date: Thu, 02 Mar 2023 10:52:00 +0100
+From: Matthias Tegeler <m.tegeler@lb-ingenieure.example>
+To: Ulrike Brandes <u.brandes@lb-ingenieure.example>
+Subject: AW: =?utf-8?q?Projekt=C3=BCbergabe_Bielefeld_=E2=80=93_n=C3=A4chste?=
+ Schritte
+In-Reply-To: <1c9645e4299a3cf2.c-kb-m-002796@lb-ingenieure.example>
+References: <5f653beedfce2d3b.c-kb-m-002795@lb-ingenieure.example>
+ <1c9645e4299a3cf2.c-kb-m-002796@lb-ingenieure.example>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hallo Ulrike,
+
+hier die Antworten zu deinen Punkten:
+
+1. **CAD-Modelle**: Alle St=C3=BCcklisten sind inkludiert, Materialkennzahlen=
+ wurden im Feld `material_code` erg=C3=A4nzt (Version 2.1 ist final).
+2. **Backup-Strategie**: Vor der Migration ein vollst=C3=A4ndiges SQL-Dump (`=
+bielefeld_pre_mig_20230227.sql`) auf das Backup-Server-Volume `/backup/bielef=
+eld` gespeichert. Das Log-Snippet:
+```
+2023-02-27 13:58:00 INFO  Backup created: bielefeld_pre_mig_20230227.sql
+```
+3. **Pr=C3=BCfberichte**: Die finalen Pr=C3=BCfberichte werden bis zum 28.02.=
+2023 im SharePoint-Ordner `Project_Bielefeld/Reports` bereitgestellt.
+4. **Vor-Ort-Techniker**: Noch zuzuweisen sind *Techniker A* f=C3=BCr die Sen=
+sor-Kalibrierung und *Techniker B* f=C3=BCr die Netzwerk-Integration. Ich koo=
+rdiniere das intern und melde mich bis morgen.
+
+Damit sollte der Zeitplan passen. Gib mir kurz Bescheid, falls noch etwas feh=
+lt.
+
+Beste Gr=C3=BC=C3=9Fe
+Matthias

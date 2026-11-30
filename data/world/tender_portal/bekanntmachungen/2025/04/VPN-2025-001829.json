@@ -1,0 +1,131 @@
+{
+ "notice_id": "VPN-2025-001829",
+ "notice_uuid": "041afbcd-4b7f-43a2-fe1b-e2804f9a0001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "UVgO"
+ },
+ "publication_date": "2025-04-04",
+ "dispatch_date": "2025-04-02",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-137",
+  "name": "Stadt Wilhof",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Hafenstraße 74",
+   "postal_code": "03096",
+   "city": "Wilhof",
+   "nuts": "DE40",
+   "country": "DEU"
+  },
+  "contact_point": "Zentrale Vergabestelle",
+  "contact_name": "Mechthild Mans",
+  "email": "mechthild.mans@wilhof.example",
+  "phone": "+49 5137 342885",
+  "url": "https://www.wilhof.example"
+ },
+ "procedure": {
+  "id": "041afbcd-4b7f-43a2-fe1b-e2804f9aa6e0",
+  "internal_id": "V 223/2025",
+  "type": "beschr-tw",
+  "type_label": "Beschränkte Ausschreibung mit Teilnahmewettbewerb",
+  "regime": "UVgO",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "A-2025-006 – Netzwerkoptimierung am Rathaus Wilhof – Los 4",
+  "description": "Analyse und Optimierung des LAN/WAN-Aufbaus, inkl. Dokumentation und Schulung des Personals, Projektlaufzeit 4 Monate.",
+  "nature": "services",
+  "main_cpv": {
+   "code": "72000000",
+   "label": "IT-Dienste"
+  },
+  "additional_cpv": [
+   {
+    "code": "72222300",
+    "label": "IT-Dienstleistungen"
+   },
+   {
+    "code": "72611000",
+    "label": "Technische Computerunterstützung"
+   }
+  ],
+  "estimated_value": {
+   "amount": 40300,
+   "currency": "EUR"
+  },
+  "place_of_performance": {
+   "town": "Wilhof",
+   "postal_code": "03096",
+   "nuts": "DE40",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": {
+    "amount": 40300,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 60
+    },
+    {
+     "type": "quality",
+     "name": "Lieferzeit und Service",
+     "weight": 40
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Wilhof",
+    "postal_code": "03096",
+    "nuts": "DE40",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false,
+   "candidates": {
+    "min": 3,
+    "max": 5
+   }
+  }
+ ],
+ "deadlines": {
+  "receipt_requests": "2025-04-14T10:30",
+  "questions": "2025-04-04",
+  "tender_validity_days": 30
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/041afbcd-4b7f-43a2-fe1b-e2804f9aa6e0",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2025-001829",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

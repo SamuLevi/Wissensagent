@@ -1,0 +1,113 @@
+{
+ "notice_id": "VPN-2025-000796",
+ "notice_uuid": "d5ea48ef-6a95-4451-f252-6477a5000001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "VOB/A"
+ },
+ "publication_date": "2025-02-14",
+ "dispatch_date": "2025-02-12",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-097",
+  "name": "Gemeinde Hagborn",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Bahnhofstraße 76b",
+   "postal_code": "27336",
+   "city": "Hagborn",
+   "nuts": "DE93",
+   "country": "DEU"
+  },
+  "contact_point": "Bauamt, Sachgebiet Tiefbau",
+  "contact_name": "Heinrich Schacht",
+  "email": "heinrich.schacht@hagborn.example",
+  "phone": "+49 9627 617316",
+  "url": "https://www.hagborn.example"
+ },
+ "procedure": {
+  "id": "d5ea48ef-6a95-4451-f252-6477a5000a8b",
+  "internal_id": "Az. 60-053/2025",
+  "type": "oeff",
+  "type_label": "Öffentliche Ausschreibung",
+  "regime": "VOB/A",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Ausschreibung 2025-09/003 – Ausbau Gemeindestraße \"Industriepark\" Los C – Hagborn",
+  "description": "Erweiterung der Fahrbahn, Anlegen von Fahrbahnschranken und Entwässerungsnetzen, Gesamtlänge 3,2 km, Fertigstellung bis 31. März 2026.",
+  "nature": "works",
+  "main_cpv": {
+   "code": "45233120",
+   "label": "Straßenbauarbeiten"
+  },
+  "additional_cpv": [],
+  "estimated_value": {
+   "amount": 292000,
+   "currency": "EUR"
+  },
+  "place_of_performance": {
+   "town": "Hagborn",
+   "postal_code": "27336",
+   "nuts": "DE93",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": {
+    "amount": 292000,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 100
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Hagborn",
+    "postal_code": "27336",
+    "nuts": "DE93",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false
+  }
+ ],
+ "deadlines": {
+  "receipt_tenders": "2025-03-13T11:00",
+  "questions": "2025-03-03",
+  "tender_validity_days": 30
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/d5ea48ef-6a95-4451-f252-6477a5000a8b",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2025-000796",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

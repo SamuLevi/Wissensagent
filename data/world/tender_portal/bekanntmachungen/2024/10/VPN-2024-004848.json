@@ -1,0 +1,122 @@
+{
+ "notice_id": "VPN-2024-004848",
+ "notice_uuid": "0143d32c-0c32-4ab1-cece-67dcc3950001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "16",
+ "legal_basis": {
+  "code": "32014L0024",
+  "national": "VgV"
+ },
+ "publication_date": "2024-10-01",
+ "dispatch_date": "2024-09-29",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-043",
+  "name": "Gemeinde Ilmingen",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Am Bauhof 82",
+   "postal_code": "52391",
+   "city": "Ilmingen",
+   "nuts": "DEA2",
+   "country": "DEU"
+  },
+  "contact_point": "Bauamt, Sachgebiet Tiefbau",
+  "contact_name": "Kenneth Hornig",
+  "email": "kenneth.hornig@ilmingen.example",
+  "phone": "+49 7373 413511",
+  "url": "https://www.ilmingen.example"
+ },
+ "procedure": {
+  "id": "0143d32c-0c32-4ab1-cece-67dcc3956e83",
+  "internal_id": "ZV24056",
+  "type": "open",
+  "type_label": "Offenes Verfahren",
+  "regime": "VgV",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Softwarelizenz – Dokumentenmanagement – Los 5 – Ausschreibung 2024/102 – Gartenweg",
+  "description": "Erweiterung des bestehenden DMS um KI-gestützte Texterkennung. Lizenz für 100 Nutzer, Support bis Ende 2024+2.",
+  "nature": "services",
+  "main_cpv": {
+   "code": "48000000",
+   "label": "Softwarepaket und Informationssysteme"
+  },
+  "additional_cpv": [
+   {
+    "code": "72268000",
+    "label": "Software-Lieferung"
+   },
+   {
+    "code": "48311000",
+    "label": "Dokumentenverwaltungssoftware"
+   }
+  ],
+  "estimated_value": {
+   "amount": 542000,
+   "currency": "EUR"
+  },
+  "place_of_performance": {
+   "town": "Ilmingen",
+   "postal_code": "52391",
+   "nuts": "DEA2",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": {
+    "amount": 542000,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 100
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Ilmingen",
+    "postal_code": "52391",
+    "nuts": "DEA2",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false
+  }
+ ],
+ "deadlines": {
+  "receipt_tenders": "2024-11-14T12:00",
+  "questions": "2024-11-05",
+  "tender_validity_days": 30
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/0143d32c-0c32-4ab1-cece-67dcc3956e83",
+  "languages": [
+   "DEU"
+  ],
+  "form": "elektronisch über die Vergabeplattform"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2024-004848",
+  "restricted": false
+ },
+ "review": {
+  "body": "Vergabekammer Westfalen, Münster"
+ }
+}

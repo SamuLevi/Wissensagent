@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2023-003522",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "29",
+ "publication_date": "2023-09-18",
+ "language": "DEU",
+ "related_notice": "VPN-2023-001309",
+ "buyer": {
+  "org_id": "ORG-U-128",
+  "name": "Stadtwerke Korshof GmbH",
+  "email": "roberto.ehlert@stadtwerke-korshof.example"
+ },
+ "procedure": {
+  "id": "bd2c9d81-e6c4-40c9-c5aa-21174cadac75",
+  "internal_id": "ZV23010",
+  "type": "neg-w-call",
+  "type_label": "Verhandlungsverfahren mit Teilnahmewettbewerb"
+ },
+ "contract": {
+  "title": "TV-Inspektion Abwasserkanäle – Los 2 – Korshof 2023",
+  "main_cpv": {
+   "code": "90491000",
+   "label": "Inspektion von Abwasserkanälen"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2023-09-07",
+  "tenders_received": 8,
+  "winner": {
+   "org_id": "ORG-C_OPS-F-T118",
+   "name": "Thies Kanalservice GmbH",
+   "city": "Korshof",
+   "sme": true
+  },
+  "contract_value": {
+   "amount": 314000,
+   "currency": "EUR"
+  }
+ }
+}

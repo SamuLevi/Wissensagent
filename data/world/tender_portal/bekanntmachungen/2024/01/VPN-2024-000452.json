@@ -1,0 +1,135 @@
+{
+ "notice_id": "VPN-2024-000452",
+ "notice_uuid": "12030252-2550-40d8-c458-13ca0a9f0001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "UVgO"
+ },
+ "publication_date": "2024-01-30",
+ "dispatch_date": "2024-01-29",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-149",
+  "name": "Stadt Dernrode",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "An der Pumpstation 134",
+   "postal_code": "65388",
+   "city": "Dernrode",
+   "nuts": "DE71",
+   "country": "DEU"
+  },
+  "contact_point": "Zentrale Vergabestelle",
+  "contact_name": "Laila Trub",
+  "email": "l.trub@dernrode.example",
+  "phone": "+49 7104 336556",
+  "url": "https://www.dernrode.example"
+ },
+ "procedure": {
+  "id": "12030252-2550-40d8-c458-13ca0a9f8be7",
+  "internal_id": "V 80/2024",
+  "type": "oeff",
+  "type_label": "Öffentliche Ausschreibung",
+  "regime": "UVgO",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Aufbau Leitungsinformationssystem – Los 4 – Dernrode – Ausschreibung 2024-23",
+  "description": "Entwicklung eines modularen LIS mit Schnittstellen zu ERP, Schulung von 10 Administratoren, Go-Live Q1 2024.",
+  "nature": "services",
+  "main_cpv": {
+   "code": "71354000",
+   "label": "Kartierungsdienste"
+  },
+  "additional_cpv": [],
+  "estimated_value": {
+   "amount": 59900,
+   "currency": "EUR"
+  },
+  "place_of_performance": {
+   "town": "Dernrode",
+   "postal_code": "65388",
+   "nuts": "DE71",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": {
+    "amount": 59900,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Honorar",
+     "weight": 60
+    },
+    {
+     "type": "quality",
+     "name": "Konzept zur Termin- und Kostensicherheit",
+     "weight": 35
+    },
+    {
+     "type": "quality",
+     "name": "Qualifikation und Erfahrung des Projektteams",
+     "weight": 5
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eintragung in das Berufs- oder Handelsregister bzw. Nachweis der Berufszulassung; Eigenerklärung zu Ausschlussgründen nach §§ 123, 124 GWB."
+    },
+    {
+     "type": "ef-stand",
+     "description": "Berufshaftpflichtversicherung mit Deckungssummen von mindestens 2.000.000 € für Personenschäden und 1.500.000 € für sonstige Schäden (Sach- und Vermögensschäden), mindestens zweifach maximiert pro Versicherungsjahr. Nachzuweisen ist eine bestehende Versicherung durch aktuelle Versicherungsbestätigung; Absichtserklärungen werden nicht anerkannt."
+    },
+    {
+     "type": "tp-abil",
+     "description": "Technische Leistungsfähigkeit: mindestens 3 vergleichbare Referenz(en) „Kanalnetzdokumentation / Generalentwässerungsplanung“, deren Leistungen innerhalb der letzten 3 Jahre vor Ablauf der Angebotsfrist abgeschlossen wurden (Referenzblatt mit Ansprechpartner des Auftraggebers)."
+    },
+    {
+     "type": "tp-abil",
+     "description": "Projektleitung mit mindestens 10 Jahren Berufserfahrung im Bereich der Siedlungswasserwirtschaft (Abwasser) (Lebenslauf)."
+    }
+   ],
+   "place_of_performance": {
+    "town": "Dernrode",
+    "postal_code": "65388",
+    "nuts": "DE71",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false
+  }
+ ],
+ "deadlines": {
+  "receipt_tenders": "2024-02-26T14:00",
+  "questions": "2024-02-19",
+  "tender_validity_days": 30
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/12030252-2550-40d8-c458-13ca0a9f8be7",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2024-000452",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

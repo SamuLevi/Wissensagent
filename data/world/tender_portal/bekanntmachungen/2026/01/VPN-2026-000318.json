@@ -1,0 +1,147 @@
+{
+ "notice_id": "VPN-2026-000318",
+ "notice_uuid": "e5545a20-7d14-4bc9-da35-c4d5f1dc0001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "16",
+ "legal_basis": {
+  "code": "32014L0024",
+  "national": "VgV"
+ },
+ "publication_date": "2026-01-15",
+ "dispatch_date": "2026-01-13",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-V-128",
+  "name": "Trink- und Abwasserverband Korshof",
+  "legal_type": "pub-undert",
+  "activity": "env",
+  "address": {
+   "street": "Uferstraße 61",
+   "postal_code": "21762",
+   "city": "Korshof",
+   "nuts": "DE93",
+   "country": "DEU"
+  },
+  "contact_point": "Betriebsleiter/in",
+  "contact_name": "Jörg-Peter Geisler",
+  "email": "joerg-peter.geisler@trink--und-abwasserverband-korshof.example",
+  "phone": "+49 9066 516987",
+  "url": "https://www.trink--und-abwasserverband-korshof.example"
+ },
+ "procedure": {
+  "id": "e5545a20-7d14-4bc9-da35-c4d5f1dc47f6",
+  "internal_id": "WV-2026-33",
+  "type": "neg-w-call",
+  "type_label": "Verhandlungsverfahren mit Teilnahmewettbewerb",
+  "regime": "VgV",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Neubau Filteranlage und Reinwasserbehälter Wasserwerk Birkenkamp",
+  "description": "Gegenstand: Objektplanung Ingenieurbauwerke und Technische Ausrüstung (Anlagengruppe 7 verfahrenstechnische Anlagen). Leistungsphasen 2-8 HOAI; beauftragt werden zunächst die LPH 2-5, weitere Leistungsphasen stufenweise. Geplanter Leistungsbeginn: 04/2026.",
+  "nature": "services",
+  "main_cpv": {
+   "code": "71322000",
+   "label": "Planung von Ingenieurbauwerken (Tiefbau)"
+  },
+  "additional_cpv": [
+   {
+    "code": "71800000",
+    "label": "Beratung im Bereich Wasserversorgung und Abfallentsorgung"
+   }
+  ],
+  "estimated_value": {
+   "amount": 639000,
+   "currency": "EUR"
+  },
+  "place_of_performance": {
+   "town": "Korshof",
+   "postal_code": "21762",
+   "nuts": "DE93",
+   "country": "DEU"
+  },
+  "duration": {
+   "start": "2026-04-23",
+   "months": 48
+  }
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": {
+    "amount": 639000,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Honorar",
+     "weight": 30
+    },
+    {
+     "type": "quality",
+     "name": "Projektorganisation und Methodik der Auftragsdurchführung",
+     "weight": 20
+    },
+    {
+     "type": "quality",
+     "name": "Konzept zur Termin- und Kostensicherheit",
+     "weight": 50
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eintragung in das Berufs- oder Handelsregister bzw. Nachweis der Berufszulassung; Eigenerklärung zu Ausschlussgründen nach §§ 123, 124 GWB."
+    },
+    {
+     "type": "ef-stand",
+     "description": "Wirtschaftliche Leistungsfähigkeit: Gesamtumsatz (netto) im Durchschnitt der letzten drei abgeschlossenen Geschäftsjahre mindestens 300.000 €."
+    },
+    {
+     "type": "ef-stand",
+     "description": "Berufshaftpflichtversicherung mit Deckungssummen von mindestens 3.000.000 € für Personenschäden und 500.000 € für sonstige Schäden (Sach- und Vermögensschäden), mindestens zweifach maximiert pro Versicherungsjahr. Liegt die Deckung derzeit niedriger, genügt die Erklärung eines Versicherers, im Auftragsfall eine entsprechende Versicherung abzuschließen."
+    },
+    {
+     "type": "tp-abil",
+     "description": "Projektleitung: Mitglied einer Ingenieurkammer als Beratende/r Ingenieur/in."
+    }
+   ],
+   "place_of_performance": {
+    "town": "Korshof",
+    "postal_code": "21762",
+    "nuts": "DE93",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false,
+   "candidates": {
+    "min": 3,
+    "max": 5
+   }
+  }
+ ],
+ "deadlines": {
+  "receipt_requests": "2026-02-19T12:30",
+  "questions": "2026-02-09",
+  "tender_validity_days": 90
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/e5545a20-7d14-4bc9-da35-c4d5f1dc47f6",
+  "languages": [
+   "DEU"
+  ],
+  "form": "elektronisch über die Vergabeplattform"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2026-000318",
+  "restricted": false
+ },
+ "review": {
+  "body": "Vergabekammer Niedersachsen, Lüneburg"
+ }
+}

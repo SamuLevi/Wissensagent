@@ -1,0 +1,122 @@
+{
+ "notice_id": "VPN-2026-002879",
+ "notice_uuid": "940651ed-6fc3-4dd8-d94b-1dd4467f0001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "UVgO"
+ },
+ "publication_date": "2026-04-27",
+ "dispatch_date": "2026-04-25",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-016",
+  "name": "Stadt Hagkamp",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Werkstraße 130a",
+   "postal_code": "39326",
+   "city": "Hagkamp",
+   "nuts": "DEE0",
+   "country": "DEU"
+  },
+  "contact_point": "Bauamt, Sachgebiet Tiefbau",
+  "contact_name": "Jonas Krebs",
+  "email": "j.krebs@hagkamp.example",
+  "phone": "+49 2800 489150",
+  "url": "https://www.hagkamp.example"
+ },
+ "procedure": {
+  "id": "940651ed-6fc3-4dd8-d94b-1dd4467f2348",
+  "internal_id": "WV-2026-202",
+  "type": "verh-tw",
+  "type_label": "Verhandlungsvergabe mit Teilnahmewettbewerb",
+  "regime": "UVgO",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Tragwerksplanung Brücke über Fluss X – Los 2, Auftrags-Nr. 2026/015",
+  "description": "Entwurf und Nachweis der Tragfähigkeit für die Neubaubrücke in Hagkamp. Gesamtvolumen: 3,5 Mio. €, Fertigstellung bis Q4 2026.",
+  "nature": "services",
+  "main_cpv": {
+   "code": "71327000",
+   "label": "Tragwerksplanung"
+  },
+  "additional_cpv": [],
+  "estimated_value": {
+   "amount": 161000,
+   "currency": "EUR"
+  },
+  "place_of_performance": {
+   "town": "Hagkamp",
+   "postal_code": "39326",
+   "nuts": "DEE0",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": {
+    "amount": 161000,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 70
+    },
+    {
+     "type": "quality",
+     "name": "Qualität des Konzepts",
+     "weight": 30
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Hagkamp",
+    "postal_code": "39326",
+    "nuts": "DEE0",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false,
+   "candidates": {
+    "min": 3,
+    "max": 6
+   }
+  }
+ ],
+ "deadlines": {
+  "receipt_requests": "2026-05-11T12:00",
+  "questions": "2026-04-30",
+  "tender_validity_days": 90
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/940651ed-6fc3-4dd8-d94b-1dd4467f2348",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2026-002879",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

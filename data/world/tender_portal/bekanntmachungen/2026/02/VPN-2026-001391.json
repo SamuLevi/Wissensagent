@@ -1,0 +1,121 @@
+{
+ "notice_id": "VPN-2026-001391",
+ "notice_uuid": "33ac6c7a-ef89-4390-ce31-e45044710001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "UVgO"
+ },
+ "publication_date": "2026-02-27",
+ "dispatch_date": "2026-02-26",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-017",
+  "name": "Gemeinde Elsborn",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Werkstraße 62",
+   "postal_code": "59061",
+   "city": "Elsborn",
+   "nuts": "DEA5",
+   "country": "DEU"
+  },
+  "contact_point": "Zentrale Vergabestelle",
+  "contact_name": "Hellmuth Kobelt",
+  "email": "h.kobelt@elsborn.example",
+  "phone": "+49 3709 752574",
+  "url": "https://www.elsborn.example"
+ },
+ "procedure": {
+  "id": "33ac6c7a-ef89-4390-ce31-e450447101e0",
+  "internal_id": "VgSt-2026-207",
+  "type": "beschr-tw",
+  "type_label": "Beschränkte Ausschreibung mit Teilnahmewettbewerb",
+  "regime": "UVgO",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "HOAI-Leistungsphase 4 – Fachplanung Technische Ausrüstung – Schule Elsborn, Vergabe 2026-66",
+  "description": "Ausführungsplanung von Lüftungs- und Elektroanlagen mit Detailzeichnungen, Lieferfrist 30.09.2026.",
+  "nature": "services",
+  "main_cpv": {
+   "code": "71321000",
+   "label": "Technische Planungsleistungen für maschinen- und elektrotechnische Gebäudeanlagen"
+  },
+  "additional_cpv": [
+   {
+    "code": "71321200",
+    "label": "Planung von Heizungsanlagen"
+   }
+  ],
+  "estimated_value": null,
+  "place_of_performance": {
+   "town": "Elsborn",
+   "postal_code": "59061",
+   "nuts": "DEA5",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": null,
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 80
+    },
+    {
+     "type": "quality",
+     "name": "Nachhaltigkeit",
+     "weight": 20
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Elsborn",
+    "postal_code": "59061",
+    "nuts": "DEA5",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false,
+   "candidates": {
+    "min": 3,
+    "max": 3
+   }
+  }
+ ],
+ "deadlines": {
+  "receipt_requests": "2026-03-23T14:00",
+  "questions": "2026-03-13",
+  "tender_validity_days": 60
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/33ac6c7a-ef89-4390-ce31-e450447101e0",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2026-001391",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

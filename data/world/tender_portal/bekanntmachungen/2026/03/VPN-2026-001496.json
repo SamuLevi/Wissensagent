@@ -1,0 +1,123 @@
+{
+ "notice_id": "VPN-2026-001496",
+ "notice_uuid": "e739f46c-048c-445c-9866-7e9f6e0d0001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "16",
+ "legal_basis": {
+  "code": "32014L0024",
+  "national": "VgV"
+ },
+ "publication_date": "2026-03-03",
+ "dispatch_date": "2026-03-01",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-053",
+  "name": "Stadt Zellwede",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Siemensring 109",
+   "postal_code": "01844",
+   "city": "Zellwede",
+   "nuts": "DED2",
+   "country": "DEU"
+  },
+  "contact_point": "Zentrale Vergabestelle",
+  "contact_name": "Hans-Helmut Gute",
+  "email": "h.gute@zellwede.example",
+  "phone": "+49 5888 223139",
+  "url": "https://www.zellwede.example"
+ },
+ "procedure": {
+  "id": "e739f46c-048c-445c-9866-7e9f6e0da963",
+  "internal_id": "Az. 60-086/2026",
+  "type": "open",
+  "type_label": "Offenes Verfahren",
+  "regime": "VgV",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Ausschreibung 2026-11 – Fahrdienste, Los J, Zellwede",
+  "description": "Bereitstellung von Sonderfahrdiensten für Prüfungszeiten, 10 Einsätze pro Monat, Laufzeit 6 Monate.",
+  "nature": "services",
+  "main_cpv": {
+   "code": "60130000",
+   "label": "Sonderpersonenbeförderung im Straßenverkehr"
+  },
+  "additional_cpv": [
+   {
+    "code": "60112000",
+    "label": "Öffentlicher Verkehr (Straße)"
+   }
+  ],
+  "estimated_value": {
+   "amount": 329000,
+   "currency": "EUR"
+  },
+  "place_of_performance": {
+   "town": "Zellwede",
+   "postal_code": "01844",
+   "nuts": "DED2",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": {
+    "amount": 329000,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 70
+    },
+    {
+     "type": "quality",
+     "name": "Nachhaltigkeit",
+     "weight": 30
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Zellwede",
+    "postal_code": "01844",
+    "nuts": "DED2",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false
+  }
+ ],
+ "deadlines": {
+  "receipt_tenders": "2026-04-07T10:00",
+  "questions": "2026-03-27",
+  "tender_validity_days": 30
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/e739f46c-048c-445c-9866-7e9f6e0da963",
+  "languages": [
+   "DEU"
+  ],
+  "form": "elektronisch über die Vergabeplattform"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2026-001496",
+  "restricted": false
+ },
+ "review": {
+  "body": "Vergabekammer des Freistaates Sachsen, Leipzig"
+ }
+}

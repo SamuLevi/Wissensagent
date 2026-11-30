@@ -1,0 +1,37 @@
+Message-ID: <2f91d8bd8b9c27d6.c-mw-001482@lb-ingenieure.example>
+Date: Tue, 14 Jul 2026 13:37:00 +0200
+From: Matthias Tegeler <m.tegeler@lb-ingenieure.example>
+To: Walter Bender <w.bender@lb-ingenieure.example>
+Subject: =?utf-8?q?Schl=C3=BCssel_f=C3=BCr?= Poolfahrzeug bereitgestellt
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+**Hallo Walter**,
+
+ich habe den Schl=C3=BCssel f=C3=BCr das Poolfahrzeug im System hinterlegt. S=
+ie k=C3=B6nnen ihn =C3=BCber das **Asset-Management-Tool** beziehen:
+
+```bash
+# Login
+ssh user@asset-mgmt.example
+# List available keys
+assetctl list --type key --category poolvehicle
+# Checkout key ID 42
+assetctl checkout 42
+```
+
+Log-Auszug (Stand 14.07.2026 09:15):
+```
+2026-07-14 09:13:02 INFO Checkout request received for key ID 42
+2026-07-14 09:13:04 SUCCESS Key assigned to user w.bender
+```
+
+Bitte nach Nutzung wieder zur=C3=BCckgeben.
+
+Viele Gr=C3=BC=C3=9Fe
+Matthias Tegeler
+Niederlassungsleiter Bielefeld
+L=C3=BCtkemeier + Brandes Ingenieurgesellschaft mbH
+Tel: +49 511 338620-14
+E-Mail: m.tegeler@lb-ingenieure.example

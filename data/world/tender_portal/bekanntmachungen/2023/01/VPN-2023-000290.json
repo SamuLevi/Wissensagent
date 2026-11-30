@@ -1,0 +1,113 @@
+{
+ "notice_id": "VPN-2023-000290",
+ "notice_uuid": "c76363fa-ec1e-47d6-b950-4c23da960001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "VOB/A"
+ },
+ "publication_date": "2023-01-30",
+ "dispatch_date": "2023-01-27",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-098",
+  "name": "Stadt Niemünde",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Werkstraße 16",
+   "postal_code": "30690",
+   "city": "Niemünde",
+   "nuts": "DE92",
+   "country": "DEU"
+  },
+  "contact_point": "Zentrale Vergabestelle",
+  "contact_name": "German Jäkel",
+  "email": "german.jaekel@niemuende.example",
+  "phone": "+49 6664 23042",
+  "url": "https://www.niemuende.example"
+ },
+ "procedure": {
+  "id": "c76363fa-ec1e-47d6-b950-4c23da96ce4a",
+  "internal_id": "VgSt-2023-175",
+  "type": "oeff",
+  "type_label": "Öffentliche Ausschreibung",
+  "regime": "VOB/A",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Rohbau Feuerwehrgerätehaus Niemünde – Bauabschnitt 2, Vg. 2023/134, Los F",
+  "description": "Aufstockung um 2 000 m² Nutzfläche, Stahlbetonrahmen, Ausführungszeit 9 Monate.",
+  "nature": "works",
+  "main_cpv": {
+   "code": "45210000",
+   "label": "Bauleistungen im Hochbau"
+  },
+  "additional_cpv": [],
+  "estimated_value": {
+   "amount": 47300,
+   "currency": "EUR"
+  },
+  "place_of_performance": {
+   "town": "Niemünde",
+   "postal_code": "30690",
+   "nuts": "DE92",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": {
+    "amount": 47300,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 100
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Niemünde",
+    "postal_code": "30690",
+    "nuts": "DE92",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false
+  }
+ ],
+ "deadlines": {
+  "receipt_tenders": "2023-02-24T14:00",
+  "questions": "2023-02-14",
+  "tender_validity_days": 30
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/c76363fa-ec1e-47d6-b950-4c23da96ce4a",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2023-000290",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

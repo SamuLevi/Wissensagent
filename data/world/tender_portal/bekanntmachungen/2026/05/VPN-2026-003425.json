@@ -1,0 +1,118 @@
+{
+ "notice_id": "VPN-2026-003425",
+ "notice_uuid": "eb1cf131-2a0f-4dcd-dad7-100db05c0001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "16",
+ "legal_basis": {
+  "code": "32014L0024",
+  "national": "VgV"
+ },
+ "publication_date": "2026-05-15",
+ "dispatch_date": "2026-05-12",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-116",
+  "name": "Gemeinde Renlage",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Rathausplatz 18b",
+   "postal_code": "33801",
+   "city": "Renlage",
+   "nuts": "DEA4",
+   "country": "DEU"
+  },
+  "contact_point": "Zentrale Vergabestelle",
+  "contact_name": "Reimund Ring",
+  "email": "reimund.ring@renlage.example",
+  "phone": "+49 5318 464680",
+  "url": "https://www.renlage.example"
+ },
+ "procedure": {
+  "id": "eb1cf131-2a0f-4dcd-dad7-100db05c158b",
+  "internal_id": "V 112/2026",
+  "type": "open",
+  "type_label": "Offenes Verfahren",
+  "regime": "VgV",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Los 2 – Büroeinrichtungs-Komplettpaket, Verwaltungszentrum Renlage (Vg.-Nr. 2026/034)",
+  "description": "Komplette Möblierung von 12 Büroräumen, inkl. Schreibtische, Konferenztische und Aufbewahrung, Auslieferung Q4 2026.",
+  "nature": "supplies",
+  "main_cpv": {
+   "code": "39160000",
+   "label": "Schulmöbel"
+  },
+  "additional_cpv": [
+   {
+    "code": "39130000",
+    "label": "Büromöbel"
+   }
+  ],
+  "estimated_value": {
+   "amount": 282000,
+   "currency": "EUR"
+  },
+  "place_of_performance": {
+   "town": "Renlage",
+   "postal_code": "33801",
+   "nuts": "DEA4",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": {
+    "amount": 282000,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 100
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Renlage",
+    "postal_code": "33801",
+    "nuts": "DEA4",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false
+  }
+ ],
+ "deadlines": {
+  "receipt_tenders": "2026-06-15T10:00",
+  "questions": "2026-06-05",
+  "tender_validity_days": 45
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/eb1cf131-2a0f-4dcd-dad7-100db05c158b",
+  "languages": [
+   "DEU"
+  ],
+  "form": "elektronisch über die Vergabeplattform"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2026-003425",
+  "restricted": false
+ },
+ "review": {
+  "body": "Vergabekammer Westfalen, Münster"
+ }
+}

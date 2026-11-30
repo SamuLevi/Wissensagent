@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2023-003617",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "29",
+ "publication_date": "2023-09-21",
+ "language": "DEU",
+ "related_notice": "VPN-2023-002253",
+ "buyer": {
+  "org_id": "ORG-M-013",
+  "name": "Gemeinde Schwarzkamp",
+  "email": "henny.wulf@schwarzkamp.example"
+ },
+ "procedure": {
+  "id": "cf4c028c-d07e-4305-cb4e-1ac6d8a3b40e",
+  "internal_id": "2023/009-V",
+  "type": "neg-w-call",
+  "type_label": "Verhandlungsverfahren mit Teilnahmewettbewerb"
+ },
+ "contract": {
+  "title": "Neubau Abwasserpumpwerk Schützenwiese in Schwarzkamp – Objektplanung und Technische Ausrüstung",
+  "main_cpv": {
+   "code": "71322000",
+   "label": "Planung von Ingenieurbauwerken (Tiefbau)"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2023-09-12",
+  "tenders_received": 5,
+  "winner": {
+   "org_id": "ORG-CC-01",
+   "name": "Ingenieurbüro Harms & Wedekind GmbH",
+   "city": "Lütstedt",
+   "sme": true
+  },
+  "contract_value": {
+   "amount": 221000,
+   "currency": "EUR"
+  }
+ }
+}

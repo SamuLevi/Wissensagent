@@ -1,0 +1,121 @@
+{
+ "notice_id": "VPN-2024-002785",
+ "notice_uuid": "5b2923e7-372c-4a70-9f25-f0d5d6be0001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "16",
+ "legal_basis": {
+  "code": "32014L0024",
+  "national": "VgV"
+ },
+ "publication_date": "2024-06-04",
+ "dispatch_date": "2024-06-01",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-079",
+  "name": "Stadt Gersrode",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Carl-Benz-Straße 87",
+   "postal_code": "46446",
+   "city": "Gersrode",
+   "nuts": "DEA3",
+   "country": "DEU"
+  },
+  "contact_point": "Zentrale Vergabestelle",
+  "contact_name": "Arnulf Dietz",
+  "email": "arnulf.dietz@gersrode.example",
+  "phone": "+49 8763 755485",
+  "url": "https://www.gersrode.example"
+ },
+ "procedure": {
+  "id": "5b2923e7-372c-4a70-9f25-f0d5d6be5219",
+  "internal_id": "2024/079-V",
+  "type": "neg-w-call",
+  "type_label": "Verhandlungsverfahren mit Teilnahmewettbewerb",
+  "regime": "VgV",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "VgV-Nr. 2024/02 – Steuerberatung für kommunale Investitionsprojekte, Los 2, Marktweg",
+  "description": "Beratung zur steuerlichen Optimierung von Investitionen im Zeitraum 01.01.–31.12.2024. Einschließlich Vorabanalyse und Jahresabschluss.",
+  "nature": "services",
+  "main_cpv": {
+   "code": "79100000",
+   "label": "Rechtsberatung"
+  },
+  "additional_cpv": [
+   {
+    "code": "79411000",
+    "label": "Allgemeine Managementberatung"
+   }
+  ],
+  "estimated_value": null,
+  "place_of_performance": {
+   "town": "Gersrode",
+   "postal_code": "46446",
+   "nuts": "DEA3",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": null,
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 50
+    },
+    {
+     "type": "quality",
+     "name": "Qualifikation des eingesetzten Personals",
+     "weight": 50
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Gersrode",
+    "postal_code": "46446",
+    "nuts": "DEA3",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false,
+   "candidates": {
+    "min": 3,
+    "max": 5
+   }
+  }
+ ],
+ "deadlines": {
+  "receipt_requests": "2024-07-08T12:00",
+  "questions": "2024-07-02",
+  "tender_validity_days": 45
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/5b2923e7-372c-4a70-9f25-f0d5d6be5219",
+  "languages": [
+   "DEU"
+  ],
+  "form": "elektronisch über die Vergabeplattform"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2024-002785",
+  "restricted": false
+ },
+ "review": {
+  "body": "Vergabekammer Westfalen, Münster"
+ }
+}

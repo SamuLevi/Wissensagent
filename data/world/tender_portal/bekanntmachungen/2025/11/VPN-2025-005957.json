@@ -1,0 +1,117 @@
+{
+ "notice_id": "VPN-2025-005957",
+ "notice_uuid": "cea0838c-4065-416d-d4c0-a83863480001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "UVgO"
+ },
+ "publication_date": "2025-11-05",
+ "dispatch_date": "2025-11-03",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-057",
+  "name": "Stadt Zelllage",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Uferstraße 1",
+   "postal_code": "37351",
+   "city": "Zelllage",
+   "nuts": "DE91",
+   "country": "DEU"
+  },
+  "contact_point": "Zentrale Vergabestelle",
+  "contact_name": "Ahmed Huhn",
+  "email": "a.huhn@zelllage.example",
+  "phone": "+49 6858 471147",
+  "url": "https://www.zelllage.example"
+ },
+ "procedure": {
+  "id": "cea0838c-4065-416d-d4c0-a838634825bd",
+  "internal_id": "66.1-2025-0116",
+  "type": "oeff",
+  "type_label": "Öffentliche Ausschreibung",
+  "regime": "UVgO",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Los 4 – Werbemittel für Kulturfestival Zelllage",
+  "description": "Herstellung von 2 000 Plakaten, 5 000 Flyer und 1 000 Poster, Bereitstellung bis 10. Dezember 2025.",
+  "nature": "services",
+  "main_cpv": {
+   "code": "79800000",
+   "label": "Druckereidienste"
+  },
+  "additional_cpv": [
+   {
+    "code": "79810000",
+    "label": "Druckdienste"
+   }
+  ],
+  "estimated_value": null,
+  "place_of_performance": {
+   "town": "Zelllage",
+   "postal_code": "37351",
+   "nuts": "DE91",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": null,
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 60
+    },
+    {
+     "type": "quality",
+     "name": "Lieferzeit und Service",
+     "weight": 40
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Zelllage",
+    "postal_code": "37351",
+    "nuts": "DE91",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false
+  }
+ ],
+ "deadlines": {
+  "receipt_tenders": "2025-11-18T12:00",
+  "questions": "2025-11-10",
+  "tender_validity_days": 90
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/cea0838c-4065-416d-d4c0-a838634825bd",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2025-005957",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

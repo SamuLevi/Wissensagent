@@ -1,0 +1,112 @@
+{
+ "notice_id": "VPN-2026-005301",
+ "notice_uuid": "8e612195-14ea-41b5-b528-4ad4b6bb0001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "VOB/A"
+ },
+ "publication_date": "2026-07-24",
+ "dispatch_date": "2026-07-23",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-007",
+  "name": "Stadt Brunstadt",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Am Wasserwerk 117",
+   "postal_code": "45475",
+   "city": "Brunstadt",
+   "nuts": "DEA1",
+   "country": "DEU"
+  },
+  "contact_point": "Zentrale Vergabestelle",
+  "contact_name": "Ferdi Patberg",
+  "email": "ferdi.patberg@brunstadt.example",
+  "phone": "+49 6365 40154",
+  "url": "https://www.brunstadt.example"
+ },
+ "procedure": {
+  "id": "8e612195-14ea-41b5-b528-4ad4b6bb976d",
+  "internal_id": "66.1-2026-0181",
+  "type": "beschr-tw",
+  "type_label": "Beschränkte Ausschreibung mit Teilnahmewettbewerb",
+  "regime": "VOB/A",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Wärmespeicher Modernisierung – Projekt 2026/16 – Brunstadt",
+  "description": "Sanierung des bestehenden Wärmespeichers, Erhöhung der Speicherkapazität um 20 %, Fertigstellung Q2 2026.",
+  "nature": "works",
+  "main_cpv": {
+   "code": "45232140",
+   "label": "Bauarbeiten für Fernheizungen"
+  },
+  "additional_cpv": [],
+  "estimated_value": null,
+  "place_of_performance": {
+   "town": "Brunstadt",
+   "postal_code": "45475",
+   "nuts": "DEA1",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": null,
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 100
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Brunstadt",
+    "postal_code": "45475",
+    "nuts": "DEA1",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false,
+   "candidates": {
+    "min": 3,
+    "max": 5
+   }
+  }
+ ],
+ "deadlines": {
+  "receipt_requests": "2026-07-30T12:30",
+  "questions": "2026-07-22",
+  "tender_validity_days": 30
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/8e612195-14ea-41b5-b528-4ad4b6bb976d",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2026-005301",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ },
+ "additional_information": "Es gelten die vergaberechtlichen Vorschriften in der Fassung des Vergabebeschleunigungsgesetzes (in Kraft seit 01.07.2026). Zur Eignung sind zunächst Eigenerklärungen vorzulegen; Nachweise werden nur von dem Bieter angefordert, der für den Zuschlag vorgesehen ist."
+}

@@ -1,0 +1,139 @@
+{
+ "notice_id": "VPN-2024-006409",
+ "notice_uuid": "15a366c5-c737-4b34-dcc9-0189e95a0001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "UVgO"
+ },
+ "publication_date": "2024-12-27",
+ "dispatch_date": "2024-12-24",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-143",
+  "name": "Gemeinde Tannhorst",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Marktplatz 18",
+   "postal_code": "07616",
+   "city": "Tannhorst",
+   "nuts": "DEG0",
+   "country": "DEU"
+  },
+  "contact_point": "Bauamt, Sachgebiet Tiefbau",
+  "contact_name": "Birgitta Schlosser",
+  "email": "birgitta.schlosser@tannhorst.example",
+  "phone": "+49 4430 69489",
+  "url": "https://www.tannhorst.example"
+ },
+ "procedure": {
+  "id": "15a366c5-c737-4b34-dcc9-0189e95a38f2",
+  "internal_id": "VgSt-2024-149",
+  "type": "verh-tw",
+  "type_label": "Verhandlungsvergabe mit Teilnahmewettbewerb",
+  "regime": "UVgO",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Neubau Trinkwasserbehälter Tannhorst (1.500 m³)",
+  "description": "Gegenstand: Objektplanung Ingenieurbauwerke und Technische Ausrüstung für den Trinkwasserbehälter. Nutzinhalt des Behälters ca. 1.500 m³. Leistungsphasen 2-8 HOAI; beauftragt werden zunächst die LPH 2-5, weitere Leistungsphasen stufenweise. Geplanter Leistungsbeginn: 03/2025.",
+  "nature": "services",
+  "main_cpv": {
+   "code": "71322000",
+   "label": "Planung von Ingenieurbauwerken (Tiefbau)"
+  },
+  "additional_cpv": [
+   {
+    "code": "71320000",
+    "label": "Planungsleistungen im Bauwesen"
+   }
+  ],
+  "estimated_value": {
+   "amount": 40200,
+   "currency": "EUR"
+  },
+  "place_of_performance": {
+   "town": "Tannhorst",
+   "postal_code": "07616",
+   "nuts": "DEG0",
+   "country": "DEU"
+  },
+  "duration": {
+   "start": "2025-03-03",
+   "months": 12
+  }
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": {
+    "amount": 40200,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Honorar",
+     "weight": 40
+    },
+    {
+     "type": "quality",
+     "name": "Präsentation und Verhandlungsgespräch",
+     "weight": 15
+    },
+    {
+     "type": "quality",
+     "name": "Qualifikation und Erfahrung des Projektteams",
+     "weight": 45
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eintragung in das Berufs- oder Handelsregister bzw. Nachweis der Berufszulassung; Eigenerklärung zu Ausschlussgründen nach §§ 123, 124 GWB."
+    },
+    {
+     "type": "ef-stand",
+     "description": "Berufshaftpflichtversicherung mit Deckungssummen von mindestens 3.000.000 € für Personenschäden und 2.000.000 € für sonstige Schäden (Sach- und Vermögensschäden), mindestens zweifach maximiert pro Versicherungsjahr. Liegt die Deckung derzeit niedriger, genügt die Erklärung eines Versicherers, im Auftragsfall eine entsprechende Versicherung abzuschließen."
+    }
+   ],
+   "place_of_performance": {
+    "town": "Tannhorst",
+    "postal_code": "07616",
+    "nuts": "DEG0",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false,
+   "candidates": {
+    "min": 3,
+    "max": 3
+   }
+  }
+ ],
+ "deadlines": {
+  "receipt_requests": "2025-01-20T10:30",
+  "questions": "2025-01-10",
+  "tender_validity_days": 60
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/15a366c5-c737-4b34-dcc9-0189e95a38f2",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2024-006409",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

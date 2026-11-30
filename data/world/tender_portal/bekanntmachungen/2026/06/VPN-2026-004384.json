@@ -1,0 +1,120 @@
+{
+ "notice_id": "VPN-2026-004384",
+ "notice_uuid": "3baa798a-dd59-4ac0-9ba4-5d54adc70001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "UVgO"
+ },
+ "publication_date": "2026-06-17",
+ "dispatch_date": "2026-06-16",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-007",
+  "name": "Stadt Brunstadt",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Am Wasserwerk 117",
+   "postal_code": "45475",
+   "city": "Brunstadt",
+   "nuts": "DEA1",
+   "country": "DEU"
+  },
+  "contact_point": "Zentrale Vergabestelle",
+  "contact_name": "Ferdi Patberg",
+  "email": "ferdi.patberg@brunstadt.example",
+  "phone": "+49 6365 40154",
+  "url": "https://www.brunstadt.example"
+ },
+ "procedure": {
+  "id": "3baa798a-dd59-4ac0-9ba4-5d54adc7e518",
+  "internal_id": "66.2-2026-0110",
+  "type": "verh-tw",
+  "type_label": "Verhandlungsvergabe mit Teilnahmewettbewerb",
+  "regime": "UVgO",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Schachtinspektion – Vergabe 2026-007 – Nord-Ring Brunstadt",
+  "description": "Inspektion von 34 Schachtanlagen, Nutzung von Endoskop-Systemen, Dokumentation gemäß § 3 GewSchV.",
+  "nature": "services",
+  "main_cpv": {
+   "code": "90491000",
+   "label": "Inspektion von Abwasserkanälen"
+  },
+  "additional_cpv": [
+   {
+    "code": "90480000",
+    "label": "Betrieb von Abwasseranlagen"
+   },
+   {
+    "code": "90470000",
+    "label": "Reinigung von Abwasserkanälen"
+   }
+  ],
+  "estimated_value": null,
+  "place_of_performance": {
+   "town": "Brunstadt",
+   "postal_code": "45475",
+   "nuts": "DEA1",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": null,
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 100
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Brunstadt",
+    "postal_code": "45475",
+    "nuts": "DEA1",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false,
+   "candidates": {
+    "min": 3,
+    "max": 6
+   }
+  }
+ ],
+ "deadlines": {
+  "receipt_requests": "2026-06-29T11:00",
+  "questions": "2026-06-22",
+  "tender_validity_days": 60
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/3baa798a-dd59-4ac0-9ba4-5d54adc7e518",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2026-004384",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

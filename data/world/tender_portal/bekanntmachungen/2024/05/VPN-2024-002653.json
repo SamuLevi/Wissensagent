@@ -1,0 +1,126 @@
+{
+ "notice_id": "VPN-2024-002653",
+ "notice_uuid": "4565031a-14c0-413a-b922-bbb9bfe10001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "UVgO"
+ },
+ "publication_date": "2024-05-29",
+ "dispatch_date": "2024-05-27",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-047",
+  "name": "Stadt Grevstedt",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Robert-Bosch-Straße 14",
+   "postal_code": "27404",
+   "city": "Grevstedt",
+   "nuts": "DE93",
+   "country": "DEU"
+  },
+  "contact_point": "Zentrale Vergabestelle",
+  "contact_name": "Bekir Tröst",
+  "email": "bekir.troest@grevstedt.example",
+  "phone": "+49 7155 17869",
+  "url": "https://www.grevstedt.example"
+ },
+ "procedure": {
+  "id": "4565031a-14c0-413a-b922-bbb9bfe1834a",
+  "internal_id": "V 111/2024",
+  "type": "oeff",
+  "type_label": "Öffentliche Ausschreibung",
+  "regime": "UVgO",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Ertüchtigung Hochbehälter und Druckerhöhung Grevstedt",
+  "description": "Gegenstand: Objektplanung Ingenieurbauwerke und Technische Ausrüstung für den Trinkwasserbehälter. Nutzinhalt des Behälters ca. 6.000 m³. Leistungsphasen 1-9 HOAI; beauftragt werden zunächst die LPH 1-4, weitere Leistungsphasen stufenweise. Geplanter Leistungsbeginn: 09/2024.",
+  "nature": "services",
+  "main_cpv": {
+   "code": "71322000",
+   "label": "Planung von Ingenieurbauwerken (Tiefbau)"
+  },
+  "additional_cpv": [],
+  "estimated_value": null,
+  "place_of_performance": {
+   "town": "Grevstedt",
+   "postal_code": "27404",
+   "nuts": "DE93",
+   "country": "DEU"
+  },
+  "duration": {
+   "start": "2024-09-17",
+   "months": 24
+  }
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": null,
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Honorar",
+     "weight": 100
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eintragung in das Berufs- oder Handelsregister bzw. Nachweis der Berufszulassung; Eigenerklärung zu Ausschlussgründen nach §§ 123, 124 GWB."
+    },
+    {
+     "type": "ef-stand",
+     "description": "Wirtschaftliche Leistungsfähigkeit: Gesamtumsatz (netto) in jedem der letzten drei abgeschlossenen Geschäftsjahre mindestens 3.000.000 €."
+    },
+    {
+     "type": "ef-stand",
+     "description": "Berufshaftpflichtversicherung mit Deckungssummen von mindestens 5.000.000 € für Personenschäden und 500.000 € für sonstige Schäden (Sach- und Vermögensschäden), mindestens zweifach maximiert pro Versicherungsjahr. Liegt die Deckung derzeit niedriger, genügt die Erklärung eines Versicherers, im Auftragsfall eine entsprechende Versicherung abzuschließen."
+    },
+    {
+     "type": "tp-abil",
+     "description": "Technische Leistungsfähigkeit: mindestens 1 vergleichbare Referenz(en) „Planung Trinkwasserbehälter“ mit mindestens 1000 m³, mindestens bis einschließlich Entwurfsplanung (LPH 3), deren Leistungen innerhalb der letzten 6 Jahre vor Ablauf der Angebotsfrist abgeschlossen wurden (Referenzblatt mit Ansprechpartner des Auftraggebers)."
+    },
+    {
+     "type": "tp-abil",
+     "description": "Projektleitung mit mindestens 8 Jahren Berufserfahrung im Bereich der Wasserversorgung (Lebenslauf)."
+    }
+   ],
+   "place_of_performance": {
+    "town": "Grevstedt",
+    "postal_code": "27404",
+    "nuts": "DE93",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false
+  }
+ ],
+ "deadlines": {
+  "receipt_tenders": "2024-06-20T10:00",
+  "questions": "2024-06-11",
+  "tender_validity_days": 45
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/4565031a-14c0-413a-b922-bbb9bfe1834a",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2024-002653",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

@@ -1,0 +1,111 @@
+{
+ "notice_id": "VPN-2024-004165",
+ "notice_uuid": "31334519-2a64-432e-ab9c-5f7950140001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "VOB/A"
+ },
+ "publication_date": "2024-08-23",
+ "dispatch_date": "2024-08-22",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-104",
+  "name": "Gemeinde Lemholz",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "An der Pumpstation 130",
+   "postal_code": "53719",
+   "city": "Lemholz",
+   "nuts": "DEA2",
+   "country": "DEU"
+  },
+  "contact_point": "Bauamt, Sachgebiet Tiefbau",
+  "contact_name": "Malte Metz",
+  "email": "malte.metz@lemholz.example",
+  "phone": "+49 6263 562241",
+  "url": "https://www.lemholz.example"
+ },
+ "procedure": {
+  "id": "31334519-2a64-432e-ab9c-5f795014d124",
+  "internal_id": "ZV24246",
+  "type": "beschr-tw",
+  "type_label": "Beschränkte Ausschreibung mit Teilnahmewettbewerb",
+  "regime": "VOB/A",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Dachsanierung Grundschule Lemholz – Teilprojekt Los 2, Vg.-Nr. 2024/090",
+  "description": "Erneuerung der Dachentwässerung und Installation von Solarpanelträgern, 1 200 m², Ausführungszeit 8 Wochen.",
+  "nature": "works",
+  "main_cpv": {
+   "code": "45210000",
+   "label": "Bauleistungen im Hochbau"
+  },
+  "additional_cpv": [],
+  "estimated_value": null,
+  "place_of_performance": {
+   "town": "Lemholz",
+   "postal_code": "53719",
+   "nuts": "DEA2",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": null,
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 100
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Lemholz",
+    "postal_code": "53719",
+    "nuts": "DEA2",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false,
+   "candidates": {
+    "min": 3,
+    "max": 6
+   }
+  }
+ ],
+ "deadlines": {
+  "receipt_requests": "2024-09-03T10:00",
+  "questions": "2024-08-23",
+  "tender_validity_days": 30
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/31334519-2a64-432e-ab9c-5f795014d124",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2024-004165",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

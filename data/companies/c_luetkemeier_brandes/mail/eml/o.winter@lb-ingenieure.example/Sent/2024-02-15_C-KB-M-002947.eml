@@ -1,0 +1,52 @@
+Message-ID: <deb3a466765a4a93.c-kb-m-002947@lb-ingenieure.example>
+Date: Thu, 15 Feb 2024 11:45:00 +0100
+From: Oliver Winter <o.winter@lb-ingenieure.example>
+To: Jobst Kruschwitz <j.kruschwitz@lb-ingenieure.example>
+Subject: AW: Server Bielefeld langsam / VPN
+In-Reply-To: <987ac8a793b7f98d.c-kb-m-002946@lb-ingenieure.example>
+References: <fb5b67bbdef97d5c.c-kb-m-002945@lb-ingenieure.example>
+ <987ac8a793b7f98d.c-kb-m-002946@lb-ingenieure.example>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hallo Jobst,
+
+die vorgeschlagenen Anpassungen wurden im Wartungsfenster am 12.02.2024 durch=
+gef=C3=BChrt. Ergebnis:
+
+- Durchsatz: 94 Mbit/s (=C2=B13 %)
+- Latenz: 42 ms (Durchschnitt), Max 68 ms
+- Paketverlust: < 0,2 %
+- CPU-Auslastung VPN-Appliance: 62 % (nach Firmware-Update 3.2.1)
+
+Die QoS-Markierungen wirken, kritische Streams bleiben unverz=C3=B6gert. Ich =
+empfehle, das Monitoring-Template f=C3=BCr den Bielefelder Standort zu aktual=
+isieren und die Schwellenwerte f=C3=BCr Alarme auf 80 % CPU-Auslastung bzw. 1=
+00 ms Latenz zu setzen.
+
+Viele Gr=C3=BC=C3=9Fe
+
+-----Urspr=C3=BCngliche Nachricht-----
+Von: Jobst Kruschwitz <j.kruschwitz@lb-ingenieure.example>
+Gesendet: 08.02.2024 09:42
+
+> Hallo Oliver,
+>=20
+> danke f=C3=BCr die detaillierte Analyse. Folgende Ma=C3=9Fnahmen schlage ic=
+h vor:
+>=20
+> 1. Reduzierung der MTU auf 1400 Byte, um Fragmentierung zu vermeiden (RFC 7=
+91)
+> 2. Erh=C3=B6hung des Rekey-Intervalls von 8 h auf 24 h, um CPU-Spitzen zu g=
+l=C3=A4tten
+> 3. Aktivierung von DSCP-Markierungen f=C3=BCr VoIP- und SCADA-Daten (RFC 24=
+74)
+> 4. Pr=C3=BCfung eines Firmware-Rollouts auf Version 3.2.1 (Release-Notes: O=
+ptimierung der IPSec-CPU-Auslastung)
+>=20
+> Bitte setze die =C3=84nderungen in einer Wartungsfenster von 02:00 bis 04:0=
+0 Uhr am 12.02.2024 um und melde die Ergebnisse. Wir ben=C3=B6tigen mindesten=
+s 95 % Durchsatz und Latenz < 50 ms f=C3=BCr Echtzeit-Prozesse.
+>=20
+> Beste Gr=C3=BC=C3=9Fe

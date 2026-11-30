@@ -1,0 +1,123 @@
+{
+ "notice_id": "VPN-2024-005273",
+ "notice_uuid": "44b5e549-e3c6-46ee-d0a4-8beb36840001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "UVgO"
+ },
+ "publication_date": "2024-10-22",
+ "dispatch_date": "2024-10-21",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-089",
+  "name": "Stadt Grevstadt",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Hafenstraße 27b",
+   "postal_code": "30821",
+   "city": "Grevstadt",
+   "nuts": "DE92",
+   "country": "DEU"
+  },
+  "contact_point": "Zentrale Vergabestelle",
+  "contact_name": "Christel Binner",
+  "email": "christel.binner@grevstadt.example",
+  "phone": "+49 5365 810349",
+  "url": "https://www.grevstadt.example"
+ },
+ "procedure": {
+  "id": "44b5e549-e3c6-46ee-d0a4-8beb3684b22e",
+  "internal_id": "VgSt-2024-018",
+  "type": "oeff",
+  "type_label": "Öffentliche Ausschreibung",
+  "regime": "UVgO",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Ausschreibung 2024/0444 – Pumpeninstandsetzung, Rahmenvertrag, Grevstadt",
+  "description": "Vertrag über die regelmäßige Wartung und Reparatur von bis zu 45 Tauchmotorpumpen, Laufzeit 2024–2024+2.",
+  "nature": "supplies",
+  "main_cpv": {
+   "code": "42122000",
+   "label": "Pumpen"
+  },
+  "additional_cpv": [
+   {
+    "code": "42122130",
+    "label": "Wasserpumpen"
+   }
+  ],
+  "estimated_value": {
+   "amount": 65900,
+   "currency": "EUR"
+  },
+  "place_of_performance": {
+   "town": "Grevstadt",
+   "postal_code": "30821",
+   "nuts": "DE92",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": {
+    "amount": 65900,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 60
+    },
+    {
+     "type": "quality",
+     "name": "Nachhaltigkeit",
+     "weight": 40
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Grevstadt",
+    "postal_code": "30821",
+    "nuts": "DE92",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false
+  }
+ ],
+ "deadlines": {
+  "receipt_tenders": "2024-11-11T12:30",
+  "questions": "2024-11-05",
+  "tender_validity_days": 30
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/44b5e549-e3c6-46ee-d0a4-8beb3684b22e",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2024-005273",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

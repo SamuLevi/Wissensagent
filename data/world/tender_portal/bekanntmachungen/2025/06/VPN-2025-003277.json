@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2025-003277",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "E4",
+ "publication_date": "2025-06-17",
+ "language": "DEU",
+ "related_notice": "VPN-2025-001646",
+ "buyer": {
+  "org_id": "ORG-U-148",
+  "name": "Stadtwerke Nieburg GmbH",
+  "email": "justina.tlustek@stadtwerke-nieburg.example"
+ },
+ "procedure": {
+  "id": "d03da930-383d-4c06-cf0c-12485f188936",
+  "internal_id": "Az. 60-020/2025",
+  "type": "sekt-neg",
+  "type_label": "Verhandlungsverfahren mit Teilnahmewettbewerb (Sektorenauftraggeber, unterhalb EU-Schwellenwert)"
+ },
+ "contract": {
+  "title": "Erneuerung Versorgungsleitungen Nieburg, Los 3",
+  "main_cpv": {
+   "code": "71322000",
+   "label": "Planung von Ingenieurbauwerken (Tiefbau)"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2025-05-24",
+  "tenders_received": 6,
+  "winner": {
+   "org_id": "ORG-CC-01",
+   "name": "Ingenieurbüro Harms & Wedekind GmbH",
+   "city": "Lütstedt",
+   "sme": true
+  },
+  "contract_value": {
+   "amount": 175000,
+   "currency": "EUR"
+  }
+ }
+}

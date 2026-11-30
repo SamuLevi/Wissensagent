@@ -1,0 +1,40 @@
+Message-ID: <8b1d1d3e169b50eb.b-m-sup-02273-r@wartio.example>
+Date: Mon, 13 Jul 2026 08:10:24 +0200
+From: Wartio Support <support@wartio.example>
+To: "Dr. Nicolas Gutknecht" <nicolas.gutknecht@ring-maschinenbau.example>
+Subject: RE: API returns 401 despite valid token
+In-Reply-To: <a91ad834b7cb4994.b-m-sup-02273@ring-maschinenbau.example>
+References: <a91ad834b7cb4994.b-m-sup-02273@ring-maschinenbau.example>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hi Nicolas,
+
+thanks for your message, we've opened an issue for it: https://support.wartio=
+.example/wartio/support/issues/2238
+
+Best regards,
+Hannah
+Wartio Support
+
+> To: support@wartio.example
+> Subject: API returns 401 despite valid token
+>=20
+> Hi Wartio Support,
+>=20
+> We are encountering a consistent 401 Unauthorized response from the API, ev=
+en though the authentication token is valid.
+>=20
+> - Instance URL / tenant: https://ring-mb.app.wartio.example
+> - Version: Wartio 5.4.1
+> - Number affected: 5 users
+>=20
+> Steps to reproduce:
+> 1. Log in to the Wartio web app with a valid user account.
+> 2. Retrieve an authentication token via the login endpoint.
+> 3. Use the token to call the /assets endpoint.
+> 4. Receive HTTP 401 response.
+> 5. Repeat with a different user =E2=80=93 same result.
+>=20
+> Expected:=20

@@ -1,0 +1,38 @@
+Message-ID: <d96604e348d12566.a-mw-003658@vosskamp-pumpen.example>
+Date: Fri, 08 Sep 2023 09:09:00 +0200
+From: Kasimir Beyer <kasimir.beyer@vosskamp-pumpen.example>
+To: Gunar =?utf-8?q?B=C3=A4hr?= <gunar.baehr@vosskamp-pumpen.example>
+Subject: Neue Passwortrichtlinie & Pflicht-Onlineschulung Phishing
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hi Gunar,
+
+ab sofort gilt eine neue Passwortrichtlinie:
+- mindestens **12 Zeichen**
+- keine Wiederverwendung vorheriger Passw=C3=B6rter
+- Kombination aus Gro=C3=9F-/Kleinschreibung, Zahlen und Sonderzeichen
+
+Bitte aktualisiere deine Zugangsdaten bis **31.09.2023**.
+
+Zus=C3=A4tzlich ist die **Phishing-Onlineschulung** Pflicht. Du findest sie i=
+m internen LMS unter `Security > Phishing`. Nach Abschluss erh=C3=A4ltst du e=
+in Zertifikat (JSON-Response `{"status":"passed"}`).
+
+```bash
+# Beispiel f=C3=BCr ein sicheres Passwort
+openssl rand -base64 12 | tr -d "=3D+/" | cut -c1-12
+```
+
+Log-Auszug bei falscher Eingabe:
+```
+2023-09-08 09:12:45 WARN AuthService - Passwort zu kurz (len=3D9)
+```
+
+Melde dich bei Fragen gern im Chat.
+
+Viele Gr=C3=BC=C3=9Fe,
+Kasimir
+
+*Embedded-Softwareentwicklung*

@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2024-003753",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "E4",
+ "publication_date": "2024-07-29",
+ "language": "DEU",
+ "related_notice": "VPN-2024-001794",
+ "buyer": {
+  "org_id": "ORG-U-120",
+  "name": "Gemeindewerke Oldenborn AöR",
+  "email": "a.karz@gemeindewerke-oldenborn-aoer.example"
+ },
+ "procedure": {
+  "id": "d9909849-9701-4cee-dcd8-4d6ccc075e5f",
+  "internal_id": "VgSt-2024-011",
+  "type": "sekt-neg",
+  "type_label": "Verhandlungsverfahren mit Teilnahmewettbewerb (Sektorenauftraggeber, unterhalb EU-Schwellenwert)"
+ },
+ "contract": {
+  "title": "Wasserwerk Oldenborn: Erneuerung Aufbereitung und Pumpentechnik",
+  "main_cpv": {
+   "code": "71322000",
+   "label": "Planung von Ingenieurbauwerken (Tiefbau)"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2024-07-21",
+  "tenders_received": 5,
+  "winner": {
+   "org_id": "ORG-CC-06",
+   "name": "Hydrotec Consult GmbH",
+   "city": "Woltkamp",
+   "sme": true
+  },
+  "contract_value": {
+   "amount": 105000,
+   "currency": "EUR"
+  }
+ }
+}

@@ -1,0 +1,161 @@
+{
+ "notice_id": "VPN-2024-000076",
+ "notice_uuid": "771de989-5d22-48d9-86bd-c971a3650001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "Sektorenauftraggeber (unterschwellig)"
+ },
+ "publication_date": "2024-01-03",
+ "dispatch_date": "2023-12-31",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-U-094",
+  "name": "Stadtwerke Holllage GmbH",
+  "legal_type": "pub-undert",
+  "activity": "water",
+  "address": {
+   "street": "Kirchstraße 18a",
+   "postal_code": "38379",
+   "city": "Holllage",
+   "nuts": "DE91",
+   "country": "DEU"
+  },
+  "contact_point": "Einkauf",
+  "contact_name": "Gotthard Hentschel",
+  "email": "gotthard.hentschel@stadtwerke-holllage.example",
+  "phone": "+49 8603 496752",
+  "url": "https://www.stadtwerke-holllage.example"
+ },
+ "procedure": {
+  "id": "771de989-5d22-48d9-86bd-c971a365f963",
+  "internal_id": "WV-2024-182",
+  "type": "sekt-neg",
+  "type_label": "Verhandlungsverfahren mit Teilnahmewettbewerb (Sektorenauftraggeber, unterhalb EU-Schwellenwert)",
+  "regime": "Sektorenauftraggeber (unterschwellig)",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Strukturkonzept Wasserversorgung Holllage 2040",
+  "description": "Gegenstand: Analyse Bestand und Bedarf, Prognose bis 2040/2050, Resilienz- und Variantenbetrachtung der Trinkwasserversorgung. Geplanter Leistungsbeginn: 04/2024.",
+  "nature": "services",
+  "main_cpv": {
+   "code": "71800000",
+   "label": "Beratung im Bereich Wasserversorgung und Abfallentsorgung"
+  },
+  "additional_cpv": [
+   {
+    "code": "71241000",
+    "label": "Durchführbarkeitsstudie, Beratung, Analyse"
+   }
+  ],
+  "estimated_value": {
+   "amount": 114000,
+   "currency": "EUR"
+  },
+  "place_of_performance": {
+   "town": "Holllage",
+   "postal_code": "38379",
+   "nuts": "DE91",
+   "country": "DEU"
+  },
+  "duration": {
+   "start": "2024-04-29",
+   "months": 18
+  }
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": {
+    "amount": 114000,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Honorar",
+     "weight": 30
+    },
+    {
+     "type": "quality",
+     "name": "Projektorganisation und Methodik der Auftragsdurchführung",
+     "weight": 30
+    },
+    {
+     "type": "quality",
+     "name": "Qualifikation und Erfahrung des Projektleiters",
+     "weight": 5
+    },
+    {
+     "type": "quality",
+     "name": "Erreichbarkeit und Präsenz vor Ort",
+     "weight": 15
+    },
+    {
+     "type": "quality",
+     "name": "Qualifikation und Erfahrung des Projektteams",
+     "weight": 20
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eintragung in das Berufs- oder Handelsregister bzw. Nachweis der Berufszulassung; Eigenerklärung zu Ausschlussgründen nach §§ 123, 124 GWB."
+    },
+    {
+     "type": "ef-stand",
+     "description": "Wirtschaftliche Leistungsfähigkeit: Gesamtumsatz (netto) in jedem der letzten drei abgeschlossenen Geschäftsjahre mindestens 1.000.000 €."
+    },
+    {
+     "type": "ef-stand",
+     "description": "Berufshaftpflichtversicherung mit Deckungssummen von mindestens 2.000.000 € für Personenschäden und 2.000.000 € für sonstige Schäden (Sach- und Vermögensschäden), mindestens zweifach maximiert pro Versicherungsjahr. Liegt die Deckung derzeit niedriger, genügt die Erklärung eines Versicherers, im Auftragsfall eine entsprechende Versicherung abzuschließen."
+    },
+    {
+     "type": "tp-abil",
+     "description": "Projektleitung mit mindestens 8 Jahren Berufserfahrung im Bereich der Wasserversorgung (Lebenslauf)."
+    },
+    {
+     "type": "tp-abil",
+     "description": "Zertifiziertes Qualitätsmanagementsystem nach DIN EN ISO 9001 (Kopie des gültigen Zertifikats)."
+    }
+   ],
+   "place_of_performance": {
+    "town": "Holllage",
+    "postal_code": "38379",
+    "nuts": "DE91",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false,
+   "candidates": {
+    "min": 3,
+    "max": 5
+   }
+  }
+ ],
+ "deadlines": {
+  "receipt_requests": "2024-01-15T11:00",
+  "questions": "2024-01-09",
+  "tender_validity_days": 45
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/771de989-5d22-48d9-86bd-c971a365f963",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2024-000076",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

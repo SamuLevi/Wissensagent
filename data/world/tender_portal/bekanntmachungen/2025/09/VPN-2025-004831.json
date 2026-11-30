@@ -1,0 +1,152 @@
+{
+ "notice_id": "VPN-2025-004831",
+ "notice_uuid": "508fe72f-9544-4812-dfb9-b39960dd0001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "UVgO"
+ },
+ "publication_date": "2025-09-05",
+ "dispatch_date": "2025-09-03",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-136",
+  "name": "Gemeinde Immfurt",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Siemensring 32",
+   "postal_code": "87432",
+   "city": "Immfurt",
+   "nuts": "DE27",
+   "country": "DEU"
+  },
+  "contact_point": "Bauamt, Sachgebiet Tiefbau",
+  "contact_name": "Jutta Trub",
+  "email": "jutta.trub@immfurt.example",
+  "phone": "+49 8101 973470",
+  "url": "https://www.immfurt.example"
+ },
+ "procedure": {
+  "id": "508fe72f-9544-4812-dfb9-b39960dde653",
+  "internal_id": "2025/055-V",
+  "type": "beschr-tw",
+  "type_label": "Beschränkte Ausschreibung mit Teilnahmewettbewerb",
+  "regime": "UVgO",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Neubau Trinkwasserbehälter Immfurt (800 m³)",
+  "description": "Gegenstand: Objektplanung Ingenieurbauwerke und Technische Ausrüstung für den Trinkwasserbehälter. Nutzinhalt des Behälters ca. 800 m³. Leistungsphasen 2-8 HOAI; beauftragt werden zunächst die LPH 2-5, weitere Leistungsphasen stufenweise. Geplanter Leistungsbeginn: 11/2025.",
+  "nature": "services",
+  "main_cpv": {
+   "code": "71322000",
+   "label": "Planung von Ingenieurbauwerken (Tiefbau)"
+  },
+  "additional_cpv": [
+   {
+    "code": "71320000",
+    "label": "Planungsleistungen im Bauwesen"
+   }
+  ],
+  "estimated_value": {
+   "amount": 95500,
+   "currency": "EUR"
+  },
+  "place_of_performance": {
+   "town": "Immfurt",
+   "postal_code": "87432",
+   "nuts": "DE27",
+   "country": "DEU"
+  },
+  "duration": {
+   "start": "2025-11-08",
+   "months": 24
+  }
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": {
+    "amount": 95500,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Honorar",
+     "weight": 40
+    },
+    {
+     "type": "quality",
+     "name": "Qualifikation und Erfahrung des Projektleiters",
+     "weight": 45
+    },
+    {
+     "type": "quality",
+     "name": "Präsentation und Verhandlungsgespräch",
+     "weight": 10
+    },
+    {
+     "type": "quality",
+     "name": "Konzept zur Termin- und Kostensicherheit",
+     "weight": 5
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eintragung in das Berufs- oder Handelsregister bzw. Nachweis der Berufszulassung; Eigenerklärung zu Ausschlussgründen nach §§ 123, 124 GWB."
+    },
+    {
+     "type": "ef-stand",
+     "description": "Berufshaftpflichtversicherung mit Deckungssummen von mindestens 5.000.000 € für Personenschäden und 1.000.000 € für sonstige Schäden (Sach- und Vermögensschäden), mindestens zweifach maximiert pro Versicherungsjahr. Liegt die Deckung derzeit niedriger, genügt die Erklärung eines Versicherers, im Auftragsfall eine entsprechende Versicherung abzuschließen."
+    },
+    {
+     "type": "tp-abil",
+     "description": "Technische Leistungsfähigkeit: mindestens 1 vergleichbare Referenz(en) „Planung Trinkwasserbehälter“ mit mindestens 2000 m³, deren Leistungen innerhalb der letzten 5 Jahre vor Ablauf der Bewerbungsfrist abgeschlossen wurden (Referenzblatt mit Ansprechpartner des Auftraggebers)."
+    },
+    {
+     "type": "tp-abil",
+     "description": "Projektleitung mit mindestens 5 Jahren Berufserfahrung im Bereich der Wasserversorgung (Lebenslauf)."
+    }
+   ],
+   "place_of_performance": {
+    "town": "Immfurt",
+    "postal_code": "87432",
+    "nuts": "DE27",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false,
+   "candidates": {
+    "min": 3,
+    "max": 6
+   }
+  }
+ ],
+ "deadlines": {
+  "receipt_requests": "2025-09-22T12:00",
+  "questions": "2025-09-12",
+  "tender_validity_days": 60
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/508fe72f-9544-4812-dfb9-b39960dde653",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2025-004831",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

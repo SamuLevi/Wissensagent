@@ -1,0 +1,33 @@
+Message-ID: <9b563964177750d5.c-mw-001259@lb-ingenieure.example>
+Date: Mon, 30 Jan 2023 10:37:00 +0100
+From: Sven Oltrogge <s.oltrogge@lb-ingenieure.example>
+To: Jonathan Hering <j.hering@lb-ingenieure.example>
+Subject: Fehler: Drucker SDR-305
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hallo Jonathan,
+
+Der Netzwerkdrucker im 3. OG (SDR-305) ist unresponsiv.
+
+Status-Check:
+- Power: ON
+- Network: IP-Schnittstelle kann nicht erreichen.
+- Status-LED: Rot blinkend.
+
+Gefundener Syste-Log:
+```
+10:15:02 [ERR] Spooler service timeout (job #4421)
+10:15:05 [CRIT] Physical paper jam detected in tray 2
+```
+
+Ich habe bereits das Papierfach gepr=C3=BCft, aber kein physisches Papier bef=
+indet sich dort. Vermutlich ein mechanischer Sensor-Fehlalarm oder Firmware-B=
+ug.
+
+Bitte =C3=BCberpr=C3=BCfe die Hardware-Statusleiste und starte das Ger=C3=A4t=
+ neu, falls m=C3=B6glich.
+
+Beste Gr=C3=BC=C3=9Fe,
+Sven Oltrogge

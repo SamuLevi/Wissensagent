@@ -1,0 +1,141 @@
+{
+ "notice_id": "VPN-2025-001527",
+ "notice_uuid": "c005b36e-5e33-436d-812a-244b626b0001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "UVgO"
+ },
+ "publication_date": "2025-03-21",
+ "dispatch_date": "2025-03-18",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-V-081",
+  "name": "Wasserverband Fahrstadt",
+  "legal_type": "pub-undert",
+  "activity": "env",
+  "address": {
+   "street": "Im Gewerbepark 50",
+   "postal_code": "65925",
+   "city": "Fahrstadt",
+   "nuts": "DE71",
+   "country": "DEU"
+  },
+  "contact_point": "Betriebsleiter/in",
+  "contact_name": "Meike Davids",
+  "email": "meike.davids@wasserverband-fahrstadt.example",
+  "phone": "+49 7674 409665",
+  "url": "https://www.wasserverband-fahrstadt.example"
+ },
+ "procedure": {
+  "id": "c005b36e-5e33-436d-812a-244b626bdf27",
+  "internal_id": "VgSt-2025-124",
+  "type": "verh-tw",
+  "type_label": "Verhandlungsvergabe mit Teilnahmewettbewerb",
+  "regime": "UVgO",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Objektplanung Ingenieurbauwerke und Technische Ausrüstung – Ausbau Kläranlage Fahrstadt",
+  "description": "Gegenstand: Objektplanung Ingenieurbauwerke (§§ 41 ff. HOAI) und Technische Ausrüstung (§§ 53 ff. HOAI, Anlagengruppen 4, 7 und 8). Die Kläranlage Fahrstadt ist für 50.000 EW ausgelegt. Leistungsphasen 1-4 HOAI; beauftragt werden zunächst die LPH 1-4, weitere Leistungsphasen stufenweise. Geplanter Leistungsbeginn: 05/2025.",
+  "nature": "services",
+  "main_cpv": {
+   "code": "71322000",
+   "label": "Planung von Ingenieurbauwerken (Tiefbau)"
+  },
+  "additional_cpv": [
+   {
+    "code": "71320000",
+    "label": "Planungsleistungen im Bauwesen"
+   }
+  ],
+  "estimated_value": null,
+  "place_of_performance": {
+   "town": "Fahrstadt",
+   "postal_code": "65925",
+   "nuts": "DE71",
+   "country": "DEU"
+  },
+  "duration": {
+   "start": "2025-05-24",
+   "months": 30
+  }
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": null,
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Honorar",
+     "weight": 80
+    },
+    {
+     "type": "quality",
+     "name": "Qualifikation und Erfahrung des Projektleiters",
+     "weight": 10
+    },
+    {
+     "type": "quality",
+     "name": "Konzept zur Termin- und Kostensicherheit",
+     "weight": 10
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eintragung in das Berufs- oder Handelsregister bzw. Nachweis der Berufszulassung; Eigenerklärung zu Ausschlussgründen nach §§ 123, 124 GWB."
+    },
+    {
+     "type": "ef-stand",
+     "description": "Wirtschaftliche Leistungsfähigkeit: Gesamtumsatz (netto) in jedem der letzten drei abgeschlossenen Geschäftsjahre mindestens 2.000.000 €."
+    },
+    {
+     "type": "ef-stand",
+     "description": "Berufshaftpflichtversicherung mit Deckungssummen von mindestens 2.000.000 € für Personenschäden und 1.000.000 € für sonstige Schäden (Sach- und Vermögensschäden), mindestens zweifach maximiert pro Versicherungsjahr. Liegt die Deckung derzeit niedriger, genügt die Erklärung eines Versicherers, im Auftragsfall eine entsprechende Versicherung abzuschließen."
+    },
+    {
+     "type": "tp-abil",
+     "description": "Technische Leistungsfähigkeit: mindestens 1 vergleichbare Referenz(en) „Objektplanung Kläranlagen“, deren Leistungen innerhalb der letzten 10 Jahre vor Ablauf der Bewerbungsfrist abgeschlossen wurden (Referenzblatt mit Ansprechpartner des Auftraggebers)."
+    }
+   ],
+   "place_of_performance": {
+    "town": "Fahrstadt",
+    "postal_code": "65925",
+    "nuts": "DE71",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false,
+   "candidates": {
+    "min": 3,
+    "max": 3
+   }
+  }
+ ],
+ "deadlines": {
+  "receipt_requests": "2025-04-14T11:00",
+  "questions": "2025-04-04",
+  "tender_validity_days": 30
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/c005b36e-5e33-436d-812a-244b626bdf27",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2025-001527",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

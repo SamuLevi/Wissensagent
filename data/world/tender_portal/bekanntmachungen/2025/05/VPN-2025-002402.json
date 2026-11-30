@@ -1,0 +1,116 @@
+{
+ "notice_id": "VPN-2025-002402",
+ "notice_uuid": "7247c599-64f2-4b3b-fc29-6fc0eec30001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "VOB/A"
+ },
+ "publication_date": "2025-05-02",
+ "dispatch_date": "2025-05-01",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-010",
+  "name": "Stadt Querborn",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Rathausplatz 121",
+   "postal_code": "29459",
+   "city": "Querborn",
+   "nuts": "DE93",
+   "country": "DEU"
+  },
+  "contact_point": "Zentrale Vergabestelle",
+  "contact_name": "Friedemann Siering",
+  "email": "friedemann.siering@querborn.example",
+  "phone": "+49 3249 301283",
+  "url": "https://www.querborn.example"
+ },
+ "procedure": {
+  "id": "7247c599-64f2-4b3b-fc29-6fc0eec39686",
+  "internal_id": "ZV25130",
+  "type": "beschr-tw",
+  "type_label": "Beschränkte Ausschreibung mit Teilnahmewettbewerb",
+  "regime": "VOB/A",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Vergabe Nr. 2025-16 – Tiefbau, Los 3, Querborn Nordwestlich",
+  "description": "Durchführung von Tiefbauarbeiten für 5,3 km Glasfaser-Leerrohr, geplante Bauzeit 01.03.2025–31.08.2025.",
+  "nature": "works",
+  "main_cpv": {
+   "code": "45231600",
+   "label": "Bauarbeiten für Kommunikationsleitungen"
+  },
+  "additional_cpv": [
+   {
+    "code": "45314300",
+    "label": "Installation von Kabelinfrastruktur"
+   }
+  ],
+  "estimated_value": null,
+  "place_of_performance": {
+   "town": "Querborn",
+   "postal_code": "29459",
+   "nuts": "DE93",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": null,
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 100
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Querborn",
+    "postal_code": "29459",
+    "nuts": "DE93",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false,
+   "candidates": {
+    "min": 3,
+    "max": 3
+   }
+  }
+ ],
+ "deadlines": {
+  "receipt_requests": "2025-05-27T10:00",
+  "questions": "2025-05-21",
+  "tender_validity_days": 90
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/7247c599-64f2-4b3b-fc29-6fc0eec39686",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2025-002402",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

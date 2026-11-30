@@ -1,0 +1,118 @@
+{
+ "notice_id": "VPN-2024-000487",
+ "notice_uuid": "ff0142c4-87c7-4b86-b1e4-74c630b20001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "UVgO"
+ },
+ "publication_date": "2024-02-01",
+ "dispatch_date": "2024-01-31",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-104",
+  "name": "Gemeinde Lemholz",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "An der Pumpstation 130",
+   "postal_code": "53719",
+   "city": "Lemholz",
+   "nuts": "DEA2",
+   "country": "DEU"
+  },
+  "contact_point": "Bauamt, Sachgebiet Tiefbau",
+  "contact_name": "Malte Metz",
+  "email": "malte.metz@lemholz.example",
+  "phone": "+49 6263 562241",
+  "url": "https://www.lemholz.example"
+ },
+ "procedure": {
+  "id": "ff0142c4-87c7-4b86-b1e4-74c630b27b5b",
+  "internal_id": "ZV24042",
+  "type": "oeff",
+  "type_label": "Öffentliche Ausschreibung",
+  "regime": "UVgO",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Los 3 – Tragwerksplanung Fußgängerbrücke, 2024/145",
+  "description": "Statik, Bemessung und Detailplanung einer 25-m-Brücke über die Hauptstraße in Lemholz. Fertigstellung Q2 2024.",
+  "nature": "services",
+  "main_cpv": {
+   "code": "71327000",
+   "label": "Tragwerksplanung"
+  },
+  "additional_cpv": [],
+  "estimated_value": {
+   "amount": 23900,
+   "currency": "EUR"
+  },
+  "place_of_performance": {
+   "town": "Lemholz",
+   "postal_code": "53719",
+   "nuts": "DEA2",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": {
+    "amount": 23900,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 60
+    },
+    {
+     "type": "quality",
+     "name": "Nachhaltigkeit",
+     "weight": 40
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Lemholz",
+    "postal_code": "53719",
+    "nuts": "DEA2",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false
+  }
+ ],
+ "deadlines": {
+  "receipt_tenders": "2024-02-21T14:00",
+  "questions": "2024-02-09",
+  "tender_validity_days": 90
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/ff0142c4-87c7-4b86-b1e4-74c630b27b5b",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2024-000487",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

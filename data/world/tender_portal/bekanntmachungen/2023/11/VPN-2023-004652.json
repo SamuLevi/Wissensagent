@@ -1,0 +1,118 @@
+{
+ "notice_id": "VPN-2023-004652",
+ "notice_uuid": "91af0223-bd6c-487b-a7d2-ed221e160001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "UVgO"
+ },
+ "publication_date": "2023-11-27",
+ "dispatch_date": "2023-11-24",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-069",
+  "name": "Gemeinde Bretrode",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Lindenallee 83a",
+   "postal_code": "24994",
+   "city": "Bretrode",
+   "nuts": "DEF0",
+   "country": "DEU"
+  },
+  "contact_point": "Zentrale Vergabestelle",
+  "contact_name": "Alice Vollbrecht",
+  "email": "alice.vollbrecht@bretrode.example",
+  "phone": "+49 7968 958459",
+  "url": "https://www.bretrode.example"
+ },
+ "procedure": {
+  "id": "91af0223-bd6c-487b-a7d2-ed221e1645be",
+  "internal_id": "Az. 60-156/2023",
+  "type": "oeff",
+  "type_label": "Öffentliche Ausschreibung",
+  "regime": "UVgO",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "HOAI-Tragwerksplanung Nr. 14/2024 – Los 2 – Brücke über den Kanal, Bretrode",
+  "description": "Statik, Aussteifung und Genehmigungsunterlagen für eine 45 m langen Kanalbrücke. Ausführung 2026-2023.",
+  "nature": "services",
+  "main_cpv": {
+   "code": "71327000",
+   "label": "Tragwerksplanung"
+  },
+  "additional_cpv": [],
+  "estimated_value": {
+   "amount": 94300,
+   "currency": "EUR"
+  },
+  "place_of_performance": {
+   "town": "Bretrode",
+   "postal_code": "24994",
+   "nuts": "DEF0",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": {
+    "amount": 94300,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 70
+    },
+    {
+     "type": "quality",
+     "name": "Lieferzeit und Service",
+     "weight": 30
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Bretrode",
+    "postal_code": "24994",
+    "nuts": "DEF0",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false
+  }
+ ],
+ "deadlines": {
+  "receipt_tenders": "2023-12-11T10:00",
+  "questions": "2023-12-01",
+  "tender_validity_days": 30
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/91af0223-bd6c-487b-a7d2-ed221e1645be",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2023-004652",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2023-003403",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "E4",
+ "publication_date": "2023-09-11",
+ "language": "DEU",
+ "related_notice": "VPN-2023-001649",
+ "buyer": {
+  "org_id": "ORG-V-128",
+  "name": "Trink- und Abwasserverband Korshof",
+  "email": "joerg-peter.geisler@trink--und-abwasserverband-korshof.example"
+ },
+ "procedure": {
+  "id": "d276b7ac-1bd7-4db7-9481-0b72dfcff382",
+  "internal_id": "WV-2023-257",
+  "type": "verh-tw",
+  "type_label": "Verhandlungsvergabe mit Teilnahmewettbewerb"
+ },
+ "contract": {
+  "title": "Erneuerung Versorgungsleitungen Korshof, Los 3",
+  "main_cpv": {
+   "code": "71322000",
+   "label": "Planung von Ingenieurbauwerken (Tiefbau)"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2023-08-19",
+  "tenders_received": 5,
+  "winner": {
+   "org_id": "ORG-CC-09",
+   "name": "Siedlungswasser Consult Ost GmbH",
+   "city": "Hagheide",
+   "sme": false
+  },
+  "contract_value": {
+   "amount": 47400,
+   "currency": "EUR"
+  }
+ }
+}

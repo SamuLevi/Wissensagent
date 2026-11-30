@@ -1,0 +1,124 @@
+{
+ "notice_id": "VPN-2026-006888",
+ "notice_uuid": "b9d5ca57-b106-402c-9300-46e4132c0001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "16",
+ "legal_basis": {
+  "code": "32014L0024",
+  "national": "VgV"
+ },
+ "publication_date": "2026-09-24",
+ "dispatch_date": "2026-09-23",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-004",
+  "name": "Gemeinde Trebstedt",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Marktplatz 44",
+   "postal_code": "21709",
+   "city": "Trebstedt",
+   "nuts": "DE93",
+   "country": "DEU"
+  },
+  "contact_point": "Bauamt, Sachgebiet Tiefbau",
+  "contact_name": "Kurt Fröhlich",
+  "email": "k.froehlich@trebstedt.example",
+  "phone": "+49 9284 362664",
+  "url": "https://www.trebstedt.example"
+ },
+ "procedure": {
+  "id": "b9d5ca57-b106-402c-9300-46e4132c9bd1",
+  "internal_id": "66.3-2026-0126",
+  "type": "open",
+  "type_label": "Offenes Verfahren",
+  "regime": "VgV",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "HOAI 2026 – Rathaus-Erweiterung Trebstedt – Los 4, VN 2026-04",
+  "description": "Entwurfs- und Genehmigungsplanung für die Erweiterung des Rathauskomplexes, Fertigstellung 2028-2030.",
+  "nature": "services",
+  "main_cpv": {
+   "code": "71221000",
+   "label": "Dienstleistungen von Architekturbüros für Gebäude"
+  },
+  "additional_cpv": [
+   {
+    "code": "71220000",
+    "label": "Architekturentwurf"
+   }
+  ],
+  "estimated_value": {
+   "amount": 807000,
+   "currency": "EUR"
+  },
+  "place_of_performance": {
+   "town": "Trebstedt",
+   "postal_code": "21709",
+   "nuts": "DE93",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": {
+    "amount": 807000,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 60
+    },
+    {
+     "type": "quality",
+     "name": "Lieferzeit und Service",
+     "weight": 40
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Trebstedt",
+    "postal_code": "21709",
+    "nuts": "DE93",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false
+  }
+ ],
+ "deadlines": {
+  "receipt_tenders": "2026-11-04T12:00",
+  "questions": "2026-10-29",
+  "tender_validity_days": 90
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/b9d5ca57-b106-402c-9300-46e4132c9bd1",
+  "languages": [
+   "DEU"
+  ],
+  "form": "elektronisch über die Vergabeplattform"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2026-006888",
+  "restricted": false
+ },
+ "review": {
+  "body": "Vergabekammer Niedersachsen, Lüneburg"
+ },
+ "additional_information": "Es gelten die vergaberechtlichen Vorschriften in der Fassung des Vergabebeschleunigungsgesetzes (in Kraft seit 01.07.2026). Zur Eignung sind zunächst Eigenerklärungen vorzulegen; Nachweise werden nur von dem Bieter angefordert, der für den Zuschlag vorgesehen ist."
+}

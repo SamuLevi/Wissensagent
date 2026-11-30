@@ -1,0 +1,156 @@
+{
+ "notice_id": "VPN-2023-002674",
+ "notice_uuid": "4f00d7ed-213e-4997-c4c4-b76f111c0001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "16",
+ "legal_basis": {
+  "code": "32014L0024",
+  "national": "VgV"
+ },
+ "publication_date": "2023-07-18",
+ "dispatch_date": "2023-07-16",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-064",
+  "name": "Stadt Grevborn",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Werkstraße 86",
+   "postal_code": "39221",
+   "city": "Grevborn",
+   "nuts": "DEE0",
+   "country": "DEU"
+  },
+  "contact_point": "Zentrale Vergabestelle",
+  "contact_name": "Ayten Mude",
+  "email": "ayten.mude@grevborn.example",
+  "phone": "+49 2921 108126",
+  "url": "https://www.grevborn.example"
+ },
+ "procedure": {
+  "id": "4f00d7ed-213e-4997-c4c4-b76f111c311f",
+  "internal_id": "VgSt-2023-193",
+  "type": "neg-w-call",
+  "type_label": "Verhandlungsverfahren mit Teilnahmewettbewerb",
+  "regime": "VgV",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Kläranlage Grevborn – Anpassung an die Anforderungen der Kommunalabwasserrichtlinie, Planungsleistungen LPH 2-8",
+  "description": "Gegenstand: Objektplanung Ingenieurbauwerke (§§ 41 ff. HOAI) und Technische Ausrüstung (§§ 53 ff. HOAI, Anlagengruppen 4, 7 und 8). Die Kläranlage Grevborn ist für 12.000 EW ausgelegt. Leistungsphasen 2-8 HOAI; beauftragt werden zunächst die LPH 2-5, weitere Leistungsphasen stufenweise. Geplanter Leistungsbeginn: 11/2023.",
+  "nature": "services",
+  "main_cpv": {
+   "code": "71322000",
+   "label": "Planung von Ingenieurbauwerken (Tiefbau)"
+  },
+  "additional_cpv": [
+   {
+    "code": "71320000",
+    "label": "Planungsleistungen im Bauwesen"
+   },
+   {
+    "code": "71800000",
+    "label": "Beratung im Bereich Wasserversorgung und Abfallentsorgung"
+   }
+  ],
+  "estimated_value": {
+   "amount": 304000,
+   "currency": "EUR"
+  },
+  "place_of_performance": {
+   "town": "Grevborn",
+   "postal_code": "39221",
+   "nuts": "DEE0",
+   "country": "DEU"
+  },
+  "duration": {
+   "start": "2023-11-12",
+   "months": 24
+  }
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": {
+    "amount": 304000,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Honorar",
+     "weight": 40
+    },
+    {
+     "type": "quality",
+     "name": "Präsentation und Verhandlungsgespräch",
+     "weight": 35
+    },
+    {
+     "type": "quality",
+     "name": "Qualifikation und Erfahrung des Projektteams",
+     "weight": 20
+    },
+    {
+     "type": "quality",
+     "name": "Qualifikation und Erfahrung des Projektleiters",
+     "weight": 5
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eintragung in das Berufs- oder Handelsregister bzw. Nachweis der Berufszulassung; Eigenerklärung zu Ausschlussgründen nach §§ 123, 124 GWB."
+    },
+    {
+     "type": "ef-stand",
+     "description": "Wirtschaftliche Leistungsfähigkeit: Gesamtumsatz (netto) im Durchschnitt der letzten drei abgeschlossenen Geschäftsjahre mindestens 3.000.000 €."
+    },
+    {
+     "type": "tp-abil",
+     "description": "Technische Leistungsfähigkeit: mindestens 1 vergleichbare Referenz(en) „Objektplanung Kläranlagen“ für Anlagen/Kommunen ab 50.000 EW, Leistungsphasen 2 bis 8 vollständig erbracht, deren Leistungen innerhalb der letzten 6 Jahre vor Ablauf der Bewerbungsfrist abgeschlossen wurden (Referenzblatt mit Ansprechpartner des Auftraggebers)."
+    },
+    {
+     "type": "tp-abil",
+     "description": "Projektleitung mit mindestens 15 Jahren Berufserfahrung im Bereich der Siedlungswasserwirtschaft (Abwasser) (Lebenslauf)."
+    }
+   ],
+   "place_of_performance": {
+    "town": "Grevborn",
+    "postal_code": "39221",
+    "nuts": "DEE0",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false,
+   "candidates": {
+    "min": 3,
+    "max": 5
+   }
+  }
+ ],
+ "deadlines": {
+  "receipt_requests": "2023-08-21T11:00",
+  "questions": "2023-08-15",
+  "tender_validity_days": 60
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/4f00d7ed-213e-4997-c4c4-b76f111c311f",
+  "languages": [
+   "DEU"
+  ],
+  "form": "elektronisch über die Vergabeplattform"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2023-002674",
+  "restricted": false
+ },
+ "review": {
+  "body": "Vergabekammer des Landes Sachsen-Anhalt, Halle (Saale)"
+ }
+}

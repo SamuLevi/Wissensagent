@@ -1,0 +1,43 @@
+Message-ID: <cd414ba8cca5bc25.a-mw-003427@vosskamp-pumpen.example>
+Date: Tue, 28 Nov 2023 09:54:00 +0100
+From: Guido Textor <guido.textor@vosskamp-pumpen.example>
+To: Hermann =?utf-8?q?S=C3=B6lzer?= <hermann.soelzer@vosskamp-pumpen.example>
+Subject: ERP-Projekt WAVE =?utf-8?b?4oCT?= Konzeptphase &
+ Stammdaten-Bereinigung
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+# ERP-Projekt WAVE =E2=80=93 Update
+
+```
+[ProjectID: WAVE-2023]
+Phase: Konzept
+Status: In Progress
+```=20
+
+**Agenda f=C3=BCr die n=C3=A4chsten Workshops:**
+1. Einf=C3=BChrung Key-User (10.12.)
+2. Prozess-Mapping (15.12.)
+3. Stammdaten-Bereinigung (22.12.)
+
+**Code-Snippet (Beispiel f=C3=BCr Daten-Export):**
+```sql
+SELECT * FROM ERP_MASTER
+WHERE UPDATED_AT >=3D '2023-01-01';
+```=20
+
+**Log-Eintrag:**
+```
+2023-11-28 09:30 =E2=80=93 Einkaufsteam hat finale Lieferantenliste bereitges=
+tellt.
+2023-11-28 10:05 =E2=80=93 R=C3=BCckmeldung von IT: Datenbank-Schema muss ang=
+epasst werden.
+```
+
+Bitte pr=C3=BCfe, ob die geplanten Termine f=C3=BCr dich passen, und gib mir =
+R=C3=BCckmeldung, welche Stammdaten du besonders im Blick haben m=C3=B6chtest=
+. Danke f=C3=BCr deine Unterst=C3=BCtzung!
+
+Viele Gr=C3=BC=C3=9Fe
+Guido

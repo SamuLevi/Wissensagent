@@ -1,0 +1,117 @@
+{
+ "notice_id": "VPN-2026-004754",
+ "notice_uuid": "8c3d985c-99da-4cae-a2b4-cd3ed0630001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "16",
+ "legal_basis": {
+  "code": "32014L0024",
+  "national": "VgV"
+ },
+ "publication_date": "2026-07-02",
+ "dispatch_date": "2026-06-29",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-047",
+  "name": "Stadt Grevstedt",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Robert-Bosch-Straße 14",
+   "postal_code": "27404",
+   "city": "Grevstedt",
+   "nuts": "DE93",
+   "country": "DEU"
+  },
+  "contact_point": "Zentrale Vergabestelle",
+  "contact_name": "Bekir Tröst",
+  "email": "bekir.troest@grevstedt.example",
+  "phone": "+49 7155 17869",
+  "url": "https://www.grevstedt.example"
+ },
+ "procedure": {
+  "id": "8c3d985c-99da-4cae-a2b4-cd3ed0634b85",
+  "internal_id": "V 53/2026",
+  "type": "open",
+  "type_label": "Offenes Verfahren",
+  "regime": "VgV",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Vergabe Nr. 2026-02 – Tablets für Sekundarschulen, Los 2, Schulweg Grevstedt",
+  "description": "Bereitstellung von 200 Android-Tablets für den Unterricht in Sekundarschulen, Lieferzeitraum: Q3–Q4 2026.",
+  "nature": "supplies",
+  "main_cpv": {
+   "code": "30213000",
+   "label": "Personalcomputer"
+  },
+  "additional_cpv": [
+   {
+    "code": "32420000",
+    "label": "Netzwerkausrüstung"
+   },
+   {
+    "code": "30213200",
+    "label": "Tablet-Computer"
+   }
+  ],
+  "estimated_value": null,
+  "place_of_performance": {
+   "town": "Grevstedt",
+   "postal_code": "27404",
+   "nuts": "DE93",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": null,
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 100
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Grevstedt",
+    "postal_code": "27404",
+    "nuts": "DE93",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false
+  }
+ ],
+ "deadlines": {
+  "receipt_tenders": "2026-08-17T12:00",
+  "questions": "2026-08-07",
+  "tender_validity_days": 30
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/8c3d985c-99da-4cae-a2b4-cd3ed0634b85",
+  "languages": [
+   "DEU"
+  ],
+  "form": "elektronisch über die Vergabeplattform"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2026-004754",
+  "restricted": false
+ },
+ "review": {
+  "body": "Vergabekammer Niedersachsen, Lüneburg"
+ },
+ "additional_information": "Es gelten die vergaberechtlichen Vorschriften in der Fassung des Vergabebeschleunigungsgesetzes (in Kraft seit 01.07.2026). Zur Eignung sind zunächst Eigenerklärungen vorzulegen; Nachweise werden nur von dem Bieter angefordert, der für den Zuschlag vorgesehen ist."
+}

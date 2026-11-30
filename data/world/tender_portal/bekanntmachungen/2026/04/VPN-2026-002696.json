@@ -1,0 +1,111 @@
+{
+ "notice_id": "VPN-2026-002696",
+ "notice_uuid": "765acdbb-065d-4ab2-dee6-5e4c36370001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "VOB/A"
+ },
+ "publication_date": "2026-04-20",
+ "dispatch_date": "2026-04-18",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-025",
+  "name": "Stadt Hagingen",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Rathausplatz 131",
+   "postal_code": "38271",
+   "city": "Hagingen",
+   "nuts": "DE91",
+   "country": "DEU"
+  },
+  "contact_point": "Zentrale Vergabestelle",
+  "contact_name": "Slavko Tintzmann",
+  "email": "slavko.tintzmann@hagingen.example",
+  "phone": "+49 5082 256781",
+  "url": "https://www.hagingen.example"
+ },
+ "procedure": {
+  "id": "765acdbb-065d-4ab2-dee6-5e4c36379eaa",
+  "internal_id": "ZV26052",
+  "type": "beschr-tw",
+  "type_label": "Beschränkte Ausschreibung mit Teilnahmewettbewerb",
+  "regime": "VOB/A",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Los 2 – Lüftungs- und Klimatechnik, Sporthalle Hagingen (Vg-Nr. 2026-02)",
+  "description": "Erneuerung der Lüftungs- und Klimaanlage in der Sporthalle, Lieferung und Montage von 350 kW Anlagen, Ausführungszeitraum von März bis September 2026.",
+  "nature": "works",
+  "main_cpv": {
+   "code": "45330000",
+   "label": "Klempner- und Installationsarbeiten"
+  },
+  "additional_cpv": [],
+  "estimated_value": null,
+  "place_of_performance": {
+   "town": "Hagingen",
+   "postal_code": "38271",
+   "nuts": "DE91",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": null,
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 100
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Hagingen",
+    "postal_code": "38271",
+    "nuts": "DE91",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false,
+   "candidates": {
+    "min": 3,
+    "max": 5
+   }
+  }
+ ],
+ "deadlines": {
+  "receipt_requests": "2026-04-30T11:00",
+  "questions": "2026-04-23",
+  "tender_validity_days": 90
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/765acdbb-065d-4ab2-dee6-5e4c36379eaa",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2026-002696",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

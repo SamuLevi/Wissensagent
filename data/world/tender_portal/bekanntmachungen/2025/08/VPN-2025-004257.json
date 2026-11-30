@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2025-004257",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "29",
+ "publication_date": "2025-08-05",
+ "language": "DEU",
+ "related_notice": "VPN-2025-002894",
+ "buyer": {
+  "org_id": "ORG-U-048",
+  "name": "Stadtwerke Elsstedt GmbH",
+  "email": "jaroslaw.rohleder@stadtwerke-elsstedt.example"
+ },
+ "procedure": {
+  "id": "2653617b-21aa-409f-a47c-dbeb20bba93c",
+  "internal_id": "ZV25208",
+  "type": "neg-w-call",
+  "type_label": "Verhandlungsverfahren mit Teilnahmewettbewerb"
+ },
+ "contract": {
+  "title": "Vg-2025-203: Unterhaltsreinigung Sporthallen Elsstedt",
+  "main_cpv": {
+   "code": "90911200",
+   "label": "Gebäudereinigung"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2025-07-16",
+  "tenders_received": 8,
+  "winner": {
+   "org_id": "ORG-C_OPS-F-T186",
+   "name": "Stuckenberg Gebäudeservice GmbH",
+   "city": "Grevstadt",
+   "sme": true
+  },
+  "contract_value": {
+   "amount": 1170000,
+   "currency": "EUR"
+  }
+ }
+}

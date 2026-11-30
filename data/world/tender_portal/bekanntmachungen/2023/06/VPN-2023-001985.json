@@ -1,0 +1,123 @@
+{
+ "notice_id": "VPN-2023-001985",
+ "notice_uuid": "d27cd90b-0bf1-4daa-bb2e-95f018220001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "UVgO"
+ },
+ "publication_date": "2023-06-05",
+ "dispatch_date": "2023-06-04",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-034",
+  "name": "Stadt Eschhorst",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Uferstraße 66a",
+   "postal_code": "29614",
+   "city": "Eschhorst",
+   "nuts": "DE93",
+   "country": "DEU"
+  },
+  "contact_point": "Bauamt, Sachgebiet Tiefbau",
+  "contact_name": "Yasmin Hethur",
+  "email": "yasmin.hethur@eschhorst.example",
+  "phone": "+49 9225 326037",
+  "url": "https://www.eschhorst.example"
+ },
+ "procedure": {
+  "id": "d27cd90b-0bf1-4daa-bb2e-95f018224565",
+  "internal_id": "VgSt-2023-237",
+  "type": "oeff",
+  "type_label": "Öffentliche Ausschreibung",
+  "regime": "UVgO",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Auftrag 2023-02 – Rechengutentsorgung – Straße Hauptstraße",
+  "description": "Abholung und Verwertung von 850 t Rechengut, wöchentliche Transporte, Beginn 03/2024.",
+  "nature": "services",
+  "main_cpv": {
+   "code": "90513000",
+   "label": "Behandlung und Beseitigung von ungefährlichen Abfällen"
+  },
+  "additional_cpv": [
+   {
+    "code": "90513600",
+    "label": "Schlammbeseitigung"
+   }
+  ],
+  "estimated_value": {
+   "amount": 195000,
+   "currency": "EUR"
+  },
+  "place_of_performance": {
+   "town": "Eschhorst",
+   "postal_code": "29614",
+   "nuts": "DE93",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": {
+    "amount": 195000,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 50
+    },
+    {
+     "type": "quality",
+     "name": "Qualität des Konzepts",
+     "weight": 50
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Eschhorst",
+    "postal_code": "29614",
+    "nuts": "DE93",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false
+  }
+ ],
+ "deadlines": {
+  "receipt_tenders": "2023-06-23T10:30",
+  "questions": "2023-06-14",
+  "tender_validity_days": 60
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/d27cd90b-0bf1-4daa-bb2e-95f018224565",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2023-001985",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

@@ -1,0 +1,112 @@
+{
+ "notice_id": "VPN-2025-002761",
+ "notice_uuid": "c54ea743-034c-492e-ac74-2d2edfee0001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "VOB/A"
+ },
+ "publication_date": "2025-05-20",
+ "dispatch_date": "2025-05-19",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-017",
+  "name": "Gemeinde Elsborn",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Werkstraße 62",
+   "postal_code": "59061",
+   "city": "Elsborn",
+   "nuts": "DEA5",
+   "country": "DEU"
+  },
+  "contact_point": "Zentrale Vergabestelle",
+  "contact_name": "Hellmuth Kobelt",
+  "email": "h.kobelt@elsborn.example",
+  "phone": "+49 3709 752574",
+  "url": "https://www.elsborn.example"
+ },
+ "procedure": {
+  "id": "c54ea743-034c-492e-ac74-2d2edfeec810",
+  "internal_id": "VgSt-2025-184",
+  "type": "oeff",
+  "type_label": "Öffentliche Ausschreibung",
+  "regime": "VOB/A",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Los 2 – Hydrantenerneuerung, Sportplatz Elsborn (Vg-2025/136)",
+  "description": "Erneuerung von fünf Hydranten inkl. Fundamentarbeiten, Funktionsprüfung und Übergabe, Fertigstellung bis 15. Dezember 2025.",
+  "nature": "works",
+  "main_cpv": {
+   "code": "45231300",
+   "label": "Bauarbeiten für Wasser- und Abwasserrohrleitungen"
+  },
+  "additional_cpv": [
+   {
+    "code": "45232150",
+    "label": "Arbeiten an Wasserleitungen"
+   }
+  ],
+  "estimated_value": null,
+  "place_of_performance": {
+   "town": "Elsborn",
+   "postal_code": "59061",
+   "nuts": "DEA5",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": null,
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 100
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Elsborn",
+    "postal_code": "59061",
+    "nuts": "DEA5",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false
+  }
+ ],
+ "deadlines": {
+  "receipt_tenders": "2025-06-18T12:00",
+  "questions": "2025-06-12",
+  "tender_validity_days": 90
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/c54ea743-034c-492e-ac74-2d2edfeec810",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2025-002761",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

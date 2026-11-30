@@ -1,0 +1,69 @@
+Message-ID: <f03d07e4feb9f5df.c-kb-m-002542@lb-ingenieure.example>
+Date: Tue, 24 Jun 2025 16:54:00 +0200
+From: Theo Wernecke <t.wernecke@lb-ingenieure.example>
+To: Christian Nohlmans <c.nohlmans@lb-ingenieure.example>
+Subject: AW: Projektbesprechung Abteilung
+In-Reply-To: <01fd0e23012e129a.c-kb-m-002541@lb-ingenieure.example>
+References: <a7212148b840288b.c-kb-m-002539@lb-ingenieure.example>
+ <195e44ce83aef502.c-kb-m-002540@lb-ingenieure.example>
+ <01fd0e23012e129a.c-kb-m-002541@lb-ingenieure.example>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hallo Christian,
+
+prima, dass das Deployment jetzt klappt und das Dashboard bereits steht. Ich =
+habe die Punkte wie folgt aktualisiert und die offenen Fragen beantwortet:
+
+1. **Release-Datum** =E2=80=93 15.07.2025 bleibt, wir setzen den Cut-off f=C3=
+=BCr Feature-Freeze auf den 01.07.2025.
+2. **Monitoring** =E2=80=93 Prometheus/Grafana ist akzeptiert. Bitte erstelle=
+ ein Ticket f=C3=BCr das Alert-Management, damit wir Schwellenwerte definiere=
+n k=C3=B6nnen.
+3. **API-Schnittstelle** =E2=80=93 ich habe das Swagger-Template (v0.1) im Re=
+pository `api/spec` abgelegt. Bitte pr=C3=BCfe die Endpunkte und erg=C3=A4nze=
+ die Auth-Mechanismen (OAuth2).
+
+Zus=C3=A4tzlich habe ich im Anhang ein kurzes **Risiko-Register** (Risiko-ID,=
+ Beschreibung, Gegenma=C3=9Fnahme) beigef=C3=BCgt, das wir in der n=C3=A4chst=
+en Besprechung durchgehen sollten.
+
+Danke f=C3=BCr die gute Zusammenarbeit. Ich melde mich, sobald das API-Spec f=
+inalisiert ist.
+
+Viele Gr=C3=BC=C3=9Fe
+Theo
+
+-----Urspr=C3=BCngliche Nachricht-----
+Von: Christian Nohlmans <c.nohlmans@lb-ingenieure.example>
+Gesendet: 17.06.2025 10:56
+
+> Hi Theo,
+>=20
+> ich habe die `deploy`-Rolle f=C3=BCr `ci_user` gerade erg=C3=A4nzt. Der Bui=
+ld-Server l=C3=A4uft jetzt ohne Fehlermeldung =E2=80=93 das Log zeigt jetzt `=
+INFO: Deployment succeeded`.
+>=20
+> Hier das aktualisierte Markdown-Board mit den neuen Status-Updates:
+>=20
+> ```markdown
+> - [x] Anforderungsspezifikation pr=C3=BCfen (=E2=9C=85 Theo)
+> - [x] Datenbank-Schema entwerfen (=E2=9C=85 Theo)
+> - [ ] API-Schnittstelle definieren (=E2=8F=B3 Christian)
+> - [ ] Testumgebung aufsetzen (=E2=8F=B3 Christian)
+> ```
+>=20
+> Zu deinen Fragen:
+> - Das Release-Datum ist momentan f=C3=BCr **15.07.2025** geplant. Wir sollt=
+en die Meilensteine so anpassen, dass wir bis zum 01.07. einen stabilen Build=
+ haben.
+> - F=C3=BCr Monitoring empfehle ich **Prometheus** + **Grafana**. Ich habe b=
+ereits ein Basis-Dashboard angelegt, das die wichtigsten Metriken (CPU, Memor=
+y, DB-Latency) visualisiert. Das Dashboard-JSON liegt im Ticket `MON-2025-03`.
+>=20
+> Lass mich wissen, ob du das Dashboard testen m=C3=B6chtest oder ob du noch =
+weitere Infos zum Release-Plan brauchst.
+>=20
+> Cheers,
+> Christian

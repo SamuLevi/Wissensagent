@@ -1,0 +1,117 @@
+{
+ "notice_id": "VPN-2026-000105",
+ "notice_uuid": "3a05c121-676c-4eca-afc5-7af477200001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "UVgO"
+ },
+ "publication_date": "2026-01-07",
+ "dispatch_date": "2026-01-05",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-U-011",
+  "name": "Gemeindewerke Lindstadt AöR",
+  "legal_type": "pub-undert",
+  "activity": "env",
+  "address": {
+   "street": "Feldweg 76",
+   "postal_code": "01332",
+   "city": "Lindstadt",
+   "nuts": "DED2",
+   "country": "DEU"
+  },
+  "contact_point": "Einkauf",
+  "contact_name": "Bertha Lange",
+  "email": "bertha.lange@gemeindewerke-lindstadt-aoer.example",
+  "phone": "+49 7346 62244",
+  "url": "https://www.gemeindewerke-lindstadt-aoer.example"
+ },
+ "procedure": {
+  "id": "3a05c121-676c-4eca-afc5-7af47720e926",
+  "internal_id": "V 118/2026",
+  "type": "oeff",
+  "type_label": "Öffentliche Ausschreibung",
+  "regime": "UVgO",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Los 2 – Erdgasversorgung für Straßenbeleuchtung Lindstadt – Vergabe 2026/320",
+  "description": "Erdgas für die Straßenbeleuchtung in Lindstadt wird im Jahr 2026 in einer Menge von 3 900 Nm³ bereitgestellt.",
+  "nature": "supplies",
+  "main_cpv": {
+   "code": "09310000",
+   "label": "Elektrizität"
+  },
+  "additional_cpv": [
+   {
+    "code": "09123000",
+    "label": "Erdgas"
+   }
+  ],
+  "estimated_value": null,
+  "place_of_performance": {
+   "town": "Lindstadt",
+   "postal_code": "01332",
+   "nuts": "DED2",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": null,
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 70
+    },
+    {
+     "type": "quality",
+     "name": "Qualifikation des eingesetzten Personals",
+     "weight": 30
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Lindstadt",
+    "postal_code": "01332",
+    "nuts": "DED2",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false
+  }
+ ],
+ "deadlines": {
+  "receipt_tenders": "2026-01-26T14:00",
+  "questions": "2026-01-16",
+  "tender_validity_days": 90
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/3a05c121-676c-4eca-afc5-7af47720e926",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2026-000105",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

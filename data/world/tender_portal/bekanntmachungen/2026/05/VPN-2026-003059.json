@@ -1,0 +1,123 @@
+{
+ "notice_id": "VPN-2026-003059",
+ "notice_uuid": "00061a2b-0314-492c-9123-d2b7f8ed0001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "UVgO"
+ },
+ "publication_date": "2026-05-04",
+ "dispatch_date": "2026-05-01",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-081",
+  "name": "Stadt Fahrstadt",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Rathausplatz 104",
+   "postal_code": "65925",
+   "city": "Fahrstadt",
+   "nuts": "DE71",
+   "country": "DEU"
+  },
+  "contact_point": "Zentrale Vergabestelle",
+  "contact_name": "Ernst-August Harloff",
+  "email": "e.harloff@fahrstadt.example",
+  "phone": "+49 3277 657479",
+  "url": "https://www.fahrstadt.example"
+ },
+ "procedure": {
+  "id": "00061a2b-0314-492c-9123-d2b7f8ed9234",
+  "internal_id": "ZV26083",
+  "type": "oeff",
+  "type_label": "Öffentliche Ausschreibung",
+  "regime": "UVgO",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Ratsinformationssystem – Vg 2026-091, Los 4, Gartenweg – Fahrstadt",
+  "description": "Lizenzvergabe für ein Web-basierendes Ratsinformationssystem mit 5-jährigem Support.",
+  "nature": "services",
+  "main_cpv": {
+   "code": "48000000",
+   "label": "Softwarepaket und Informationssysteme"
+  },
+  "additional_cpv": [
+   {
+    "code": "48311000",
+    "label": "Dokumentenverwaltungssoftware"
+   }
+  ],
+  "estimated_value": {
+   "amount": 56500,
+   "currency": "EUR"
+  },
+  "place_of_performance": {
+   "town": "Fahrstadt",
+   "postal_code": "65925",
+   "nuts": "DE71",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": {
+    "amount": 56500,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 60
+    },
+    {
+     "type": "quality",
+     "name": "Qualität des Konzepts",
+     "weight": 40
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Fahrstadt",
+    "postal_code": "65925",
+    "nuts": "DE71",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false
+  }
+ ],
+ "deadlines": {
+  "receipt_tenders": "2026-05-26T12:30",
+  "questions": "2026-05-18",
+  "tender_validity_days": 45
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/00061a2b-0314-492c-9123-d2b7f8ed9234",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2026-003059",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

@@ -1,0 +1,113 @@
+{
+ "notice_id": "VPN-2026-003580",
+ "notice_uuid": "4615e7ee-e64f-4be7-db77-4ff06ea50001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "VOB/A"
+ },
+ "publication_date": "2026-05-21",
+ "dispatch_date": "2026-05-19",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-135",
+  "name": "Stadt Wesholz",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Hafenstraße 109b",
+   "postal_code": "79669",
+   "city": "Wesholz",
+   "nuts": "DE13",
+   "country": "DEU"
+  },
+  "contact_point": "Zentrale Vergabestelle",
+  "contact_name": "Tim Heintze",
+  "email": "tim.heintze@wesholz.example",
+  "phone": "+49 9502 708614",
+  "url": "https://www.wesholz.example"
+ },
+ "procedure": {
+  "id": "4615e7ee-e64f-4be7-db77-4ff06ea5de1a",
+  "internal_id": "Az. 60-167/2026",
+  "type": "oeff",
+  "type_label": "Öffentliche Ausschreibung",
+  "regime": "VOB/A",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Sanitärinstallation Sporthalle Wesholz – Los 6 – Vg-2026-18",
+  "description": "Installation von 100 Sanitärarmaturen, inkl. Duschen und Toiletten, Ausführung 15.08.–15.10.2026.",
+  "nature": "works",
+  "main_cpv": {
+   "code": "45330000",
+   "label": "Klempner- und Installationsarbeiten"
+  },
+  "additional_cpv": [],
+  "estimated_value": {
+   "amount": 610000,
+   "currency": "EUR"
+  },
+  "place_of_performance": {
+   "town": "Wesholz",
+   "postal_code": "79669",
+   "nuts": "DE13",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": {
+    "amount": 610000,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 100
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Wesholz",
+    "postal_code": "79669",
+    "nuts": "DE13",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false
+  }
+ ],
+ "deadlines": {
+  "receipt_tenders": "2026-06-08T12:30",
+  "questions": "2026-05-29",
+  "tender_validity_days": 60
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/4615e7ee-e64f-4be7-db77-4ff06ea5de1a",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2026-003580",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

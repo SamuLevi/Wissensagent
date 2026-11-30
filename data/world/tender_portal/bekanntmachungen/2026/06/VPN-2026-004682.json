@@ -1,0 +1,118 @@
+{
+ "notice_id": "VPN-2026-004682",
+ "notice_uuid": "6577dcc4-7493-4c7d-f1c1-e28afef80001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "16",
+ "legal_basis": {
+  "code": "32014L0024",
+  "national": "VgV"
+ },
+ "publication_date": "2026-06-29",
+ "dispatch_date": "2026-06-26",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-U-007",
+  "name": "Stadtwerke Brunstadt GmbH",
+  "legal_type": "pub-undert",
+  "activity": "env",
+  "address": {
+   "street": "Gewerbering 120",
+   "postal_code": "45475",
+   "city": "Brunstadt",
+   "nuts": "DEA1",
+   "country": "DEU"
+  },
+  "contact_point": "Einkauf",
+  "contact_name": "Arndt Mielcarek",
+  "email": "a.mielcarek@stadtwerke-brunstadt.example",
+  "phone": "+49 8798 820284",
+  "url": "https://www.stadtwerke-brunstadt.example"
+ },
+ "procedure": {
+  "id": "6577dcc4-7493-4c7d-f1c1-e28afef818da",
+  "internal_id": "Az. 60-152/2026",
+  "type": "open",
+  "type_label": "Offenes Verfahren",
+  "regime": "VgV",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Kantinenbewirtschaftung – Los A – Schulcampus Brunstadt – Vergabe 2026/2026",
+  "description": "Komplette Bewirtschaftung der Schulkantine inklusive Personal, Warenbeschaffung und Hygiene-Management für die Schuljahre 2026/2027 und 2027/2028.",
+  "nature": "services",
+  "main_cpv": {
+   "code": "55524000",
+   "label": "Verpflegung von Schulen"
+  },
+  "additional_cpv": [],
+  "estimated_value": {
+   "amount": 606000,
+   "currency": "EUR"
+  },
+  "place_of_performance": {
+   "town": "Brunstadt",
+   "postal_code": "45475",
+   "nuts": "DEA1",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": {
+    "amount": 606000,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 80
+    },
+    {
+     "type": "quality",
+     "name": "Lieferzeit und Service",
+     "weight": 20
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Brunstadt",
+    "postal_code": "45475",
+    "nuts": "DEA1",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false
+  }
+ ],
+ "deadlines": {
+  "receipt_tenders": "2026-08-03T10:00",
+  "questions": "2026-07-24",
+  "tender_validity_days": 60
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/6577dcc4-7493-4c7d-f1c1-e28afef818da",
+  "languages": [
+   "DEU"
+  ],
+  "form": "elektronisch über die Vergabeplattform"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2026-004682",
+  "restricted": false
+ },
+ "review": {
+  "body": "Vergabekammer Westfalen, Münster"
+ }
+}

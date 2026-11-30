@@ -1,0 +1,37 @@
+Message-ID: <1b6ca506633a30af.b-mw-001208@wartio.example>
+Date: Thu, 08 Feb 2024 10:48:00 +0100
+From: Petra Monteiro <petra.monteiro@wartio.example>
+To: William Macedo <william.macedo@wartio.example>
+Subject: Re: Printer in Finance Area Offline
+In-Reply-To: <cea8bc37060d5127.b-mw-001207@wartio.example>
+References: <cea8bc37060d5127.b-mw-001207@wartio.example>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hi William,
+
+```bash
+# Checking printer status via PowerShell
+Get-Printer -Name "Finance-HP4000" | Format-List *
+```
+The spooler was stuck; I cleared the queue and restarted the service. The pri=
+nter is back online.
+
+Best,
+Petra
+
+-----Original message-----
+Von: William Macedo
+Gesendet: 08.02.2024
+Betreff: Printer in Finance Area Offline
+
+Dear Petra,
+
+the printer in Finance (model HP LaserJet=C2=A04000) is not responding. It sh=
+ows a "paper jam" error even though there is no paper stuck. Could you please=
+ check the driver version and maybe reset the spooler? I tried restarting it =
+but no luck.
+
+Vielen Dank und Gr=C3=BC=C3=9Fe,
+William

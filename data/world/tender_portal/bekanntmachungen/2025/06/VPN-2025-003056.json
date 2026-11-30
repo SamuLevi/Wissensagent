@@ -1,0 +1,122 @@
+{
+ "notice_id": "VPN-2025-003056",
+ "notice_uuid": "d6169d04-45ad-470b-80d9-ad881c700001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "VOB/A"
+ },
+ "publication_date": "2025-06-02",
+ "dispatch_date": "2025-05-31",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-030",
+  "name": "Stadt Ahnrode",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Hauptstraße 120",
+   "postal_code": "90429",
+   "city": "Ahnrode",
+   "nuts": "DE25",
+   "country": "DEU"
+  },
+  "contact_point": "Bauamt, Sachgebiet Tiefbau",
+  "contact_name": "Hardy Etzler",
+  "email": "h.etzler@ahnrode.example",
+  "phone": "+49 6505 627326",
+  "url": "https://www.ahnrode.example"
+ },
+ "procedure": {
+  "id": "d6169d04-45ad-470b-80d9-ad881c7097fa",
+  "internal_id": "WV-2025-255",
+  "type": "oeff",
+  "type_label": "Öffentliche Ausschreibung",
+  "regime": "VOB/A",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Sanitär- und Heizungsmodernisierung Sporthalle Ahnrode – Vg-2025-08/Los 4",
+  "description": "Sanierung von 60 Sanitäranlagen und Erneuerung der Heizungsinfrastruktur, Bauzeit 8 Monate ab Mai 2025.",
+  "nature": "works",
+  "main_cpv": {
+   "code": "45330000",
+   "label": "Klempner- und Installationsarbeiten"
+  },
+  "additional_cpv": [
+   {
+    "code": "45332000",
+    "label": "Wasser- und Abwasserinstallationsarbeiten"
+   },
+   {
+    "code": "45331000",
+    "label": "Installation von Heizungs-, Lüftungs- und Klimaanlagen"
+   }
+  ],
+  "estimated_value": {
+   "amount": 72400,
+   "currency": "EUR"
+  },
+  "place_of_performance": {
+   "town": "Ahnrode",
+   "postal_code": "90429",
+   "nuts": "DE25",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": {
+    "amount": 72400,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 100
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Ahnrode",
+    "postal_code": "90429",
+    "nuts": "DE25",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false
+  }
+ ],
+ "deadlines": {
+  "receipt_tenders": "2025-06-23T14:00",
+  "questions": "2025-06-13",
+  "tender_validity_days": 90
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/d6169d04-45ad-470b-80d9-ad881c7097fa",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2025-003056",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

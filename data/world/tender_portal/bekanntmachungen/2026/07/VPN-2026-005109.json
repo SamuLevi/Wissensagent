@@ -1,0 +1,123 @@
+{
+ "notice_id": "VPN-2026-005109",
+ "notice_uuid": "b9db51bd-7574-4cee-d09f-1f37bf6d0001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "16",
+ "legal_basis": {
+  "code": "32014L0024",
+  "national": "VgV"
+ },
+ "publication_date": "2026-07-16",
+ "dispatch_date": "2026-07-13",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-014",
+  "name": "Gemeinde Dörloh",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Zum Klärwerk 60a",
+   "postal_code": "95369",
+   "city": "Dörloh",
+   "nuts": "DE24",
+   "country": "DEU"
+  },
+  "contact_point": "Zentrale Vergabestelle",
+  "contact_name": "Olav Rädel",
+  "email": "o.raedel@doerloh.example",
+  "phone": "+49 4329 426262",
+  "url": "https://www.doerloh.example"
+ },
+ "procedure": {
+  "id": "b9db51bd-7574-4cee-d09f-1f37bf6dca30",
+  "internal_id": "66.4-2026-0022",
+  "type": "neg-w-call",
+  "type_label": "Verhandlungsverfahren mit Teilnahmewettbewerb",
+  "regime": "VgV",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Verkehrsgutachten für Neubau-Wohngebiet Dörloh – Teil 1",
+  "description": "Erstellung eines Verkehrsgutachtens für das geplante Wohngebiet, Prognose bis 2030, Bericht fällig 15.10.2026.",
+  "nature": "services",
+  "main_cpv": {
+   "code": "71311200",
+   "label": "Beratung im Verkehrswesen"
+  },
+  "additional_cpv": [],
+  "estimated_value": {
+   "amount": 593000,
+   "currency": "EUR"
+  },
+  "place_of_performance": {
+   "town": "Dörloh",
+   "postal_code": "95369",
+   "nuts": "DE24",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": {
+    "amount": 593000,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 50
+    },
+    {
+     "type": "quality",
+     "name": "Nachhaltigkeit",
+     "weight": 50
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Dörloh",
+    "postal_code": "95369",
+    "nuts": "DE24",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false,
+   "candidates": {
+    "min": 3,
+    "max": 6
+   }
+  }
+ ],
+ "deadlines": {
+  "receipt_requests": "2026-08-18T10:00",
+  "questions": "2026-08-11",
+  "tender_validity_days": 60
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/b9db51bd-7574-4cee-d09f-1f37bf6dca30",
+  "languages": [
+   "DEU"
+  ],
+  "form": "elektronisch über die Vergabeplattform"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2026-005109",
+  "restricted": false
+ },
+ "review": {
+  "body": "Vergabekammer Südbayern, München"
+ },
+ "additional_information": "Es gelten die vergaberechtlichen Vorschriften in der Fassung des Vergabebeschleunigungsgesetzes (in Kraft seit 01.07.2026). Zur Eignung sind zunächst Eigenerklärungen vorzulegen; Nachweise werden nur von dem Bieter angefordert, der für den Zuschlag vorgesehen ist."
+}

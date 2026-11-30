@@ -1,0 +1,146 @@
+{
+ "notice_id": "VPN-2026-002605",
+ "notice_uuid": "95025570-f974-441c-f100-675720df0001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "UVgO"
+ },
+ "publication_date": "2026-04-16",
+ "dispatch_date": "2026-04-15",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-119",
+  "name": "Stadt Wendfurt",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Marktplatz 52",
+   "postal_code": "36452",
+   "city": "Wendfurt",
+   "nuts": "DE73",
+   "country": "DEU"
+  },
+  "contact_point": "Zentrale Vergabestelle",
+  "contact_name": "Leander Vollbrecht",
+  "email": "leander.vollbrecht@wendfurt.example",
+  "phone": "+49 3103 683386",
+  "url": "https://www.wendfurt.example"
+ },
+ "procedure": {
+  "id": "95025570-f974-441c-f100-675720df391e",
+  "internal_id": "VgSt-2026-111",
+  "type": "oeff",
+  "type_label": "Öffentliche Ausschreibung",
+  "regime": "UVgO",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Planung 4. Reinigungsstufe Kläranlage Wendfurt",
+  "description": "Gegenstand: Studien- und Planungsleistungen zur Spurenstoffelimination einschließlich Variantenvergleich und Kostenschätzung. Die Kläranlage Wendfurt ist für 110.000 EW ausgelegt. Geplanter Leistungsbeginn: 07/2026.",
+  "nature": "services",
+  "main_cpv": {
+   "code": "71241000",
+   "label": "Durchführbarkeitsstudie, Beratung, Analyse"
+  },
+  "additional_cpv": [
+   {
+    "code": "90712000",
+    "label": "Umweltplanung"
+   }
+  ],
+  "estimated_value": null,
+  "place_of_performance": {
+   "town": "Wendfurt",
+   "postal_code": "36452",
+   "nuts": "DE73",
+   "country": "DEU"
+  },
+  "duration": {
+   "start": "2026-07-10",
+   "months": 12
+  }
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": null,
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Honorar",
+     "weight": 70
+    },
+    {
+     "type": "quality",
+     "name": "Präsentation und Verhandlungsgespräch",
+     "weight": 5
+    },
+    {
+     "type": "quality",
+     "name": "Qualifikation und Erfahrung des Projektleiters",
+     "weight": 10
+    },
+    {
+     "type": "quality",
+     "name": "Konzept zur Termin- und Kostensicherheit",
+     "weight": 15
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eintragung in das Berufs- oder Handelsregister bzw. Nachweis der Berufszulassung; Eigenerklärung zu Ausschlussgründen nach §§ 123, 124 GWB."
+    },
+    {
+     "type": "ef-stand",
+     "description": "Wirtschaftliche Leistungsfähigkeit: Gesamtumsatz (netto) in jedem der letzten drei abgeschlossenen Geschäftsjahre mindestens 750.000 €."
+    },
+    {
+     "type": "ef-stand",
+     "description": "Berufshaftpflichtversicherung mit Deckungssummen von mindestens 2.000.000 € für Personenschäden und 500.000 € für sonstige Schäden (Sach- und Vermögensschäden), mindestens zweifach maximiert pro Versicherungsjahr. Nachzuweisen ist eine bestehende Versicherung durch aktuelle Versicherungsbestätigung; Absichtserklärungen werden nicht anerkannt."
+    },
+    {
+     "type": "tp-abil",
+     "description": "Technische Leistungsfähigkeit: mindestens 2 vergleichbare Referenz(en) „Studien/Planung Spurenstoffelimination oder Kläranlagen“ für Anlagen/Kommunen ab 20.000 EW, deren Leistungen innerhalb der letzten 5 Jahre vor Ablauf der Angebotsfrist abgeschlossen wurden (Referenzblatt mit Ansprechpartner des Auftraggebers)."
+    },
+    {
+     "type": "tp-abil",
+     "description": "Projektleitung mit mindestens 8 Jahren Berufserfahrung im Bereich der Siedlungswasserwirtschaft (Abwasser) (Lebenslauf)."
+    }
+   ],
+   "place_of_performance": {
+    "town": "Wendfurt",
+    "postal_code": "36452",
+    "nuts": "DE73",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false
+  }
+ ],
+ "deadlines": {
+  "receipt_tenders": "2026-05-08T11:30",
+  "questions": "2026-04-30",
+  "tender_validity_days": 90
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/95025570-f974-441c-f100-675720df391e",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2026-002605",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

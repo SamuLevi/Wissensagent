@@ -1,0 +1,112 @@
+{
+ "notice_id": "VPN-2026-002495",
+ "notice_uuid": "052fee76-8727-4944-e624-d8b0abff0001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "16",
+ "legal_basis": {
+  "code": "32014L0024",
+  "national": "VgV"
+ },
+ "publication_date": "2026-04-13",
+ "dispatch_date": "2026-04-10",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-130",
+  "name": "Stadt Langborn",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Schulstraße 68",
+   "postal_code": "31867",
+   "city": "Langborn",
+   "nuts": "DE92",
+   "country": "DEU"
+  },
+  "contact_point": "Zentrale Vergabestelle",
+  "contact_name": "Lucia Hettner",
+  "email": "l.hettner@langborn.example",
+  "phone": "+49 4349 816937",
+  "url": "https://www.langborn.example"
+ },
+ "procedure": {
+  "id": "052fee76-8727-4944-e624-d8b0abffc85b",
+  "internal_id": "VgSt-2026-060",
+  "type": "open",
+  "type_label": "Offenes Verfahren",
+  "regime": "VgV",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Los 2 – Sandfanggut-Entsorgung – Bereich Südost Langborn",
+  "description": "Entsorgung von 260 t Sandfanggut, vierteljährlich, Projektzeitraum 2026-2026.",
+  "nature": "services",
+  "main_cpv": {
+   "code": "90513000",
+   "label": "Behandlung und Beseitigung von ungefährlichen Abfällen"
+  },
+  "additional_cpv": [
+   {
+    "code": "90513600",
+    "label": "Schlammbeseitigung"
+   }
+  ],
+  "estimated_value": null,
+  "place_of_performance": {
+   "town": "Langborn",
+   "postal_code": "31867",
+   "nuts": "DE92",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": null,
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 100
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Langborn",
+    "postal_code": "31867",
+    "nuts": "DE92",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false
+  }
+ ],
+ "deadlines": {
+  "receipt_tenders": "2026-05-18T12:00",
+  "questions": "2026-05-12",
+  "tender_validity_days": 90
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/052fee76-8727-4944-e624-d8b0abffc85b",
+  "languages": [
+   "DEU"
+  ],
+  "form": "elektronisch über die Vergabeplattform"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2026-002495",
+  "restricted": false
+ },
+ "review": {
+  "body": "Vergabekammer Niedersachsen, Lüneburg"
+ }
+}

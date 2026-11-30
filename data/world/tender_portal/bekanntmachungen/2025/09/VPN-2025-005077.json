@@ -1,0 +1,118 @@
+{
+ "notice_id": "VPN-2025-005077",
+ "notice_uuid": "9acef66b-cd0b-4df3-d5bd-e2e50c170001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "VOB/A"
+ },
+ "publication_date": "2025-09-19",
+ "dispatch_date": "2025-09-16",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-082",
+  "name": "Gemeinde Elsrode",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Kirchstraße 60b",
+   "postal_code": "49843",
+   "city": "Elsrode",
+   "nuts": "DE94",
+   "country": "DEU"
+  },
+  "contact_point": "Zentrale Vergabestelle",
+  "contact_name": "Ernest Neureuther",
+  "email": "ernest.neureuther@elsrode.example",
+  "phone": "+49 9789 83699",
+  "url": "https://www.elsrode.example"
+ },
+ "procedure": {
+  "id": "9acef66b-cd0b-4df3-d5bd-e2e50c17df0e",
+  "internal_id": "V 45/2025",
+  "type": "oeff",
+  "type_label": "Öffentliche Ausschreibung",
+  "regime": "VOB/A",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Los 1 – Rohrleitungsbau Gas Elsrode – 2025/094",
+  "description": "Verlegung von 280 m Gasleitung, inkl. Schutzrohr, Zeitraum 01.05.–30.07.2025.",
+  "nature": "works",
+  "main_cpv": {
+   "code": "45231300",
+   "label": "Bauarbeiten für Wasser- und Abwasserrohrleitungen"
+  },
+  "additional_cpv": [
+   {
+    "code": "45232150",
+    "label": "Arbeiten an Wasserleitungen"
+   }
+  ],
+  "estimated_value": {
+   "amount": 603000,
+   "currency": "EUR"
+  },
+  "place_of_performance": {
+   "town": "Elsrode",
+   "postal_code": "49843",
+   "nuts": "DE94",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": {
+    "amount": 603000,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 100
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Elsrode",
+    "postal_code": "49843",
+    "nuts": "DE94",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false
+  }
+ ],
+ "deadlines": {
+  "receipt_tenders": "2025-10-20T12:30",
+  "questions": "2025-10-14",
+  "tender_validity_days": 30
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/9acef66b-cd0b-4df3-d5bd-e2e50c17df0e",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2025-005077",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

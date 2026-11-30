@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2026-000475",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "29",
+ "publication_date": "2026-01-26",
+ "language": "DEU",
+ "related_notice": "VPN-2025-004667",
+ "buyer": {
+  "org_id": "ORG-V-003",
+  "name": "Trink- und Abwasserverband Wendelstedt",
+  "email": "olga.lorch@trink--und-abwasserverband-wendelstedt.example"
+ },
+ "procedure": {
+  "id": "72282190-fc2c-497a-97cf-51b362dbc0ce",
+  "internal_id": "66.4-2025-0034",
+  "type": "neg-w-call",
+  "type_label": "Verhandlungsverfahren mit Teilnahmewettbewerb"
+ },
+ "contract": {
+  "title": "VgV-2025/27 – Generalplanerleistungen Kläranlage – Südpark Wendelstedt",
+  "main_cpv": {
+   "code": "71240000",
+   "label": "Architektur-, Ingenieur- und Planungsleistungen"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2026-01-02",
+  "tenders_received": 5,
+  "winner": {
+   "org_id": "ORG-C_OPS-IB-T011",
+   "name": "Ingenieurbüro Bödeker",
+   "city": "Niemünde",
+   "sme": true
+  },
+  "contract_value": {
+   "amount": 1340000,
+   "currency": "EUR"
+  }
+ }
+}

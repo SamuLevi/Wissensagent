@@ -1,0 +1,36 @@
+KOLIBRI ERP 7.4 - ARCHIVEXPORT (Auszug 01.01.2023 - 30.06.2024)
+=================================================================
+Erstellt: 28.06.2024 fuer die Migration nach WAVE, Nachexport Seriennummern/Lager 02.07.2024.
+Format: Semikolon-getrennt, Zeichensatz Windows-1252 (ANSI), Datum TT.MM.JJJJ, Dezimalkomma,
+keine Tausenderpunkte. ARTSTAMM.TXT ist Festbreite (siehe Kopfzeile).
+Kundennummern K-xxxxx, Ersatzteile ET-xxxx. Personenkonten in BUCHJOUR = Kundennummer ohne "K-".
+Kostenstellen zweistellig (Mapping MIGR_KST.CSV).
+
+Felder (aus Kolibri-Handbuch Kap. 12, soweit dokumentiert):
+KUNDEN.CSV   KDNR Kundennr, MC Matchcode, NAME1/NAME2 (je max. 30 Zeichen!), LKZ Laenderkennz.,
+             ZB Zahlungsbed. (Z1/Z2/Z3/Z4/VK/Z6/Z7), RGR Rabattgruppe (%), VT Vertreter (Kuerzel),
+             ISB Innendienst-Sachbearb., KAM Key Account J/N, KRLIM Kreditlimit EUR, SPERR Liefersperre
+KDLIEF.CSV   Lieferanschriften, LFDNR lfd. Nr. je Kunde, OBJ Objekt/BV, GBIS gueltig bis
+KDANSP.CSV   Ansprechpartner
+LIEFER.CSV   Lieferanten, ZB L1..L7 / LS = Lastschrift, WGR Warengruppe, EK Einkaeufer
+ARTSTAMM.TXT ME Mengeneinh., WGR Warengruppe, AK Artikelart (FE/ET/DL/RH), L Lagerartikel, S Seriennr.-pflicht,
+             LZT Lieferzeit Tage, VK2023/VK2024 Listenpreis, S Status (A aktiv, X gesperrt)
+PREISLST.CSV Bruttopreisliste BL2023/BL2024, VDS-Liste separat
+ANGKOPF/ANGPOS   Angebote. STAT O offen, A angenommen, V verloren, X abgelaufen, E ersetzt; VGRD Verlustgrund
+AUFKOPF/AUFPOS   Auftraege. STAT E erledigt, S storniert, M migriert (offen bei Umstellung);
+                 LIEF/FAKT gelieferte/fakturierte Menge bis 30.06.2024; LADR = LFDNR Lieferanschrift
+LSKOPF/LSPOS     Lieferscheine, VSA Versandart, PK Packstuecke, KG Gewicht; APOS = Auftragsposition
+FAUFTR.CSV       Fertigungsauftraege (Fertigmeldung = ENDE), ART L Lager / A Auftrag
+SERNR.CSV        Seriennummern, UESNR = uebergeordnete Seriennr. (Einbau in Station/DEA), GWID Connect-Gateway
+FAKKOPF/FAKPOS   Rechnungen. ART R Rechnung, A Anzahlung, G Gutschrift; STKZ 1 = 19 % USt, 0 = steuerfrei;
+                 BEZRG Bezugsrechnung; WO Wartio-Auftrag; WV Wartungsvertrag
+OPDEB.CSV        Offene Posten Debitoren zu den Stichtagen 31.12.2022 und 30.06.2024
+ZAHLEIN/ZAHLZUO  Zahlungseingaenge und Ausgleich (DIFFART: Bankspesen, Skonto etc.)
+MAHNUNG.CSV      Mahnungen je Rechnung (VERS E-Mail/Post)
+BESTKOPF/BESTPOS Bestellungen. ART MAT/HAN/GEM/DIE/INV; STAT O/T/G/S/M
+WEKOPF/WEPOS     Wareneingaenge, CHARGE Lieferantenlos, GESP gesperrte Menge
+ERKOPF/ERPOS     Eingangsrechnungen (gebucht), FMT Belegformat, DMSID ArchivPlus-ID, STAT B bezahlt / O offen
+ZAHLAUS.CSV      Zahlungsausgaenge je ausgeglichener ER
+LAGBEW.CSV       Lagerbewegungen, BA = Bewegungsart (IV Inventur-Anfangsbestand ...)
+BUCHJOUR.CSV     Buchungsjournal, eine Zeile je Konto, SH S/H, BA Belegart
+MIGR_*.CSV       Mappingtabellen der Migration, MIGRATION.LOG Protokoll Produktivlauf

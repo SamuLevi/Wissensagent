@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2026-001646",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "E4",
+ "publication_date": "2026-03-10",
+ "language": "DEU",
+ "related_notice": "VPN-2025-006798",
+ "buyer": {
+  "org_id": "ORG-V-140",
+  "name": "Wasserverband Fellmünde",
+  "email": "gesa.flantz@wasserverband-fellmuende.example"
+ },
+ "procedure": {
+  "id": "2e979be8-86df-4ae5-8877-5595a8e8e270",
+  "internal_id": "ZV25005",
+  "type": "beschr-tw",
+  "type_label": "Beschränkte Ausschreibung mit Teilnahmewettbewerb"
+ },
+ "contract": {
+  "title": "Vergabe 2025/02 – Los 6: Schachtsanierung West Fellmünde",
+  "main_cpv": {
+   "code": "45232410",
+   "label": "Kanalisationsarbeiten"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2026-02-18",
+  "tenders_received": 5,
+  "winner": {
+   "org_id": "ORG-C_OPS-F-T1149",
+   "name": "Brinkmann Tiefbau e.K.",
+   "city": "Fellmünde",
+   "sme": true
+  },
+  "contract_value": {
+   "amount": 2610000,
+   "currency": "EUR"
+  }
+ }
+}

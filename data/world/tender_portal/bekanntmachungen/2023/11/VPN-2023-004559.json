@@ -1,0 +1,117 @@
+{
+ "notice_id": "VPN-2023-004559",
+ "notice_uuid": "08da0c64-1407-453f-dd9f-d5386f260001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "VOB/A"
+ },
+ "publication_date": "2023-11-21",
+ "dispatch_date": "2023-11-18",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-U-020",
+  "name": "Gemeindewerke Bretdorf AöR",
+  "legal_type": "pub-undert",
+  "activity": "env",
+  "address": {
+   "street": "Marktplatz 106b",
+   "postal_code": "19399",
+   "city": "Bretdorf",
+   "nuts": "DE40",
+   "country": "DEU"
+  },
+  "contact_point": "Einkauf",
+  "contact_name": "Swantje Rädel",
+  "email": "swantje.raedel@gemeindewerke-bretdorf-aoer.example",
+  "phone": "+49 7325 219235",
+  "url": "https://www.gemeindewerke-bretdorf-aoer.example"
+ },
+ "procedure": {
+  "id": "08da0c64-1407-453f-dd9f-d5386f26c6fa",
+  "internal_id": "Az. 60-033/2023",
+  "type": "beschr-tw",
+  "type_label": "Beschränkte Ausschreibung mit Teilnahmewettbewerb",
+  "regime": "VOB/A",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Ausschreibung 2023/103 – Ausbau Hauptverkehrsweg „Rathausstraße“ – Bretdorf",
+  "description": "Breitbau, 2 500 m Fahrbahndeck, neue Leitungen, Entwässerungssysteme, geplante Bauzeit 6 Monate ab 01.05.2023.",
+  "nature": "works",
+  "main_cpv": {
+   "code": "45233120",
+   "label": "Straßenbauarbeiten"
+  },
+  "additional_cpv": [],
+  "estimated_value": {
+   "amount": 3750000,
+   "currency": "EUR"
+  },
+  "place_of_performance": {
+   "town": "Bretdorf",
+   "postal_code": "19399",
+   "nuts": "DE40",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": {
+    "amount": 3750000,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 100
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Bretdorf",
+    "postal_code": "19399",
+    "nuts": "DE40",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false,
+   "candidates": {
+    "min": 3,
+    "max": 5
+   }
+  }
+ ],
+ "deadlines": {
+  "receipt_requests": "2023-12-06T12:00",
+  "questions": "2023-11-29",
+  "tender_validity_days": 90
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/08da0c64-1407-453f-dd9f-d5386f26c6fa",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2023-004559",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

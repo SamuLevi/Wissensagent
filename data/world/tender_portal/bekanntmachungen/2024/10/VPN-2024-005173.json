@@ -1,0 +1,147 @@
+{
+ "notice_id": "VPN-2024-005173",
+ "notice_uuid": "802326df-65ec-4321-8797-7af188180001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "Sektorenauftraggeber (unterschwellig)"
+ },
+ "publication_date": "2024-10-17",
+ "dispatch_date": "2024-10-14",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-V-038",
+  "name": "Wasserverband Quermühlen",
+  "legal_type": "pub-undert",
+  "activity": "water",
+  "address": {
+   "street": "Rathausplatz 128",
+   "postal_code": "65617",
+   "city": "Quermühlen",
+   "nuts": "DE71",
+   "country": "DEU"
+  },
+  "contact_point": "Verbandsvorsteher/in",
+  "contact_name": "Hella Hänel",
+  "email": "hella.haenel@wasserverband-quermuehlen.example",
+  "phone": "+49 4009 671868",
+  "url": "https://www.wasserverband-quermuehlen.example"
+ },
+ "procedure": {
+  "id": "802326df-65ec-4321-8797-7af1881800a1",
+  "internal_id": "V 31/2024",
+  "type": "sekt-neg",
+  "type_label": "Verhandlungsverfahren mit Teilnahmewettbewerb (Sektorenauftraggeber, unterhalb EU-Schwellenwert)",
+  "regime": "Sektorenauftraggeber (unterschwellig)",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Neubau Transportleitung Trinkwasser Quermühlen – Varnholz",
+  "description": "Gegenstand: Objektplanung Ingenieurbauwerke für Trinkwasserleitungen einschließlich Trassenplanung und Genehmigungen. Leistungsphasen 2-8 HOAI; beauftragt werden zunächst die LPH 2-5, weitere Leistungsphasen stufenweise. Geplanter Leistungsbeginn: 01/2025.",
+  "nature": "services",
+  "main_cpv": {
+   "code": "71322000",
+   "label": "Planung von Ingenieurbauwerken (Tiefbau)"
+  },
+  "additional_cpv": [
+   {
+    "code": "71320000",
+    "label": "Planungsleistungen im Bauwesen"
+   }
+  ],
+  "estimated_value": null,
+  "place_of_performance": {
+   "town": "Quermühlen",
+   "postal_code": "65617",
+   "nuts": "DE71",
+   "country": "DEU"
+  },
+  "duration": {
+   "start": "2025-01-04",
+   "months": 30
+  }
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": null,
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Honorar",
+     "weight": 70
+    },
+    {
+     "type": "quality",
+     "name": "Erreichbarkeit und Präsenz vor Ort",
+     "weight": 10
+    },
+    {
+     "type": "quality",
+     "name": "Qualifikation und Erfahrung des Projektteams",
+     "weight": 5
+    },
+    {
+     "type": "quality",
+     "name": "Präsentation und Verhandlungsgespräch",
+     "weight": 10
+    },
+    {
+     "type": "quality",
+     "name": "Projektorganisation und Methodik der Auftragsdurchführung",
+     "weight": 5
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eintragung in das Berufs- oder Handelsregister bzw. Nachweis der Berufszulassung; Eigenerklärung zu Ausschlussgründen nach §§ 123, 124 GWB."
+    },
+    {
+     "type": "ef-stand",
+     "description": "Berufshaftpflichtversicherung mit Deckungssummen von mindestens 3.000.000 € für Personenschäden und 500.000 € für sonstige Schäden (Sach- und Vermögensschäden), mindestens zweifach maximiert pro Versicherungsjahr. Liegt die Deckung derzeit niedriger, genügt die Erklärung eines Versicherers, im Auftragsfall eine entsprechende Versicherung abzuschließen."
+    },
+    {
+     "type": "tp-abil",
+     "description": "Technische Leistungsfähigkeit: mindestens 1 vergleichbare Referenz(en) „Planung Trinkwasserleitungen“ mit mindestens 8 km, deren Leistungen innerhalb der letzten 5 Jahre vor Ablauf der Bewerbungsfrist abgeschlossen wurden (Referenzblatt mit Ansprechpartner des Auftraggebers)."
+    }
+   ],
+   "place_of_performance": {
+    "town": "Quermühlen",
+    "postal_code": "65617",
+    "nuts": "DE71",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false,
+   "candidates": {
+    "min": 3,
+    "max": 6
+   }
+  }
+ ],
+ "deadlines": {
+  "receipt_requests": "2024-11-06T12:00",
+  "questions": "2024-10-30",
+  "tender_validity_days": 30
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/802326df-65ec-4321-8797-7af1881800a1",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2024-005173",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

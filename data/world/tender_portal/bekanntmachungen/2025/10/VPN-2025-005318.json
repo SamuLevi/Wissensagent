@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2025-005318",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "E4",
+ "publication_date": "2025-10-01",
+ "language": "DEU",
+ "related_notice": "VPN-2025-004216",
+ "buyer": {
+  "org_id": "ORG-U-007",
+  "name": "Stadtwerke Brunstadt GmbH",
+  "email": "a.mielcarek@stadtwerke-brunstadt.example"
+ },
+ "procedure": {
+  "id": "e1a5fe30-185b-41f7-ffd5-cd7f791f19b4",
+  "internal_id": "Az. 60-041/2025",
+  "type": "sekt-neg",
+  "type_label": "Verhandlungsverfahren mit Teilnahmewettbewerb (Sektorenauftraggeber, unterhalb EU-Schwellenwert)"
+ },
+ "contract": {
+  "title": "Ertüchtigung Wasserwerk Brunstadt – Objektplanung und Technische Ausrüstung",
+  "main_cpv": {
+   "code": "71322000",
+   "label": "Planung von Ingenieurbauwerken (Tiefbau)"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2025-09-12",
+  "tenders_received": 8,
+  "winner": {
+   "org_id": "ORG-C_OPS-IB-T049",
+   "name": "Ingenieurbüro Wittkopp & Gerdes",
+   "city": "Brunstadt",
+   "sme": true
+  },
+  "contract_value": {
+   "amount": 183000,
+   "currency": "EUR"
+  }
+ }
+}

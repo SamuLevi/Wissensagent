@@ -1,0 +1,113 @@
+{
+ "notice_id": "VPN-2026-005834",
+ "notice_uuid": "a904f46e-e761-4293-ed33-aada2e120001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "UVgO"
+ },
+ "publication_date": "2026-08-14",
+ "dispatch_date": "2026-08-11",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-U-023",
+  "name": "Gemeindewerke Bretkamp AöR",
+  "legal_type": "pub-undert",
+  "activity": "env",
+  "address": {
+   "street": "Werkstraße 53a",
+   "postal_code": "21720",
+   "city": "Bretkamp",
+   "nuts": "DE93",
+   "country": "DEU"
+  },
+  "contact_point": "Einkauf",
+  "contact_name": "Edmund Hecker",
+  "email": "edmund.hecker@gemeindewerke-bretkamp-aoer.example",
+  "phone": "+49 8881 810119",
+  "url": "https://www.gemeindewerke-bretkamp-aoer.example"
+ },
+ "procedure": {
+  "id": "a904f46e-e761-4293-ed33-aada2e12481c",
+  "internal_id": "Az. 60-173/2026",
+  "type": "oeff",
+  "type_label": "Öffentliche Ausschreibung",
+  "regime": "UVgO",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Vg. 2026-16 – Netzwerkkomponenten für Außenanlagen, Objekt Bretkamp",
+  "description": "Lieferung von 50 Outdoor-Switches und 20 Access-Points, Montage bis Ende 2026.",
+  "nature": "supplies",
+  "main_cpv": {
+   "code": "30213000",
+   "label": "Personalcomputer"
+  },
+  "additional_cpv": [],
+  "estimated_value": null,
+  "place_of_performance": {
+   "town": "Bretkamp",
+   "postal_code": "21720",
+   "nuts": "DE93",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": null,
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 50
+    },
+    {
+     "type": "quality",
+     "name": "Qualität des Konzepts",
+     "weight": 50
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Bretkamp",
+    "postal_code": "21720",
+    "nuts": "DE93",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false
+  }
+ ],
+ "deadlines": {
+  "receipt_tenders": "2026-08-28T12:00",
+  "questions": "2026-08-21",
+  "tender_validity_days": 60
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/a904f46e-e761-4293-ed33-aada2e12481c",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2026-005834",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ },
+ "additional_information": "Es gelten die vergaberechtlichen Vorschriften in der Fassung des Vergabebeschleunigungsgesetzes (in Kraft seit 01.07.2026). Zur Eignung sind zunächst Eigenerklärungen vorzulegen; Nachweise werden nur von dem Bieter angefordert, der für den Zuschlag vorgesehen ist."
+}

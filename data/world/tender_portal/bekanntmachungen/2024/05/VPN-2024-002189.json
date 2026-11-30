@@ -1,0 +1,117 @@
+{
+ "notice_id": "VPN-2024-002189",
+ "notice_uuid": "9f947db6-0fe0-4cad-fe06-9489345a0001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "UVgO"
+ },
+ "publication_date": "2024-05-02",
+ "dispatch_date": "2024-05-01",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-063",
+  "name": "Stadt Rahlbach",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Bahnhofstraße 18a",
+   "postal_code": "45122",
+   "city": "Rahlbach",
+   "nuts": "DEA1",
+   "country": "DEU"
+  },
+  "contact_point": "Zentrale Vergabestelle",
+  "contact_name": "Hans-Ulrich Schottin",
+  "email": "hans-ulrich.schottin@rahlbach.example",
+  "phone": "+49 2748 239317",
+  "url": "https://www.rahlbach.example"
+ },
+ "procedure": {
+  "id": "9f947db6-0fe0-4cad-fe06-9489345a45b4",
+  "internal_id": "2024/193-V",
+  "type": "oeff",
+  "type_label": "Öffentliche Ausschreibung",
+  "regime": "UVgO",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Auftragsbekanntmachung 2024-011 – Gebäudeversicherung – Historische Bauten in Rahlbach",
+  "description": "Versicherung historischer kommunaler Bauwerke, Versicherungssumme 3 Mio. €, Vertragsbeginn 2024, Laufzeit 5 Jahre.",
+  "nature": "services",
+  "main_cpv": {
+   "code": "66510000",
+   "label": "Versicherungsdienstleistungen"
+  },
+  "additional_cpv": [
+   {
+    "code": "66516000",
+    "label": "Haftpflichtversicherungen"
+   }
+  ],
+  "estimated_value": null,
+  "place_of_performance": {
+   "town": "Rahlbach",
+   "postal_code": "45122",
+   "nuts": "DEA1",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": null,
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 80
+    },
+    {
+     "type": "quality",
+     "name": "Qualität des Konzepts",
+     "weight": 20
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Rahlbach",
+    "postal_code": "45122",
+    "nuts": "DEA1",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false
+  }
+ ],
+ "deadlines": {
+  "receipt_tenders": "2024-05-27T11:00",
+  "questions": "2024-05-21",
+  "tender_validity_days": 30
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/9f947db6-0fe0-4cad-fe06-9489345a45b4",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2024-002189",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

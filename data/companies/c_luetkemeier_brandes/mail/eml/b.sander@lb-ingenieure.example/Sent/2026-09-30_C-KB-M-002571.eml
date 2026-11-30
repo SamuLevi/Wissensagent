@@ -1,0 +1,38 @@
+Message-ID: <7935aaa328e60dcc.c-kb-m-002571@lb-ingenieure.example>
+Date: Wed, 30 Sep 2026 13:38:00 +0200
+From: Birgit Sander <b.sander@lb-ingenieure.example>
+To: Rosa Gertz <r.gertz@lb-ingenieure.example>
+Subject: Projektbesprechung Abteilung
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hi Rosa,
+
+ich habe die aktuelle Kosten=C3=BCbersicht f=C3=BCr das Projekt als **Markdow=
+n** angeh=C3=A4ngt. Bitte pr=C3=BCfe die Zeilen 12-18, dort gibt es Unstimmig=
+keiten bei den Reisekosten.
+
+```yaml
+Projekt: ABT-2026
+Kostenstelle: 4521
+Reisekosten:
+  - Flug: 1.200 =E2=82=AC
+  - Hotel: 800 =E2=82=AC
+  - Verpflegung: 300 =E2=82=AC
+```=20
+
+Log-Auszug (letzte 5 Eintr=C3=A4ge):
+```
+2026-09-28 14:02:13 INFO Buchhaltung: Eingabe validiert
+2026-09-28 14:02:15 WARN Buchhaltung: Diskrepanz bei Hotelkosten
+2026-09-28 14:02:20 ERROR Buchhaltung: Betrag =C3=BCberschreitet Limit
+2026-09-28 14:02:25 INFO Buchhaltung: Korrekturvorschlag erstellt
+2026-09-28 14:02:30 INFO Buchhaltung: Wartet auf Freigabe
+```
+
+Bitte gib mir bis **02.10.2026** ein kurzes Feedback, ob die Zahlen passen od=
+er angepasst werden m=C3=BCssen.
+
+*Viele Gr=C3=BC=C3=9Fe*
+Birgit Sander

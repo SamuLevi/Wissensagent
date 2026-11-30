@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2024-002049",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "E4",
+ "publication_date": "2024-04-24",
+ "language": "DEU",
+ "related_notice": "VPN-2024-001054",
+ "buyer": {
+  "org_id": "ORG-M-029",
+  "name": "Gemeinde Borrode",
+  "email": "h.bender@borrode.example"
+ },
+ "procedure": {
+  "id": "c34ce568-870c-44b7-af9e-ac1a7da22ca9",
+  "internal_id": "ZV24183",
+  "type": "verh-tw",
+  "type_label": "Verhandlungsvergabe mit Teilnahmewettbewerb"
+ },
+ "contract": {
+  "title": "Baugrunderkundung – Los 2 – Brückenbau Borrode",
+  "main_cpv": {
+   "code": "71351000",
+   "label": "Geologische Dienstleistungen"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2024-04-01",
+  "tenders_received": 12,
+  "winner": {
+   "org_id": "ORG-C_OPS-F-T440",
+   "name": "Nolte Handel und Service AG",
+   "city": "Borrode",
+   "sme": true
+  },
+  "contract_value": {
+   "amount": 11400,
+   "currency": "EUR"
+  }
+ }
+}

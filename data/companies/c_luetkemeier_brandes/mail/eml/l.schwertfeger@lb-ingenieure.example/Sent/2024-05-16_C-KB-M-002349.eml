@@ -1,0 +1,65 @@
+Message-ID: <3cf57e233594c236.c-kb-m-002349@lb-ingenieure.example>
+Date: Thu, 16 May 2024 17:41:00 +0200
+From: Leonie Schwertfeger <l.schwertfeger@lb-ingenieure.example>
+To: Jan-Philipp =?utf-8?q?Kr=C3=B6ger?= <j.kroeger@lb-ingenieure.example>
+Subject: AW: =?utf-8?q?W=C3=A4rmeplanung_=E2=80=93?= Angebot oder nicht?
+In-Reply-To: <f9d649a4c44c3b5d.c-kb-m-002348@lb-ingenieure.example>
+References: <f9d649a4c44c3b5d.c-kb-m-002348@lb-ingenieure.example>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hi Jan-Philipp,
+
+> **Analyse-Log:**
+> ```
+> SELECT * FROM projektdaten WHERE status=3D'offen' AND thema=3D'W=C3=A4rmepl=
+anung';
+> ```
+> Ergebnis: 12 Eintr=C3=A4ge, davon 5 mit fehlenden Kostensch=C3=A4tzungen.
+
+Ich habe gerade das CRM-Dashboard gecheckt und sehe, dass uns f=C3=BCr die me=
+isten offenen F=C3=A4lle die finalen Kosten- und Emissionszahlen fehlen. Das =
+verhindert, dass wir ein =C3=BCberzeugendes Angebot zusammenstellen k=C3=B6nn=
+en. Ich schlage vor, dass wir ein kurzes **Ticket** an das Controlling =C3=B6=
+ffnen:
+
+```json
+{
+  "title": "Kostenkalkulation W=C3=A4rmeplanung",
+  "priority": "high",
+  "due": "2024-05-30"
+}
+```
+
+Sobald das erledigt ist, k=C3=B6nnen wir das Angebot finalisieren. Und ja, me=
+ine Familie plant eine kleine Radtour an die Ostsee =E2=80=93 das wird sicher=
+ erfrischend nach den vielen Meetings hier.
+
+LG,
+Leonie
+
+-----Urspr=C3=BCngliche Nachricht-----
+Von: Jan-Philipp Kr=C3=B6ger <j.kroeger@lb-ingenieure.example>
+Gesendet: 16.05.2024 15:38
+
+> Hallo Leonie,
+>=20
+> ich hoffe, du hattest ein sch=C3=B6nes Osterwochenende und konntest ein bis=
+schen Sonne tanken =E2=80=93 bei uns war das Wetter leider eher grau, aber da=
+f=C3=BCr haben wir im Team ein bisschen Aufr=C3=A4umen gemacht und die alten =
+Projektunterlagen wieder hervorgeholt. Dabei ist mir aufgefallen, dass unsere=
+ Zuschlagsquote im Bereich W=C3=A4rmeplanung nach wie vor recht niedrig ist. =
+Ich frage mich, ob wir mit einem konkreten Angebot an die Kommunen herantrete=
+n sollten oder erst noch ein paar Detailanalysen nachliefern m=C3=BCssen.
+>=20
+> K=C3=B6nntest du bitte pr=C3=BCfen, ob wir aus IT-Sicht bereits alle notwen=
+digen Daten im CRM haben und ob das aktuelle Reporting uns genug Insights gib=
+t? Und noch etwas: Wie sieht es bei dir und deiner Familie aus? Irgendwelche =
+Urlaubspl=C3=A4ne f=C3=BCr den Sommer? Ich denke, ein bisschen Small Talk loc=
+kert die Zusammenarbeit immer auf.
+>=20
+> Freue mich auf dein Feedback und ein paar Ideen, wie wir die Quote verbesse=
+rn k=C3=B6nnen.
+>=20
+> Viele Gr=C3=BC=C3=9Fe

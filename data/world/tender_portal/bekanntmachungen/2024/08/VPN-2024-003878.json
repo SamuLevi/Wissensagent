@@ -1,0 +1,121 @@
+{
+ "notice_id": "VPN-2024-003878",
+ "notice_uuid": "a3f8bc8e-1c98-447e-d84f-166ec3300001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "UVgO"
+ },
+ "publication_date": "2024-08-05",
+ "dispatch_date": "2024-08-03",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-090",
+  "name": "Gemeinde Radkamp",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Hauptstraße 60a",
+   "postal_code": "84107",
+   "city": "Radkamp",
+   "nuts": "DE22",
+   "country": "DEU"
+  },
+  "contact_point": "Zentrale Vergabestelle",
+  "contact_name": "Waldemar Finke",
+  "email": "w.finke@radkamp.example",
+  "phone": "+49 5139 926577",
+  "url": "https://www.radkamp.example"
+ },
+ "procedure": {
+  "id": "a3f8bc8e-1c98-447e-d84f-166ec33051f5",
+  "internal_id": "WV-2024-115",
+  "type": "beschr-tw",
+  "type_label": "Beschränkte Ausschreibung mit Teilnahmewettbewerb",
+  "regime": "UVgO",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Verkehrsgutachten für neue Gewerbepark Radkamp (Vg-Nr. 2024-19)",
+  "description": "Durchführung einer verkehrsgutachterischen Untersuchung für die Erschließung des Gewerbeparks, Prognose bis 2035, Ergebnisbericht in PDF.",
+  "nature": "services",
+  "main_cpv": {
+   "code": "71311200",
+   "label": "Beratung im Verkehrswesen"
+  },
+  "additional_cpv": [
+   {
+    "code": "71311000",
+    "label": "Beratung im Bereich Tiefbau"
+   }
+  ],
+  "estimated_value": null,
+  "place_of_performance": {
+   "town": "Radkamp",
+   "postal_code": "84107",
+   "nuts": "DE22",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": null,
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 50
+    },
+    {
+     "type": "quality",
+     "name": "Nachhaltigkeit",
+     "weight": 50
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Radkamp",
+    "postal_code": "84107",
+    "nuts": "DE22",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false,
+   "candidates": {
+    "min": 3,
+    "max": 3
+   }
+  }
+ ],
+ "deadlines": {
+  "receipt_requests": "2024-08-20T11:00",
+  "questions": "2024-08-12",
+  "tender_validity_days": 90
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/a3f8bc8e-1c98-447e-d84f-166ec33051f5",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2024-003878",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

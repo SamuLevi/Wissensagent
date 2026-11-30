@@ -1,0 +1,122 @@
+{
+ "notice_id": "VPN-2026-003756",
+ "notice_uuid": "28cb6468-307d-4ce1-9f35-56d908c80001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "VOB/A"
+ },
+ "publication_date": "2026-05-28",
+ "dispatch_date": "2026-05-27",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-094",
+  "name": "Stadt Holllage",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Dieselstraße 101",
+   "postal_code": "38379",
+   "city": "Holllage",
+   "nuts": "DE91",
+   "country": "DEU"
+  },
+  "contact_point": "Zentrale Vergabestelle",
+  "contact_name": "Eckart Heinrich",
+  "email": "eckart.heinrich@holllage.example",
+  "phone": "+49 3843 35175",
+  "url": "https://www.holllage.example"
+ },
+ "procedure": {
+  "id": "28cb6468-307d-4ce1-9f35-56d908c8e34f",
+  "internal_id": "66.1-2026-0183",
+  "type": "oeff",
+  "type_label": "Öffentliche Ausschreibung",
+  "regime": "VOB/A",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Auftrag 2026-113 – Trockenbau Kita Holllage – Sanitärräume",
+  "description": "Installation von Trockenbauwänden und Deckenabhängungen in den Sanitärbereichen der Kita Holllage, Ausführungszeitraum 02/2026–04/2026.",
+  "nature": "works",
+  "main_cpv": {
+   "code": "45210000",
+   "label": "Bauleistungen im Hochbau"
+  },
+  "additional_cpv": [
+   {
+    "code": "45421000",
+    "label": "Bautischlerarbeiten"
+   },
+   {
+    "code": "45261000",
+    "label": "Dachdeckerarbeiten"
+   }
+  ],
+  "estimated_value": {
+   "amount": 246000,
+   "currency": "EUR"
+  },
+  "place_of_performance": {
+   "town": "Holllage",
+   "postal_code": "38379",
+   "nuts": "DE91",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": {
+    "amount": 246000,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 100
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Holllage",
+    "postal_code": "38379",
+    "nuts": "DE91",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false
+  }
+ ],
+ "deadlines": {
+  "receipt_tenders": "2026-06-15T10:00",
+  "questions": "2026-06-08",
+  "tender_validity_days": 90
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/28cb6468-307d-4ce1-9f35-56d908c8e34f",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2026-003756",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

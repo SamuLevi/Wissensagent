@@ -1,0 +1,54 @@
+Message-ID: <eb8a372c973f77e1.b-m-sup-00019@maelzer-anlagenbau.example>
+Date: Wed, 12 Apr 2023 17:30:55 +0200
+From: "Dr. Heinz-Werner Neureuther"
+ <heinz-werner.neureuther@maelzer-anlagenbau.example>
+To: Wartio Support <support@wartio.example>
+Subject: Alarm-Filter funktioniert nicht =?utf-8?b?4oCT?= 12 Alarme aus
+ fremden Standorten angezeigt
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Sehr geehrtes Wartio Support-Team,
+
+ich m=C3=B6chte Ihnen hiermit eine =C3=A4u=C3=9Ferst frustrierende Situation =
+schildern, die seit mehreren Tagen unser gesamtes Team aus der M=C3=A4lzer An=
+lagenbau GmbH l=C3=A4hmt. Ich habe mehrfach (siehe unten) darauf hingewiesen,=
+ dass das Filtern der Alarmliste nach Standort nicht wie versprochen funktion=
+iert.
+
+**Instanz**: maelzer-ab.app.wartio.example
+**Version**: Wartio 3.2
+**Betroffene**: 12 Alarme, die nicht dem aktuell ausgew=C3=A4hlten Standort z=
+ugeordnet sind.
+
+1. Melde mich im Web-App an.
+2. Navigiere zur Alarm-=C3=9Cbersicht.
+3. W=C3=A4hle im Dropdown =E2=80=9EStandort=E2=80=9C den aktuellen Standort a=
+us.
+4. Klicke auf =E2=80=9EFilter anwenden=E2=80=9C.
+
+**Erwartet**: Alle angezeigten Alarme geh=C3=B6ren ausschlie=C3=9Flich zum ge=
+w=C3=A4hlten Standort.
+
+**Tats=C3=A4chlich**: Zus=C3=A4tzlich werden 12 Alarme aus v=C3=B6llig andere=
+n Standorten angezeigt, die dort keine Aktivit=C3=A4t haben.
+
+**Log-Excerpt (3-4 Zeilen)**:
+```
+2023-04-13 08:32:01,123 INFO  FilterService: Applied site filter: SiteID=3D42
+2023-04-13 08:32:01,456 WARN  AlarmService: Returning 12 alarms from SiteID=
+=3D99
+2023-04-13 08:32:01,789 INFO  UI: Rendered 12 alarms after filter
+```=20
+
+Ich erwarte, dass dieses Problem sofort behoben wird. Andernfalls sehe ich mi=
+ch gezwungen, weitere Schritte zu pr=C3=BCfen, inklusive einer formellen Besc=
+hwerde bei unseren Vorgesetzten und ggf. rechtlicher Beratung. Bitte setzen S=
+ie sich umgehend mit mir in Verbindung.
+
+Mit w=C3=BCtend-sarkastischen Gr=C3=BC=C3=9Fen,
+
+Dr. Heinz-Werner Neureuther
+Disponent, M=C3=A4lzer Anlagenbau GmbH
+Telefon: +49 2416 578749

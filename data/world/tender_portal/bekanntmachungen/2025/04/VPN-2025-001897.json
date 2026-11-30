@@ -1,0 +1,165 @@
+{
+ "notice_id": "VPN-2025-001897",
+ "notice_uuid": "dfefeb9f-6c8e-4692-9fec-59c88c1c0001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "16",
+ "legal_basis": {
+  "code": "32014L0024",
+  "national": "VgV"
+ },
+ "publication_date": "2025-04-08",
+ "dispatch_date": "2025-04-05",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-V-003",
+  "name": "Trink- und Abwasserverband Wendelstedt",
+  "legal_type": "pub-undert",
+  "activity": "env",
+  "address": {
+   "street": "Rathausplatz 9a",
+   "postal_code": "26524",
+   "city": "Wendelstedt",
+   "nuts": "DE94",
+   "country": "DEU"
+  },
+  "contact_point": "Betriebsleiter/in",
+  "contact_name": "Olga Lorch",
+  "email": "olga.lorch@trink--und-abwasserverband-wendelstedt.example",
+  "phone": "+49 6382 602880",
+  "url": "https://www.trink--und-abwasserverband-wendelstedt.example"
+ },
+ "procedure": {
+  "id": "dfefeb9f-6c8e-4692-9fec-59c88c1c5d3d",
+  "internal_id": "66.3-2025-0144",
+  "type": "neg-w-call",
+  "type_label": "Verhandlungsverfahren mit Teilnahmewettbewerb",
+  "regime": "VgV",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Kanalsanierungskonzept Wendelstedt auf Basis der TV-Inspektion",
+  "description": "Gegenstand: Bestandsaufnahme, hydrodynamische Kanalnetzberechnung, Zustandsbewertung und Sanierungs-/Maßnahmenkonzept. Geplanter Leistungsbeginn: 07/2025.",
+  "nature": "services",
+  "main_cpv": {
+   "code": "71800000",
+   "label": "Beratung im Bereich Wasserversorgung und Abfallentsorgung"
+  },
+  "additional_cpv": [
+   {
+    "code": "71241000",
+    "label": "Durchführbarkeitsstudie, Beratung, Analyse"
+   }
+  ],
+  "estimated_value": {
+   "amount": 300000,
+   "currency": "EUR"
+  },
+  "place_of_performance": {
+   "town": "Wendelstedt",
+   "postal_code": "26524",
+   "nuts": "DE94",
+   "country": "DEU"
+  },
+  "duration": {
+   "start": "2025-07-01",
+   "months": 30
+  }
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": {
+    "amount": 300000,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Honorar",
+     "weight": 25
+    },
+    {
+     "type": "quality",
+     "name": "Projektorganisation und Methodik der Auftragsdurchführung",
+     "weight": 20
+    },
+    {
+     "type": "quality",
+     "name": "Konzept zur Termin- und Kostensicherheit",
+     "weight": 30
+    },
+    {
+     "type": "quality",
+     "name": "Qualifikation und Erfahrung des Projektleiters",
+     "weight": 20
+    },
+    {
+     "type": "quality",
+     "name": "Erreichbarkeit und Präsenz vor Ort",
+     "weight": 5
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eintragung in das Berufs- oder Handelsregister bzw. Nachweis der Berufszulassung; Eigenerklärung zu Ausschlussgründen nach §§ 123, 124 GWB."
+    },
+    {
+     "type": "ef-stand",
+     "description": "Wirtschaftliche Leistungsfähigkeit: Gesamtumsatz (netto) im Durchschnitt der letzten drei abgeschlossenen Geschäftsjahre mindestens 2.500.000 €."
+    },
+    {
+     "type": "ef-stand",
+     "description": "Berufshaftpflichtversicherung mit Deckungssummen von mindestens 5.000.000 € für Personenschäden und 1.000.000 € für sonstige Schäden (Sach- und Vermögensschäden), mindestens zweifach maximiert pro Versicherungsjahr. Liegt die Deckung derzeit niedriger, genügt die Erklärung eines Versicherers, im Auftragsfall eine entsprechende Versicherung abzuschließen."
+    },
+    {
+     "type": "tp-abil",
+     "description": "Technische Leistungsfähigkeit: mindestens 3 vergleichbare Referenz(en) „Generalentwässerungsplanung / Kanalsanierungskonzepte“, deren Leistungen innerhalb der letzten 8 Jahre vor Ablauf der Bewerbungsfrist abgeschlossen wurden (Referenzblatt mit Ansprechpartner des Auftraggebers)."
+    },
+    {
+     "type": "tp-abil",
+     "description": "Projektleitung mit mindestens 10 Jahren Berufserfahrung im Bereich der Siedlungswasserwirtschaft (Abwasser) (Lebenslauf)."
+    },
+    {
+     "type": "tp-abil",
+     "description": "Zertifikat „Geprüfte/r Kanalsanierungsberater/in“ (oder gleichwertig) für die Projektleitung."
+    }
+   ],
+   "place_of_performance": {
+    "town": "Wendelstedt",
+    "postal_code": "26524",
+    "nuts": "DE94",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false,
+   "candidates": {
+    "min": 3,
+    "max": 4
+   }
+  }
+ ],
+ "deadlines": {
+  "receipt_requests": "2025-05-12T12:00",
+  "questions": "2025-05-02",
+  "tender_validity_days": 45
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/dfefeb9f-6c8e-4692-9fec-59c88c1c5d3d",
+  "languages": [
+   "DEU"
+  ],
+  "form": "elektronisch über die Vergabeplattform"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2025-001897",
+  "restricted": false
+ },
+ "review": {
+  "body": "Vergabekammer Niedersachsen, Lüneburg"
+ }
+}

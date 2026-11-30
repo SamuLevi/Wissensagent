@@ -1,0 +1,116 @@
+{
+ "notice_id": "VPN-2024-002619",
+ "notice_uuid": "7dc687cd-2d1c-49d1-823c-ae78be820001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "VOB/A"
+ },
+ "publication_date": "2024-05-28",
+ "dispatch_date": "2024-05-26",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-003",
+  "name": "Stadt Wendelstedt",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Carl-Benz-Straße 38",
+   "postal_code": "26524",
+   "city": "Wendelstedt",
+   "nuts": "DE94",
+   "country": "DEU"
+  },
+  "contact_point": "Zentrale Vergabestelle",
+  "contact_name": "Erica Kambs",
+  "email": "erica.kambs@wendelstedt.example",
+  "phone": "+49 9043 210025",
+  "url": "https://www.wendelstedt.example"
+ },
+ "procedure": {
+  "id": "7dc687cd-2d1c-49d1-823c-ae78be82ef52",
+  "internal_id": "Az. 60-199/2024",
+  "type": "beschr-tw",
+  "type_label": "Beschränkte Ausschreibung mit Teilnahmewettbewerb",
+  "regime": "VOB/A",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "2024/021 – Erneuerung Versorgungsleitung Wendelstedt – Los 6",
+  "description": "Erneuerung von 260 m Versorgungsleitung für Trinkwasser, Ausführungszeitraum 01.04.–31.06.2024.",
+  "nature": "works",
+  "main_cpv": {
+   "code": "45231300",
+   "label": "Bauarbeiten für Wasser- und Abwasserrohrleitungen"
+  },
+  "additional_cpv": [
+   {
+    "code": "45232150",
+    "label": "Arbeiten an Wasserleitungen"
+   }
+  ],
+  "estimated_value": null,
+  "place_of_performance": {
+   "town": "Wendelstedt",
+   "postal_code": "26524",
+   "nuts": "DE94",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": null,
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 100
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Wendelstedt",
+    "postal_code": "26524",
+    "nuts": "DE94",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false,
+   "candidates": {
+    "min": 3,
+    "max": 3
+   }
+  }
+ ],
+ "deadlines": {
+  "receipt_requests": "2024-06-10T12:00",
+  "questions": "2024-05-31",
+  "tender_validity_days": 30
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/7dc687cd-2d1c-49d1-823c-ae78be82ef52",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2024-002619",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

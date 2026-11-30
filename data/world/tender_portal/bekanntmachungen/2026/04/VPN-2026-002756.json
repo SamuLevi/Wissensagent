@@ -1,0 +1,121 @@
+{
+ "notice_id": "VPN-2026-002756",
+ "notice_uuid": "eeeb52b4-2b48-4679-8734-6c27b9280001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "UVgO"
+ },
+ "publication_date": "2026-04-22",
+ "dispatch_date": "2026-04-19",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-035",
+  "name": "Gemeinde Ilmholz",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Kanalstraße 76",
+   "postal_code": "06268",
+   "city": "Ilmholz",
+   "nuts": "DEE0",
+   "country": "DEU"
+  },
+  "contact_point": "Zentrale Vergabestelle",
+  "contact_name": "Cosimo Nette",
+  "email": "cosimo.nette@ilmholz.example",
+  "phone": "+49 5448 956194",
+  "url": "https://www.ilmholz.example"
+ },
+ "procedure": {
+  "id": "eeeb52b4-2b48-4679-8734-6c27b928468c",
+  "internal_id": "2026/106-V",
+  "type": "beschr-tw",
+  "type_label": "Beschränkte Ausschreibung mit Teilnahmewettbewerb",
+  "regime": "UVgO",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Grünpflege – Innenstadtpark Ilmholz – Los 1 – 2026-06",
+  "description": "Pflege von Rasen, Blumenbeeten und Wegbegrünungen, 4-malige Durchführung pro Jahr, Materialbereitstellung und Entsorgung inklusive, Laufzeit 01.06.–31.12.2026.",
+  "nature": "services",
+  "main_cpv": {
+   "code": "77310000",
+   "label": "Pflanz- und Pflegearbeiten an Grünflächen"
+  },
+  "additional_cpv": [
+   {
+    "code": "77211500",
+    "label": "Baumpflege"
+   }
+  ],
+  "estimated_value": null,
+  "place_of_performance": {
+   "town": "Ilmholz",
+   "postal_code": "06268",
+   "nuts": "DEE0",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": null,
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 50
+    },
+    {
+     "type": "quality",
+     "name": "Lieferzeit und Service",
+     "weight": 50
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Ilmholz",
+    "postal_code": "06268",
+    "nuts": "DEE0",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false,
+   "candidates": {
+    "min": 3,
+    "max": 6
+   }
+  }
+ ],
+ "deadlines": {
+  "receipt_requests": "2026-05-06T10:00",
+  "questions": "2026-04-27",
+  "tender_validity_days": 45
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/eeeb52b4-2b48-4679-8734-6c27b928468c",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2026-002756",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

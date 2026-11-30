@@ -1,0 +1,121 @@
+{
+ "notice_id": "VPN-2024-003294",
+ "notice_uuid": "eff0ca9c-d4a5-4cba-85a7-588d845f0001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "16",
+ "legal_basis": {
+  "code": "32014L0024",
+  "national": "VgV"
+ },
+ "publication_date": "2024-07-02",
+ "dispatch_date": "2024-06-29",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-073",
+  "name": "Gemeinde Zellrode",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Borsigstraße 28b",
+   "postal_code": "57645",
+   "city": "Zellrode",
+   "nuts": "DEA5",
+   "country": "DEU"
+  },
+  "contact_point": "Zentrale Vergabestelle",
+  "contact_name": "Mijo Meyer",
+  "email": "m.meyer@zellrode.example",
+  "phone": "+49 4377 443417",
+  "url": "https://www.zellrode.example"
+ },
+ "procedure": {
+  "id": "eff0ca9c-d4a5-4cba-85a7-588d845f7a9a",
+  "internal_id": "V 197/2024",
+  "type": "open",
+  "type_label": "Offenes Verfahren",
+  "regime": "VgV",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Vergabe Nr. 2024-11 – Monitore für Fachräume Zellrode – Teil I",
+  "description": "Beschaffung von 150 hochauflösenden Monitoren für Labore, inkl. Wandhalterungen, Lieferfrist 31. August 2024.",
+  "nature": "supplies",
+  "main_cpv": {
+   "code": "30213000",
+   "label": "Personalcomputer"
+  },
+  "additional_cpv": [
+   {
+    "code": "30213200",
+    "label": "Tablet-Computer"
+   },
+   {
+    "code": "32420000",
+    "label": "Netzwerkausrüstung"
+   }
+  ],
+  "estimated_value": null,
+  "place_of_performance": {
+   "town": "Zellrode",
+   "postal_code": "57645",
+   "nuts": "DEA5",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": null,
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 70
+    },
+    {
+     "type": "quality",
+     "name": "Lieferzeit und Service",
+     "weight": 30
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Zellrode",
+    "postal_code": "57645",
+    "nuts": "DEA5",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false
+  }
+ ],
+ "deadlines": {
+  "receipt_tenders": "2024-08-08T12:30",
+  "questions": "2024-07-30",
+  "tender_validity_days": 60
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/eff0ca9c-d4a5-4cba-85a7-588d845f7a9a",
+  "languages": [
+   "DEU"
+  ],
+  "form": "elektronisch über die Vergabeplattform"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2024-003294",
+  "restricted": false
+ },
+ "review": {
+  "body": "Vergabekammer Westfalen, Münster"
+ }
+}

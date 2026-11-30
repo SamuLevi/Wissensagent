@@ -1,0 +1,119 @@
+{
+ "notice_id": "VPN-2026-006235",
+ "notice_uuid": "7d664ec9-c137-4d35-c329-b28c67400001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "VOB/A"
+ },
+ "publication_date": "2026-09-02",
+ "dispatch_date": "2026-08-31",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-U-023",
+  "name": "Gemeindewerke Bretkamp AöR",
+  "legal_type": "pub-undert",
+  "activity": "env",
+  "address": {
+   "street": "Werkstraße 53a",
+   "postal_code": "21720",
+   "city": "Bretkamp",
+   "nuts": "DE93",
+   "country": "DEU"
+  },
+  "contact_point": "Einkauf",
+  "contact_name": "Edmund Hecker",
+  "email": "edmund.hecker@gemeindewerke-bretkamp-aoer.example",
+  "phone": "+49 8881 810119",
+  "url": "https://www.gemeindewerke-bretkamp-aoer.example"
+ },
+ "procedure": {
+  "id": "7d664ec9-c137-4d35-c329-b28c6740b031",
+  "internal_id": "Az. 60-225/2026",
+  "type": "oeff",
+  "type_label": "Öffentliche Ausschreibung",
+  "regime": "VOB/A",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Los 2 – Mitverlegung – Glasfaser im Industriegelände Bretkamp – Vg-2026-12",
+  "description": "Koordination mit Erschließungsarbeiten, 1 000 m Kabel, geplante Fertigstellung Q1 2026.",
+  "nature": "works",
+  "main_cpv": {
+   "code": "45231600",
+   "label": "Bauarbeiten für Kommunikationsleitungen"
+  },
+  "additional_cpv": [
+   {
+    "code": "45314300",
+    "label": "Installation von Kabelinfrastruktur"
+   }
+  ],
+  "estimated_value": {
+   "amount": 254000,
+   "currency": "EUR"
+  },
+  "place_of_performance": {
+   "town": "Bretkamp",
+   "postal_code": "21720",
+   "nuts": "DE93",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": {
+    "amount": 254000,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 100
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Bretkamp",
+    "postal_code": "21720",
+    "nuts": "DE93",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false
+  }
+ ],
+ "deadlines": {
+  "receipt_tenders": "2026-09-21T11:00",
+  "questions": "2026-09-15",
+  "tender_validity_days": 45
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/7d664ec9-c137-4d35-c329-b28c6740b031",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2026-006235",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ },
+ "additional_information": "Es gelten die vergaberechtlichen Vorschriften in der Fassung des Vergabebeschleunigungsgesetzes (in Kraft seit 01.07.2026). Zur Eignung sind zunächst Eigenerklärungen vorzulegen; Nachweise werden nur von dem Bieter angefordert, der für den Zuschlag vorgesehen ist."
+}

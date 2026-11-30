@@ -1,0 +1,38 @@
+Message-ID: <cc225abff6e8e282.c-kb-m-002693@lb-ingenieure.example>
+Date: Wed, 03 Sep 2025 16:04:00 +0200
+From: Birgit Sander <b.sander@lb-ingenieure.example>
+To: Theo Wernecke <t.wernecke@lb-ingenieure.example>
+Subject: AW: Wendelstedt: offene Rechnungen
+In-Reply-To: <003e12565647307d.c-kb-m-002692@lb-ingenieure.example>
+References: <2ada04161b5a7cce.c-kb-m-002691@lb-ingenieure.example>
+ <003e12565647307d.c-kb-m-002692@lb-ingenieure.example>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hallo Theo,
+
+zu deinen Fragen:
+
+1. **2025-00123** =E2=80=93 die Leistung wurde am 10.08.2025 komplett abgesch=
+lossen, das Abnahme-Protokoll liegt im Dateisystem unter `\Wendelstedt\Abnahm=
+en\2025_00123.pdf`.
+2. **2025-00124** =E2=80=93 das Teil-Abnahme-Protokoll ist bereits am 05.09.2=
+025 von der Stadt signiert, ich f=C3=BCge es gleich als Anhang bei.
+3. **2025-00125** =E2=80=93 das ist tats=C3=A4chlich eine Teilzahlung f=C3=BC=
+r das Quartal Q3/2025, Referenzvertrag **WEN-2025-Q3**.
+4. **Finanzierungsplan** =E2=80=93 ich habe bereits ein kurzes Konzept in ein=
+em Code-Snippet erstellt, das wir intern in JIRA als Ticket `FIN-2025-WEN` an=
+legen k=C3=B6nnen:
+
+```json
+{
+  "project": "Wendelstedt",
+  "paymentDelay": 65,
+  "interimFunding": true,
+  "notes": "=C3=9Cberbr=C3=BCckungsdarlehen bis Zahlungseingang"
+}
+```
+Lass mich wissen, ob das f=C3=BCr dich passt, dann setze ich das Ticket live.
+
+Viele Gr=C3=BC=C3=9Fe

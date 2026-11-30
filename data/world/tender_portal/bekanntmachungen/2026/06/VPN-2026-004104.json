@@ -1,0 +1,122 @@
+{
+ "notice_id": "VPN-2026-004104",
+ "notice_uuid": "8ab7cf88-b738-4e43-d205-d10361b90001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "UVgO"
+ },
+ "publication_date": "2026-06-08",
+ "dispatch_date": "2026-06-05",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-016",
+  "name": "Stadt Hagkamp",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Werkstraße 130a",
+   "postal_code": "39326",
+   "city": "Hagkamp",
+   "nuts": "DEE0",
+   "country": "DEU"
+  },
+  "contact_point": "Bauamt, Sachgebiet Tiefbau",
+  "contact_name": "Jonas Krebs",
+  "email": "j.krebs@hagkamp.example",
+  "phone": "+49 2800 489150",
+  "url": "https://www.hagkamp.example"
+ },
+ "procedure": {
+  "id": "8ab7cf88-b738-4e43-d205-d10361b9149f",
+  "internal_id": "WV-2026-205",
+  "type": "beschr-tw",
+  "type_label": "Beschränkte Ausschreibung mit Teilnahmewettbewerb",
+  "regime": "UVgO",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Container-Dienst 2026-08 – Baustellencontainer, Hagkamp",
+  "description": "Lieferung und Entleerung von 6 Baucontainer (12 m³) für das Bauvorhaben Hagkamp West, 12 Monate Laufzeit.",
+  "nature": "services",
+  "main_cpv": {
+   "code": "90511000",
+   "label": "Abfuhr von Siedlungsabfällen"
+  },
+  "additional_cpv": [
+   {
+    "code": "90512000",
+    "label": "Abfalltransport"
+   }
+  ],
+  "estimated_value": {
+   "amount": 114000,
+   "currency": "EUR"
+  },
+  "place_of_performance": {
+   "town": "Hagkamp",
+   "postal_code": "39326",
+   "nuts": "DEE0",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": {
+    "amount": 114000,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 100
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Hagkamp",
+    "postal_code": "39326",
+    "nuts": "DEE0",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false,
+   "candidates": {
+    "min": 3,
+    "max": 6
+   }
+  }
+ ],
+ "deadlines": {
+  "receipt_requests": "2026-06-26T10:30",
+  "questions": "2026-06-19",
+  "tender_validity_days": 90
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/8ab7cf88-b738-4e43-d205-d10361b9149f",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2026-004104",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

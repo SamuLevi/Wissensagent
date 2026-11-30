@@ -1,0 +1,29 @@
+{
+ "notice_id": "VPN-2026-000576",
+ "notice_type": "corr",
+ "form_type": "change",
+ "notice_subtype": "E3",
+ "publication_date": "2026-01-29",
+ "language": "DEU",
+ "changed_notice": "VPN-2026-000402",
+ "buyer": {
+  "org_id": "ORG-U-128",
+  "name": "Stadtwerke Korshof GmbH",
+  "email": "roberto.ehlert@stadtwerke-korshof.example"
+ },
+ "procedure": {
+  "id": "861371d0-7e6d-4c3e-9554-df6340f7e7b4",
+  "internal_id": "ZV26244"
+ },
+ "contract": {
+  "title": "Planung Überleitung Abwasser Ortsteil Hafenkante zur Kläranlage Korshof"
+ },
+ "change_reason": "Änderung der Eignungskriterien (Berufshaftpflichtversicherung)",
+ "changes": [
+  {
+   "section": "lots.selection_criteria",
+   "old": "nur bestehende Versicherung",
+   "new": "Erklärung des Versicherers zur Erhöhung im Auftragsfall ausreichend"
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+Message-ID: <c40b8e7e88c9a400.c-kb-m-002673@lb-ingenieure.example>
+Date: Fri, 11 Aug 2023 11:05:00 +0200
+From: Sven Oltrogge <s.oltrogge@lb-ingenieure.example>
+To: Alexei Henck <a.henck@lb-ingenieure.example>
+Subject: Fahrzeugbuchung Poolfahrzeug
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hey Alexei,
+
+ich wollte kurz nachhaken, ob das Poolfahrzeug f=C3=BCr n=C3=A4chste Woche be=
+reits reserviert ist. Ich plane ein Projekt-Meeting in Berlin am 15.08. und b=
+r=C3=A4uchte ein Auto von 08:00 bis 16:00.
+
+K=C3=B6nntest du das bitte pr=C3=BCfen und mir eine Best=C3=A4tigung schicken=
+? Falls das Fahrzeug bereits belegt ist, lass mich bitte alternative Optionen=
+ wissen.
+
+```bash
+# Beispiel-Befehl f=C3=BCr die Buchungs-API
+     -d '{"vehicle":"pool","date":"2023-08-15","from":"08:00","to":"16:00"}'
+```
+
+Thanks!
+
+*Sent from my iPhone*

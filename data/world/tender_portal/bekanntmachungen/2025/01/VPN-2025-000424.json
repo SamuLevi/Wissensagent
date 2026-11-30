@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2025-000424",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "E4",
+ "publication_date": "2025-01-27",
+ "language": "DEU",
+ "related_notice": "VPN-2024-005596",
+ "buyer": {
+  "org_id": "ORG-U-032",
+  "name": "Stadtwerke Brunhorst GmbH",
+  "email": "jasmina.scheibe@stadtwerke-brunhorst.example"
+ },
+ "procedure": {
+  "id": "305017c2-c677-4edc-8942-2736668b5407",
+  "internal_id": "ZV24078",
+  "type": "sekt-neg",
+  "type_label": "Verhandlungsverfahren mit Teilnahmewettbewerb (Sektorenauftraggeber, unterhalb EU-Schwellenwert)"
+ },
+ "contract": {
+  "title": "Strukturkonzept Wasserversorgung Brunhorst 2040",
+  "main_cpv": {
+   "code": "71800000",
+   "label": "Beratung im Bereich Wasserversorgung und Abfallentsorgung"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2025-01-19",
+  "tenders_received": 2,
+  "winner": {
+   "org_id": "ORG-C_OPS-IB-T039",
+   "name": "Ingenieurbüro Rehbein",
+   "city": "Brunhorst",
+   "sme": true
+  },
+  "contract_value": {
+   "amount": 48300,
+   "currency": "EUR"
+  }
+ }
+}

@@ -1,0 +1,42 @@
+Message-ID: <d8f77db947f77f73.c-kb-m-002613@lb-ingenieure.example>
+Date: Tue, 10 Dec 2024 21:44:00 +0100
+From: Matthias Tegeler <m.tegeler@lb-ingenieure.example>
+To: Dennis Hiller <d.hiller@lb-ingenieure.example>
+Subject: AW: Telemetrie im Betriebskonzept (Wartio Connect)
+In-Reply-To: <f5ad9929f8156864.c-kb-m-002612@lb-ingenieure.example>
+References: <28ce95a14ee41d04.c-kb-m-002611@lb-ingenieure.example>
+ <f5ad9929f8156864.c-kb-m-002612@lb-ingenieure.example>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hi Dennis,
+
+freut mich, dass die Integration ins GIS-Dashboard passt! Zum Datenvolumen: I=
+n unserem Pilot-Setup erzeugen wir durchschnittlich 1,2 MB pro Sensor pro Tag=
+. Bei 50 aktiven Sensoren sind das rund 60 MB/Tag, also ca. 1,8 GB pro Monat =
+=E2=80=93 gut handhabbar f=C3=BCr das aktuelle S3-Bucket-Limit.
+
+Hier ein kurzer Bash-Snippet, den du zum Monitoring des Bucket-Growth nutzen =
+kannst:
+
+```bash
+aws s3 ls s3://wartio-data --recursive --human-readable \
+  | awk '{sum+=3D$3} END {print "Total:", sum/1024/1024 " MB"}'
+```
+
+Falls du im Alpenurlaub mehr Bandbreite brauchst, k=C3=B6nnen wir tempor=C3=
+=A4r ein Lifecycle-Policy hinzuf=C3=BCgen, das alte Rohdaten nach 30 Tagen in=
+ Glacier verschiebt. Sag einfach Bescheid.
+
+LG,
+Matthias
+
+--=20
+Dipl.-Ing. Matthias Tegeler
+Niederlassungsleiter Bielefeld
+L=C3=BCtkemeier + Brandes Ingenieurgesellschaft mbH
+Am Sparrenhang 4, 33602 Bielefeld
+Tel. +49 511 338620-14
+m.tegeler@lb-ingenieure.example
+www.lb-ingenieure.example

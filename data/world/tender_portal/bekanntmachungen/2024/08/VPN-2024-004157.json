@@ -1,0 +1,117 @@
+{
+ "notice_id": "VPN-2024-004157",
+ "notice_uuid": "951e87ff-01a7-4ad6-90d7-ce19a59f0001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "16",
+ "legal_basis": {
+  "code": "32014L0024",
+  "national": "VgV"
+ },
+ "publication_date": "2024-08-23",
+ "dispatch_date": "2024-08-22",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-121",
+  "name": "Stadt Dernborn",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Schulstraße 129",
+   "postal_code": "38489",
+   "city": "Dernborn",
+   "nuts": "DE91",
+   "country": "DEU"
+  },
+  "contact_point": "Bauamt, Sachgebiet Tiefbau",
+  "contact_name": "Andrzej Reuter",
+  "email": "andrzej.reuter@dernborn.example",
+  "phone": "+49 8102 499369",
+  "url": "https://www.dernborn.example"
+ },
+ "procedure": {
+  "id": "951e87ff-01a7-4ad6-90d7-ce19a59feca5",
+  "internal_id": "VgSt-2024-139",
+  "type": "open",
+  "type_label": "Offenes Verfahren",
+  "regime": "VgV",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Rufbereitschafts-Leistungen – Kläranlage Dernborn – Los K – Vg.-Nr. 2024/080",
+  "description": "Bereitstellung von Notfall-Telefonservice und Sofortmaßnahmen bei Störungen im Zeitraum von Januar bis Dezember 2024.",
+  "nature": "services",
+  "main_cpv": {
+   "code": "65100000",
+   "label": "Wasserverteilung und zugehörige Dienstleistungen"
+  },
+  "additional_cpv": [
+   {
+    "code": "90420000",
+    "label": "Abwasserbehandlung"
+   }
+  ],
+  "estimated_value": null,
+  "place_of_performance": {
+   "town": "Dernborn",
+   "postal_code": "38489",
+   "nuts": "DE91",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": null,
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 70
+    },
+    {
+     "type": "quality",
+     "name": "Qualifikation des eingesetzten Personals",
+     "weight": 30
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Dernborn",
+    "postal_code": "38489",
+    "nuts": "DE91",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false
+  }
+ ],
+ "deadlines": {
+  "receipt_tenders": "2024-09-30T14:30",
+  "questions": "2024-09-24",
+  "tender_validity_days": 60
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/951e87ff-01a7-4ad6-90d7-ce19a59feca5",
+  "languages": [
+   "DEU"
+  ],
+  "form": "elektronisch über die Vergabeplattform"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2024-004157",
+  "restricted": false
+ },
+ "review": {
+  "body": "Vergabekammer Niedersachsen, Lüneburg"
+ }
+}

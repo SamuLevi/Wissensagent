@@ -1,0 +1,123 @@
+{
+ "notice_id": "VPN-2025-003472",
+ "notice_uuid": "7475f647-b30c-43cf-878b-79dc2bbd0001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "16",
+ "legal_basis": {
+  "code": "32014L0024",
+  "national": "VgV"
+ },
+ "publication_date": "2025-06-25",
+ "dispatch_date": "2025-06-22",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-014",
+  "name": "Gemeinde Dörloh",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Zum Klärwerk 60a",
+   "postal_code": "95369",
+   "city": "Dörloh",
+   "nuts": "DE24",
+   "country": "DEU"
+  },
+  "contact_point": "Zentrale Vergabestelle",
+  "contact_name": "Olav Rädel",
+  "email": "o.raedel@doerloh.example",
+  "phone": "+49 4329 426262",
+  "url": "https://www.doerloh.example"
+ },
+ "procedure": {
+  "id": "7475f647-b30c-43cf-878b-79dc2bbdb2a9",
+  "internal_id": "66.4-2025-0124",
+  "type": "open",
+  "type_label": "Offenes Verfahren",
+  "regime": "VgV",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Los 3 – Glasreinigung Sporthalle Dörloh – Vergabe 2025-03",
+  "description": "Glasreinigung von Tribünen- und Fensterflächen (ca. 450 m²) der Sporthalle Dörloh im Zeitraum 2025 bis 2026, halbjährlich.",
+  "nature": "services",
+  "main_cpv": {
+   "code": "90911200",
+   "label": "Gebäudereinigung"
+  },
+  "additional_cpv": [
+   {
+    "code": "90911300",
+    "label": "Fensterreinigung"
+   }
+  ],
+  "estimated_value": {
+   "amount": 1140000,
+   "currency": "EUR"
+  },
+  "place_of_performance": {
+   "town": "Dörloh",
+   "postal_code": "95369",
+   "nuts": "DE24",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": {
+    "amount": 1140000,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 80
+    },
+    {
+     "type": "quality",
+     "name": "Qualität des Konzepts",
+     "weight": 20
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Dörloh",
+    "postal_code": "95369",
+    "nuts": "DE24",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false
+  }
+ ],
+ "deadlines": {
+  "receipt_tenders": "2025-07-29T12:00",
+  "questions": "2025-07-18",
+  "tender_validity_days": 45
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/7475f647-b30c-43cf-878b-79dc2bbdb2a9",
+  "languages": [
+   "DEU"
+  ],
+  "form": "elektronisch über die Vergabeplattform"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2025-003472",
+  "restricted": false
+ },
+ "review": {
+  "body": "Vergabekammer Südbayern, München"
+ }
+}

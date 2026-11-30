@@ -1,0 +1,118 @@
+{
+ "notice_id": "VPN-2024-002938",
+ "notice_uuid": "d8888572-1dca-4e09-cc1d-aa0020a80001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "VOB/A"
+ },
+ "publication_date": "2024-06-11",
+ "dispatch_date": "2024-06-09",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-140",
+  "name": "Gemeinde Fellmünde",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Kirchstraße 81",
+   "postal_code": "38667",
+   "city": "Fellmünde",
+   "nuts": "DE91",
+   "country": "DEU"
+  },
+  "contact_point": "Bauamt, Sachgebiet Tiefbau",
+  "contact_name": "Diethelm Heinz",
+  "email": "diethelm.heinz@fellmuende.example",
+  "phone": "+49 2692 765212",
+  "url": "https://www.fellmuende.example"
+ },
+ "procedure": {
+  "id": "d8888572-1dca-4e09-cc1d-aa0020a831db",
+  "internal_id": "2024/023-V",
+  "type": "oeff",
+  "type_label": "Öffentliche Ausschreibung",
+  "regime": "VOB/A",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Los 4 – Fensteraustausch Rathaus Fellmünde – Sonderfenster",
+  "description": "Austausch von Sonderfenstern im Ratskeller des Rathauses Fellmünde, Menge 12 Stück, Lieferzeit 6 Wochen, Einbau bis 31.10.2024.",
+  "nature": "works",
+  "main_cpv": {
+   "code": "45210000",
+   "label": "Bauleistungen im Hochbau"
+  },
+  "additional_cpv": [
+   {
+    "code": "45421000",
+    "label": "Bautischlerarbeiten"
+   }
+  ],
+  "estimated_value": {
+   "amount": 186000,
+   "currency": "EUR"
+  },
+  "place_of_performance": {
+   "town": "Fellmünde",
+   "postal_code": "38667",
+   "nuts": "DE91",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": {
+    "amount": 186000,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 100
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Fellmünde",
+    "postal_code": "38667",
+    "nuts": "DE91",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false
+  }
+ ],
+ "deadlines": {
+  "receipt_tenders": "2024-07-08T10:00",
+  "questions": "2024-06-28",
+  "tender_validity_days": 90
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/d8888572-1dca-4e09-cc1d-aa0020a831db",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2024-002938",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

@@ -1,0 +1,45 @@
+Message-ID: <e3f11dc7d782468b.c-kb-m-002071@lb-ingenieure.example>
+Date: Thu, 15 Jan 2026 09:41:00 +0100
+From: Carolina =?utf-8?q?H=C3=A4nel?= <c.haenel@lb-ingenieure.example>
+To: Ulrike Brandes <u.brandes@lb-ingenieure.example>
+Subject: AW: =?utf-8?q?R=C3=BCckfrage_zum_Erl=C3=A4uterungsbericht?=
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hi Ulrike,
+
+hier die Details zu deinen Punkten =E2=80=93 ich habe sie im Markdown-Format =
+zusammengestellt, damit du sie leicht kopieren kannst:
+
+```markdown
+### 1. Thermische Belastung (Abschnitt 3.2)
+- Formel: Q =3D h=C2=B7A=C2=B7(T_env - T_surface)
+- h =3D 15 W/(m=C2=B2=C2=B7K) (konvektiver W=C3=A4rme=C3=BCbergangskoeffizien=
+t)
+- A =3D 2.4 m=C2=B2 (Oberfl=C3=A4che des Bauteils)
+- T_env =3D 25 =C2=B0C, T_surface =3D 45 =C2=B0C (angenommene Betriebstempera=
+tur)
+```
+
+```markdown
+### 2. Elastizit=C3=A4tsmodul (Tabelle 5)
+- Verbundmaterial XYZ: E =3D 78 GPa
+```
+
+```log
+# Log-File aus Anhang C (sim_log_20260110.txt)
+2026-01-10 08:15:23 INFO: Simulation start
+2026-01-10 08:16:07 DEBUG: Mesh generated (120k elements)
+2026-01-10 08:45:12 WARN: Convergence reached after 35 iterations
+2026-01-10 09:02:00 INFO: Simulation completed successfully
+```
+
+Bez=C3=BCglich Punkt 4: Die Sicherheitsfaktoren entsprechen den Vorgaben der =
+DIN EN 1993-1-1 (Stand 2023). Ich habe das in das Dokument eingef=C3=BCgt und=
+ die Normreferenz aktualisiert.
+
+Lass mich wissen, falls noch etwas fehlt.
+
+Viele Gr=C3=BC=C3=9Fe
+Carolina

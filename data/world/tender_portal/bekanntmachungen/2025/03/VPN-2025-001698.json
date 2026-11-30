@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2025-001698",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "29",
+ "publication_date": "2025-03-31",
+ "language": "DEU",
+ "related_notice": "VPN-2024-006237",
+ "buyer": {
+  "org_id": "ORG-M-097",
+  "name": "Gemeinde Hagborn",
+  "email": "heinrich.schacht@hagborn.example"
+ },
+ "procedure": {
+  "id": "8b3a58c1-8e40-4b2d-c35a-bb1e59f9ee3f",
+  "internal_id": "Az. 60-231/2024",
+  "type": "neg-w-call",
+  "type_label": "Verhandlungsverfahren mit Teilnahmewettbewerb"
+ },
+ "contract": {
+  "title": "Wasserwerk Ertüchtigung Hagborn",
+  "main_cpv": {
+   "code": "71322000",
+   "label": "Planung von Ingenieurbauwerken (Tiefbau)"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2025-03-18",
+  "tenders_received": 4,
+  "winner": {
+   "org_id": "ORG-C",
+   "name": "Lütkemeier + Brandes Ingenieurgesellschaft mbH",
+   "city": "Hannover",
+   "sme": true
+  },
+  "contract_value": {
+   "amount": 549800.0,
+   "currency": "EUR"
+  }
+ }
+}

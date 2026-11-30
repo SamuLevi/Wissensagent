@@ -1,0 +1,123 @@
+{
+ "notice_id": "VPN-2025-003788",
+ "notice_uuid": "49c31318-3897-4205-8340-3ca5bd490001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "16",
+ "legal_basis": {
+  "code": "32014L0024",
+  "national": "VgV"
+ },
+ "publication_date": "2025-07-09",
+ "dispatch_date": "2025-07-06",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-096",
+  "name": "Gemeinde Gersloh",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Am Wasserwerk 110",
+   "postal_code": "15345",
+   "city": "Gersloh",
+   "nuts": "DE40",
+   "country": "DEU"
+  },
+  "contact_point": "Zentrale Vergabestelle",
+  "contact_name": "Wally Scheel",
+  "email": "wally.scheel@gersloh.example",
+  "phone": "+49 5472 258732",
+  "url": "https://www.gersloh.example"
+ },
+ "procedure": {
+  "id": "49c31318-3897-4205-8340-3ca5bd498f78",
+  "internal_id": "2025/211-V",
+  "type": "open",
+  "type_label": "Offenes Verfahren",
+  "regime": "VgV",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Los L – Busverkehre, 2025-13, Schulweg Gersloh",
+  "description": "Durchführung von Schulbusfahrten, 4 Runden pro Tag, 180 Schultage, inkl. Winterbetrieb.",
+  "nature": "services",
+  "main_cpv": {
+   "code": "60130000",
+   "label": "Sonderpersonenbeförderung im Straßenverkehr"
+  },
+  "additional_cpv": [
+   {
+    "code": "60112000",
+    "label": "Öffentlicher Verkehr (Straße)"
+   }
+  ],
+  "estimated_value": {
+   "amount": 907000,
+   "currency": "EUR"
+  },
+  "place_of_performance": {
+   "town": "Gersloh",
+   "postal_code": "15345",
+   "nuts": "DE40",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": {
+    "amount": 907000,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 50
+    },
+    {
+     "type": "quality",
+     "name": "Qualifikation des eingesetzten Personals",
+     "weight": 50
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Gersloh",
+    "postal_code": "15345",
+    "nuts": "DE40",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false
+  }
+ ],
+ "deadlines": {
+  "receipt_tenders": "2025-08-08T12:00",
+  "questions": "2025-08-01",
+  "tender_validity_days": 45
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/49c31318-3897-4205-8340-3ca5bd498f78",
+  "languages": [
+   "DEU"
+  ],
+  "form": "elektronisch über die Vergabeplattform"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2025-003788",
+  "restricted": false
+ },
+ "review": {
+  "body": "Vergabekammer des Landes Brandenburg, Potsdam"
+ }
+}

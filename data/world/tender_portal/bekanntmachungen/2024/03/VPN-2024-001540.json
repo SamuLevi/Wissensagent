@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2024-001540",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "E4",
+ "publication_date": "2024-03-27",
+ "language": "DEU",
+ "related_notice": "VPN-2023-004714",
+ "buyer": {
+  "org_id": "ORG-M-140",
+  "name": "Gemeinde Fellmünde",
+  "email": "diethelm.heinz@fellmuende.example"
+ },
+ "procedure": {
+  "id": "4d0ed145-7a86-4ed6-a93e-7100794b8098",
+  "internal_id": "2023/230-V",
+  "type": "oeff",
+  "type_label": "Öffentliche Ausschreibung"
+ },
+ "contract": {
+  "title": "Bauausführung Pumpwerk, Vergabe 2023-89, Fellmünde",
+  "main_cpv": {
+   "code": "45252100",
+   "label": "Bau von Abwasserbehandlungsanlagen"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2024-03-09",
+  "tenders_received": 6,
+  "winner": {
+   "org_id": "ORG-K-124",
+   "name": "Scheel Anlagenbau GmbH",
+   "city": "Tanningen",
+   "sme": true
+  },
+  "contract_value": {
+   "amount": 1420000,
+   "currency": "EUR"
+  }
+ }
+}

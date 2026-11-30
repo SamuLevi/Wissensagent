@@ -1,0 +1,123 @@
+{
+ "notice_id": "VPN-2025-003451",
+ "notice_uuid": "1e0ce741-9233-4363-8187-2a4dbc470001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "UVgO"
+ },
+ "publication_date": "2025-06-24",
+ "dispatch_date": "2025-06-21",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-119",
+  "name": "Stadt Wendfurt",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Marktplatz 52",
+   "postal_code": "36452",
+   "city": "Wendfurt",
+   "nuts": "DE73",
+   "country": "DEU"
+  },
+  "contact_point": "Zentrale Vergabestelle",
+  "contact_name": "Leander Vollbrecht",
+  "email": "leander.vollbrecht@wendfurt.example",
+  "phone": "+49 3103 683386",
+  "url": "https://www.wendfurt.example"
+ },
+ "procedure": {
+  "id": "1e0ce741-9233-4363-8187-2a4dbc47daba",
+  "internal_id": "VgSt-2025-138",
+  "type": "oeff",
+  "type_label": "Öffentliche Ausschreibung",
+  "regime": "UVgO",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Vg. 2025/037 – Lieferung von Schulmöbeln für Förderschule, Lernweg Wendfurt",
+  "description": "Spezialmöbel für 180 Lernplätze inkl. sensiblen Sitzgelegenheiten, Lieferfrist 31.10.2025.",
+  "nature": "supplies",
+  "main_cpv": {
+   "code": "39160000",
+   "label": "Schulmöbel"
+  },
+  "additional_cpv": [
+   {
+    "code": "39130000",
+    "label": "Büromöbel"
+   }
+  ],
+  "estimated_value": {
+   "amount": 80200,
+   "currency": "EUR"
+  },
+  "place_of_performance": {
+   "town": "Wendfurt",
+   "postal_code": "36452",
+   "nuts": "DE73",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": {
+    "amount": 80200,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 50
+    },
+    {
+     "type": "quality",
+     "name": "Nachhaltigkeit",
+     "weight": 50
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Wendfurt",
+    "postal_code": "36452",
+    "nuts": "DE73",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false
+  }
+ ],
+ "deadlines": {
+  "receipt_tenders": "2025-07-07T12:00",
+  "questions": "2025-07-01",
+  "tender_validity_days": 90
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/1e0ce741-9233-4363-8187-2a4dbc47daba",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2025-003451",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

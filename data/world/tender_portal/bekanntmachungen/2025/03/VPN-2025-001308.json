@@ -1,0 +1,117 @@
+{
+ "notice_id": "VPN-2025-001308",
+ "notice_uuid": "e0cfd40e-e94f-4b94-c7f2-108ae6760001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "UVgO"
+ },
+ "publication_date": "2025-03-10",
+ "dispatch_date": "2025-03-07",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-U-020",
+  "name": "Gemeindewerke Bretdorf AöR",
+  "legal_type": "pub-undert",
+  "activity": "env",
+  "address": {
+   "street": "Marktplatz 106b",
+   "postal_code": "19399",
+   "city": "Bretdorf",
+   "nuts": "DE40",
+   "country": "DEU"
+  },
+  "contact_point": "Einkauf",
+  "contact_name": "Swantje Rädel",
+  "email": "swantje.raedel@gemeindewerke-bretdorf-aoer.example",
+  "phone": "+49 7325 219235",
+  "url": "https://www.gemeindewerke-bretdorf-aoer.example"
+ },
+ "procedure": {
+  "id": "e0cfd40e-e94f-4b94-c7f2-108ae676e734",
+  "internal_id": "Az. 60-139/2025",
+  "type": "oeff",
+  "type_label": "Öffentliche Ausschreibung",
+  "regime": "UVgO",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Ratsinformationssystem – Vg 2025-173, Los 4, Rosenweg – Bretdorf",
+  "description": "Einführung eines Ratsinformationssystems mit 12-monatiger Wartung und Upgrade-Option.",
+  "nature": "services",
+  "main_cpv": {
+   "code": "48000000",
+   "label": "Softwarepaket und Informationssysteme"
+  },
+  "additional_cpv": [
+   {
+    "code": "48311000",
+    "label": "Dokumentenverwaltungssoftware"
+   }
+  ],
+  "estimated_value": null,
+  "place_of_performance": {
+   "town": "Bretdorf",
+   "postal_code": "19399",
+   "nuts": "DE40",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": null,
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 50
+    },
+    {
+     "type": "quality",
+     "name": "Lieferzeit und Service",
+     "weight": 50
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Bretdorf",
+    "postal_code": "19399",
+    "nuts": "DE40",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false
+  }
+ ],
+ "deadlines": {
+  "receipt_tenders": "2025-03-31T12:30",
+  "questions": "2025-03-21",
+  "tender_validity_days": 60
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/e0cfd40e-e94f-4b94-c7f2-108ae676e734",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2025-001308",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

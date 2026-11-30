@@ -1,0 +1,58 @@
+Message-ID: <026064a95366c4b5.b-mw-001235@wartio.example>
+Date: Mon, 20 Apr 2026 11:08:00 +0200
+From: Hans-Uwe =?utf-8?q?Bl=C3=BCmel?= <hans-uwe.bluemel@wartio.example>
+To: Nayil Seven <nayil.seven@wartio.example>
+Subject: Re: IFAT Munich Booth =?utf-8?b?4oCT?= Backend Checklist
+In-Reply-To: <4f6217c6862ee862.b-mw-001234@wartio.example>
+References: <4f6217c6862ee862.b-mw-001234@wartio.example>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hey Nayil,
+
+Got the checklist =E2=80=93 looks solid. I=E2=80=99ll add a quick test for th=
+e new webhook payload format and push the results to the QA board.
+
+```markdown
+- [x] Verify JSON schema compliance (`npm run lint:schema`)
+- [ ] Load-test with 250 req/s (JMeter script ready)
+```
+
+Will update the ticket with logs.
+
+Best,
+Hans-Uwe
+
+-----Original message-----
+Von: Nayil Seven
+Gesendet: 20.04.2026
+Betreff: IFAT Munich Booth =E2=80=93 Backend Checklist
+
+Hey Hans-Uwe,
+
+Below is the quick checklist for the IFAT joint booth with Vo=C3=9Fkamp (4-7 =
+May 2026). Please review and add any missing items.
+
+```markdown
+- [ ] API rate-limit config for lead capture (increase to 200 req/s)
+- [ ] Deploy demo-service v2.3.1 to staging (`docker pull wartio/demo:2.3.1`)
+- [ ] Verify OAuth client secret rotation (last rotation: 2024-11-15)
+- [ ] Add Vo=C3=9Fkamp webhook endpoint to `ifat-webhooks.yml`
+- [ ] Run health-check script:
+  ```bash
+  ./scripts/health_check.sh --env=3Dstaging
+  ```
+```
+
+Sample log excerpt from last test run:
+```
+2026-04-10T08:45:12Z INFO  webhook: registered endpoint=20
+2026-04-10T08:45:13Z WARN  rate_limiter: approaching limit (185/200)
+2026-04-10T08:45:15Z INFO  health_check: all systems green
+```
+
+Let me know if you see any gaps.
+
+Thanks,
+Nayil

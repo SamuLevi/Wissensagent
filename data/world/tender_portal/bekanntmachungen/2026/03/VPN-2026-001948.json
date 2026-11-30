@@ -1,0 +1,122 @@
+{
+ "notice_id": "VPN-2026-001948",
+ "notice_uuid": "8a013279-1bae-4f51-d5d2-3e3b35980001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "VOB/A"
+ },
+ "publication_date": "2026-03-20",
+ "dispatch_date": "2026-03-19",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-041",
+  "name": "Stadt Zellholz",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Bahnhofstraße 84",
+   "postal_code": "34112",
+   "city": "Zellholz",
+   "nuts": "DE73",
+   "country": "DEU"
+  },
+  "contact_point": "Bauamt, Sachgebiet Tiefbau",
+  "contact_name": "Gertrud Neureuther",
+  "email": "gertrud.neureuther@zellholz.example",
+  "phone": "+49 6015 418643",
+  "url": "https://www.zellholz.example"
+ },
+ "procedure": {
+  "id": "8a013279-1bae-4f51-d5d2-3e3b35989db2",
+  "internal_id": "66.4-2026-0039",
+  "type": "beschr-tw",
+  "type_label": "Beschränkte Ausschreibung mit Teilnahmewettbewerb",
+  "regime": "VOB/A",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Vergabe 2026-12/014 – Radweg \"Seestraße\" Ausbau Los 3 – Zellholz",
+  "description": "Ausbau von 2,5 km Radweg mit Trennstreifen, Beleuchtung und Regenwasserableitung, Ausführungszeitraum 15. Dezember 2026 bis 31. März 2027.",
+  "nature": "works",
+  "main_cpv": {
+   "code": "45233120",
+   "label": "Straßenbauarbeiten"
+  },
+  "additional_cpv": [
+   {
+    "code": "45233140",
+    "label": "Straßenarbeiten"
+   }
+  ],
+  "estimated_value": {
+   "amount": 748000,
+   "currency": "EUR"
+  },
+  "place_of_performance": {
+   "town": "Zellholz",
+   "postal_code": "34112",
+   "nuts": "DE73",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": {
+    "amount": 748000,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 100
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Zellholz",
+    "postal_code": "34112",
+    "nuts": "DE73",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false,
+   "candidates": {
+    "min": 3,
+    "max": 3
+   }
+  }
+ ],
+ "deadlines": {
+  "receipt_requests": "2026-04-10T14:30",
+  "questions": "2026-04-02",
+  "tender_validity_days": 60
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/8a013279-1bae-4f51-d5d2-3e3b35989db2",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2026-001948",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

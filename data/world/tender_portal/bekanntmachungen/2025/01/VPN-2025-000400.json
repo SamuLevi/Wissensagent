@@ -1,0 +1,127 @@
+{
+ "notice_id": "VPN-2025-000400",
+ "notice_uuid": "dac3ad8b-88f7-49a0-9245-85f77c640001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "UVgO"
+ },
+ "publication_date": "2025-01-24",
+ "dispatch_date": "2025-01-22",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-U-080",
+  "name": "Stadtwerke Hollfurt GmbH",
+  "legal_type": "pub-undert",
+  "activity": "env",
+  "address": {
+   "street": "Feldweg 132",
+   "postal_code": "15868",
+   "city": "Hollfurt",
+   "nuts": "DE40",
+   "country": "DEU"
+  },
+  "contact_point": "Einkauf",
+  "contact_name": "Hajo Schleich",
+  "email": "hajo.schleich@stadtwerke-hollfurt.example",
+  "phone": "+49 7722 292222",
+  "url": "https://www.stadtwerke-hollfurt.example"
+ },
+ "procedure": {
+  "id": "dac3ad8b-88f7-49a0-9245-85f77c641f17",
+  "internal_id": "ZV25146",
+  "type": "verh-tw",
+  "type_label": "Verhandlungsvergabe mit Teilnahmewettbewerb",
+  "regime": "UVgO",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "HOAI 2025 – Rathaus-Erweiterung Hollfurt – Los 4, VN 2025-04",
+  "description": "Planungsleistungen für die Erweiterung des Rathausgebäudes, inkl. Tragwerks- und Haustechnikplanung. Ausführungszeitraum: 2025-2028.",
+  "nature": "services",
+  "main_cpv": {
+   "code": "71221000",
+   "label": "Dienstleistungen von Architekturbüros für Gebäude"
+  },
+  "additional_cpv": [
+   {
+    "code": "71220000",
+    "label": "Architekturentwurf"
+   }
+  ],
+  "estimated_value": {
+   "amount": 128000,
+   "currency": "EUR"
+  },
+  "place_of_performance": {
+   "town": "Hollfurt",
+   "postal_code": "15868",
+   "nuts": "DE40",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": {
+    "amount": 128000,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 80
+    },
+    {
+     "type": "quality",
+     "name": "Qualifikation des eingesetzten Personals",
+     "weight": 20
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Hollfurt",
+    "postal_code": "15868",
+    "nuts": "DE40",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false,
+   "candidates": {
+    "min": 3,
+    "max": 4
+   }
+  }
+ ],
+ "deadlines": {
+  "receipt_requests": "2025-02-03T14:00",
+  "questions": "2025-01-24",
+  "tender_validity_days": 30
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/dac3ad8b-88f7-49a0-9245-85f77c641f17",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2025-000400",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

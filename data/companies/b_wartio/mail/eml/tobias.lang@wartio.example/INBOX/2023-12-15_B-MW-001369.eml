@@ -1,0 +1,39 @@
+Message-ID: <9efb2c3dff87bed4.b-mw-001369@wartio.example>
+Date: Fri, 15 Dec 2023 10:48:00 +0100
+From: Loretta Ficino <loretta.ficino@wartio.example>
+To: Tobias Lang <tobias.lang@wartio.example>
+Subject: Re: Incident INC-2023-12: Login failures (sev 2)
+In-Reply-To: <883690a667731c5e.b-mw-001368@wartio.example>
+References: <883690a667731c5e.b-mw-001368@wartio.example>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hi Tobias,
+
+Thanks for the heads-up. I=E2=80=99m looking into the auth service logs now a=
+nd will revert the recent config tweak if it appears to be the cause. I=E2=80=
+=99ll ping you with a brief update within the hour.
+
+Best regards,
+Loretta Ficino
+Frontend Engineer
+
+-----Original message-----
+Von: Tobias Lang
+Gesendet: 15.12.2023
+Betreff: Incident INC-2023-12: Login failures (sev 2)
+
+Hey Loretta,
+
+We=E2=80=99ve got a sev-2 incident affecting login for about 40 minutes:
+- Users reporting authentication errors since 09:15 CET
+- Backend auth service timeout spikes
+- No impact on other services
+
+Please investigate the auth queue and roll back the last config change if nee=
+ded. Need a status update asap.
+
+Thanks,
+Tobias Lang
+Engineering Manager

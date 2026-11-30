@@ -1,0 +1,30 @@
+{
+ "alerts": [
+  {
+   "labels": {
+    "alertname": "ApiHighErrorRate",
+    "severity": "page",
+    "namespace": "wartio-prod"
+   },
+   "annotations": {
+    "summary": "ApiHighErrorRate firing during INC-2024-02"
+   },
+   "state": "firing",
+   "activeAt": "2024-02-14T07:35:00.000Z",
+   "resolvedAt": "2024-02-15T12:10:00.000Z"
+  },
+  {
+   "labels": {
+    "alertname": "ApiLatencyHigh",
+    "severity": "page",
+    "namespace": "wartio-prod"
+   },
+   "annotations": {
+    "summary": "ApiLatencyHigh firing during INC-2024-02"
+   },
+   "state": "firing",
+   "activeAt": "2024-02-14T07:35:00.000Z",
+   "resolvedAt": "2024-02-15T12:10:00.000Z"
+  }
+ ]
+}

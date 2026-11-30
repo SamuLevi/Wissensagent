@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2026-001477",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "29",
+ "publication_date": "2026-03-03",
+ "language": "DEU",
+ "related_notice": "VPN-2025-006000",
+ "buyer": {
+  "org_id": "ORG-V-003",
+  "name": "Trink- und Abwasserverband Wendelstedt",
+  "email": "olga.lorch@trink--und-abwasserverband-wendelstedt.example"
+ },
+ "procedure": {
+  "id": "c8910fdd-99a6-47a0-a9bc-3890ba8bdc90",
+  "internal_id": "66.3-2025-0062",
+  "type": "neg-w-call",
+  "type_label": "Verhandlungsverfahren mit Teilnahmewettbewerb"
+ },
+ "contract": {
+  "title": "Objektplanung Ingenieurbauwerke und Technische Ausrüstung – Ausbau Kläranlage Wendelstedt",
+  "main_cpv": {
+   "code": "71322000",
+   "label": "Planung von Ingenieurbauwerken (Tiefbau)"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2026-02-10",
+  "tenders_received": 7,
+  "winner": {
+   "org_id": "ORG-CC-05",
+   "name": "Ingenieurgesellschaft Nordwasser mbH",
+   "city": "Dörrode",
+   "sme": true
+  },
+  "contract_value": {
+   "amount": 707000,
+   "currency": "EUR"
+  }
+ }
+}

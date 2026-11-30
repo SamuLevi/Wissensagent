@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2026-003605",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "E4",
+ "publication_date": "2026-05-22",
+ "language": "DEU",
+ "related_notice": "VPN-2026-000169",
+ "buyer": {
+  "org_id": "ORG-M-103",
+  "name": "Stadt Uttrode",
+  "email": "tony.franke@uttrode.example"
+ },
+ "procedure": {
+  "id": "f9ab6780-2ab4-4c3a-943d-49351c2a861d",
+  "internal_id": "66.1-2026-0217",
+  "type": "verh-tw",
+  "type_label": "Verhandlungsvergabe mit Teilnahmewettbewerb"
+ },
+ "contract": {
+  "title": "Starkregengefahrenkarten und Handlungskonzept Uttrode",
+  "main_cpv": {
+   "code": "71800000",
+   "label": "Beratung im Bereich Wasserversorgung und Abfallentsorgung"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2026-05-10",
+  "tenders_received": 2,
+  "winner": {
+   "org_id": "ORG-CC-02",
+   "name": "Aquaplan Nord Ingenieure GmbH",
+   "city": "Dernlage",
+   "sme": true
+  },
+  "contract_value": {
+   "amount": 129000,
+   "currency": "EUR"
+  }
+ }
+}

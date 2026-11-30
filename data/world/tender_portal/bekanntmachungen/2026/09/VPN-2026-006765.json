@@ -1,0 +1,128 @@
+{
+ "notice_id": "VPN-2026-006765",
+ "notice_uuid": "66ea7279-0d8d-403a-99ff-aab301a80001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "UVgO"
+ },
+ "publication_date": "2026-09-21",
+ "dispatch_date": "2026-09-18",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-U-082",
+  "name": "Gemeindewerke Elsrode AöR",
+  "legal_type": "pub-undert",
+  "activity": "env",
+  "address": {
+   "street": "Marktplatz 60b",
+   "postal_code": "49843",
+   "city": "Elsrode",
+   "nuts": "DE94",
+   "country": "DEU"
+  },
+  "contact_point": "Einkauf",
+  "contact_name": "Pius Werner",
+  "email": "pius.werner@gemeindewerke-elsrode-aoer.example",
+  "phone": "+49 8084 858170",
+  "url": "https://www.gemeindewerke-elsrode-aoer.example"
+ },
+ "procedure": {
+  "id": "66ea7279-0d8d-403a-99ff-aab301a8b669",
+  "internal_id": "Az. 60-113/2026",
+  "type": "verh-tw",
+  "type_label": "Verhandlungsvergabe mit Teilnahmewettbewerb",
+  "regime": "UVgO",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Los 2 – Winterdienstleistungen Straße Hauptweg Elsrode (Vg-Nr. 2026-02)",
+  "description": "Erbringung von Räum- und Streuarbeiten auf dem Hauptweg Elsrode von 01.10. bis 31.03. 2026. Abrechnung nach Einsatznachweis.",
+  "nature": "supplies",
+  "main_cpv": {
+   "code": "34927100",
+   "label": "Streusalz"
+  },
+  "additional_cpv": [
+   {
+    "code": "90620000",
+    "label": "Schneeräumung"
+   }
+  ],
+  "estimated_value": {
+   "amount": 98400,
+   "currency": "EUR"
+  },
+  "place_of_performance": {
+   "town": "Elsrode",
+   "postal_code": "49843",
+   "nuts": "DE94",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": {
+    "amount": 98400,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 50
+    },
+    {
+     "type": "quality",
+     "name": "Qualifikation des eingesetzten Personals",
+     "weight": 50
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Elsrode",
+    "postal_code": "49843",
+    "nuts": "DE94",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false,
+   "candidates": {
+    "min": 3,
+    "max": 5
+   }
+  }
+ ],
+ "deadlines": {
+  "receipt_requests": "2026-10-12T14:00",
+  "questions": "2026-10-02",
+  "tender_validity_days": 30
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/66ea7279-0d8d-403a-99ff-aab301a8b669",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2026-006765",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ },
+ "additional_information": "Es gelten die vergaberechtlichen Vorschriften in der Fassung des Vergabebeschleunigungsgesetzes (in Kraft seit 01.07.2026). Zur Eignung sind zunächst Eigenerklärungen vorzulegen; Nachweise werden nur von dem Bieter angefordert, der für den Zuschlag vorgesehen ist."
+}

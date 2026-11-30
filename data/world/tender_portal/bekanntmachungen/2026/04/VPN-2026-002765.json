@@ -1,0 +1,112 @@
+{
+ "notice_id": "VPN-2026-002765",
+ "notice_uuid": "9decf5de-23e0-4ddb-9653-4219a33a0001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "UVgO"
+ },
+ "publication_date": "2026-04-22",
+ "dispatch_date": "2026-04-21",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-091",
+  "name": "Stadt Zellburg",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Schulstraße 140",
+   "postal_code": "85071",
+   "city": "Zellburg",
+   "nuts": "DE21",
+   "country": "DEU"
+  },
+  "contact_point": "Bauamt, Sachgebiet Tiefbau",
+  "contact_name": "Thilo Loos",
+  "email": "thilo.loos@zellburg.example",
+  "phone": "+49 6530 538841",
+  "url": "https://www.zellburg.example"
+ },
+ "procedure": {
+  "id": "9decf5de-23e0-4ddb-9653-4219a33a77cd",
+  "internal_id": "66.2-2026-0052",
+  "type": "oeff",
+  "type_label": "Öffentliche Ausschreibung",
+  "regime": "UVgO",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Los 6 – Büroausstattung für Sozialamt, Sozialstraße Zellburg (Vg.-Nr. 2026/019)",
+  "description": "Ergonomische Stühle und höhenverstellbare Schreibtische für 120 Arbeitsplätze, Lieferung Q2 2026.",
+  "nature": "supplies",
+  "main_cpv": {
+   "code": "39160000",
+   "label": "Schulmöbel"
+  },
+  "additional_cpv": [],
+  "estimated_value": null,
+  "place_of_performance": {
+   "town": "Zellburg",
+   "postal_code": "85071",
+   "nuts": "DE21",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": null,
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 80
+    },
+    {
+     "type": "quality",
+     "name": "Nachhaltigkeit",
+     "weight": 20
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Zellburg",
+    "postal_code": "85071",
+    "nuts": "DE21",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false
+  }
+ ],
+ "deadlines": {
+  "receipt_tenders": "2026-05-20T11:00",
+  "questions": "2026-05-13",
+  "tender_validity_days": 90
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/9decf5de-23e0-4ddb-9653-4219a33a77cd",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2026-002765",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

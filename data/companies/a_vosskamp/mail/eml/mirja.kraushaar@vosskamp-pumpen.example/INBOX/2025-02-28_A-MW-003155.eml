@@ -1,0 +1,47 @@
+Message-ID: <c791ef547a4a3078.a-mw-003155@vosskamp-pumpen.example>
+Date: Fri, 28 Feb 2025 10:57:00 +0100
+From: Hans-Herbert Flantz <hans-herbert.flantz@vosskamp-pumpen.example>
+To: Mirja Kraushaar <mirja.kraushaar@vosskamp-pumpen.example>
+Subject: Fahrgemeinschaft =?utf-8?b?4oCT?= Koordination
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+**Ticket-ID:** 2025-10-Fahrgemeinschaft
+
+Hallo Mirja,
+
+ich habe ein kleines Skript erstellt, das die verf=C3=BCgbaren Fahrgemeinscha=
+ften f=C3=BCr die n=C3=A4chsten zwei Wochen auswertet. Die relevanten Log-Ein=
+tr=C3=A4ge lauten:
+
+```
+2025-09-28 07:12:33 INFO  User:Hans-Herbert Flantz  Action:CreateCarpool  Sea=
+ts:3  Route:Werk-1=E2=86=92Werk-2
+2025-09-29 08:45:12 INFO  User:Maria Klein      Action:JoinCarpool   Seats:1 =
+ Route:Werk-1=E2=86=92Werk-2
+2025-09-30 06:55:07 INFO  User:Thomas Bauer    Action:CreateCarpool Seats:2  =
+Route:Werk-2=E2=86=92Werk-3
+```
+
+**Vorschlag:**
+- Nutze die vorhandenen Pl=C3=A4tze (3 + 2) f=C3=BCr Kolleginnen/Kollegen, di=
+e regelm=C3=A4=C3=9Fig von Werk-1 nach Werk-2 pendeln.
+- Automatisiere die Zuordnung =C3=BCber das folgende Bash-Snippet:
+
+```bash
+#!/bin/bash
+while read -r line; do
+  if [[ $line =3D=3D *"CreateCarpool"* ]]; then
+    echo "Neues Angebot: $(echo $line | awk '{print $5,$7,$9}')"
+  fi
+done < carpool.log
+```
+
+Bitte pr=C3=BCfe, ob das Skript den internen Sicherheitsrichtlinien entsprich=
+t, und gib ggf. Freigabe f=C3=BCr die Nutzung im Intranet.
+
+Danke und viele Gr=C3=BC=C3=9Fe
+Hans-Herbert Flantz
+Reklamationssachbearbeiter
+Vo=C3=9Fkamp Pumpenwerk GmbH & Co. KG

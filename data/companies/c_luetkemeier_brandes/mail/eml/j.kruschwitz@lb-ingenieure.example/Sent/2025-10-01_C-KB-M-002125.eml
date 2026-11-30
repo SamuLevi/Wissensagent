@@ -1,0 +1,56 @@
+Message-ID: <444967996b2990c5.c-kb-m-002125@lb-ingenieure.example>
+Date: Wed, 01 Oct 2025 16:43:00 +0200
+From: Jobst Kruschwitz <j.kruschwitz@lb-ingenieure.example>
+To: Oliver Winter <o.winter@lb-ingenieure.example>,
+ Mandy Heinz <m.heinz@lb-ingenieure.example>
+Subject: AW: DMS-Migration: Fehlende Ordner nach Go-live
+In-Reply-To: <173d355206d1fa9e.c-kb-m-002124@lb-ingenieure.example>
+References: <063cac683481a1d4.c-kb-m-002123@lb-ingenieure.example>
+ <173d355206d1fa9e.c-kb-m-002124@lb-ingenieure.example>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Oliver, Mandy,
+
+nach R=C3=BCcksprache mit dem Projektteam habe ich folgende Punkte festgehalt=
+en:
+- Der Schreibschutz f=C3=BCr Laufwerk G: muss gem=C3=A4=C3=9F DIN EN 50135 bi=
+s 2025-12-31 implementiert werden;
+- Alle Ordner, die sich aktuell in _Migration_Rest befinden, sind nach ISO-27=
+001 als =E2=80=9Ein transit=E2=80=9C zu klassifizieren;
+- F=C3=BCr die Wiederherstellung der Projektordner ben=C3=B6tigen wir ein Bac=
+kup-Snapshot vom 14.09.2025 (letzter konsistenter Stand).
+
+Bitte stellt sicher, dass das Backup bereitsteht und die Zugriffsrechte gem=
+=C3=A4=C3=9F Vorgabe angepasst werden. Sobald das erledigt ist, kann ich die =
+Migration final abschlie=C3=9Fen.
+
+Jobst
+
+-----Urspr=C3=BCngliche Nachricht-----
+Von: Mandy Heinz <m.heinz@lb-ingenieure.example>
+Gesendet: 30.09.2025 09:24
+
+> Hi Oliver,
+>=20
+> wie sch=C3=B6n, dass du dich meldest =E2=80=93 ich hoffe, du hattest ein en=
+tspanntes Wochenende und konntest das Wetter genie=C3=9Fen! Bei uns im Team w=
+ar gerade ein bisschen Trubel, weil ich gestern im Urlaub mit der Familie war=
+ und das Wetter einfach perfekt war =E2=80=93 Sonne, Strand und ein bisschen =
+Sand zwischen den Zehen. Jetzt bin ich zur=C3=BCck und habe sofort deine Meld=
+ung gelesen.
+>=20
+> Zur Sache: Ich habe den Ordner-Baum auf G: gepr=C3=BCft. Es scheint, dass e=
+inige Projektordner tats=C3=A4chlich im Verzeichnis _Migration_Rest liegen, a=
+ber die Schreibschutz-Einstellung fehlt noch. Ich werde das mit der IT-Abteil=
+ung abstimmen und dir bis morgen Mittag eine vollst=C3=A4ndige Aufstellung sc=
+hicken =E2=80=93 inkl. Gr=C3=B6=C3=9Fe, letzter =C3=84nderung und aktuelle Be=
+rechtigung.=20
+>=20
+> =C3=9Cbrigens, wenn du noch etwas zu den anderen offenen Angeboten brauchst=
+, sag gern Bescheid. Wir haben noch ein paar offene Punkte zu den Kostensch=
+=C3=A4tzungen f=C3=BCr das neue Kundenportal.
+>=20
+> Viele Gr=C3=BC=C3=9Fe
+> Mandy

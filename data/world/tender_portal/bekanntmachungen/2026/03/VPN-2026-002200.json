@@ -1,0 +1,122 @@
+{
+ "notice_id": "VPN-2026-002200",
+ "notice_uuid": "285a2f2d-49bc-4119-e514-246408ec0001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "UVgO"
+ },
+ "publication_date": "2026-03-30",
+ "dispatch_date": "2026-03-27",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-057",
+  "name": "Stadt Zelllage",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Uferstraße 1",
+   "postal_code": "37351",
+   "city": "Zelllage",
+   "nuts": "DE91",
+   "country": "DEU"
+  },
+  "contact_point": "Zentrale Vergabestelle",
+  "contact_name": "Ahmed Huhn",
+  "email": "a.huhn@zelllage.example",
+  "phone": "+49 6858 471147",
+  "url": "https://www.zelllage.example"
+ },
+ "procedure": {
+  "id": "285a2f2d-49bc-4119-e514-246408ec7060",
+  "internal_id": "66.4-2026-0129",
+  "type": "verh-tw",
+  "type_label": "Verhandlungsvergabe mit Teilnahmewettbewerb",
+  "regime": "UVgO",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Ausschreibung 2026-010 – Sanierung Grundschule West, Los C, Zelllage",
+  "description": "Umfassende Sanierungsplanung inkl. energetischer Modernisierung. Leistungen gemäß HOAI-Leistungsphasen 2-8, Start voraussichtlich im Sommer 2026.",
+  "nature": "services",
+  "main_cpv": {
+   "code": "71221000",
+   "label": "Dienstleistungen von Architekturbüros für Gebäude"
+  },
+  "additional_cpv": [
+   {
+    "code": "71220000",
+    "label": "Architekturentwurf"
+   }
+  ],
+  "estimated_value": {
+   "amount": 77000,
+   "currency": "EUR"
+  },
+  "place_of_performance": {
+   "town": "Zelllage",
+   "postal_code": "37351",
+   "nuts": "DE91",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": {
+    "amount": 77000,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 100
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Zelllage",
+    "postal_code": "37351",
+    "nuts": "DE91",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false,
+   "candidates": {
+    "min": 3,
+    "max": 4
+   }
+  }
+ ],
+ "deadlines": {
+  "receipt_requests": "2026-04-22T12:00",
+  "questions": "2026-04-10",
+  "tender_validity_days": 45
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/285a2f2d-49bc-4119-e514-246408ec7060",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2026-002200",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

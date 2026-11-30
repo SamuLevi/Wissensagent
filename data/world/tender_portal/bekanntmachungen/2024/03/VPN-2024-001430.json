@@ -1,0 +1,112 @@
+{
+ "notice_id": "VPN-2024-001430",
+ "notice_uuid": "34ceea54-0c14-46a4-b59e-f3509f3c0001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "VOB/A"
+ },
+ "publication_date": "2024-03-21",
+ "dispatch_date": "2024-03-19",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-U-082",
+  "name": "Gemeindewerke Elsrode AöR",
+  "legal_type": "pub-undert",
+  "activity": "env",
+  "address": {
+   "street": "Marktplatz 60b",
+   "postal_code": "49843",
+   "city": "Elsrode",
+   "nuts": "DE94",
+   "country": "DEU"
+  },
+  "contact_point": "Technischer Leiter",
+  "contact_name": "Aloys Geisler",
+  "email": "aloys.geisler@gemeindewerke-elsrode-aoer.example",
+  "phone": "+49 8084 858127",
+  "url": "https://www.gemeindewerke-elsrode-aoer.example"
+ },
+ "procedure": {
+  "id": "34ceea54-0c14-46a4-b59e-f3509f3ca8ff",
+  "internal_id": "Az. 60-099/2024",
+  "type": "oeff",
+  "type_label": "Öffentliche Ausschreibung",
+  "regime": "VOB/A",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Heizzentrale Neubau – Los 1 – Elsrode – Ausschreibung 2024/18",
+  "description": "Neubau einer Heizzentrale mit Biomassekesseln, Gesamtleistung 3 MW, Fertigstellung Q1 2024.",
+  "nature": "works",
+  "main_cpv": {
+   "code": "45232140",
+   "label": "Bauarbeiten für Fernheizungen"
+  },
+  "additional_cpv": [
+   {
+    "code": "45331100",
+    "label": "Installation von Zentralheizungen"
+   }
+  ],
+  "estimated_value": null,
+  "place_of_performance": {
+   "town": "Elsrode",
+   "postal_code": "49843",
+   "nuts": "DE94",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": null,
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 100
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Elsrode",
+    "postal_code": "49843",
+    "nuts": "DE94",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false
+  }
+ ],
+ "deadlines": {
+  "receipt_tenders": "2024-04-08T10:00",
+  "questions": "2024-03-28",
+  "tender_validity_days": 90
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/34ceea54-0c14-46a4-b59e-f3509f3ca8ff",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2024-001430",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

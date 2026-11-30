@@ -1,0 +1,4 @@
+Connect Ingest Lag – Service Degradation (Severity 2)
+ Current Status: Resolved  
+
+   Time (UTC) Update     2023‑04‑19 06:40 Investigating – Monitoring indicated increased latency in the Connect ingest pipeline shortly after the GA launch.   2023‑04‑19 07:05 Identified – The ingest consumer was processing MQTT messages on a single thread, which could not keep pace with the rapid rise in device connections, causing a growing backlog.   2023‑04‑19 10:45 Monitoring – Mitigation steps were applied to redistribute processing load and reduce the backlog. Ingestion lag began to shrink.   2023‑04‑19 11:20 Resolved – Ingestion latency returned to normal operating levels. All systems are functioning as expected.   

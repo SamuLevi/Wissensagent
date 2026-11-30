@@ -1,0 +1,40 @@
+Message-ID: <4cce71ffc8486a6e.c-mw-001447@lb-ingenieure.example>
+Date: Tue, 20 Jan 2026 13:34:00 +0100
+From: Oliver Winter <o.winter@lb-ingenieure.example>
+To: Mandy Heinz <m.heinz@lb-ingenieure.example>
+Subject: AW: =?utf-8?q?R=C3=BCckfrage?= zu Protokoll
+In-Reply-To: <bdf1eb7884eaf61d.c-mw-001446@lb-ingenieure.example>
+References: <bdf1eb7884eaf61d.c-mw-001446@lb-ingenieure.example>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hey Mandy,
+
+- Webserver: nginx gew=C3=A4hlt wegen geringerer CPU-Auslastung (max. 10 %)
+- Log-Files: `/var/log/nginx/*.log`
+- Firewall: Regeln in `fw_rules.conf` entsprechen RFC 1918, alles OK
+
+Familie: alles gut, dank!
+
+Gru=C3=9F, Oliver
+
+-----Urspr=C3=BCngliche Nachricht-----
+Von: Mandy Heinz
+Gesendet: 20.01.2026
+Betreff: R=C3=BCckfrage zu Protokoll
+
+Hey Oliver,
+
+ich hab gerade das Protokoll zur Serverkonfiguration durchgesehen und ein paa=
+r Fragen:
+1. Warum haben wir `nginx` statt `apache` als Webserver gew=C3=A4hlt? (kannst=
+ du das kurz erkl=C3=A4ren?)
+2. K=C3=B6nntest du mir die Log-File-Pfade best=C3=A4tigen?
+3. Hab ich die Firewall-Regeln richtig gesetzt? (siehe Datei `fw_rules.conf`)
+
+Au=C3=9Ferdem, wie l=C3=A4uft es bei dir mit der Familie? Vielleicht hast du =
+am Wochenende Zeit f=C3=BCr einen Kaffee?
+
+Liebe Gr=C3=BC=C3=9Fe,=20
+Mandy

@@ -1,0 +1,26 @@
+Message-ID: <26658e8159d6b3cd.a-mw-003672@vosskamp-pumpen.example>
+Date: Thu, 23 Mar 2023 14:45:00 +0100
+From: Jens-Peter Heidrich <jens-peter.heidrich@vosskamp-pumpen.example>
+To: Berthold =?utf-8?q?D=C3=B6rschner?=
+ <berthold.doerschner@vosskamp-pumpen.example>
+Subject: Technische Details zum Serienstart =?utf-8?q?VOSS-Control=C2=A03?=
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+MIME-Version: 1.0
+
+```markdown
+## Deployment-Details VOSS-Control 3
+- **Gateway:** Wartio Connect (Firmware 2.1.0)
+- **Config-File:** `/etc/voss/control3.yaml`
+- **Log-Snippet:**
+```
+2023-03-23 09:15:33 INFO Initializing modules...
+2023-03-23 09:15:35 ERROR Modbus timeout on channel 3
+2023-03-23 09:15:38 INFO Fallback to LTE-mode activated
+```
+- **Next Steps:**
+  - Prüffeld-Kalibrierung bis 20.04.
+  - Rückmeldung an Arbeitsvorbereitung bis 22.04.
+```
+Bitte prüfen und Rückmeldung geben.
+Gesendet von meinem Smartphone

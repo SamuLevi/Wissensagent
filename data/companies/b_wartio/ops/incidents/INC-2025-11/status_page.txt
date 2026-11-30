@@ -1,0 +1,4 @@
+Incident: Degraded Work‑Order Search Performance
+ Current Status: Resolved  
+
+   Time (UTC) Update     2025-11-03 06:30 Investigating – Monitoring indicated elevated latency for work‑order search queries across several large tenants.   2025-11-03 08:50 Identified – The slowdown was traced to missing search index data affecting the updated_at sorting path introduced in version 5.0.   2025-11-03 14:45 Monitoring – A temporary mitigation was applied and performance metrics returned to normal levels for affected tenants.   2025-11-03 15:10 Resolved – The missing index was restored and the search functionality is operating at expected speed. Ongoing monitoring continues.   

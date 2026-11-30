@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2025-004343",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "E4",
+ "publication_date": "2025-08-11",
+ "language": "DEU",
+ "related_notice": "VPN-2025-003213",
+ "buyer": {
+  "org_id": "ORG-V-003",
+  "name": "Trink- und Abwasserverband Wendelstedt",
+  "email": "olga.lorch@trink--und-abwasserverband-wendelstedt.example"
+ },
+ "procedure": {
+  "id": "901b952c-9cbd-4f5a-82b5-807da16e7223",
+  "internal_id": "66.3-2025-0226",
+  "type": "verh-tw",
+  "type_label": "Verhandlungsvergabe mit Teilnahmewettbewerb"
+ },
+ "contract": {
+  "title": "Verbindungsleitung DN 200 zwischen Wasserwerk Wendelstedt und Hochbehälter Am Sportplatz",
+  "main_cpv": {
+   "code": "71322000",
+   "label": "Planung von Ingenieurbauwerken (Tiefbau)"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2025-07-24",
+  "tenders_received": 5,
+  "winner": {
+   "org_id": "ORG-C_OPS-IB-T014",
+   "name": "Ingenieurbüro Uhde + Partner",
+   "city": "Gersrode",
+   "sme": true
+  },
+  "contract_value": {
+   "amount": 72000,
+   "currency": "EUR"
+  }
+ }
+}

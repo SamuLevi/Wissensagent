@@ -1,0 +1,117 @@
+{
+ "notice_id": "VPN-2023-003869",
+ "notice_uuid": "c3877c47-d05c-422a-d8c0-9114851d0001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "16",
+ "legal_basis": {
+  "code": "32014L0024",
+  "national": "VgV"
+ },
+ "publication_date": "2023-10-09",
+ "dispatch_date": "2023-10-08",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-003",
+  "name": "Stadt Wendelstedt",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Carl-Benz-Straße 38",
+   "postal_code": "26524",
+   "city": "Wendelstedt",
+   "nuts": "DE94",
+   "country": "DEU"
+  },
+  "contact_point": "Zentrale Vergabestelle",
+  "contact_name": "Erica Kambs",
+  "email": "erica.kambs@wendelstedt.example",
+  "phone": "+49 9043 210025",
+  "url": "https://www.wendelstedt.example"
+ },
+ "procedure": {
+  "id": "c3877c47-d05c-422a-d8c0-9114851d0705",
+  "internal_id": "Az. 60-204/2023",
+  "type": "neg-w-call",
+  "type_label": "Verhandlungsverfahren mit Teilnahmewettbewerb",
+  "regime": "VgV",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "HOAI-Tragwerksplanung – Los 3 – Sportstadion-Tribüne, Stadionweg Wendelstedt",
+  "description": "Tragwerksplanung für die neue Tribüne inkl. Sitzplatzlasten. Projektlaufzeit 2026-2023.",
+  "nature": "services",
+  "main_cpv": {
+   "code": "71327000",
+   "label": "Tragwerksplanung"
+  },
+  "additional_cpv": [],
+  "estimated_value": {
+   "amount": 278000,
+   "currency": "EUR"
+  },
+  "place_of_performance": {
+   "town": "Wendelstedt",
+   "postal_code": "26524",
+   "nuts": "DE94",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": {
+    "amount": 278000,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 100
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Wendelstedt",
+    "postal_code": "26524",
+    "nuts": "DE94",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false,
+   "candidates": {
+    "min": 3,
+    "max": 5
+   }
+  }
+ ],
+ "deadlines": {
+  "receipt_requests": "2023-11-13T10:00",
+  "questions": "2023-11-03",
+  "tender_validity_days": 45
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/c3877c47-d05c-422a-d8c0-9114851d0705",
+  "languages": [
+   "DEU"
+  ],
+  "form": "elektronisch über die Vergabeplattform"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2023-003869",
+  "restricted": false
+ },
+ "review": {
+  "body": "Vergabekammer Niedersachsen, Lüneburg"
+ }
+}

@@ -1,0 +1,40 @@
+Message-ID: <59ed5df39dcf0632.a-mw-003247@vosskamp-pumpen.example>
+Date: Wed, 17 Sep 2025 08:03:00 +0200
+From: Thomas Wiemeler <thomas.wiemeler@vosskamp-pumpen.example>
+To: Arif Hermighausen <arif.hermighausen@vosskamp-pumpen.example>
+Subject: Ruhestand von Ralf =?utf-8?b?QsO2Y2tlbmhvZmYg4oCT?= Info & Aktionen
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+**Subject:** Ruhestand von Ralf B=C3=B6ckenhoff (28.02.2026)
+
+```bash
+# Check current status
+git log --oneline | grep "Ralf B=C3=B6ckenhoff"
+```
+
+Hi Arif,
+
+wie du vielleicht schon mitbekommen hast, wird Ralf B=C3=B6ckenhoff zum **28.=
+02.2026** in den Ruhestand gehen. Bitte folge den untenstehenden Schritten, d=
+amit wir seine Zugriffe sauber abschalten und die =C3=9Cbergabe dokumentieren:
+
+1. **Benutzeraccount deaktivieren**
+   ```powershell
+   Disable-ADAccount -Identity "Ralf.Boeckenhoff"
+   ```
+2. **Postfach archivieren**
+   ```powershell
+   New-MailboxExportRequest -Mailbox "Ralf.Boeckenhoff" -FilePath "\\archive\=
+Ralf_Boeckenhoff.pst"
+   ```
+3. **Vertriebsdaten pr=C3=BCfen** =E2=80=93 stelle sicher, dass alle offenen =
+Opportunities einem Nachfolger zugewiesen sind.
+4. **Einladung zur Abschiedsveranstaltung** an das Team versenden (Kalender-E=
+intrag am 20.02.2026, 15:00 Uhr).
+
+Falls du beim Skriptieren Unterst=C3=BCtzung brauchst, melde dich gern.
+
+_Gr=C3=BC=C3=9Fe_
+Thomas

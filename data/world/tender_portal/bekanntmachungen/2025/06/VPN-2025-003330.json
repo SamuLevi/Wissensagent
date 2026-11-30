@@ -1,0 +1,123 @@
+{
+ "notice_id": "VPN-2025-003330",
+ "notice_uuid": "dfabd622-c4e5-445f-a5de-4b84a2230001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "16",
+ "legal_basis": {
+  "code": "32014L0024",
+  "national": "VgV"
+ },
+ "publication_date": "2025-06-19",
+ "dispatch_date": "2025-06-17",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-125",
+  "name": "Stadt Rahlholz",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Werkstraße 18",
+   "postal_code": "33600",
+   "city": "Rahlholz",
+   "nuts": "DEA4",
+   "country": "DEU"
+  },
+  "contact_point": "Bauamt, Sachgebiet Tiefbau",
+  "contact_name": "Jana Huhn",
+  "email": "jana.huhn@rahlholz.example",
+  "phone": "+49 7467 331447",
+  "url": "https://www.rahlholz.example"
+ },
+ "procedure": {
+  "id": "dfabd622-c4e5-445f-a5de-4b84a2234b83",
+  "internal_id": "WV-2025-153",
+  "type": "open",
+  "type_label": "Offenes Verfahren",
+  "regime": "VgV",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Los 5 – Drucker für Verwaltung Rahlholz – Ausschreibung 2025/18",
+  "description": "Lieferung von 45 Netzwerkdruckern mit Wartungsvertrag für fünf Jahre, Installation bis März 2025.",
+  "nature": "supplies",
+  "main_cpv": {
+   "code": "30213000",
+   "label": "Personalcomputer"
+  },
+  "additional_cpv": [
+   {
+    "code": "32420000",
+    "label": "Netzwerkausrüstung"
+   }
+  ],
+  "estimated_value": {
+   "amount": 373000,
+   "currency": "EUR"
+  },
+  "place_of_performance": {
+   "town": "Rahlholz",
+   "postal_code": "33600",
+   "nuts": "DEA4",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": {
+    "amount": 373000,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 80
+    },
+    {
+     "type": "quality",
+     "name": "Lieferzeit und Service",
+     "weight": 20
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Rahlholz",
+    "postal_code": "33600",
+    "nuts": "DEA4",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false
+  }
+ ],
+ "deadlines": {
+  "receipt_tenders": "2025-08-04T12:00",
+  "questions": "2025-07-25",
+  "tender_validity_days": 45
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/dfabd622-c4e5-445f-a5de-4b84a2234b83",
+  "languages": [
+   "DEU"
+  ],
+  "form": "elektronisch über die Vergabeplattform"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2025-003330",
+  "restricted": false
+ },
+ "review": {
+  "body": "Vergabekammer Westfalen, Münster"
+ }
+}

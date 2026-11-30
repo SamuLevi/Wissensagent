@@ -1,0 +1,171 @@
+{
+ "notice_id": "VPN-2023-002783",
+ "notice_uuid": "6aff7b28-6998-414a-990a-0e5f671e0001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "VOB/A"
+ },
+ "publication_date": "2023-07-25",
+ "dispatch_date": "2023-07-23",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-U-148",
+  "name": "Stadtwerke Nieburg GmbH",
+  "legal_type": "pub-undert",
+  "activity": "env",
+  "address": {
+   "street": "Brunnenweg 3",
+   "postal_code": "48135",
+   "city": "Nieburg",
+   "nuts": "DEA3",
+   "country": "DEU"
+  },
+  "contact_point": "Einkauf",
+  "contact_name": "Justina Tlustek",
+  "email": "justina.tlustek@stadtwerke-nieburg.example",
+  "phone": "+49 7530 377194",
+  "url": "https://www.stadtwerke-nieburg.example"
+ },
+ "procedure": {
+  "id": "6aff7b28-6998-414a-990a-0e5f671eb50f",
+  "internal_id": "Az. 60-035/2023",
+  "type": "oeff",
+  "type_label": "Öffentliche Ausschreibung",
+  "regime": "VOB/A",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Offene Bauweise – Kanalstrecke West Nieburg – Los 1 (2023-016)",
+  "description": "Verlegung von 1 050 m offener Kanälen, Arbeitsdauer 4 Monate, Beginn 15. Mai 2023.",
+  "nature": "works",
+  "main_cpv": {
+   "code": "45232410",
+   "label": "Kanalisationsarbeiten"
+  },
+  "additional_cpv": [],
+  "estimated_value": {
+   "amount": 566000,
+   "currency": "EUR"
+  },
+  "place_of_performance": {
+   "town": "Nieburg",
+   "postal_code": "48135",
+   "nuts": "DEA3",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Los 1",
+   "estimated_value": {
+    "amount": 314000,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 100
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Nieburg",
+    "postal_code": "48135",
+    "nuts": "DEA3",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false
+  },
+  {
+   "lot_id": "LOT-0002",
+   "title": "Los 2",
+   "estimated_value": {
+    "amount": 48700,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 100
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Nieburg",
+    "postal_code": "48135",
+    "nuts": "DEA3",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false
+  },
+  {
+   "lot_id": "LOT-0003",
+   "title": "Los 3",
+   "estimated_value": {
+    "amount": 203000,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 100
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Nieburg",
+    "postal_code": "48135",
+    "nuts": "DEA3",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false
+  }
+ ],
+ "deadlines": {
+  "receipt_tenders": "2023-08-11T14:00",
+  "questions": "2023-08-04",
+  "tender_validity_days": 90
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/6aff7b28-6998-414a-990a-0e5f671eb50f",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2023-002783",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

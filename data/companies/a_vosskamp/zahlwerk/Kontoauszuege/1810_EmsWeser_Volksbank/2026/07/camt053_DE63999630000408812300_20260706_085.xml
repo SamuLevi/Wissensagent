@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Document xmlns="urn:iso:std:iso:20022:tech:xsd:camt.053.001.08" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+<BkToCstmrStmt>
+<GrpHdr><MsgId>999630002026070600085</MsgId><CreDtTm>2026-07-06T21:17:00+02:00</CreDtTm></GrpHdr>
+<Stmt><Id>202600085</Id><ElctrncSeqNb>85</ElctrncSeqNb><CreDtTm>2026-07-06T21:17:00+02:00</CreDtTm>
+<FrToDt><FrDtTm>2026-07-06T00:00:00+02:00</FrDtTm><ToDtTm>2026-07-06T23:59:59+02:00</ToDtTm></FrToDt>
+<Acct><Id><IBAN>DE63999630000408812300</IBAN></Id><Ccy>EUR</Ccy><Ownr><Nm>Voßkamp Pumpenwerk GmbH &amp; Co. KG</Nm></Ownr><Svcr><FinInstnId><BICFI>EWVBDE3MXXX</BICFI><Nm>Ems-Weser Volksbank eG</Nm></FinInstnId></Svcr></Acct>
+<Bal><Tp><CdOrPrtry><Cd>PRCD</Cd></CdOrPrtry></Tp><Amt Ccy="EUR">398610.19</Amt><CdtDbtInd>CRDT</CdtDbtInd><Dt><Dt>2026-07-05</Dt></Dt></Bal>
+<Bal><Tp><CdOrPrtry><Cd>CLBD</Cd></CdOrPrtry></Tp><Amt Ccy="EUR">429208.63</Amt><CdtDbtInd>CRDT</CdtDbtInd><Dt><Dt>2026-07-06</Dt></Dt></Bal>
+<TxsSummry><TtlNtries><NbOfNtries>3</NbOfNtries></TtlNtries></TxsSummry>
+<Ntry><Amt Ccy="EUR">12122.48</Amt><CdtDbtInd>CRDT</CdtDbtInd><Sts><Cd>BOOK</Cd></Sts><BookgDt><Dt>2026-07-06</Dt></BookgDt><ValDt><Dt>2026-07-06</Dt></ValDt><AcctSvcrRef>260706400001</AcctSvcrRef><BkTxCd><Domn><Cd>PMNT</Cd><Fmly><Cd>RCDT</Cd><SubFmlyCd>ESCT</SubFmlyCd></Fmly></Domn><Prtry><Cd>NTRF+166+00931</Cd><Issr>DK</Issr></Prtry></BkTxCd>
+<NtryDtls><TxDtls><Refs><EndToEndId>NOTPROVIDED</EndToEndId></Refs><Amt Ccy="EUR">12122.48</Amt><CdtDbtInd>CRDT</CdtDbtInd><RltdPties><Dbtr><Pty><Nm>Hoefig Elektro- und Anlagentechnik AG</Nm></Pty></Dbtr><DbtrAcct><Id><IBAN>DE30999200009866741697</IBAN></Id></DbtrAcct></RltdPties><RltdAgts><DbtrAgt><FinInstnId><BICFI>HWBKDE2HXXX</BICFI></FinInstnId></DbtrAgt></RltdAgts><RmtInf><Ustrd>Kd.-Nr. 111443 Rechnung RE26-13259 abzgl. 2% Skonto</Ustrd></RmtInf></TxDtls></NtryDtls>
+<AddtlNtryInf>GUTSCHR. UEBERWEISUNG</AddtlNtryInf></Ntry>
+<Ntry><Amt Ccy="EUR">11142.01</Amt><CdtDbtInd>CRDT</CdtDbtInd><Sts><Cd>BOOK</Cd></Sts><BookgDt><Dt>2026-07-06</Dt></BookgDt><ValDt><Dt>2026-07-06</Dt></ValDt><AcctSvcrRef>260706400002</AcctSvcrRef><BkTxCd><Domn><Cd>PMNT</Cd><Fmly><Cd>RCDT</Cd><SubFmlyCd>ESCT</SubFmlyCd></Fmly></Domn><Prtry><Cd>NTRF+166+00931</Cd><Issr>DK</Issr></Prtry></BkTxCd>
+<NtryDtls><TxDtls><Refs><EndToEndId>NOTPROVIDED</EndToEndId></Refs><Amt Ccy="EUR">11142.01</Amt><CdtDbtInd>CRDT</CdtDbtInd><RltdPties><Dbtr><Pty><Nm>Gemeinde Zellrode</Nm></Pty></Dbtr><DbtrAcct><Id><IBAN>DE53999800008115829952</IBAN></Id></DbtrAcct></RltdPties><RltdAgts><DbtrAgt><FinInstnId><BICFI>ESGBDE8HXXX</BICFI></FinInstnId></DbtrAgt></RltdAgts><RmtInf><Ustrd>Kassenzeichen 3.5422.145426.9 RE 26-13116 GEMEINDE ZELLRODE</Ustrd></RmtInf></TxDtls></NtryDtls>
+<AddtlNtryInf>GUTSCHR. UEBERWEISUNG</AddtlNtryInf></Ntry>
+<Ntry><Amt Ccy="EUR">7333.95</Amt><CdtDbtInd>CRDT</CdtDbtInd><Sts><Cd>BOOK</Cd></Sts><BookgDt><Dt>2026-07-06</Dt></BookgDt><ValDt><Dt>2026-07-06</Dt></ValDt><AcctSvcrRef>260706400003</AcctSvcrRef><BkTxCd><Domn><Cd>PMNT</Cd><Fmly><Cd>RCDT</Cd><SubFmlyCd>ESCT</SubFmlyCd></Fmly></Domn><Prtry><Cd>NTRF+166+00931</Cd><Issr>DK</Issr></Prtry></BkTxCd>
+<NtryDtls><TxDtls><Refs><EndToEndId>NOTPROVIDED</EndToEndId></Refs><Amt Ccy="EUR">7333.95</Amt><CdtDbtInd>CRDT</CdtDbtInd><RltdPties><Dbtr><Pty><Nm>STADTWERKE FRIEINGEN GMBH</Nm></Pty></Dbtr><DbtrAcct><Id><IBAN>DE17999360008279173537</IBAN></Id></DbtrAcct></RltdPties><RltdAgts><DbtrAgt><FinInstnId><BICFI>RRKBDE3DXXX</BICFI></FinInstnId></DbtrAgt></RltdAgts><RmtInf><Ustrd>RE26-12783</Ustrd></RmtInf></TxDtls></NtryDtls>
+<AddtlNtryInf>GUTSCHR. UEBERWEISUNG</AddtlNtryInf></Ntry>
+</Stmt>
+</BkToCstmrStmt>
+</Document>

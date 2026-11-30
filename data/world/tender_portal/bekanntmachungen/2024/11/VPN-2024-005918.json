@@ -1,0 +1,117 @@
+{
+ "notice_id": "VPN-2024-005918",
+ "notice_uuid": "86f42a0b-9b70-4ea9-f785-ca4b8a010001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "UVgO"
+ },
+ "publication_date": "2024-11-27",
+ "dispatch_date": "2024-11-26",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-017",
+  "name": "Gemeinde Elsborn",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Werkstraße 62",
+   "postal_code": "59061",
+   "city": "Elsborn",
+   "nuts": "DEA5",
+   "country": "DEU"
+  },
+  "contact_point": "Zentrale Vergabestelle",
+  "contact_name": "Hellmuth Kobelt",
+  "email": "h.kobelt@elsborn.example",
+  "phone": "+49 3709 752574",
+  "url": "https://www.elsborn.example"
+ },
+ "procedure": {
+  "id": "86f42a0b-9b70-4ea9-f785-ca4b8a01c539",
+  "internal_id": "VgSt-2024-024",
+  "type": "oeff",
+  "type_label": "Öffentliche Ausschreibung",
+  "regime": "UVgO",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Los 2 – Winterdienstleistungen Straße Hauptweg Elsborn (Vg-Nr. 2024-02)",
+  "description": "Erbringung von Räum- und Streuarbeiten auf dem Hauptweg Elsborn von 01.10. bis 31.03. 2024. Abrechnung nach Einsatznachweis.",
+  "nature": "supplies",
+  "main_cpv": {
+   "code": "34927100",
+   "label": "Streusalz"
+  },
+  "additional_cpv": [
+   {
+    "code": "90620000",
+    "label": "Schneeräumung"
+   }
+  ],
+  "estimated_value": null,
+  "place_of_performance": {
+   "town": "Elsborn",
+   "postal_code": "59061",
+   "nuts": "DEA5",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": null,
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 50
+    },
+    {
+     "type": "quality",
+     "name": "Lieferzeit und Service",
+     "weight": 50
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Elsborn",
+    "postal_code": "59061",
+    "nuts": "DEA5",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false
+  }
+ ],
+ "deadlines": {
+  "receipt_tenders": "2024-12-10T12:00",
+  "questions": "2024-11-29",
+  "tender_validity_days": 45
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/86f42a0b-9b70-4ea9-f785-ca4b8a01c539",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2024-005918",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

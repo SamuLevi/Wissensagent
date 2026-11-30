@@ -1,0 +1,117 @@
+{
+ "notice_id": "VPN-2025-005704",
+ "notice_uuid": "b9c51763-3493-4319-dc5f-9842bc120001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "UVgO"
+ },
+ "publication_date": "2025-10-22",
+ "dispatch_date": "2025-10-19",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-025",
+  "name": "Stadt Hagingen",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Rathausplatz 131",
+   "postal_code": "38271",
+   "city": "Hagingen",
+   "nuts": "DE91",
+   "country": "DEU"
+  },
+  "contact_point": "Zentrale Vergabestelle",
+  "contact_name": "Slavko Tintzmann",
+  "email": "slavko.tintzmann@hagingen.example",
+  "phone": "+49 5082 256781",
+  "url": "https://www.hagingen.example"
+ },
+ "procedure": {
+  "id": "b9c51763-3493-4319-dc5f-9842bc12541b",
+  "internal_id": "ZV25091",
+  "type": "oeff",
+  "type_label": "Öffentliche Ausschreibung",
+  "regime": "UVgO",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Vg. 2025/037 – Lieferung von Schulmöbeln für Förderschule, Lernweg Hagingen",
+  "description": "Spezialmöbel für 180 Lernplätze inkl. sensiblen Sitzgelegenheiten, Lieferfrist 31.10.2025.",
+  "nature": "supplies",
+  "main_cpv": {
+   "code": "39160000",
+   "label": "Schulmöbel"
+  },
+  "additional_cpv": [
+   {
+    "code": "39130000",
+    "label": "Büromöbel"
+   }
+  ],
+  "estimated_value": null,
+  "place_of_performance": {
+   "town": "Hagingen",
+   "postal_code": "38271",
+   "nuts": "DE91",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": null,
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 70
+    },
+    {
+     "type": "quality",
+     "name": "Qualifikation des eingesetzten Personals",
+     "weight": 30
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Hagingen",
+    "postal_code": "38271",
+    "nuts": "DE91",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false
+  }
+ ],
+ "deadlines": {
+  "receipt_tenders": "2025-11-12T14:00",
+  "questions": "2025-11-05",
+  "tender_validity_days": 30
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/b9c51763-3493-4319-dc5f-9842bc12541b",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2025-005704",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

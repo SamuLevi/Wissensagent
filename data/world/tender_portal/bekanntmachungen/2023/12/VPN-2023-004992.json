@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2023-004992",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "29",
+ "publication_date": "2023-12-20",
+ "language": "DEU",
+ "related_notice": "VPN-2023-002893",
+ "buyer": {
+  "org_id": "ORG-M-111",
+  "name": "Stadt Tiefeld",
+  "email": "tanja.hoffmann@tiefeld.example"
+ },
+ "procedure": {
+  "id": "a13914e4-fc41-4d37-bedf-9ba7542826a9",
+  "internal_id": "2023/041-V",
+  "type": "open",
+  "type_label": "Offenes Verfahren"
+ },
+ "contract": {
+  "title": "Vergabe Nr. 2023-21 – Unterhaltsreinigung Rathaus Tiefeld – Los 6A",
+  "main_cpv": {
+   "code": "90911200",
+   "label": "Gebäudereinigung"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2023-11-30",
+  "tenders_received": 3,
+  "winner": {
+   "org_id": "ORG-C_OPS-F-T227",
+   "name": "Bödeker Gebäudeservice GmbH",
+   "city": "Tiefeld",
+   "sme": true
+  },
+  "contract_value": {
+   "amount": 377000,
+   "currency": "EUR"
+  }
+ }
+}

@@ -1,0 +1,123 @@
+{
+ "notice_id": "VPN-2024-003463",
+ "notice_uuid": "c4d78d43-008a-498e-fac7-cbd4a77d0001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "16",
+ "legal_basis": {
+  "code": "32014L0024",
+  "national": "VgV"
+ },
+ "publication_date": "2024-07-12",
+ "dispatch_date": "2024-07-11",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-U-108",
+  "name": "Stadtwerke Frieberg GmbH",
+  "legal_type": "pub-undert",
+  "activity": "env",
+  "address": {
+   "street": "Gewerbering 40",
+   "postal_code": "44357",
+   "city": "Frieberg",
+   "nuts": "DEA5",
+   "country": "DEU"
+  },
+  "contact_point": "Leitung Wasserversorgung",
+  "contact_name": "Therese Hölzenbecher",
+  "email": "therese.hoelzenbecher@stadtwerke-frieberg.example",
+  "phone": "+49 3243 16446",
+  "url": "https://www.stadtwerke-frieberg.example"
+ },
+ "procedure": {
+  "id": "c4d78d43-008a-498e-fac7-cbd4a77d16f6",
+  "internal_id": "V 20/2024",
+  "type": "open",
+  "type_label": "Offenes Verfahren",
+  "regime": "VgV",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Vg.-Nr. 2024/02 – Los 2: Nebenweg Frieberg – LED-Leuchten",
+  "description": "Erneuerung der Beleuchtung des Nebenwegs inklusive Lieferung von 80 LED-Leuchten, Montage bis Ende 2024.",
+  "nature": "supplies",
+  "main_cpv": {
+   "code": "34928500",
+   "label": "Straßenbeleuchtungsausrüstung"
+  },
+  "additional_cpv": [
+   {
+    "code": "45316110",
+    "label": "Installation von Straßenbeleuchtung"
+   }
+  ],
+  "estimated_value": {
+   "amount": 253000,
+   "currency": "EUR"
+  },
+  "place_of_performance": {
+   "town": "Frieberg",
+   "postal_code": "44357",
+   "nuts": "DEA5",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": {
+    "amount": 253000,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 60
+    },
+    {
+     "type": "quality",
+     "name": "Qualität des Konzepts",
+     "weight": 40
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Frieberg",
+    "postal_code": "44357",
+    "nuts": "DEA5",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false
+  }
+ ],
+ "deadlines": {
+  "receipt_tenders": "2024-08-26T11:00",
+  "questions": "2024-08-16",
+  "tender_validity_days": 90
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/c4d78d43-008a-498e-fac7-cbd4a77d16f6",
+  "languages": [
+   "DEU"
+  ],
+  "form": "elektronisch über die Vergabeplattform"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2024-003463",
+  "restricted": false
+ },
+ "review": {
+  "body": "Vergabekammer Westfalen, Münster"
+ }
+}

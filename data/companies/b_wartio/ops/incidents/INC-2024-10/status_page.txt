@@ -1,0 +1,4 @@
+Incident: Telemetry Data Service Degradation
+ Current Status: Resolved  
+
+   Time (UTC) Status Details     2024‑10‑08 13:10 UTC Investigating Our monitoring systems reported elevated latency and intermittent errors for telemetry‑related endpoints.   2024‑10‑08 13:45 UTC Identified The issue was traced to storage constraints on the telemetry database.   2024‑10‑08 14:30 UTC Monitoring Additional storage was provisioned and data ingestion was throttled while we verified system stability.   2024‑10‑08 16:05 UTC Resolved Normal operation restored. All services are now performing within expected parameters.   

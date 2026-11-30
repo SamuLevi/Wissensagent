@@ -1,0 +1,117 @@
+{
+ "notice_id": "VPN-2025-003006",
+ "notice_uuid": "18e34240-5594-4530-98f2-5e91b19d0001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "VOB/A"
+ },
+ "publication_date": "2025-05-30",
+ "dispatch_date": "2025-05-28",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-027",
+  "name": "Stadt Immborn",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Am Wasserwerk 130",
+   "postal_code": "66802",
+   "city": "Immborn",
+   "nuts": "DEB3",
+   "country": "DEU"
+  },
+  "contact_point": "Bauamt, Sachgebiet Tiefbau",
+  "contact_name": "Juan Ruppert",
+  "email": "j.ruppert@immborn.example",
+  "phone": "+49 2166 162413",
+  "url": "https://www.immborn.example"
+ },
+ "procedure": {
+  "id": "18e34240-5594-4530-98f2-5e91b19d934a",
+  "internal_id": "WV-2025-107",
+  "type": "beschr-tw",
+  "type_label": "Beschränkte Ausschreibung mit Teilnahmewettbewerb",
+  "regime": "VOB/A",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Ausschreibung 2025-07/011 – Teilabschnitt Straßenentwässerung \"Mittelweg\"",
+  "description": "Installation von 1,5 km neuen Entwässerungsleitungen und Regenwasserabläufen im Mittelweg, Ausführung vom 01.08.–30.11. 2025.",
+  "nature": "works",
+  "main_cpv": {
+   "code": "45233120",
+   "label": "Straßenbauarbeiten"
+  },
+  "additional_cpv": [],
+  "estimated_value": {
+   "amount": 1330000,
+   "currency": "EUR"
+  },
+  "place_of_performance": {
+   "town": "Immborn",
+   "postal_code": "66802",
+   "nuts": "DEB3",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": {
+    "amount": 1330000,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 100
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Immborn",
+    "postal_code": "66802",
+    "nuts": "DEB3",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false,
+   "candidates": {
+    "min": 3,
+    "max": 6
+   }
+  }
+ ],
+ "deadlines": {
+  "receipt_requests": "2025-06-23T11:00",
+  "questions": "2025-06-13",
+  "tender_validity_days": 90
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/18e34240-5594-4530-98f2-5e91b19d934a",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2025-003006",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

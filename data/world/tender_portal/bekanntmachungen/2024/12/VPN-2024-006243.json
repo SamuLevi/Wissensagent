@@ -1,0 +1,113 @@
+{
+ "notice_id": "VPN-2024-006243",
+ "notice_uuid": "51eea560-cf6d-4c81-b30a-920861600001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "16",
+ "legal_basis": {
+  "code": "32014L0024",
+  "national": "VgV"
+ },
+ "publication_date": "2024-12-19",
+ "dispatch_date": "2024-12-18",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-043",
+  "name": "Gemeinde Ilmingen",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Am Bauhof 82",
+   "postal_code": "52391",
+   "city": "Ilmingen",
+   "nuts": "DEA2",
+   "country": "DEU"
+  },
+  "contact_point": "Bauamt, Sachgebiet Tiefbau",
+  "contact_name": "Kenneth Hornig",
+  "email": "kenneth.hornig@ilmingen.example",
+  "phone": "+49 7373 413511",
+  "url": "https://www.ilmingen.example"
+ },
+ "procedure": {
+  "id": "51eea560-cf6d-4c81-b30a-920861604a0d",
+  "internal_id": "ZV24153",
+  "type": "open",
+  "type_label": "Offenes Verfahren",
+  "regime": "VgV",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Betriebsführung Wasserwerk Ilmingen – Los 4 – Vg.-Nr. 2024/020",
+  "description": "Umfassende Leitung des täglichen Betriebs des Wasserwerks Ilmingen inklusive Personalplanung von 01.04.2024 bis 31.03.2025.",
+  "nature": "services",
+  "main_cpv": {
+   "code": "65100000",
+   "label": "Wasserverteilung und zugehörige Dienstleistungen"
+  },
+  "additional_cpv": [],
+  "estimated_value": {
+   "amount": 1090000,
+   "currency": "EUR"
+  },
+  "place_of_performance": {
+   "town": "Ilmingen",
+   "postal_code": "52391",
+   "nuts": "DEA2",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": {
+    "amount": 1090000,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 100
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Ilmingen",
+    "postal_code": "52391",
+    "nuts": "DEA2",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false
+  }
+ ],
+ "deadlines": {
+  "receipt_tenders": "2025-01-27T10:30",
+  "questions": "2025-01-17",
+  "tender_validity_days": 90
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/51eea560-cf6d-4c81-b30a-920861604a0d",
+  "languages": [
+   "DEU"
+  ],
+  "form": "elektronisch über die Vergabeplattform"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2024-006243",
+  "restricted": false
+ },
+ "review": {
+  "body": "Vergabekammer Westfalen, Münster"
+ }
+}

@@ -1,0 +1,121 @@
+{
+ "notice_id": "VPN-2026-002343",
+ "notice_uuid": "dffdea83-bfae-4419-c007-942018d50001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "UVgO"
+ },
+ "publication_date": "2026-04-07",
+ "dispatch_date": "2026-04-04",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-060",
+  "name": "Gemeinde Zellstedt",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Rathausplatz 114",
+   "postal_code": "80324",
+   "city": "Zellstedt",
+   "nuts": "DE21",
+   "country": "DEU"
+  },
+  "contact_point": "Zentrale Vergabestelle",
+  "contact_name": "Götz Koch II",
+  "email": "goetz.koch-ii@zellstedt.example",
+  "phone": "+49 5386 289327",
+  "url": "https://www.zellstedt.example"
+ },
+ "procedure": {
+  "id": "dffdea83-bfae-4419-c007-942018d5fb7b",
+  "internal_id": "ZV26025",
+  "type": "beschr-tw",
+  "type_label": "Beschränkte Ausschreibung mit Teilnahmewettbewerb",
+  "regime": "UVgO",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Los 5 – Büromaterial – Ordner, Register und Ablagesysteme, Zellstedt",
+  "description": "Bestellung von 1 200 Ringordnern und 500 Registerkarten, Lieferung nach Auftragsbestätigung.",
+  "nature": "supplies",
+  "main_cpv": {
+   "code": "30192000",
+   "label": "Büroartikel"
+  },
+  "additional_cpv": [
+   {
+    "code": "30197630",
+    "label": "Druckpapier"
+   }
+  ],
+  "estimated_value": null,
+  "place_of_performance": {
+   "town": "Zellstedt",
+   "postal_code": "80324",
+   "nuts": "DE21",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": null,
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 50
+    },
+    {
+     "type": "quality",
+     "name": "Lieferzeit und Service",
+     "weight": 50
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Zellstedt",
+    "postal_code": "80324",
+    "nuts": "DE21",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false,
+   "candidates": {
+    "min": 3,
+    "max": 5
+   }
+  }
+ ],
+ "deadlines": {
+  "receipt_requests": "2026-04-28T14:00",
+  "questions": "2026-04-21",
+  "tender_validity_days": 90
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/dffdea83-bfae-4419-c007-942018d5fb7b",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2026-002343",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

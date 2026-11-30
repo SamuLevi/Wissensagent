@@ -1,0 +1,64 @@
+Message-ID: <b5c74f7360615918.c-kb-m-002937@lb-ingenieure.example>
+Date: Fri, 24 Mar 2023 16:05:00 +0100
+From: Liane Cichorius <l.cichorius@lb-ingenieure.example>
+To: Oliver Winter <o.winter@lb-ingenieure.example>
+Subject: AW: Server Bielefeld langsam / VPN
+In-Reply-To: <c6a21e27f31a849e.c-kb-m-002936@lb-ingenieure.example>
+References: <c6a21e27f31a849e.c-kb-m-002936@lb-ingenieure.example>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hallo Oliver,
+
+danke f=C3=BCr die detaillierte Analyse. Die aufgef=C3=BChrten Kennzahlen sti=
+mmen mit meinen Beobachtungen =C3=BCberein. Zu den vorgeschlagenen Ma=C3=9Fna=
+hmen:
+- Die Umstellung auf AES-128-GCM ist sinnvoll, da sie die CPU-Last um ca. 15 =
+% reduzieren sollte (gem=C3=A4=C3=9F NIST-SP-800-38D).
+- LACP-Bundling (IEEE 802.3ad) kann die Bandbreite pro Port von 1 Gbps auf 2 =
+Gbps verdoppeln, was die Durchsatz-Grenze von 5 Mbit/s deutlich erh=C3=B6hen =
+d=C3=BCrfte.
+- Ein Round-Robin-Load-Balancer ist in unserem Netzwerk bereits vorhanden (F5=
+ BIG-IP, v13.1), wir m=C3=BCssen nur die virtuelle Server-Konfiguration anpas=
+sen.
+- Die Monitoring-Intervalle von 1 s lassen sich im Zabbix-Agent (Version 5.4)=
+ problemlos einstellen.
+
+Ich stimme der Umsetzung zu und schlage vor, dass wir die =C3=84nderungen in =
+einem Wartungsfenster am 28.03.2023 von 02:00 bis 04:00 Uhr durchf=C3=BChren.=
+ Bitte best=C3=A4tige den Termin oder nenne eine Alternative.
+
+Beste Gr=C3=BC=C3=9Fe
+Liane
+
+-----Urspr=C3=BCngliche Nachricht-----
+Von: Oliver Winter <o.winter@lb-ingenieure.example>
+Gesendet: 21.03.2023 12:40
+
+> Hallo Liane,
+>=20
+> ich habe die aktuelle Performance des Servers in Bielefeld analysiert (Stan=
+d 21.03.2023). Die wichtigsten Ergebnisse:
+> - CPU-Auslastung: 92 % im Durchschnitt, Spitzen bis 98 % (Messintervall 5 s=
+, IEC 60950).=20
+> - RAM-Nutzung: 78 % (16 GB/20,48 GB).=20
+> - Netzwerkdurchsatz =C3=BCber VPN: 4,2 Mbit/s (max. 5,0 Mbit/s, gemessen mi=
+t iPerf3, TCP, 1500 Byte MTU).
+> - Latenzzeit: 135 ms (Ping, ICMP, 10 Pakete, SDN-Standard).
+>=20
+> Die Ursache liegt vermutlich in einer suboptimalen VPN-Konfiguration (AES-2=
+56-CBC, 2048-Bit DH) und einer unzureichenden Load-Balancing-Strategie. Vorsc=
+hlag:
+> 1. Reduzieren der Verschl=C3=BCsselungsstufe auf AES-128-GCM, um CPU-Last z=
+u senken.
+> 2. Aktivieren von LACP (IEEE 802.3ad) f=C3=BCr Port-Bundling.
+> 3. Implementieren eines Round-Robin-Load-Balancers f=C3=BCr eingehende Verb=
+indungen.
+> 4. Monitoring-Intervalle auf 1 s anpassen, um Spitzen besser zu erfassen.
+>=20
+> Bitte pr=C3=BCfe die vorgeschlagenen Ma=C3=9Fnahmen und gib R=C3=BCckmeldun=
+g, ob wir mit der Umsetzung beginnen sollen.
+>=20
+> Gru=C3=9F
+> Oliver

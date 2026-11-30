@@ -1,0 +1,107 @@
+{
+ "notice_id": "VPN-2024-002715",
+ "notice_uuid": "b094fdb4-cf01-4ce6-f297-7ae4283a0001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "VOB/A"
+ },
+ "publication_date": "2024-05-31",
+ "dispatch_date": "2024-05-28",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-041",
+  "name": "Stadt Zellholz",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Bahnhofstraße 84",
+   "postal_code": "34112",
+   "city": "Zellholz",
+   "nuts": "DE73",
+   "country": "DEU"
+  },
+  "contact_point": "Bauamt, Sachgebiet Tiefbau",
+  "contact_name": "Gertrud Neureuther",
+  "email": "gertrud.neureuther@zellholz.example",
+  "phone": "+49 6015 418643",
+  "url": "https://www.zellholz.example"
+ },
+ "procedure": {
+  "id": "b094fdb4-cf01-4ce6-f297-7ae4283a5f9a",
+  "internal_id": "66.1-2024-0235",
+  "type": "oeff",
+  "type_label": "Öffentliche Ausschreibung",
+  "regime": "VOB/A",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Vergabe Nr. 2024-10 – Tiefbau, Los 6, Zellholz Südost",
+  "description": "Durchführung von Erdarbeiten für 4,5 km Glasfaser-Leerrohr, geplante Bauzeit Q3 2024.",
+  "nature": "works",
+  "main_cpv": {
+   "code": "45231600",
+   "label": "Bauarbeiten für Kommunikationsleitungen"
+  },
+  "additional_cpv": [],
+  "estimated_value": null,
+  "place_of_performance": {
+   "town": "Zellholz",
+   "postal_code": "34112",
+   "nuts": "DE73",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": null,
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 100
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Zellholz",
+    "postal_code": "34112",
+    "nuts": "DE73",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false
+  }
+ ],
+ "deadlines": {
+  "receipt_tenders": "2024-06-20T12:00",
+  "questions": "2024-06-13",
+  "tender_validity_days": 60
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/b094fdb4-cf01-4ce6-f297-7ae4283a5f9a",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2024-002715",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

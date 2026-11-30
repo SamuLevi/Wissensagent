@@ -1,0 +1,48 @@
+Message-ID: <173dd89d3f1d69d4.c-kb-m-000378@lb-ingenieure.example>
+Date: Mon, 27 Jan 2025 16:49:00 +0100
+From: Sven Oltrogge <s.oltrogge@lb-ingenieure.example>
+To: Eckehard =?utf-8?q?Sch=C3=BCler?= <e.schueler@frieberg.example>
+Subject: Abstimmung Betreiberanforderungen =?utf-8?b?4oCT?= Projekt LB-23-001
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hallo Eckehard,
+
+wie besprochen, hier ein erster =C3=9Cberblick =C3=BCber die Betreiberanforde=
+rungen f=C3=BCr die neue Druckleitung (LB-23-001). Bitte pr=C3=BCfe die Angab=
+en und gib mir ein kurzes Feedback.
+
+```json
+{
+  "Projekt": "LB-23-001",
+  "Auftraggeber": "Stadt Frieberg",
+  "Bemessungszufluss": "31.1 l/s",
+  "Pumpe": "Vo=C3=9Fkamp VTF150-65"
+}
+```
+
+Log-Auszug aus dem Simulations-Tool (letzter Run):
+```
+[2025-01-27 09:15] INFO  Simulation gestartet
+[2025-01-27 09:16] DEBUG Berechnung Qmax =3D 31.1 l/s
+[2025-01-27 09:18] WARN  Pumpendruck knapp bei 5.2 bar (Grenzwert 5.0 bar)
+[2025-01-27 09:20] INFO  Ergebnis gespeichert unter /data/LB-23-001/simulatio=
+n.log
+```
+
+K=C3=B6nntest du bis zum 02.02.2025 pr=C3=BCfen, ob die Vorgaben des Bauamts =
+(z. B. Mindestdruck, Sicherheitsfaktoren) mit den oben genannten Werten kompa=
+tibel sind?
+
+Danke und Gru=C3=9F,
+Sven
+
+--=20
+Sven Oltrogge
+Projektingenieur
+L=C3=BCtkemeier + Brandes Ingenieurgesellschaft mbH
+Am Leineufer 17, 30159 Hannover
+Tel. +49 511 338620-17
+s.oltrogge@lb-ingenieure.example
+www.lb-ingenieure.example

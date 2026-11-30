@@ -1,0 +1,54 @@
+Message-ID: <4267eef43f546d3d.a-mw-002930@vosskamp-pumpen.example>
+Date: Thu, 06 Jul 2023 12:33:00 +0200
+From: Birgit Hermighausen <birgit.hermighausen@vosskamp-pumpen.example>
+To: Heinz-Peter =?utf-8?q?Neusch=C3=A4fer?=
+ <heinz-peter.neuschaefer@vosskamp-pumpen.example>
+Subject: AW: Poolfahrzeug-Key-Log & Freigabe
+In-Reply-To: <fa452ae37b2eaffd.a-mw-002928@vosskamp-pumpen.example>
+References: <fa452ae37b2eaffd.a-mw-002928@vosskamp-pumpen.example>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Guten Tag Slavko,
+
+vielen Dank f=C3=BCr Ihre Nachricht. Den erforderlichen Schl=C3=BCssel habe i=
+ch jetzt im Sekretariat abgeholt und das Fahrzeug eingescheckt. Der Status wu=
+rde manuell aktualisiert.
+
+Mit freundlichen Gr=C3=BC=C3=9Fen
+
+Birgit Hermighausen
+Versandsachbearbeitung
+Vo=C3=9Fkamp Pumpenwerk GmbH & Co. KG
+Mindener Stra=C3=9Fe 9
+33415 Verl
+Tel: +49 5246 999-0
+Fax: +49 5246 999-99
+E-Mail: birgit.hermighausen@vosskamp-pumpen.example
+USt-IdNr.: DE812407735
+HRB: 12345, AG G=C3=BCtersloh
+
+-----Urspr=C3=BCngliche Nachricht-----
+Von: Heinz-Peter Neusch=C3=A4fer
+Gesendet: 06.07.2023
+Betreff: Poolfahrzeug-Key-Log & Freigabe
+
+Hi Birgit,
+
+kurzer Hinweis zur Schl=C3=BCsselverwaltung des Poolfahrzeugs. Nach dem Updat=
+e des Logistik-Skripts vom gestrigen Abend ist die Lock-Status-DB des Garagen=
+antriebs nicht mehr synchron.
+
+Log-Auszug:
+```
+[2023-07-06 08:15:02] WARN: KeyState: MISMATCH (Expected: IDLE, Actual: LOCKE=
+D)
+[2023-07-06 08:15:05] ERROR: Rfid_Auth: Token expired for user 'Transport'
+```
+
+Bitte pr=C3=BCfe, ob der physische Schl=C3=BCssel im Nachschub liegt oder im =
+Kassenb=C3=BCro h=C3=A4ngt. Nach Freigabe bitte den Status per *API-Call* res=
+yncen. Danke.
+
+Slavko

@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2025-004578",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "29",
+ "publication_date": "2025-08-26",
+ "language": "DEU",
+ "related_notice": "VPN-2025-001897",
+ "buyer": {
+  "org_id": "ORG-V-003",
+  "name": "Trink- und Abwasserverband Wendelstedt",
+  "email": "olga.lorch@trink--und-abwasserverband-wendelstedt.example"
+ },
+ "procedure": {
+  "id": "dfefeb9f-6c8e-4692-9fec-59c88c1c5d3d",
+  "internal_id": "66.3-2025-0144",
+  "type": "neg-w-call",
+  "type_label": "Verhandlungsverfahren mit Teilnahmewettbewerb"
+ },
+ "contract": {
+  "title": "Kanalsanierungskonzept Wendelstedt auf Basis der TV-Inspektion",
+  "main_cpv": {
+   "code": "71800000",
+   "label": "Beratung im Bereich Wasserversorgung und Abfallentsorgung"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2025-08-02",
+  "tenders_received": 5,
+  "winner": {
+   "org_id": "ORG-CC-02",
+   "name": "Aquaplan Nord Ingenieure GmbH",
+   "city": "Dernlage",
+   "sme": true
+  },
+  "contract_value": {
+   "amount": 229000,
+   "currency": "EUR"
+  }
+ }
+}

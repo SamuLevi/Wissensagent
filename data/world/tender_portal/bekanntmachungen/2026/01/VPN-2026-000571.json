@@ -1,0 +1,112 @@
+{
+ "notice_id": "VPN-2026-000571",
+ "notice_uuid": "692f5dae-ec89-41df-8c06-733bd8e00001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "VOB/A"
+ },
+ "publication_date": "2026-01-28",
+ "dispatch_date": "2026-01-25",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-034",
+  "name": "Stadt Eschhorst",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Uferstraße 66a",
+   "postal_code": "29614",
+   "city": "Eschhorst",
+   "nuts": "DE93",
+   "country": "DEU"
+  },
+  "contact_point": "Bauamt, Sachgebiet Tiefbau",
+  "contact_name": "Yasmin Hethur",
+  "email": "yasmin.hethur@eschhorst.example",
+  "phone": "+49 9225 326037",
+  "url": "https://www.eschhorst.example"
+ },
+ "procedure": {
+  "id": "692f5dae-ec89-41df-8c06-733bd8e05d9e",
+  "internal_id": "VgSt-2026-051",
+  "type": "oeff",
+  "type_label": "Öffentliche Ausschreibung",
+  "regime": "VOB/A",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Los 5 – Rohbau Feuerwehrgerätehaus Eschhorst – Betonarbeiten",
+  "description": "Betonieren von Fundamenten und Deckenplatten, Gesamtvolumen 1 500 m³, Ausführungszeitraum 08/2026–01/2026.",
+  "nature": "works",
+  "main_cpv": {
+   "code": "45210000",
+   "label": "Bauleistungen im Hochbau"
+  },
+  "additional_cpv": [
+   {
+    "code": "45261000",
+    "label": "Dachdeckerarbeiten"
+   }
+  ],
+  "estimated_value": null,
+  "place_of_performance": {
+   "town": "Eschhorst",
+   "postal_code": "29614",
+   "nuts": "DE93",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": null,
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 100
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Eschhorst",
+    "postal_code": "29614",
+    "nuts": "DE93",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false
+  }
+ ],
+ "deadlines": {
+  "receipt_tenders": "2026-02-25T12:00",
+  "questions": "2026-02-18",
+  "tender_validity_days": 60
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/692f5dae-ec89-41df-8c06-733bd8e05d9e",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2026-000571",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

@@ -1,0 +1,30 @@
+Message-ID: <662fbc026509fd5d.c-kb-m-002927@lb-ingenieure.example>
+Date: Thu, 12 Dec 2024 11:45:00 +0100
+From: Oliver Winter <o.winter@lb-ingenieure.example>
+To: Jobst Kruschwitz <j.kruschwitz@lb-ingenieure.example>
+Subject: Server Bielefeld langsam / VPN
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hallo Jobst,
+
+ich habe die Performance-Metriken des Bielefeld-Servers (IP 10.23.45.12) f=C3=
+=BCr die letzten 24 h ausgewertet. Die durchschnittliche Antwortzeit liegt be=
+i 1,8 s, w=C3=A4hrend das Soll laut ITIL-Richtlinie 0,5 s nicht =C3=BCberschr=
+eiten darf. Die Netzwerk-Durchsatzrate betr=C3=A4gt nur 45 Mbit/s gegen=C3=BC=
+ber der vereinbarten 100 Mbit/s (ISO/IEC 11801). Zus=C3=A4tzlich zeigen die V=
+PN-Logs (OpenVPN 2.5.7) eine Paketverlustquote von 3,2 % und eine Latenz von =
+120 ms, was das Gesamtsystem verlangsamt.
+
+Ich empfehle:
+1. =C3=9Cberpr=C3=BCfung der Switch-Port-Konfiguration (802.1Q VLAN-Tagging).=
+=20
+2. Neustart des VPN-Gateways und Pr=C3=BCfung der Crypt-Parameter.=20
+3. Durchf=C3=BChrung eines Bandbreiten-Tests mit iPerf3 =C3=BCber das interne=
+ Netzwerk.
+
+Bitte gib mir R=C3=BCckmeldung, ob du weitere Daten ben=C3=B6tigst.
+
+Gr=C3=BC=C3=9Fe
+Oliver

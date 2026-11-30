@@ -1,0 +1,29 @@
+{
+ "notice_id": "VPN-2026-000730",
+ "notice_type": "corr",
+ "form_type": "change",
+ "notice_subtype": "E3",
+ "publication_date": "2026-02-05",
+ "language": "DEU",
+ "changed_notice": "VPN-2026-000396",
+ "buyer": {
+  "org_id": "ORG-M-112",
+  "name": "Gemeinde Eschsen",
+  "email": "aribert.zaenker@eschsen.example"
+ },
+ "procedure": {
+  "id": "7191f25e-abe7-473a-973e-7ef64b9fa9cd",
+  "internal_id": "ZV26123"
+ },
+ "contract": {
+  "title": "Bauvorhaben 2026-12 – Regenwasserkanal Schlauchliner Eschsen"
+ },
+ "change_reason": "Änderung des geschätzten Auftragswerts",
+ "changes": [
+  {
+   "section": "contract.estimated_value",
+   "old": 3730000,
+   "new": 4450000
+  }
+ ]
+}

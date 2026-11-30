@@ -1,0 +1,121 @@
+{
+ "notice_id": "VPN-2024-006094",
+ "notice_uuid": "3f84d3b0-5e1d-4665-ccf4-76a38c980001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "16",
+ "legal_basis": {
+  "code": "32014L0024",
+  "national": "VgV"
+ },
+ "publication_date": "2024-12-09",
+ "dispatch_date": "2024-12-08",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-031",
+  "name": "Gemeinde Hollsiek",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Gewerbering 136",
+   "postal_code": "72589",
+   "city": "Hollsiek",
+   "nuts": "DE14",
+   "country": "DEU"
+  },
+  "contact_point": "Bauamt, Sachgebiet Tiefbau",
+  "contact_name": "Daniel Textor",
+  "email": "daniel.textor@hollsiek.example",
+  "phone": "+49 4884 10147",
+  "url": "https://www.hollsiek.example"
+ },
+ "procedure": {
+  "id": "3f84d3b0-5e1d-4665-ccf4-76a38c98c302",
+  "internal_id": "66.1-2024-0237",
+  "type": "open",
+  "type_label": "Offenes Verfahren",
+  "regime": "VgV",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Sinkkastenreinigung – Los I – Hollsiek – 2024",
+  "description": "Reinigung von 20 Sinkkästen in kommunalen Gebäuden, halbjährlich, Nachweisführung nach ISO 9001.",
+  "nature": "services",
+  "main_cpv": {
+   "code": "90491000",
+   "label": "Inspektion von Abwasserkanälen"
+  },
+  "additional_cpv": [
+   {
+    "code": "90480000",
+    "label": "Betrieb von Abwasseranlagen"
+   },
+   {
+    "code": "90470000",
+    "label": "Reinigung von Abwasserkanälen"
+   }
+  ],
+  "estimated_value": null,
+  "place_of_performance": {
+   "town": "Hollsiek",
+   "postal_code": "72589",
+   "nuts": "DE14",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": null,
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 70
+    },
+    {
+     "type": "quality",
+     "name": "Lieferzeit und Service",
+     "weight": 30
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Hollsiek",
+    "postal_code": "72589",
+    "nuts": "DE14",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false
+  }
+ ],
+ "deadlines": {
+  "receipt_tenders": "2025-01-20T10:00",
+  "questions": "2025-01-10",
+  "tender_validity_days": 30
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/3f84d3b0-5e1d-4665-ccf4-76a38c98c302",
+  "languages": [
+   "DEU"
+  ],
+  "form": "elektronisch über die Vergabeplattform"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2024-006094",
+  "restricted": false
+ },
+ "review": {
+  "body": "Vergabekammer Baden-Württemberg, Karlsruhe"
+ }
+}

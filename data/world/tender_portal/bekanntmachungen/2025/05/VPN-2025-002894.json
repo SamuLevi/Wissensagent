@@ -1,0 +1,127 @@
+{
+ "notice_id": "VPN-2025-002894",
+ "notice_uuid": "2653617b-21aa-409f-a47c-dbeb20bb0001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "16",
+ "legal_basis": {
+  "code": "32014L0024",
+  "national": "VgV"
+ },
+ "publication_date": "2025-05-26",
+ "dispatch_date": "2025-05-24",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-U-048",
+  "name": "Stadtwerke Elsstedt GmbH",
+  "legal_type": "pub-undert",
+  "activity": "env",
+  "address": {
+   "street": "Feldweg 20",
+   "postal_code": "31552",
+   "city": "Elsstedt",
+   "nuts": "DE92",
+   "country": "DEU"
+  },
+  "contact_point": "Leitung Wasserversorgung",
+  "contact_name": "Jaroslaw Rohleder",
+  "email": "jaroslaw.rohleder@stadtwerke-elsstedt.example",
+  "phone": "+49 6090 45040",
+  "url": "https://www.stadtwerke-elsstedt.example"
+ },
+ "procedure": {
+  "id": "2653617b-21aa-409f-a47c-dbeb20bba93c",
+  "internal_id": "ZV25208",
+  "type": "neg-w-call",
+  "type_label": "Verhandlungsverfahren mit Teilnahmewettbewerb",
+  "regime": "VgV",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Vg-2025-203: Unterhaltsreinigung Sporthallen Elsstedt",
+  "description": "Reinigung von Hallenböden, Umkleideräumen und Glasflächen in den Sporthallen, wöchentliche Intervalle, Laufzeit 2025.",
+  "nature": "services",
+  "main_cpv": {
+   "code": "90911200",
+   "label": "Gebäudereinigung"
+  },
+  "additional_cpv": [
+   {
+    "code": "90911300",
+    "label": "Fensterreinigung"
+   }
+  ],
+  "estimated_value": {
+   "amount": 1310000,
+   "currency": "EUR"
+  },
+  "place_of_performance": {
+   "town": "Elsstedt",
+   "postal_code": "31552",
+   "nuts": "DE92",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": {
+    "amount": 1310000,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 50
+    },
+    {
+     "type": "quality",
+     "name": "Qualifikation des eingesetzten Personals",
+     "weight": 50
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Elsstedt",
+    "postal_code": "31552",
+    "nuts": "DE92",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false,
+   "candidates": {
+    "min": 3,
+    "max": 5
+   }
+  }
+ ],
+ "deadlines": {
+  "receipt_requests": "2025-06-25T12:00",
+  "questions": "2025-06-18",
+  "tender_validity_days": 45
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/2653617b-21aa-409f-a47c-dbeb20bba93c",
+  "languages": [
+   "DEU"
+  ],
+  "form": "elektronisch über die Vergabeplattform"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2025-002894",
+  "restricted": false
+ },
+ "review": {
+  "body": "Vergabekammer Niedersachsen, Lüneburg"
+ }
+}

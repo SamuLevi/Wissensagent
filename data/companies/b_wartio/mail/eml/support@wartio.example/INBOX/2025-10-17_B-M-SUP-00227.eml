@@ -1,0 +1,74 @@
+Message-ID: <4a7f354b60b31f4e.b-m-sup-00227@reuter-maschinenbau.example>
+Date: Fri, 17 Oct 2025 12:17:36 +0200
+From: Stanislaus Krein <stanislaus.krein@reuter-maschinenbau.example>
+To: Wartio Support <support@wartio.example>
+Subject: Dringende Probleme mit Sync-Queue und Akku-Verbrauch
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hallo liebes Wartio-Support-Team,
+
+ich hoffe, ihr hattet ein sch=C3=B6nes Wochenende =E2=80=93 bei uns war es eh=
+er das Gegenteil, weil ich seit Tagen mit einem nervigen Problem k=C3=A4mpfen=
+ muss, das mich langsam zur Wei=C3=9Fglut treibt. Ich melde mich im Namen uns=
+eres Service-Teams (wir sind 20 Nutzer, die das aktuelle System verwenden) un=
+d wollte euch mal ein bisschen von meiner Situation erz=C3=A4hlen, bevor ich =
+gleich zur Sache komme.
+
+Zuerst ein kurzer pers=C3=B6nlicher Schnack: Wie war euer Urlaub? Ich habe ge=
+rade versucht, ein bisschen Sonne zu tanken, aber unser Wartio-Portal hat mic=
+h immer wieder zur=C3=BCck ins B=C3=BCro geholt =E2=80=93 und das nicht im po=
+sitiven Sinne! Meine Familie fragt sich mittlerweile, warum ich st=C3=A4ndig =
+am Handy h=C3=A4nge und warum das Handy immer leer ist. Vielleicht k=C3=B6nnt=
+ ihr mir ja helfen, bevor ich das Ger=C3=A4t gleich an die Wand werfe.
+
+**Problem:**
+Unter **Settings > Sync** wird stets "1 pending item" (manchmal auch ein paar=
+) angezeigt, das nie verschwindet. Gleichzeitig wird die App immer langsamer,=
+ die Batterie (Pellion P40, Android 14) entl=C3=A4dt sich rasant und alle nac=
+hfolgenden Auftr=C3=A4ge verz=C3=B6gern sich.
+
+**Version:** App 3.6.0
+**Betroffene Ger=C3=A4te/Anzahl:** 20 (unser Team nutzt die App auf insgesamt=
+ 20 Ger=C3=A4ten/Assets)
+
+**Schritte zur Reproduktion:**
+1. App =C3=B6ffnen und unter Settings > Sync schauen.
+2. Ein neuer Auftrag wird im System angelegt (z. B. Wartung eines VOSS-Contro=
+l 3 Pumpencontrollers).
+3. Synchronisation starten.
+4. Nach dem Sync-Vorgang bleibt das Symbol "1 pending item" bestehen.
+5. Weitere Auftr=C3=A4ge werden angelegt =E2=80=93 sie erscheinen erst mit er=
+heblicher Verz=C3=B6gerung.
+6. Beobachten, wie die App langsamer wird und die Akku-Anzeige rasch sinkt.
+
+**Erwartetes Ergebnis:**
+- Das Sync-Symbol verschwindet, sobald alle Daten =C3=BCbertragen wurden.
+- Die App bleibt performant, und die Batterie verbraucht sich normal.
+- Neue Auftr=C3=A4ge werden sofort verarbeitet.
+
+**Tats=C3=A4chliches Ergebnis:**
+- Das "pending item" verschwindet nie, egal wie oft ich synchronisiere.
+- Die App wird zunehmend tr=C3=A4ge, reagiert verz=C3=B6gert und verbraucht =
+=C3=BCber 30 % Akku innerhalb einer Stunde.
+- Nachfolgende Auftr=C3=A4ge werden erst nach Minuten (manchmal Stunden) vera=
+rbeitet.
+
+Ein Screenshot, der das hartn=C3=A4ckige "1 pending item" zeigt, ist angeh=C3=
+=A4ngt. Bitte schaut euch das an =E2=80=93 ich bin wirklich am Rande der Verz=
+weiflung und w=C3=BCrde mich freuen, wenn ihr das Problem schnellstm=C3=B6gli=
+ch beheben k=C3=B6nntet.
+
+Falls ihr noch weitere Infos braucht, meldet euch bitte sofort. Ich erwarte e=
+ure R=C3=BCckmeldung, sonst muss ich wohl doch das Handy an den n=C3=A4chsten=
+ Bausatz schrauben.
+
+Vielen Dank und beste Gr=C3=BC=C3=9Fe,
+
+Stanislaus Krein
+Teamleitung Innendienst Service
+Reuter Maschinenbau GmbH
+phone +49 8448 885512
+
+(Anhang: Screenshot - siehe Mail)

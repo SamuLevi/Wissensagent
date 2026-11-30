@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2026-002039",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "29",
+ "publication_date": "2026-03-24",
+ "language": "DEU",
+ "related_notice": "VPN-2025-006688",
+ "buyer": {
+  "org_id": "ORG-M-108",
+  "name": "Stadt Frieberg",
+  "email": "e.schueler@frieberg.example"
+ },
+ "procedure": {
+  "id": "bee27e12-0216-49ee-bc18-85a5ee49366f",
+  "internal_id": "VgSt-2025-074",
+  "type": "neg-w-call",
+  "type_label": "Verhandlungsverfahren mit Teilnahmewettbewerb"
+ },
+ "contract": {
+  "title": "Auftrag 2025-03 – Rechenzentrumsbetrieb am Standort Frieberg",
+  "main_cpv": {
+   "code": "72000000",
+   "label": "IT-Dienste"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2026-03-05",
+  "tenders_received": 8,
+  "winner": {
+   "org_id": "ORG-C_OPS-F-T1143",
+   "name": "Tebbe IT-Service AG",
+   "city": "Frieberg",
+   "sme": true
+  },
+  "contract_value": {
+   "amount": 627000,
+   "currency": "EUR"
+  }
+ }
+}

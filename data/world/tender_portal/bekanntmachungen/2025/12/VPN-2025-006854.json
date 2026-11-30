@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2025-006854",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "E4",
+ "publication_date": "2025-12-22",
+ "language": "DEU",
+ "related_notice": "VPN-2025-004554",
+ "buyer": {
+  "org_id": "ORG-M-069",
+  "name": "Gemeinde Bretrode",
+  "email": "alice.vollbrecht@bretrode.example"
+ },
+ "procedure": {
+  "id": "fa0bd574-16fe-4db6-8615-78e5046c7147",
+  "internal_id": "Az. 60-049/2025",
+  "type": "oeff",
+  "type_label": "Öffentliche Ausschreibung"
+ },
+ "contract": {
+  "title": "Trinkwasserinstallation KITA Bretrode – Auftragswert 2025-05",
+  "main_cpv": {
+   "code": "45330000",
+   "label": "Klempner- und Installationsarbeiten"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2025-11-28",
+  "tenders_received": 4,
+  "winner": {
+   "org_id": "ORG-K-054",
+   "name": "Hein Tiefbau GmbH & Co. KG",
+   "city": "Wendhorst",
+   "sme": true
+  },
+  "contract_value": {
+   "amount": 80500,
+   "currency": "EUR"
+  }
+ }
+}

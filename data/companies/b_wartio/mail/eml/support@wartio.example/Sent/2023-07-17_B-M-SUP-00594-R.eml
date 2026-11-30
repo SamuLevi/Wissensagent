@@ -1,0 +1,39 @@
+Message-ID: <e32140b64202a416.b-m-sup-00594-r@wartio.example>
+Date: Mon, 17 Jul 2023 08:17:18 +0200
+From: Wartio Support <support@wartio.example>
+To: "Dr. Nicolas Gutknecht" <nicolas.gutknecht@ring-maschinenbau.example>
+Subject:
+ RE: Wartio 3.4 Dispatch Board Error - Wrong Site Technicians Displayed
+In-Reply-To: <c4d938279e2a884e.b-m-sup-00594@ring-maschinenbau.example>
+References: <c4d938279e2a884e.b-m-sup-00594@ring-maschinenbau.example>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hi Nicolas,
+
+thanks for your message, we've opened an issue for it: https://support.wartio=
+.example/wartio/support/issues/195
+
+Best regards,
+Dennis
+Wartio Support
+
+> Hi Wartio Support,
+>=20
+> I=E2=80=99m experiencing a critical issue with the dispatch board in Wartio=
+ 3.4.
+>=20
+> - 3 technicians from a different site appear in our dispatch board.
+> - Expected: Only our site=E2=80=99s technicians should be listed.
+> - Actual: Technicians from Site B are shown.
+> - Impact: Scheduling conflicts and lost time.
+>=20
+> Log excerpt:
+> ```
+> 2023-07-17 08:02:13 [DispatchBoard] Fetching technicians for site A
+> 2023-07-17 08:02:14 [DispatchBoard] Received 12 technicians
+> 2023-07-17 08:02:15 [DispatchBoard] Filtering by site ID
+> 2023-07-17 08:02:16 [DispatchBoard] Error: Received 3 technicians from site=
+ B
+> 2023-07-

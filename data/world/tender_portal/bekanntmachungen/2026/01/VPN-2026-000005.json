@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2026-000005",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "29",
+ "publication_date": "2026-01-02",
+ "language": "DEU",
+ "related_notice": "VPN-2025-004454",
+ "buyer": {
+  "org_id": "ORG-M-117",
+  "name": "Gemeinde Brethof",
+  "email": "diethelm.gotthard@brethof.example"
+ },
+ "procedure": {
+  "id": "e702d802-2265-408b-eaad-6f7c95e3ce9d",
+  "internal_id": "ZV25259",
+  "type": "neg-w-call",
+  "type_label": "Verhandlungsverfahren mit Teilnahmewettbewerb"
+ },
+ "contract": {
+  "title": "Umgestaltung der Ortsdurchfahrt – Straße „Bergstraße\" 2025",
+  "main_cpv": {
+   "code": "71311200",
+   "label": "Beratung im Verkehrswesen"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2025-12-22",
+  "tenders_received": 9,
+  "winner": {
+   "org_id": "ORG-C_OPS-F-T1016",
+   "name": "Bödeker Verkehrsplanung AG",
+   "city": "Brethof",
+   "sme": true
+  },
+  "contract_value": {
+   "amount": 523000,
+   "currency": "EUR"
+  }
+ }
+}

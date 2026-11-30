@@ -1,0 +1,47 @@
+Message-ID: <f72a13dbe9199ca0.c-kb-m-001066@lb-ingenieure.example>
+Date: Tue, 08 Apr 2025 12:35:00 +0200
+From: Hanns Boucsein <h.boucsein@lb-ingenieure.example>
+To: Cengiz Hauffer <cengiz.hauffer@lehmann-pumpenservice.example>
+Subject: AW: Leitungsfund im Baufeld =?utf-8?q?=E2=80=93_sofortige_Kl=C3=A4r?=
+ =?utf-8?q?ung_n=C3=B6tig?=
+In-Reply-To: <8e85461b8631b251.c-kb-m-001065@lehmann-pumpenservice.example>
+References: <946533f9126945de.c-kb-m-001063@lehmann-pumpenservice.example>
+ <0de2571ae2ac2c54.c-kb-m-001064@lb-ingenieure.example>
+ <8e85461b8631b251.c-kb-m-001065@lehmann-pumpenservice.example>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Cengiz,
+
+wie versprochen, hier der komplette Lageplan (PDF-Anhang) sowie die aktualisi=
+erten GIS-Logs im CSV-Format. Die kritischen Punkte sind in Spalte `ConflictF=
+lag` markiert. Zus=C3=A4tzlich habe ich ein kurzes Skript beigef=C3=BCgt, das=
+ die betroffenen Abschnitte automatisch hervorhebt:
+```python
+import pandas as pd
+df =3D pd.read_csv('gis_logs.csv')
+conflicts =3D df[df['ConflictFlag']=3D=3D1]
+conflicts.to_excel('conflicts.xlsx')
+```
+Die Risiko-Analyse ergibt, dass das alte Versorgungsrohr seit 1998 nicht mehr=
+ im Betrieb war und f=C3=A4lschlicherweise nicht aus dem Bestandsmodell entfe=
+rnt wurde =E2=80=93 ein klassischer Daten-Governance-Fehler.
+
+Wir haben bereits eine tempor=C3=A4re Umleitung installiert und planen, die r=
+egul=C3=A4re Grabtiefe bis 05.04.2025 wieder aufzunehmen. Damit bleibt die Pr=
+ojektlaufzeit im Rahmen der Genehmigung und des Zuwendungsbescheids (133 000,=
+00 =E2=82=AC). Bitte pr=C3=BCfen Sie die Unterlagen und geben Sie uns ein OK,=
+ damit wir weiterfahren k=C3=B6nnen.
+
+Viele Gr=C3=BC=C3=9Fe,
+Hanns Boucsein
+
+--=20
+Hanns Boucsein
+Bauleiter
+L=C3=BCtkemeier + Brandes Ingenieurgesellschaft mbH
+Elbuferweg 21, 39104 Magdeburg
+Tel. +49 511 338620-58
+h.boucsein@lb-ingenieure.example
+www.lb-ingenieure.example

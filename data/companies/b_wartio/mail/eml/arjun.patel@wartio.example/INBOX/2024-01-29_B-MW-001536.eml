@@ -1,0 +1,35 @@
+Message-ID: <8d01961167a865c5.b-mw-001536@wartio.example>
+Date: Mon, 29 Jan 2024 10:28:00 +0100
+From: Mariusz =?utf-8?q?M=C3=B6chlichen?= <mariusz.moechlichen@wartio.example>
+To: Arjun Patel <arjun.patel@wartio.example>
+Subject: Re: Release 4.0: Permission Model & SSO
+In-Reply-To: <ef6e2eb94aa11a40.b-mw-001534@wartio.example>
+References: <ef6e2eb94aa11a40.b-mw-001534@wartio.example>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+MIME-Version: 1.0
+
+Hallo Arjun,
+
+Danke für die Info. Ich schaue mir die Änderungen an und test die Rollen.
+
+Noch Fragen: Müssen wir die Auth0 Domains aktualisieren? 
+
+Grüße,
+Mariusz
+
+-----Original message-----
+Von: Arjun Patel
+Gesendet: 29.01.2024
+Betreff: Release 4.0: Permission Model & SSO
+
+Hi Mariusz,
+
+- 4.0 Release: new role-based permissions per site.
+- SSO via OIDC added, need to sync with Auth0.
+- Frontend changes: update user context, add role checks.
+
+Please review the PR #112 and test integration.
+
+asap,
+Arjun

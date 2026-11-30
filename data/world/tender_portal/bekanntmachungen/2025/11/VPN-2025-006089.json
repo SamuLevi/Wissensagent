@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2025-006089",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "E4",
+ "publication_date": "2025-11-13",
+ "language": "DEU",
+ "related_notice": "VPN-2025-003682",
+ "buyer": {
+  "org_id": "ORG-U-094",
+  "name": "Stadtwerke Holllage GmbH",
+  "email": "gotthard.hentschel@stadtwerke-holllage.example"
+ },
+ "procedure": {
+  "id": "8aefae5c-bbe4-44c9-e5f3-898213436076",
+  "internal_id": "WV-2025-52",
+  "type": "sekt-neg",
+  "type_label": "Verhandlungsverfahren mit Teilnahmewettbewerb (Sektorenauftraggeber, unterhalb EU-Schwellenwert)"
+ },
+ "contract": {
+  "title": "Erneuerung Versorgungsleitungen Holllage, Los 3",
+  "main_cpv": {
+   "code": "71322000",
+   "label": "Planung von Ingenieurbauwerken (Tiefbau)"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2025-11-01",
+  "tenders_received": 7,
+  "winner": {
+   "org_id": "ORG-CC-04",
+   "name": "Kessel + Rohlfing Beratende Ingenieure PartGmbB",
+   "city": "Wesfeld",
+   "sme": false
+  },
+  "contract_value": {
+   "amount": 247000,
+   "currency": "EUR"
+  }
+ }
+}

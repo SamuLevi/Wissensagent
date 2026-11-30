@@ -1,0 +1,126 @@
+{
+ "notice_id": "VPN-2023-000048",
+ "notice_uuid": "af22c4f5-abc3-43a7-8d06-5563757f0001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "UVgO"
+ },
+ "publication_date": "2023-01-05",
+ "dispatch_date": "2023-01-03",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-110",
+  "name": "Stadt Woltsen",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Am Wasserwerk 88a",
+   "postal_code": "06774",
+   "city": "Woltsen",
+   "nuts": "DEE0",
+   "country": "DEU"
+  },
+  "contact_point": "Zentrale Vergabestelle",
+  "contact_name": "Notburga Scheel",
+  "email": "n.scheel@woltsen.example",
+  "phone": "+49 7238 148863",
+  "url": "https://www.woltsen.example"
+ },
+ "procedure": {
+  "id": "af22c4f5-abc3-43a7-8d06-5563757fcc64",
+  "internal_id": "ZV23007",
+  "type": "beschr-tw",
+  "type_label": "Beschränkte Ausschreibung mit Teilnahmewettbewerb",
+  "regime": "UVgO",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "V-2023-021 – Netzwerkbetreuung des Sportkomplexes Woltsen – Los L",
+  "description": "Betrieb, Wartung und Erweiterung des LAN- und WLAN-Netzwerks, monatliche Reports, Laufzeit 24 Monate.",
+  "nature": "services",
+  "main_cpv": {
+   "code": "72000000",
+   "label": "IT-Dienste"
+  },
+  "additional_cpv": [
+   {
+    "code": "72611000",
+    "label": "Technische Computerunterstützung"
+   },
+   {
+    "code": "72222300",
+    "label": "IT-Dienstleistungen"
+   }
+  ],
+  "estimated_value": {
+   "amount": 24000,
+   "currency": "EUR"
+  },
+  "place_of_performance": {
+   "town": "Woltsen",
+   "postal_code": "06774",
+   "nuts": "DEE0",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": {
+    "amount": 24000,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 100
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Woltsen",
+    "postal_code": "06774",
+    "nuts": "DEE0",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false,
+   "candidates": {
+    "min": 3,
+    "max": 3
+   }
+  }
+ ],
+ "deadlines": {
+  "receipt_requests": "2023-01-30T11:30",
+  "questions": "2023-01-23",
+  "tender_validity_days": 30
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/af22c4f5-abc3-43a7-8d06-5563757fcc64",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2023-000048",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

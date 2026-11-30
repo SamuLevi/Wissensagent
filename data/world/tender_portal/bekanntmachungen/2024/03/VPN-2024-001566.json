@@ -1,0 +1,123 @@
+{
+ "notice_id": "VPN-2024-001566",
+ "notice_uuid": "ba7a3320-adae-4025-d305-3b2f180d0001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "16",
+ "legal_basis": {
+  "code": "32014L0024",
+  "national": "VgV"
+ },
+ "publication_date": "2024-03-28",
+ "dispatch_date": "2024-03-26",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-U-021",
+  "name": "Stadtwerke Lütfeld GmbH",
+  "legal_type": "pub-undert",
+  "activity": "env",
+  "address": {
+   "street": "Carl-Benz-Straße 62",
+   "postal_code": "22949",
+   "city": "Lütfeld",
+   "nuts": "DEF0",
+   "country": "DEU"
+  },
+  "contact_point": "Einkauf",
+  "contact_name": "Alfred Ebert",
+  "email": "alfred.ebert@stadtwerke-luetfeld.example",
+  "phone": "+49 9785 760585",
+  "url": "https://www.stadtwerke-luetfeld.example"
+ },
+ "procedure": {
+  "id": "ba7a3320-adae-4025-d305-3b2f180d9990",
+  "internal_id": "66.4-2024-0087",
+  "type": "open",
+  "type_label": "Offenes Verfahren",
+  "regime": "VgV",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Softwarelizenz – Dokumentenmanagement – Los 6 – Ausschreibung 2024/190 – Stadtpark",
+  "description": "Lizenz für ein Dokumentenmanagementsystem mit Versionierung und rechtssicherer Archivierung. 200 Nutzer, Support bis Ende 2024+1.",
+  "nature": "services",
+  "main_cpv": {
+   "code": "48000000",
+   "label": "Softwarepaket und Informationssysteme"
+  },
+  "additional_cpv": [
+   {
+    "code": "48311000",
+    "label": "Dokumentenverwaltungssoftware"
+   }
+  ],
+  "estimated_value": {
+   "amount": 860000,
+   "currency": "EUR"
+  },
+  "place_of_performance": {
+   "town": "Lütfeld",
+   "postal_code": "22949",
+   "nuts": "DEF0",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": {
+    "amount": 860000,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 60
+    },
+    {
+     "type": "quality",
+     "name": "Qualifikation des eingesetzten Personals",
+     "weight": 40
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Lütfeld",
+    "postal_code": "22949",
+    "nuts": "DEF0",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false
+  }
+ ],
+ "deadlines": {
+  "receipt_tenders": "2024-05-02T14:00",
+  "questions": "2024-04-25",
+  "tender_validity_days": 30
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/ba7a3320-adae-4025-d305-3b2f180d9990",
+  "languages": [
+   "DEU"
+  ],
+  "form": "elektronisch über die Vergabeplattform"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2024-001566",
+  "restricted": false
+ },
+ "review": {
+  "body": "Vergabekammer Schleswig-Holstein, Kiel"
+ }
+}

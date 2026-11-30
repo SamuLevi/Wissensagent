@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2026-000370",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "29",
+ "publication_date": "2026-01-19",
+ "language": "DEU",
+ "related_notice": "VPN-2025-006141",
+ "buyer": {
+  "org_id": "ORG-M-063",
+  "name": "Stadt Rahlbach",
+  "email": "hans-ulrich.schottin@rahlbach.example"
+ },
+ "procedure": {
+  "id": "5cd534fa-c386-46c2-dd87-79d439adebbf",
+  "internal_id": "2025/057-V",
+  "type": "neg-w-call",
+  "type_label": "Verhandlungsverfahren mit Teilnahmewettbewerb"
+ },
+ "contract": {
+  "title": "Neubau Schlammbehandlung / Faulung Kläranlage Rahlbach – Ingenieurleistungen",
+  "main_cpv": {
+   "code": "71322000",
+   "label": "Planung von Ingenieurbauwerken (Tiefbau)"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2026-01-06",
+  "tenders_received": 7,
+  "winner": {
+   "org_id": "ORG-C_OPS-IB-T052",
+   "name": "Ingenieurbüro Uhde & Gerdes",
+   "city": "Rahlbach",
+   "sme": true
+  },
+  "contract_value": {
+   "amount": 998000,
+   "currency": "EUR"
+  }
+ }
+}

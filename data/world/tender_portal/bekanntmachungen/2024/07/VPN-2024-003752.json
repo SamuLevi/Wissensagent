@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2024-003752",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "E4",
+ "publication_date": "2024-07-29",
+ "language": "DEU",
+ "related_notice": "VPN-2024-001655",
+ "buyer": {
+  "org_id": "ORG-U-071",
+  "name": "Stadtwerke Grevheide GmbH",
+  "email": "veronika.klingelhoefer@stadtwerke-grevheide.example"
+ },
+ "procedure": {
+  "id": "5c20ffd5-936c-452c-a45d-01f84afd79a9",
+  "internal_id": "66.1-2024-0073",
+  "type": "interesse",
+  "type_label": "Verhandlungsvergabe – Aufforderung zur Interessenbekundung"
+ },
+ "contract": {
+  "title": "Ausschreibung 2024-15 – Kanalvermessung – Abwassernetz Grevheide – Los 2",
+  "main_cpv": {
+   "code": "71355000",
+   "label": "Vermessungsarbeiten"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2024-07-11",
+  "tenders_received": 9,
+  "winner": {
+   "org_id": "ORG-C_OPS-F-T471",
+   "name": "Hilmer Vermessung AG",
+   "city": "Grevheide",
+   "sme": true
+  },
+  "contract_value": {
+   "amount": 31600,
+   "currency": "EUR"
+  }
+ }
+}

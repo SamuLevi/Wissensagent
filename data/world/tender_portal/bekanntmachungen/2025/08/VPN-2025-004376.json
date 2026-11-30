@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2025-004376",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "E4",
+ "publication_date": "2025-08-12",
+ "language": "DEU",
+ "related_notice": "VPN-2025-002375",
+ "buyer": {
+  "org_id": "ORG-M-001",
+  "name": "Stadt Brunsmühlen",
+  "email": "a.soelzer@brunsmuehlen.example"
+ },
+ "procedure": {
+  "id": "7df75fd7-33ff-4a71-8a3f-0a6adcfe0f00",
+  "internal_id": "VgSt-2025-062",
+  "type": "interesse",
+  "type_label": "Verhandlungsvergabe – Aufforderung zur Interessenbekundung"
+ },
+ "contract": {
+  "title": "Bodengutachten – VN 2025/06 – Industrieareal Brunsmühlen",
+  "main_cpv": {
+   "code": "71351000",
+   "label": "Geologische Dienstleistungen"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2025-07-28",
+  "tenders_received": 8,
+  "winner": {
+   "org_id": "ORG-C_OPS-F-T897",
+   "name": "Lüdeke Handel und Service e.K.",
+   "city": "Brunsmühlen",
+   "sme": true
+  },
+  "contract_value": {
+   "amount": 15200,
+   "currency": "EUR"
+  }
+ }
+}

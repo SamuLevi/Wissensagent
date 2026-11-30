@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2024-000928",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "29",
+ "publication_date": "2024-02-26",
+ "language": "DEU",
+ "related_notice": "VPN-2023-004496",
+ "buyer": {
+  "org_id": "ORG-M-070",
+  "name": "Stadt Riepstadt",
+  "email": "n.tlustek@riepstadt.example"
+ },
+ "procedure": {
+  "id": "b7d77e6f-40a2-4fd4-be52-ddd3001a058a",
+  "internal_id": "WV-2023-24",
+  "type": "neg-w-call",
+  "type_label": "Verhandlungsverfahren mit Teilnahmewettbewerb"
+ },
+ "contract": {
+  "title": "Vergabe 2023/005 – Neubau Kita „Sonnenschein“, Los 1, Schulweg, Riepstadt",
+  "main_cpv": {
+   "code": "71221000",
+   "label": "Dienstleistungen von Architekturbüros für Gebäude"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2024-02-01",
+  "tenders_received": 11,
+  "winner": {
+   "org_id": "ORG-C_OPS-F-T344",
+   "name": "Voigt Architekten KG",
+   "city": "Riepstadt",
+   "sme": true
+  },
+  "contract_value": {
+   "amount": 427000,
+   "currency": "EUR"
+  }
+ }
+}

@@ -1,0 +1,116 @@
+{
+ "notice_id": "VPN-2023-004803",
+ "notice_uuid": "10107e80-3d45-489c-e867-3dab9ad80001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "UVgO"
+ },
+ "publication_date": "2023-12-06",
+ "dispatch_date": "2023-12-04",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-U-128",
+  "name": "Stadtwerke Korshof GmbH",
+  "legal_type": "pub-undert",
+  "activity": "env",
+  "address": {
+   "street": "Feldweg 125a",
+   "postal_code": "21762",
+   "city": "Korshof",
+   "nuts": "DE93",
+   "country": "DEU"
+  },
+  "contact_point": "Einkauf",
+  "contact_name": "Roberto Ehlert",
+  "email": "roberto.ehlert@stadtwerke-korshof.example",
+  "phone": "+49 5682 807054",
+  "url": "https://www.stadtwerke-korshof.example"
+ },
+ "procedure": {
+  "id": "10107e80-3d45-489c-e867-3dab9ad86be4",
+  "internal_id": "ZV23048",
+  "type": "interesse",
+  "type_label": "Verhandlungsvergabe – Aufforderung zur Interessenbekundung",
+  "regime": "UVgO",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Nr. 2023-07 – Kanalvermessung – Nebenkanal Korshof – Los 4",
+  "description": "Vermessung des Nebenkanals, Ermittlung von Querschnittsprofilen, Länge 2,8 km, Arbeiten vom 15.04. bis 15.06.2023.",
+  "nature": "services",
+  "main_cpv": {
+   "code": "71355000",
+   "label": "Vermessungsarbeiten"
+  },
+  "additional_cpv": [
+   {
+    "code": "71354000",
+    "label": "Kartierungsdienste"
+   }
+  ],
+  "estimated_value": null,
+  "place_of_performance": {
+   "town": "Korshof",
+   "postal_code": "21762",
+   "nuts": "DE93",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": null,
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 100
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Korshof",
+    "postal_code": "21762",
+    "nuts": "DE93",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false,
+   "candidates": {
+    "min": 3,
+    "max": 5
+   }
+  }
+ ],
+ "deadlines": {
+  "receipt_requests": "2023-12-27T12:00",
+  "questions": "2023-12-20",
+  "tender_validity_days": 90
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/10107e80-3d45-489c-e867-3dab9ad86be4",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2023-004803",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

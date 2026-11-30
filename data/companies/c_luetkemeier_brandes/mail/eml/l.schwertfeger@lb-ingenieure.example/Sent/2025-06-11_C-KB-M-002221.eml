@@ -1,0 +1,70 @@
+Message-ID: <9c78a022fa98a4f3.c-kb-m-002221@lb-ingenieure.example>
+Date: Wed, 11 Jun 2025 13:02:00 +0200
+From: Leonie Schwertfeger <l.schwertfeger@lb-ingenieure.example>
+To: Ulrike Brandes <u.brandes@lb-ingenieure.example>
+Cc: Christoph Eberhardt <c.eberhardt@lb-ingenieure.example>
+Subject: AW: Urlaubsvertretung im Juni
+In-Reply-To: <9f104fe109c5d83d.c-kb-m-002220@lb-ingenieure.example>
+References: <ae633bf5374915dc.c-kb-m-002219@lb-ingenieure.example>
+ <9f104fe109c5d83d.c-kb-m-002220@lb-ingenieure.example>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hallo Ulrike,
+
+hier die gew=C3=BCnschten Informationen in Markdown-Format:
+
+1. **Aktive GIS-Projekte**
+   - Projekt A: Stadtplanungsanalyse (Deadline 20.06.)
+   - Projekt B: Flussnetz-Optimierung (Deadline 30.06.)
+
+2. **Deadlines im Urlaubszeitraum**
+   - 18.06.: Zwischenergebnis Projekt A
+   - 21.06.: Datenlieferung Projekt B
+
+3. **Zugriffsrechte**
+```bash
+# Pr=C3=BCfen Sie aktuelle Rechte
+chmod -R 770 /data/gis_projects
+```
+   - Ich habe bereits Lese-/Schreibrechte f=C3=BCr das Verzeichnis `/data/gis=
+_projects`.
+
+4. **Kunden-R=C3=BCckfragen**
+   - Keine offenen Anfragen, aber ich halte das Ticket-System im Auge.
+
+Log-Auszug (letzte 5 Zeilen) zur Best=C3=A4tigung, dass alle Prozesse laufen:
+```
+2025-06-05 14:32:10 INFO  Process "AnalysisEngine" started
+2025-06-05 14:32:12 INFO  Loading dataset "city_grid.shp"
+2025-06-05 14:32:15 WARN  Missing attribute "elevation" in some features
+2025-06-05 14:32:20 INFO  Analysis completed successfully
+2025-06-05 14:32:21 INFO  Results stored in /output/projectA
+```
+
+Ich stehe f=C3=BCr R=C3=BCckfragen bereit.
+
+Viele Gr=C3=BC=C3=9Fe
+Leonie Schwertfeger
+
+-----Urspr=C3=BCngliche Nachricht-----
+Von: Ulrike Brandes <u.brandes@lb-ingenieure.example>
+Gesendet: 10.06.2025 19:20
+
+> Liebe Leonie,
+>=20
+> vielen Dank f=C3=BCr die Info von Christoph. Bitte beantworte im Folgenden =
+die Punkte, damit wir die Vertretungsregelung klar dokumentieren:
+> 1. Welche konkreten GIS-Projekte laufen aktuell?
+> 2. Welche Deadlines fallen in den genannten Urlaubszeitraum?
+> 3. Welche Zugriffsrechte ben=C3=B6tigen Sie ggf. f=C3=BCr Datenbanken oder =
+Server?
+> 4. Gibt es offene R=C3=BCckfragen von Kunden, die w=C3=A4hrend dieser Woche=
+ gekl=C3=A4rt werden m=C3=BCssen?
+>=20
+> Bitte gib mir bis sp=C3=A4testens 12.06.2025 R=C3=BCckmeldung, damit wir gg=
+f. weitere Ma=C3=9Fnahmen einleiten k=C3=B6nnen.
+>=20
+> Beste Gr=C3=BC=C3=9Fe
+> Ulrike Brandes

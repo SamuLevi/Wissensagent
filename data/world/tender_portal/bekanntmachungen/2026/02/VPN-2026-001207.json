@@ -1,0 +1,127 @@
+{
+ "notice_id": "VPN-2026-001207",
+ "notice_uuid": "69dd6f58-f3ab-4be6-abfb-a685d1600001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "UVgO"
+ },
+ "publication_date": "2026-02-20",
+ "dispatch_date": "2026-02-19",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-U-128",
+  "name": "Stadtwerke Korshof GmbH",
+  "legal_type": "pub-undert",
+  "activity": "env",
+  "address": {
+   "street": "Feldweg 125a",
+   "postal_code": "21762",
+   "city": "Korshof",
+   "nuts": "DE93",
+   "country": "DEU"
+  },
+  "contact_point": "Einkauf",
+  "contact_name": "Roberto Ehlert",
+  "email": "roberto.ehlert@stadtwerke-korshof.example",
+  "phone": "+49 5682 807054",
+  "url": "https://www.stadtwerke-korshof.example"
+ },
+ "procedure": {
+  "id": "69dd6f58-f3ab-4be6-abfb-a685d160a375",
+  "internal_id": "ZV26175",
+  "type": "verh-tw",
+  "type_label": "Verhandlungsvergabe mit Teilnahmewettbewerb",
+  "regime": "UVgO",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Los 2 – Sportgeräte für das Schulgelände, Straße Hauptstraße Korshof – Auftragsnummer 2026/02",
+  "description": "Lieferung und Montage von 10 Laufbahnen, 5 Basketballkörben und zugehörigem Bodenbelag, Ausführungszeitraum Q3/2026.",
+  "nature": "supplies",
+  "main_cpv": {
+   "code": "37535200",
+   "label": "Spielplatzausrüstung"
+  },
+  "additional_cpv": [
+   {
+    "code": "37440000",
+    "label": "Fitnessgeräte"
+   }
+  ],
+  "estimated_value": {
+   "amount": 24600,
+   "currency": "EUR"
+  },
+  "place_of_performance": {
+   "town": "Korshof",
+   "postal_code": "21762",
+   "nuts": "DE93",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": {
+    "amount": 24600,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 80
+    },
+    {
+     "type": "quality",
+     "name": "Lieferzeit und Service",
+     "weight": 20
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Korshof",
+    "postal_code": "21762",
+    "nuts": "DE93",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false,
+   "candidates": {
+    "min": 3,
+    "max": 5
+   }
+  }
+ ],
+ "deadlines": {
+  "receipt_requests": "2026-03-16T11:00",
+  "questions": "2026-03-06",
+  "tender_validity_days": 30
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/69dd6f58-f3ab-4be6-abfb-a685d160a375",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2026-001207",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

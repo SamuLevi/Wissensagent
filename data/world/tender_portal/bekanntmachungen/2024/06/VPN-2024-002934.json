@@ -1,0 +1,122 @@
+{
+ "notice_id": "VPN-2024-002934",
+ "notice_uuid": "4b63bef3-2b19-4ba8-ac17-d04a45ad0001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "16",
+ "legal_basis": {
+  "code": "32014L0024",
+  "national": "VgV"
+ },
+ "publication_date": "2024-06-11",
+ "dispatch_date": "2024-06-09",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-U-068",
+  "name": "Stadtwerke Eckkamp GmbH",
+  "legal_type": "pub-undert",
+  "activity": "env",
+  "address": {
+   "street": "Am Bauhof 64b",
+   "postal_code": "93180",
+   "city": "Eckkamp",
+   "nuts": "DE23",
+   "country": "DEU"
+  },
+  "contact_point": "Einkauf",
+  "contact_name": "Dunja Naser",
+  "email": "dunja.naser@stadtwerke-eckkamp.example",
+  "phone": "+49 6009 587823",
+  "url": "https://www.stadtwerke-eckkamp.example"
+ },
+ "procedure": {
+  "id": "4b63bef3-2b19-4ba8-ac17-d04a45ad01da",
+  "internal_id": "Az. 60-246/2024",
+  "type": "neg-w-call",
+  "type_label": "Verhandlungsverfahren mit Teilnahmewettbewerb",
+  "regime": "VgV",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "HOAI 2024 – Sanierung Grundschule Eckkamp – Los 2, Vergabenummer 2024-02",
+  "description": "Erneuerung der bestehenden Grundschulgebäude, inkl. Bestandsaufnahme, Entwurfsplanung und Ausführungsplanung. Bauzeit voraussichtlich 18 Monate ab Auftragsvergabe.",
+  "nature": "services",
+  "main_cpv": {
+   "code": "71221000",
+   "label": "Dienstleistungen von Architekturbüros für Gebäude"
+  },
+  "additional_cpv": [
+   {
+    "code": "71220000",
+    "label": "Architekturentwurf"
+   }
+  ],
+  "estimated_value": {
+   "amount": 299000,
+   "currency": "EUR"
+  },
+  "place_of_performance": {
+   "town": "Eckkamp",
+   "postal_code": "93180",
+   "nuts": "DE23",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": {
+    "amount": 299000,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 100
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Eckkamp",
+    "postal_code": "93180",
+    "nuts": "DE23",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false,
+   "candidates": {
+    "min": 3,
+    "max": 5
+   }
+  }
+ ],
+ "deadlines": {
+  "receipt_requests": "2024-07-15T12:00",
+  "questions": "2024-07-08",
+  "tender_validity_days": 30
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/4b63bef3-2b19-4ba8-ac17-d04a45ad01da",
+  "languages": [
+   "DEU"
+  ],
+  "form": "elektronisch über die Vergabeplattform"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2024-002934",
+  "restricted": false
+ },
+ "review": {
+  "body": "Vergabekammer Südbayern, München"
+ }
+}

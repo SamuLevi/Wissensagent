@@ -1,0 +1,117 @@
+{
+ "notice_id": "VPN-2026-000128",
+ "notice_uuid": "9c887c41-faa2-461a-f287-319a530e0001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "UVgO"
+ },
+ "publication_date": "2026-01-07",
+ "dispatch_date": "2026-01-05",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-002",
+  "name": "Stadt Hollensiek",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Feldweg 18",
+   "postal_code": "51578",
+   "city": "Hollensiek",
+   "nuts": "DEA2",
+   "country": "DEU"
+  },
+  "contact_point": "Zentrale Vergabestelle",
+  "contact_name": "Christopher Patberg",
+  "email": "christopher.patberg@hollensiek.example",
+  "phone": "+49 9569 580462",
+  "url": "https://www.hollensiek.example"
+ },
+ "procedure": {
+  "id": "9c887c41-faa2-461a-f287-319a530e64f6",
+  "internal_id": "VgSt-2026-124",
+  "type": "oeff",
+  "type_label": "Öffentliche Ausschreibung",
+  "regime": "UVgO",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Vergabe 2026/045 – Lieferung von Büromaterial für das Rathaus, Los 1 – Hauptstraße – Hollensiek",
+  "description": "Beschaffung von Schreibwaren, Ordnern und Büromaterialien für das gesamte Rathaus in Hollensiek über das Kalenderjahr 2026.",
+  "nature": "supplies",
+  "main_cpv": {
+   "code": "30192000",
+   "label": "Büroartikel"
+  },
+  "additional_cpv": [
+   {
+    "code": "30197630",
+    "label": "Druckpapier"
+   }
+  ],
+  "estimated_value": null,
+  "place_of_performance": {
+   "town": "Hollensiek",
+   "postal_code": "51578",
+   "nuts": "DEA2",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": null,
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 50
+    },
+    {
+     "type": "quality",
+     "name": "Qualität des Konzepts",
+     "weight": 50
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Hollensiek",
+    "postal_code": "51578",
+    "nuts": "DEA2",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false
+  }
+ ],
+ "deadlines": {
+  "receipt_tenders": "2026-01-15T12:00",
+  "questions": "2026-01-09",
+  "tender_validity_days": 90
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/9c887c41-faa2-461a-f287-319a530e64f6",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2026-000128",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

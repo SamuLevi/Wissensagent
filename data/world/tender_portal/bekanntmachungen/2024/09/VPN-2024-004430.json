@@ -1,0 +1,113 @@
+{
+ "notice_id": "VPN-2024-004430",
+ "notice_uuid": "31b37afc-31ff-420d-b9b1-bc9454e80001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "VOB/A"
+ },
+ "publication_date": "2024-09-09",
+ "dispatch_date": "2024-09-06",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-V-003",
+  "name": "Trink- und Abwasserverband Wendelstedt",
+  "legal_type": "pub-undert",
+  "activity": "env",
+  "address": {
+   "street": "Rathausplatz 9a",
+   "postal_code": "26524",
+   "city": "Wendelstedt",
+   "nuts": "DE94",
+   "country": "DEU"
+  },
+  "contact_point": "Betriebsleiter/in",
+  "contact_name": "Olga Lorch",
+  "email": "olga.lorch@trink--und-abwasserverband-wendelstedt.example",
+  "phone": "+49 6382 602880",
+  "url": "https://www.trink--und-abwasserverband-wendelstedt.example"
+ },
+ "procedure": {
+  "id": "31b37afc-31ff-420d-b9b1-bc9454e80a1a",
+  "internal_id": "66.2-2024-0188",
+  "type": "oeff",
+  "type_label": "Öffentliche Ausschreibung",
+  "regime": "VOB/A",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Vergabe 2024/09 – Los 2: Kanalbau offene Bauweise Wendelstedt",
+  "description": "Bau von 1 800 m offener Kanäle, Erdarbeiten und Entwässerungsleitungen, Ausführungszeit 5 Monate ab Juli 2024.",
+  "nature": "works",
+  "main_cpv": {
+   "code": "45232410",
+   "label": "Kanalisationsarbeiten"
+  },
+  "additional_cpv": [],
+  "estimated_value": {
+   "amount": 343000,
+   "currency": "EUR"
+  },
+  "place_of_performance": {
+   "town": "Wendelstedt",
+   "postal_code": "26524",
+   "nuts": "DE94",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": {
+    "amount": 343000,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 100
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Wendelstedt",
+    "postal_code": "26524",
+    "nuts": "DE94",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false
+  }
+ ],
+ "deadlines": {
+  "receipt_tenders": "2024-10-02T10:00",
+  "questions": "2024-09-24",
+  "tender_validity_days": 60
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/31b37afc-31ff-420d-b9b1-bc9454e80a1a",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2024-004430",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

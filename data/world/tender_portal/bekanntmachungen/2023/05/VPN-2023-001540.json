@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2023-001540",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "E4",
+ "publication_date": "2023-05-05",
+ "language": "DEU",
+ "related_notice": "VPN-2023-000578",
+ "buyer": {
+  "org_id": "ORG-M-028",
+  "name": "Gemeinde Oldenbeck",
+  "email": "hans-gerd.loeffler@oldenbeck.example"
+ },
+ "procedure": {
+  "id": "162d2484-fad7-4851-8d25-4dce97aff110",
+  "internal_id": "V 95/2023",
+  "type": "verh-tw",
+  "type_label": "Verhandlungsvergabe mit Teilnahmewettbewerb"
+ },
+ "contract": {
+  "title": "Los 1 – Broschüren zur Gesundheitsaufklärung Oldenbeck",
+  "main_cpv": {
+   "code": "79800000",
+   "label": "Druckereidienste"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2023-04-10",
+  "tenders_received": 9,
+  "winner": {
+   "org_id": "ORG-C_OPS-F-T051",
+   "name": "Wolters Handel und Service GmbH & Co. KG",
+   "city": "Oldenbeck",
+   "sme": true
+  },
+  "contract_value": {
+   "amount": 69500,
+   "currency": "EUR"
+  }
+ }
+}

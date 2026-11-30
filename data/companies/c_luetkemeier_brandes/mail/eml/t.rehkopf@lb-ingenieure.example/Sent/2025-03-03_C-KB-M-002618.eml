@@ -1,0 +1,38 @@
+Message-ID: <bfa459ac22444e07.c-kb-m-002618@lb-ingenieure.example>
+Date: Mon, 03 Mar 2025 07:15:00 +0100
+From: Tobias Rehkopf <t.rehkopf@lb-ingenieure.example>
+To: =?utf-8?q?J=C3=B6rg-Peter?= Wirth <j.wirth@lb-ingenieure.example>
+Cc: Matthias Tegeler <m.tegeler@lb-ingenieure.example>
+Subject: AW: Telemetrie im Betriebskonzept (Wartio Connect)
+In-Reply-To: <a9f61ec722f078d2.c-kb-m-002617@lb-ingenieure.example>
+References: <a9f61ec722f078d2.c-kb-m-002617@lb-ingenieure.example>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Herr Wirth,
+
+nach Durchsicht der BG-AW-01-Empfehlung stelle ich folgende technische Anford=
+erungen:
+
+1. **Datenrate**: =E2=89=A4 10 Hz pro Sensor (max. 1 kB/s).
+2. **Alarm-Schwellen**: 0 % =E2=80=93 100 % gem=C3=A4=C3=9F DIN 13230, Stufe =
+1-3.
+3. **Kommunikation**: TLS 1.3, MQTT v5, QoS 2.
+4. **Speicherung**: Retention 30 Tage im Cloud-Bucket, Verschl=C3=BCsselung A=
+ES-256.
+
+Bitte pr=C3=BCfen, ob die aktuelle Wartio-Connect-Version diese Punkte erf=C3=
+=BCllt und ggf. Anpassungen im Release-Plan vermerken.
+
+Mit freundlichen Gr=C3=BC=C3=9Fen,
+Tobias Rehkopf
+
+--=20
+Dipl.-Ing. Tobias Rehkopf
+Gesch=C3=A4ftsf=C3=BChrer (Wasserversorgung)
+L=C3=BCtkemeier + Brandes Ingenieurgesellschaft mbH
+Am Leineufer 17, 30159 Hannover
+Tel. +49 511 338620-12
+t.rehkopf@lb-ingenieure.example
+www.lb-ingenieure.example

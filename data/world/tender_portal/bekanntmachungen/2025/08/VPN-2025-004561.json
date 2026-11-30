@@ -1,0 +1,123 @@
+{
+ "notice_id": "VPN-2025-004561",
+ "notice_uuid": "b4a58ea0-b45a-442d-9480-fafb0ad40001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "16",
+ "legal_basis": {
+  "code": "32014L0024",
+  "national": "VgV"
+ },
+ "publication_date": "2025-08-22",
+ "dispatch_date": "2025-08-19",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-057",
+  "name": "Stadt Zelllage",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Uferstraße 1",
+   "postal_code": "37351",
+   "city": "Zelllage",
+   "nuts": "DE91",
+   "country": "DEU"
+  },
+  "contact_point": "Zentrale Vergabestelle",
+  "contact_name": "Ahmed Huhn",
+  "email": "a.huhn@zelllage.example",
+  "phone": "+49 6858 471147",
+  "url": "https://www.zelllage.example"
+ },
+ "procedure": {
+  "id": "b4a58ea0-b45a-442d-9480-fafb0ad4e9ad",
+  "internal_id": "66.4-2025-0037",
+  "type": "open",
+  "type_label": "Offenes Verfahren",
+  "regime": "VgV",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Auftrag 2025-07 – IT-Sicherheitsaudit – Schulträger Zelllage",
+  "description": "Audit der IT-Infrastruktur aller Bildungseinrichtungen des Schulträgers in Zelllage mit Pen-Test und Risikobewertung.",
+  "nature": "services",
+  "main_cpv": {
+   "code": "72000000",
+   "label": "IT-Dienste"
+  },
+  "additional_cpv": [
+   {
+    "code": "72611000",
+    "label": "Technische Computerunterstützung"
+   }
+  ],
+  "estimated_value": {
+   "amount": 440000,
+   "currency": "EUR"
+  },
+  "place_of_performance": {
+   "town": "Zelllage",
+   "postal_code": "37351",
+   "nuts": "DE91",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": {
+    "amount": 440000,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 50
+    },
+    {
+     "type": "quality",
+     "name": "Qualität des Konzepts",
+     "weight": 50
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Zelllage",
+    "postal_code": "37351",
+    "nuts": "DE91",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false
+  }
+ ],
+ "deadlines": {
+  "receipt_tenders": "2025-09-29T12:30",
+  "questions": "2025-09-19",
+  "tender_validity_days": 90
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/b4a58ea0-b45a-442d-9480-fafb0ad4e9ad",
+  "languages": [
+   "DEU"
+  ],
+  "form": "elektronisch über die Vergabeplattform"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2025-004561",
+  "restricted": false
+ },
+ "review": {
+  "body": "Vergabekammer Niedersachsen, Lüneburg"
+ }
+}

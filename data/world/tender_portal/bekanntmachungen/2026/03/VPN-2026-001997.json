@@ -1,0 +1,121 @@
+{
+ "notice_id": "VPN-2026-001997",
+ "notice_uuid": "78058739-add8-4162-fd38-6bd04e9d0001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "UVgO"
+ },
+ "publication_date": "2026-03-23",
+ "dispatch_date": "2026-03-21",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-126",
+  "name": "Stadt Lemrode",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Bahnhofstraße 91",
+   "postal_code": "36035",
+   "city": "Lemrode",
+   "nuts": "DE73",
+   "country": "DEU"
+  },
+  "contact_point": "Bauamt, Sachgebiet Tiefbau",
+  "contact_name": "Kornelia Sager",
+  "email": "kornelia.sager@lemrode.example",
+  "phone": "+49 4080 613346",
+  "url": "https://www.lemrode.example"
+ },
+ "procedure": {
+  "id": "78058739-add8-4162-fd38-6bd04e9dc474",
+  "internal_id": "66.2-2026-0224",
+  "type": "oeff",
+  "type_label": "Öffentliche Ausschreibung",
+  "regime": "UVgO",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Hydranten, Los 6, 2026/015 – Erweiterungsschema Lemrode",
+  "description": "Installation von 20 neuen Hydranten inkl. Anschluss an bestehendes Netz, Fertigstellung bis 30.09.2026.",
+  "nature": "supplies",
+  "main_cpv": {
+   "code": "38421100",
+   "label": "Wasserzähler"
+  },
+  "additional_cpv": [
+   {
+    "code": "42131000",
+    "label": "Hähne, Ventile und ähnliche Armaturen"
+   },
+   {
+    "code": "44163000",
+    "label": "Rohre und Zubehör"
+   }
+  ],
+  "estimated_value": null,
+  "place_of_performance": {
+   "town": "Lemrode",
+   "postal_code": "36035",
+   "nuts": "DE73",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": null,
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 50
+    },
+    {
+     "type": "quality",
+     "name": "Qualität des Konzepts",
+     "weight": 50
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Lemrode",
+    "postal_code": "36035",
+    "nuts": "DE73",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false
+  }
+ ],
+ "deadlines": {
+  "receipt_tenders": "2026-04-15T12:30",
+  "questions": "2026-04-07",
+  "tender_validity_days": 30
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/78058739-add8-4162-fd38-6bd04e9dc474",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2026-001997",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

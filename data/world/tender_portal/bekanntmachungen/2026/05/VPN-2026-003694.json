@@ -1,0 +1,117 @@
+{
+ "notice_id": "VPN-2026-003694",
+ "notice_uuid": "8b88608c-b4ec-4b97-a387-03eba9e40001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "UVgO"
+ },
+ "publication_date": "2026-05-27",
+ "dispatch_date": "2026-05-24",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-045",
+  "name": "Gemeinde Quersen",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Werkstraße 94",
+   "postal_code": "19243",
+   "city": "Quersen",
+   "nuts": "DE40",
+   "country": "DEU"
+  },
+  "contact_point": "Vergabestelle",
+  "contact_name": null,
+  "email": "rathaus@quersen.example",
+  "phone": "+49 5242 747606",
+  "url": "https://www.quersen.example"
+ },
+ "procedure": {
+  "id": "8b88608c-b4ec-4b97-a387-03eba9e43b6c",
+  "internal_id": "VgSt-2026-091",
+  "type": "oeff",
+  "type_label": "Öffentliche Ausschreibung",
+  "regime": "UVgO",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Kanalvermessung – Regenwasserkanal Quersen – Los 6",
+  "description": "Messung von Profilen und Durchflusskapazitäten, Länge 3,5 km, Durchführung 01.05.–31.07.2026.",
+  "nature": "services",
+  "main_cpv": {
+   "code": "71355000",
+   "label": "Vermessungsarbeiten"
+  },
+  "additional_cpv": [
+   {
+    "code": "71354000",
+    "label": "Kartierungsdienste"
+   }
+  ],
+  "estimated_value": null,
+  "place_of_performance": {
+   "town": "Quersen",
+   "postal_code": "19243",
+   "nuts": "DE40",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": null,
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 70
+    },
+    {
+     "type": "quality",
+     "name": "Lieferzeit und Service",
+     "weight": 30
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Quersen",
+    "postal_code": "19243",
+    "nuts": "DE40",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false
+  }
+ ],
+ "deadlines": {
+  "receipt_tenders": "2026-06-03T12:30",
+  "questions": "2026-05-26",
+  "tender_validity_days": 60
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/8b88608c-b4ec-4b97-a387-03eba9e43b6c",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2026-003694",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

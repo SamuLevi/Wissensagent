@@ -1,0 +1,42 @@
+Message-ID: <a6891246637fb679.a-mw-003066@vosskamp-pumpen.example>
+Date: Fri, 21 Aug 2026 10:43:00 +0200
+From: Ilija Beyer <ilija.beyer@vosskamp-pumpen.example>
+To: Anette Klapp <anette.klapp@vosskamp-pumpen.example>
+Subject: Drucker/Scanner-Ausfall im ERP-Bereich
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+```
+[Ticket #4521]
+Status: Open
+Priority: High
+Affected Devices:
+- HP LaserJet Pro MFP M428fdw (Office 3)
+- Epson Scan X200 (Office 3)
+
+Symptoms:
+- Print jobs stuck in queue (error 0x00000123)
+- Scanner returns "Device not found" in ERP upload module
+
+Steps taken:
+1. Restarted print spooler service =E2=80=93 no change.
+2. Checked network connectivity =E2=80=93 ping OK.
+3. Updated driver to v5.2.1 =E2=80=93 issue persists.
+
+Requested Action:
+- Please verify if recent Windows 10 update (KB5021234) caused driver incompa=
+tibility.
+- If needed, roll back driver to v5.1.9 or provision replacement hardware.
+
+Logs attached:
+```
+```
+2026-08-21 08:45:12 ERROR PrintSpooler: Job 1245 failed (0x00000123)
+2026-08-21 08:46:03 WARN ScannerService: Device not found (Epson Scan X200)
+```
+```
+Thanks,
+Ilija Beyer
+Systemadministrator
+```

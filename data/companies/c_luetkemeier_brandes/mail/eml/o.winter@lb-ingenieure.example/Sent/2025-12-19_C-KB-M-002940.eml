@@ -1,0 +1,61 @@
+Message-ID: <88f857380b172c96.c-kb-m-002940@lb-ingenieure.example>
+Date: Fri, 19 Dec 2025 09:00:00 +0100
+From: Oliver Winter <o.winter@lb-ingenieure.example>
+To: Erdal Hande <e.hande@lb-ingenieure.example>
+Subject: AW: Server Bielefeld =?utf-8?b?4oCTIFBlcmZvcm1hbmNl4oCRRWluYnLDvGNo?=
+ =?utf-8?q?e_beim_VPN=E2=80=91Tunnel?=
+In-Reply-To: <6e2e828ac0afb45e.c-kb-m-002939@lb-ingenieure.example>
+References: <3d547df866702db6.c-kb-m-002938@lb-ingenieure.example>
+ <6e2e828ac0afb45e.c-kb-m-002939@lb-ingenieure.example>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hallo Erdal,
+
+ich habe die QoS-Parameter auf dem Catalyst-Stack angepasst: DSCP AF41 f=C3=
+=BCr den VPN-Port 500/4500, Priorit=C3=A4tsqueue 3 mit 60 % Bandbreitenzuweis=
+ung. Gleichzeitig wurden die drei Remote-Sessions auf eine einzige reduziert =
+(5 Mbps bleibt erhalten). Nach dem Neustart der VPN-Instanz (IPsec-Service v2=
+.3.1) sank die durchschnittliche Latenz auf 180 ms, Durchsatz liegt jetzt bei=
+ 58 Mbit/s (Up/Down), Paketverlust < 0,5 %.
+
+Weitere Schritte:
+- Monitoring-Alarm f=C3=BCr CPU-> 85 % aktivieren (SNMP v2c, OID 1.3.6.1.4.1.=
+9.2.1)
+- Log-Retention-Policy auf 30 Tage erh=C3=B6hen (Syslog-Server 10.0.0.5)
+- Event-Log-Analyse bis 16.12.2025, um m=C3=B6gliche R=C3=BCckf=C3=A4lle zu i=
+dentifizieren.
+Bitte pr=C3=BCfe, ob die =C3=84nderungen auf deiner Seite stabil laufen und g=
+ib ein kurzes OK f=C3=BCr den finalen Roll-out.
+
+Gru=C3=9F
+Oliver
+
+-----Urspr=C3=BCngliche Nachricht-----
+Von: Erdal Hande <e.hande@lb-ingenieure.example>
+Gesendet: 18.12.2025 19:34
+
+> Hallo Oliver,
+>=20
+> die Messungen auf der Prozessleitanlage (PLC-Modul S7-1500, Firmware 4.2) z=
+eigen ebenfalls erh=C3=B6hte Latenzzeiten: 340 ms durchschnittlich, 12 % Pake=
+tverlust =C3=BCber den gleichen VPN-Tunnel. Die QoS-Policy im Layer-3-Switch =
+(Juniper EX4300) ist derzeit auf 50 % Priorit=C3=A4t f=C3=BCr Produktionsdate=
+n eingestellt (DSCP EF =3D 46). Zus=C3=A4tzlich laufen seit dem 07.12.2025 dr=
+ei Remote-Diagnose-Sessions (SSH, TCP-Port 22) von externen Dienstleistern, d=
+ie jeweils 5 Mbps beanspruchen.
+>=20
+> Empfohlene Ma=C3=9Fnahmen:
+> 1. Tempor=C3=A4re Reduktion der Remote-Sessions auf 1 Session bis zur Ursac=
+henkl=C3=A4rung.
+> 2. Anpassung der QoS-Klasse f=C3=BCr den VPN-Traffic auf DSCP AF41 =3D 34, =
+um Priorit=C3=A4t zu erh=C3=B6hen.
+> 3. Pr=C3=BCfung des Switch-Stack-Logs auf Buffer-Overflow-Events (vgl. JunO=
+S v19.4R3).
+> Bitte best=C3=A4tige, ob du die QoS-=C3=84nderungen umsetzen kannst, oder o=
+b wir gemeinsam einen Wartungs-Zeitfenster-Plan (z. B. 22.12.2025, 02:00-04:0=
+0 UTC) festlegen sollen.
+>=20
+> Viele Gr=C3=BC=C3=9Fe
+> Erdal

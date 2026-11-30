@@ -1,0 +1,118 @@
+{
+ "notice_id": "VPN-2024-001746",
+ "notice_uuid": "fa41cb97-f2d9-4c2f-ddb3-188216450001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "VOB/A"
+ },
+ "publication_date": "2024-04-09",
+ "dispatch_date": "2024-04-06",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-093",
+  "name": "Gemeinde Falkstadt",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Hauptstraße 69",
+   "postal_code": "65582",
+   "city": "Falkstadt",
+   "nuts": "DE71",
+   "country": "DEU"
+  },
+  "contact_point": "Bauamt, Sachgebiet Tiefbau",
+  "contact_name": "Irina Bloch",
+  "email": "i.bloch@falkstadt.example",
+  "phone": "+49 9440 555798",
+  "url": "https://www.falkstadt.example"
+ },
+ "procedure": {
+  "id": "fa41cb97-f2d9-4c2f-ddb3-188216452269",
+  "internal_id": "ZV24173",
+  "type": "oeff",
+  "type_label": "Öffentliche Ausschreibung",
+  "regime": "VOB/A",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Trockenbau Kita Falkstadt – Sonderausbau, Vg. 2024/183, Los K",
+  "description": "Einbau von abgehängten Decken mit integrierter Beleuchtung, 300 m², Bauzeit 3 Wochen.",
+  "nature": "works",
+  "main_cpv": {
+   "code": "45210000",
+   "label": "Bauleistungen im Hochbau"
+  },
+  "additional_cpv": [
+   {
+    "code": "45421000",
+    "label": "Bautischlerarbeiten"
+   }
+  ],
+  "estimated_value": {
+   "amount": 461000,
+   "currency": "EUR"
+  },
+  "place_of_performance": {
+   "town": "Falkstadt",
+   "postal_code": "65582",
+   "nuts": "DE71",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": {
+    "amount": 461000,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 100
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Falkstadt",
+    "postal_code": "65582",
+    "nuts": "DE71",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false
+  }
+ ],
+ "deadlines": {
+  "receipt_tenders": "2024-04-22T12:30",
+  "questions": "2024-04-16",
+  "tender_validity_days": 90
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/fa41cb97-f2d9-4c2f-ddb3-188216452269",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2024-001746",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

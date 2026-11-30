@@ -1,0 +1,151 @@
+{
+ "notice_id": "VPN-2023-003504",
+ "notice_uuid": "5f34b92f-49e4-406c-e8c5-4c4380e20001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "UVgO"
+ },
+ "publication_date": "2023-09-15",
+ "dispatch_date": "2023-09-12",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-002",
+  "name": "Stadt Hollensiek",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Feldweg 18",
+   "postal_code": "51578",
+   "city": "Hollensiek",
+   "nuts": "DEA2",
+   "country": "DEU"
+  },
+  "contact_point": "Zentrale Vergabestelle",
+  "contact_name": "Christopher Patberg",
+  "email": "christopher.patberg@hollensiek.example",
+  "phone": "+49 9569 580462",
+  "url": "https://www.hollensiek.example"
+ },
+ "procedure": {
+  "id": "5f34b92f-49e4-406c-e8c5-4c4380e294ae",
+  "internal_id": "VgSt-2023-040",
+  "type": "beschr-tw",
+  "type_label": "Beschränkte Ausschreibung mit Teilnahmewettbewerb",
+  "regime": "UVgO",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Bauoberleitung und örtliche Bauüberwachung Erschließung Birkenkamp, Hollensiek",
+  "description": "Gegenstand: Örtliche Bauüberwachung (LPH 8 gemäß Anlage 12 HOAI) einschließlich Dokumentation und Abrechnung. Leistungsumfang: LPH 8 (Objektüberwachung) einschließlich örtlicher Bauüberwachung. Geplanter Leistungsbeginn: 12/2023.",
+  "nature": "services",
+  "main_cpv": {
+   "code": "71520000",
+   "label": "Bauaufsicht"
+  },
+  "additional_cpv": [
+   {
+    "code": "71521000",
+    "label": "Baustellenüberwachung"
+   }
+  ],
+  "estimated_value": {
+   "amount": 68300,
+   "currency": "EUR"
+  },
+  "place_of_performance": {
+   "town": "Hollensiek",
+   "postal_code": "51578",
+   "nuts": "DEA2",
+   "country": "DEU"
+  },
+  "duration": {
+   "start": "2023-12-30",
+   "months": 48
+  }
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": {
+    "amount": 68300,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Honorar",
+     "weight": 60
+    },
+    {
+     "type": "quality",
+     "name": "Konzept zur Termin- und Kostensicherheit",
+     "weight": 10
+    },
+    {
+     "type": "quality",
+     "name": "Projektorganisation und Methodik der Auftragsdurchführung",
+     "weight": 30
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eintragung in das Berufs- oder Handelsregister bzw. Nachweis der Berufszulassung; Eigenerklärung zu Ausschlussgründen nach §§ 123, 124 GWB."
+    },
+    {
+     "type": "ef-stand",
+     "description": "Wirtschaftliche Leistungsfähigkeit: Umsatz mit vergleichbaren Leistungen (netto) im Durchschnitt der letzten drei abgeschlossenen Geschäftsjahre mindestens 250.000 €."
+    },
+    {
+     "type": "tp-abil",
+     "description": "Technische Leistungsfähigkeit: mindestens 2 vergleichbare Referenz(en) „Bauüberwachung Kanal-/Leitungsbau“ mit anrechenbaren Kosten von mindestens 4.000.000 €, einschließlich Objektüberwachung (LPH 8), deren Leistungen innerhalb der letzten 5 Jahre vor Ablauf der Bewerbungsfrist abgeschlossen wurden (Referenzblatt mit Ansprechpartner des Auftraggebers)."
+    },
+    {
+     "type": "tp-abil",
+     "description": "Projektleitung mit mindestens 20 Jahren Berufserfahrung im Bereich der Bauüberwachung im Tiefbau (Lebenslauf)."
+    },
+    {
+     "type": "tp-abil",
+     "description": "Projektleitung: Mitglied einer Ingenieurkammer als Beratende/r Ingenieur/in."
+    }
+   ],
+   "place_of_performance": {
+    "town": "Hollensiek",
+    "postal_code": "51578",
+    "nuts": "DEA2",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false,
+   "candidates": {
+    "min": 3,
+    "max": 5
+   }
+  }
+ ],
+ "deadlines": {
+  "receipt_requests": "2023-09-27T10:00",
+  "questions": "2023-09-15",
+  "tender_validity_days": 45
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/5f34b92f-49e4-406c-e8c5-4c4380e294ae",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2023-003504",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

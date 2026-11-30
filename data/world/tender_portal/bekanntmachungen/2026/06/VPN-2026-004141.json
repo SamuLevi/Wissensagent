@@ -1,0 +1,112 @@
+{
+ "notice_id": "VPN-2026-004141",
+ "notice_uuid": "c3af6574-4a7a-4ff7-fc26-05c41aef0001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "UVgO"
+ },
+ "publication_date": "2026-06-09",
+ "dispatch_date": "2026-06-08",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-108",
+  "name": "Stadt Frieberg",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Bahnhofstraße 22",
+   "postal_code": "44357",
+   "city": "Frieberg",
+   "nuts": "DEA5",
+   "country": "DEU"
+  },
+  "contact_point": "Bauamt, Sachgebiet Tiefbau",
+  "contact_name": "Eckehard Schüler",
+  "email": "e.schueler@frieberg.example",
+  "phone": "+49 3318 795545",
+  "url": "https://www.frieberg.example"
+ },
+ "procedure": {
+  "id": "c3af6574-4a7a-4ff7-fc26-05c41aef81ac",
+  "internal_id": "VgSt-2026-032",
+  "type": "oeff",
+  "type_label": "Öffentliche Ausschreibung",
+  "regime": "UVgO",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Ausschreibung 2026-M-006 – Hygieneartikel, Los 1 – Feuerwehrzentrale – Frieberg",
+  "description": "Lieferung von Handschuhen, Desinfektionsmitteln und Toilettenpapier für die Feuerwehrzentrale in Frieberg für das Jahr 2026.",
+  "nature": "supplies",
+  "main_cpv": {
+   "code": "30192000",
+   "label": "Büroartikel"
+  },
+  "additional_cpv": [],
+  "estimated_value": null,
+  "place_of_performance": {
+   "town": "Frieberg",
+   "postal_code": "44357",
+   "nuts": "DEA5",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": null,
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 70
+    },
+    {
+     "type": "quality",
+     "name": "Qualifikation des eingesetzten Personals",
+     "weight": 30
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Frieberg",
+    "postal_code": "44357",
+    "nuts": "DEA5",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false
+  }
+ ],
+ "deadlines": {
+  "receipt_tenders": "2026-07-07T11:00",
+  "questions": "2026-06-26",
+  "tender_validity_days": 90
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/c3af6574-4a7a-4ff7-fc26-05c41aef81ac",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2026-004141",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

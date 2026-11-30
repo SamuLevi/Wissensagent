@@ -1,0 +1,131 @@
+{
+ "notice_id": "VPN-2025-006264",
+ "notice_uuid": "c46ac889-cdee-4486-84e1-e7e0a0590001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "16",
+ "legal_basis": {
+  "code": "32014L0024",
+  "national": "VgV"
+ },
+ "publication_date": "2025-11-19",
+ "dispatch_date": "2025-11-16",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-110",
+  "name": "Stadt Woltsen",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Am Wasserwerk 88a",
+   "postal_code": "06774",
+   "city": "Woltsen",
+   "nuts": "DEE0",
+   "country": "DEU"
+  },
+  "contact_point": "Zentrale Vergabestelle",
+  "contact_name": "Notburga Scheel",
+  "email": "n.scheel@woltsen.example",
+  "phone": "+49 7238 148863",
+  "url": "https://www.woltsen.example"
+ },
+ "procedure": {
+  "id": "c46ac889-cdee-4486-84e1-e7e0a05959a9",
+  "internal_id": "ZV25141",
+  "type": "neg-w-call",
+  "type_label": "Verhandlungsverfahren mit Teilnahmewettbewerb",
+  "regime": "VgV",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "HOAI-Leistung 350 – Radweg-Konzept für Nebenstraßen Woltsen (Vg-Nr. 2025-13)",
+  "description": "Konzeption von Radweg-Anpassungen für 5 Nebenstraßen, inklusive Vorentwurf, Kosten- und Finanzierungsplan, Dauer 8 Wochen.",
+  "nature": "services",
+  "main_cpv": {
+   "code": "71311200",
+   "label": "Beratung im Verkehrswesen"
+  },
+  "additional_cpv": [
+   {
+    "code": "71311000",
+    "label": "Beratung im Bereich Tiefbau"
+   },
+   {
+    "code": "71311210",
+    "label": "Beratung im Straßenbau"
+   }
+  ],
+  "estimated_value": {
+   "amount": 378000,
+   "currency": "EUR"
+  },
+  "place_of_performance": {
+   "town": "Woltsen",
+   "postal_code": "06774",
+   "nuts": "DEE0",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": {
+    "amount": 378000,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 50
+    },
+    {
+     "type": "quality",
+     "name": "Nachhaltigkeit",
+     "weight": 50
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Woltsen",
+    "postal_code": "06774",
+    "nuts": "DEE0",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false,
+   "candidates": {
+    "min": 3,
+    "max": 5
+   }
+  }
+ ],
+ "deadlines": {
+  "receipt_requests": "2025-12-29T12:00",
+  "questions": "2025-12-22",
+  "tender_validity_days": 90
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/c46ac889-cdee-4486-84e1-e7e0a05959a9",
+  "languages": [
+   "DEU"
+  ],
+  "form": "elektronisch über die Vergabeplattform"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2025-006264",
+  "restricted": false
+ },
+ "review": {
+  "body": "Vergabekammer des Landes Sachsen-Anhalt, Halle (Saale)"
+ }
+}

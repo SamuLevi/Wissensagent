@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2024-000141",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "E4",
+ "publication_date": "2024-01-08",
+ "language": "DEU",
+ "related_notice": "VPN-2023-004477",
+ "buyer": {
+  "org_id": "ORG-M-128",
+  "name": "Stadt Korshof",
+  "email": "c.pohl@korshof.example"
+ },
+ "procedure": {
+  "id": "c5231126-0e03-4332-e5a5-77df4f58faaa",
+  "internal_id": "WV-2023-237",
+  "type": "verh-tw",
+  "type_label": "Verhandlungsvergabe mit Teilnahmewettbewerb"
+ },
+ "contract": {
+  "title": "Neubau Trinkwasserbehälter Korshof (800 m³)",
+  "main_cpv": {
+   "code": "71322000",
+   "label": "Planung von Ingenieurbauwerken (Tiefbau)"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2023-12-26",
+  "tenders_received": 2,
+  "winner": {
+   "org_id": "ORG-CC-10",
+   "name": "Bauer Kühn Partner Ingenieure",
+   "city": "Hammdorf",
+   "sme": true
+  },
+  "contract_value": {
+   "amount": 129000,
+   "currency": "EUR"
+  }
+ }
+}

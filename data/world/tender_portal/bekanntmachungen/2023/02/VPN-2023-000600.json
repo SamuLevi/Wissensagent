@@ -1,0 +1,118 @@
+{
+ "notice_id": "VPN-2023-000600",
+ "notice_uuid": "40537e52-8f08-4c78-9878-1875263a0001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "UVgO"
+ },
+ "publication_date": "2023-02-24",
+ "dispatch_date": "2023-02-21",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-U-109",
+  "name": "Gemeindewerke Kettkamp AöR",
+  "legal_type": "pub-undert",
+  "activity": "env",
+  "address": {
+   "street": "Lindenallee 28a",
+   "postal_code": "31867",
+   "city": "Kettkamp",
+   "nuts": "DE92",
+   "country": "DEU"
+  },
+  "contact_point": "Einkauf",
+  "contact_name": "Irmtraud Söding",
+  "email": "irmtraud.soeding@gemeindewerke-kettkamp-aoer.example",
+  "phone": "+49 7949 779032",
+  "url": "https://www.gemeindewerke-kettkamp-aoer.example"
+ },
+ "procedure": {
+  "id": "40537e52-8f08-4c78-9878-1875263ae934",
+  "internal_id": "WV-2023-69",
+  "type": "oeff",
+  "type_label": "Öffentliche Ausschreibung",
+  "regime": "UVgO",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Ausschreibung 2024/005 – Lieferung Streusalz für Sonderbereiche Kettkamp",
+  "description": "Lieferung von 50 t Streusalz für Schulen, Kindergärten und Krankenhäuser in Kettkamp im Zeitraum 01.11.–31.03. 2023.",
+  "nature": "supplies",
+  "main_cpv": {
+   "code": "34927100",
+   "label": "Streusalz"
+  },
+  "additional_cpv": [],
+  "estimated_value": {
+   "amount": 46500,
+   "currency": "EUR"
+  },
+  "place_of_performance": {
+   "town": "Kettkamp",
+   "postal_code": "31867",
+   "nuts": "DE92",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": {
+    "amount": 46500,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 70
+    },
+    {
+     "type": "quality",
+     "name": "Lieferzeit und Service",
+     "weight": 30
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Kettkamp",
+    "postal_code": "31867",
+    "nuts": "DE92",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false
+  }
+ ],
+ "deadlines": {
+  "receipt_tenders": "2023-03-24T10:30",
+  "questions": "2023-03-17",
+  "tender_validity_days": 45
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/40537e52-8f08-4c78-9878-1875263ae934",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2023-000600",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

@@ -1,0 +1,128 @@
+{
+ "notice_id": "VPN-2026-006198",
+ "notice_uuid": "5afa030e-71cf-435f-a0f4-cb5472b20001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "UVgO"
+ },
+ "publication_date": "2026-08-31",
+ "dispatch_date": "2026-08-30",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-137",
+  "name": "Stadt Wilhof",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Hafenstraße 74",
+   "postal_code": "03096",
+   "city": "Wilhof",
+   "nuts": "DE40",
+   "country": "DEU"
+  },
+  "contact_point": "Zentrale Vergabestelle",
+  "contact_name": "Mechthild Mans",
+  "email": "mechthild.mans@wilhof.example",
+  "phone": "+49 5137 342885",
+  "url": "https://www.wilhof.example"
+ },
+ "procedure": {
+  "id": "5afa030e-71cf-435f-a0f4-cb5472b218a9",
+  "internal_id": "V 48/2026",
+  "type": "beschr-tw",
+  "type_label": "Beschränkte Ausschreibung mit Teilnahmewettbewerb",
+  "regime": "UVgO",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Los 2 – Büroeinrichtungs-Komplettpaket, Verwaltungszentrum Wilhof (Vg.-Nr. 2026/034)",
+  "description": "Komplette Möblierung von 12 Büroräumen, inkl. Schreibtische, Konferenztische und Aufbewahrung, Auslieferung Q4 2026.",
+  "nature": "supplies",
+  "main_cpv": {
+   "code": "39160000",
+   "label": "Schulmöbel"
+  },
+  "additional_cpv": [
+   {
+    "code": "39130000",
+    "label": "Büromöbel"
+   }
+  ],
+  "estimated_value": {
+   "amount": 23100,
+   "currency": "EUR"
+  },
+  "place_of_performance": {
+   "town": "Wilhof",
+   "postal_code": "03096",
+   "nuts": "DE40",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": {
+    "amount": 23100,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 80
+    },
+    {
+     "type": "quality",
+     "name": "Qualifikation des eingesetzten Personals",
+     "weight": 20
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Wilhof",
+    "postal_code": "03096",
+    "nuts": "DE40",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false,
+   "candidates": {
+    "min": 3,
+    "max": 4
+   }
+  }
+ ],
+ "deadlines": {
+  "receipt_requests": "2026-09-23T11:00",
+  "questions": "2026-09-15",
+  "tender_validity_days": 60
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/5afa030e-71cf-435f-a0f4-cb5472b218a9",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2026-006198",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ },
+ "additional_information": "Es gelten die vergaberechtlichen Vorschriften in der Fassung des Vergabebeschleunigungsgesetzes (in Kraft seit 01.07.2026). Zur Eignung sind zunächst Eigenerklärungen vorzulegen; Nachweise werden nur von dem Bieter angefordert, der für den Zuschlag vorgesehen ist."
+}

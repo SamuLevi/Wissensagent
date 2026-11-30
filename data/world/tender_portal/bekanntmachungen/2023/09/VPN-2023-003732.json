@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2023-003732",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "E4",
+ "publication_date": "2023-09-28",
+ "language": "DEU",
+ "related_notice": "VPN-2023-002448",
+ "buyer": {
+  "org_id": "ORG-M-029",
+  "name": "Gemeinde Borrode",
+  "email": "h.bender@borrode.example"
+ },
+ "procedure": {
+  "id": "5a62e312-c52e-4caa-e7ee-5e8b1afeb427",
+  "internal_id": "ZV23143",
+  "type": "oeff",
+  "type_label": "Öffentliche Ausschreibung"
+ },
+ "contract": {
+  "title": "Auftrag 2023-179 – Rohbau Feuerwehrgerätehaus Borrode – Stahlkonstruktion",
+  "main_cpv": {
+   "code": "45210000",
+   "label": "Bauleistungen im Hochbau"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2023-09-20",
+  "tenders_received": 10,
+  "winner": {
+   "org_id": "ORG-C_OPS-F-T204",
+   "name": "Lüdeke Bau GmbH",
+   "city": "Borrode",
+   "sme": true
+  },
+  "contract_value": {
+   "amount": 142000,
+   "currency": "EUR"
+  }
+ }
+}

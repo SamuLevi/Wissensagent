@@ -1,0 +1,54 @@
+Message-ID: <bf5cddf9623f61e8.c-kb-m-002950@lb-ingenieure.example>
+Date: Wed, 20 Dec 2023 08:24:00 +0100
+From: Oliver Winter <o.winter@lb-ingenieure.example>
+To: Hanns Boucsein <h.boucsein@lb-ingenieure.example>
+Subject: AW: Server Bielefeld langsam / VPN
+In-Reply-To: <bc28f89127ae0230.c-kb-m-002949@lb-ingenieure.example>
+References: <85090a299d0763de.c-kb-m-002948@lb-ingenieure.example>
+ <bc28f89127ae0230.c-kb-m-002949@lb-ingenieure.example>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hallo Hanns,
+
+ich habe den Disk-Benchmark durchgef=C3=BChrt (fio --name=3Dtest --rw=3Dreadw=
+rite --bs=3D4k --size=3D1G --numjobs=3D4). Ergebnis:
+
+- IOPS read: 140 (Soll 300)
+- IOPS write: 115 (Soll 300)
+- Durchsatz read: 560 KB/s
+- Durchsatz write: 460 KB/s
+
+Das liegt deutlich unter den Vorgaben (IEC 60027-2). Wir ben=C3=B6tigen entwe=
+der schnellere SSDs (NVMe PCIe 3.0 x4) oder eine RAID-5-Konfiguration, um die=
+ IOPS-Ziele zu erreichen. Auf der VPN-Seite habe ich das Cipher-Set auf AES-2=
+56-GCM =C3=BCberpr=C3=BCft =E2=80=93 beide Endpunkte nutzen identisch.
+
+Empfehlung: Hardware-Upgrade der Speicher-Subsysteme (mind. 2 TB NVMe, RAID-1=
+0) und erneute Belastungs-Tests. Bitte pr=C3=BCfe das Budget und gib mir R=C3=
+=BCckmeldung.
+
+Beste Gr=C3=BC=C3=9Fe
+
+-----Urspr=C3=BCngliche Nachricht-----
+Von: Hanns Boucsein <h.boucsein@lb-ingenieure.example>
+Gesendet: 13.12.2023 14:04
+
+> Hey Oliver,
+>=20
+> ```log
+> 2023-12-11 09:14:23 INFO  VPN tunnel established (MTU=3D1500)
+> 2023-12-11 09:16:02 WARN  Packet loss detected: 12%
+> 2023-12-11 09:18:45 DEBUG MTU negotiation failed, fallback to 1400
+> 2023-12-11 09:20:10 INFO  New MTU set to 1400
+> ```
+>=20
+> Ich habe den MTU bereits auf 1400 Byte angepasst (siehe Log-Auszug). Die La=
+tenz sank auf 112 ms, aber die CPU-Last bleibt bei ~90 %. Eventuell gibt es e=
+in Bottleneck bei der Disk-I/O (IOPS-Rate 150 vs. 300 Soll). K=C3=B6nntest du=
+ einen Disk-Benchmark (fio) starten und mir die Ergebnisse schicken? Au=C3=9F=
+erdem, k=C3=B6nntest du pr=C3=BCfen, ob das VPN-Profil auf dem Client-Ende di=
+eselben Cipher-Suiten verwendet?
+>=20
+> Danke und Gru=C3=9F

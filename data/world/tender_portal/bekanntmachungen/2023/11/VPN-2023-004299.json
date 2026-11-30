@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2023-004299",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "29",
+ "publication_date": "2023-11-06",
+ "language": "DEU",
+ "related_notice": "VPN-2023-003055",
+ "buyer": {
+  "org_id": "ORG-M-140",
+  "name": "Gemeinde Fellmünde",
+  "email": "diethelm.heinz@fellmuende.example"
+ },
+ "procedure": {
+  "id": "8b2d0c8b-a196-46fe-cf46-7d5bd0cd1b89",
+  "internal_id": "2023/027-V",
+  "type": "neg-w-call",
+  "type_label": "Verhandlungsverfahren mit Teilnahmewettbewerb"
+ },
+ "contract": {
+  "title": "Los 4 – Gebäudereinigung Rathaus Fellmünde – Vg-2023-133",
+  "main_cpv": {
+   "code": "90911200",
+   "label": "Gebäudereinigung"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2023-10-14",
+  "tenders_received": 9,
+  "winner": {
+   "org_id": "ORG-C_OPS-F-T239",
+   "name": "Voigt Gebäudeservice AG",
+   "city": "Fellmünde",
+   "sme": true
+  },
+  "contract_value": {
+   "amount": 1740000,
+   "currency": "EUR"
+  }
+ }
+}

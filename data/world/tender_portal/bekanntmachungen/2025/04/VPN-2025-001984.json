@@ -1,0 +1,118 @@
+{
+ "notice_id": "VPN-2025-001984",
+ "notice_uuid": "e3b687ee-1865-4574-8c4b-5056bb900001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "VOB/A"
+ },
+ "publication_date": "2025-04-11",
+ "dispatch_date": "2025-04-08",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-074",
+  "name": "Stadt Oldensen",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Borsigstraße 58",
+   "postal_code": "27419",
+   "city": "Oldensen",
+   "nuts": "DE93",
+   "country": "DEU"
+  },
+  "contact_point": "Bauamt, Sachgebiet Tiefbau",
+  "contact_name": "Cilli Eimer",
+  "email": "cilli.eimer@oldensen.example",
+  "phone": "+49 7701 388735",
+  "url": "https://www.oldensen.example"
+ },
+ "procedure": {
+  "id": "e3b687ee-1865-4574-8c4b-5056bb903dd3",
+  "internal_id": "V 58/2025",
+  "type": "oeff",
+  "type_label": "Öffentliche Ausschreibung",
+  "regime": "VOB/A",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Kita Oldensen – Trockenbauarbeiten, Vg. 2025/027, Los A",
+  "description": "Innenausbau der Kindertagesstätte, inklusive Trennwände, Deckenabhängungen und Schallschutz, Gesamtfläche 1 200 m², Ausführungszeit 6 Wochen.",
+  "nature": "works",
+  "main_cpv": {
+   "code": "45210000",
+   "label": "Bauleistungen im Hochbau"
+  },
+  "additional_cpv": [
+   {
+    "code": "45421000",
+    "label": "Bautischlerarbeiten"
+   }
+  ],
+  "estimated_value": {
+   "amount": 360000,
+   "currency": "EUR"
+  },
+  "place_of_performance": {
+   "town": "Oldensen",
+   "postal_code": "27419",
+   "nuts": "DE93",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": {
+    "amount": 360000,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 100
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Oldensen",
+    "postal_code": "27419",
+    "nuts": "DE93",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false
+  }
+ ],
+ "deadlines": {
+  "receipt_tenders": "2025-04-23T12:00",
+  "questions": "2025-04-11",
+  "tender_validity_days": 30
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/e3b687ee-1865-4574-8c4b-5056bb903dd3",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2025-001984",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

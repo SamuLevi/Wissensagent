@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2024-002107",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "E4",
+ "publication_date": "2024-04-29",
+ "language": "DEU",
+ "related_notice": "VPN-2024-000510",
+ "buyer": {
+  "org_id": "ORG-U-116",
+  "name": "Gemeindewerke Renlage AöR",
+  "email": "swantje.schuster@gemeindewerke-renlage-aoer.example"
+ },
+ "procedure": {
+  "id": "d6264d23-2984-46eb-f453-d879f6b37c04",
+  "internal_id": "Az. 60-022/2024",
+  "type": "verh-tw",
+  "type_label": "Verhandlungsvergabe mit Teilnahmewettbewerb"
+ },
+ "contract": {
+  "title": "Bodengutachten – Auftrags-Nr. 2024/10 – Parkanlage Renlage",
+  "main_cpv": {
+   "code": "71351000",
+   "label": "Geologische Dienstleistungen"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2024-04-07",
+  "tenders_received": 7,
+  "winner": {
+   "org_id": "ORG-C_OPS-F-T407",
+   "name": "Rüter Handel und Service GmbH",
+   "city": "Renlage",
+   "sme": true
+  },
+  "contract_value": {
+   "amount": 96200,
+   "currency": "EUR"
+  }
+ }
+}

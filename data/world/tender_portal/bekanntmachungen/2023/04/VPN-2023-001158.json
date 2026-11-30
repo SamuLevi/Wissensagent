@@ -1,0 +1,123 @@
+{
+ "notice_id": "VPN-2023-001158",
+ "notice_uuid": "43ab9e0f-8de8-4eb0-b50e-b908b2650001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "16",
+ "legal_basis": {
+  "code": "32014L0024",
+  "national": "VgV"
+ },
+ "publication_date": "2023-04-12",
+ "dispatch_date": "2023-04-11",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-V-105",
+  "name": "Trink- und Abwasserverband Tiesen",
+  "legal_type": "pub-undert",
+  "activity": "env",
+  "address": {
+   "street": "Kanalstraße 65",
+   "postal_code": "39217",
+   "city": "Tiesen",
+   "nuts": "DEE0",
+   "country": "DEU"
+  },
+  "contact_point": "Betriebsleiter/in",
+  "contact_name": "Agnieszka Benthin",
+  "email": "a.benthin@trink--und-abwasserverband-tiesen.example",
+  "phone": "+49 2255 548580",
+  "url": "https://www.trink--und-abwasserverband-tiesen.example"
+ },
+ "procedure": {
+  "id": "43ab9e0f-8de8-4eb0-b50e-b908b26556f0",
+  "internal_id": "VgSt-2023-032",
+  "type": "open",
+  "type_label": "Offenes Verfahren",
+  "regime": "VgV",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Vg-Nr. 2024/21 – Los 4: Funkwasserzähler – Rückbau, Altbereich Tiesen",
+  "description": "Rückbau von 60 analogen Zählern und Installation von Funkzählern, Projektlaufzeit 9 Monate ab 01.04.2023.",
+  "nature": "supplies",
+  "main_cpv": {
+   "code": "38421100",
+   "label": "Wasserzähler"
+  },
+  "additional_cpv": [
+   {
+    "code": "42131000",
+    "label": "Hähne, Ventile und ähnliche Armaturen"
+   }
+  ],
+  "estimated_value": {
+   "amount": 252000,
+   "currency": "EUR"
+  },
+  "place_of_performance": {
+   "town": "Tiesen",
+   "postal_code": "39217",
+   "nuts": "DEE0",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": {
+    "amount": 252000,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 60
+    },
+    {
+     "type": "quality",
+     "name": "Qualität des Konzepts",
+     "weight": 40
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Tiesen",
+    "postal_code": "39217",
+    "nuts": "DEE0",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false
+  }
+ ],
+ "deadlines": {
+  "receipt_tenders": "2023-05-22T12:30",
+  "questions": "2023-05-12",
+  "tender_validity_days": 90
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/43ab9e0f-8de8-4eb0-b50e-b908b26556f0",
+  "languages": [
+   "DEU"
+  ],
+  "form": "elektronisch über die Vergabeplattform"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2023-001158",
+  "restricted": false
+ },
+ "review": {
+  "body": "Vergabekammer des Landes Sachsen-Anhalt, Halle (Saale)"
+ }
+}

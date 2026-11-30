@@ -1,0 +1,107 @@
+{
+ "notice_id": "VPN-2026-001764",
+ "notice_uuid": "e1a66493-2baa-4fff-a97a-3901bce50001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "UVgO"
+ },
+ "publication_date": "2026-03-13",
+ "dispatch_date": "2026-03-12",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-108",
+  "name": "Stadt Frieberg",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Bahnhofstraße 22",
+   "postal_code": "44357",
+   "city": "Frieberg",
+   "nuts": "DEA5",
+   "country": "DEU"
+  },
+  "contact_point": "Bauamt, Sachgebiet Tiefbau",
+  "contact_name": "Eckehard Schüler",
+  "email": "e.schueler@frieberg.example",
+  "phone": "+49 3318 795545",
+  "url": "https://www.frieberg.example"
+ },
+ "procedure": {
+  "id": "e1a66493-2baa-4fff-a97a-3901bce578f4",
+  "internal_id": "VgSt-2026-233",
+  "type": "oeff",
+  "type_label": "Öffentliche Ausschreibung",
+  "regime": "UVgO",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Los 3 – Verkehrsgutachten für Bypass-Projekt 2026 – Frieberg",
+  "description": "Analyse der verkehrstechnischen Auswirkungen des geplanten Bypass-Projekts, Ergebnisbericht innerhalb von 120 Kalendertagen nach Auftragsbeginn.",
+  "nature": "services",
+  "main_cpv": {
+   "code": "71311200",
+   "label": "Beratung im Verkehrswesen"
+  },
+  "additional_cpv": [],
+  "estimated_value": null,
+  "place_of_performance": {
+   "town": "Frieberg",
+   "postal_code": "44357",
+   "nuts": "DEA5",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": null,
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 100
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Frieberg",
+    "postal_code": "44357",
+    "nuts": "DEA5",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false
+  }
+ ],
+ "deadlines": {
+  "receipt_tenders": "2026-04-07T12:30",
+  "questions": "2026-03-27",
+  "tender_validity_days": 60
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/e1a66493-2baa-4fff-a97a-3901bce578f4",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2026-001764",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

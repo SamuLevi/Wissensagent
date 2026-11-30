@@ -1,0 +1,123 @@
+{
+ "notice_id": "VPN-2025-006278",
+ "notice_uuid": "51ef0832-9590-4824-90d8-6beb7e1d0001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "UVgO"
+ },
+ "publication_date": "2025-11-20",
+ "dispatch_date": "2025-11-18",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-U-082",
+  "name": "Gemeindewerke Elsrode AöR",
+  "legal_type": "pub-undert",
+  "activity": "water",
+  "address": {
+   "street": "Marktplatz 60b",
+   "postal_code": "49843",
+   "city": "Elsrode",
+   "nuts": "DE94",
+   "country": "DEU"
+  },
+  "contact_point": "Einkauf",
+  "contact_name": "Pius Werner",
+  "email": "pius.werner@gemeindewerke-elsrode-aoer.example",
+  "phone": "+49 8084 858170",
+  "url": "https://www.gemeindewerke-elsrode-aoer.example"
+ },
+ "procedure": {
+  "id": "51ef0832-9590-4824-90d8-6beb7e1d340f",
+  "internal_id": "Az. 60-235/2025",
+  "type": "oeff",
+  "type_label": "Öffentliche Ausschreibung",
+  "regime": "UVgO",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Vg-Nr. 2025/19 – Los 3: Hydranten – Modernisierung, Südstraße Elsrode",
+  "description": "Erneuerung von 25 veralteten Hydranten inkl. Anschluss an Leitstellen, Ausführungszeitraum Juli–September 2025.",
+  "nature": "supplies",
+  "main_cpv": {
+   "code": "38421100",
+   "label": "Wasserzähler"
+  },
+  "additional_cpv": [
+   {
+    "code": "44163000",
+    "label": "Rohre und Zubehör"
+   }
+  ],
+  "estimated_value": {
+   "amount": 372000,
+   "currency": "EUR"
+  },
+  "place_of_performance": {
+   "town": "Elsrode",
+   "postal_code": "49843",
+   "nuts": "DE94",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": {
+    "amount": 372000,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 50
+    },
+    {
+     "type": "quality",
+     "name": "Qualität des Konzepts",
+     "weight": 50
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Elsrode",
+    "postal_code": "49843",
+    "nuts": "DE94",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false
+  }
+ ],
+ "deadlines": {
+  "receipt_tenders": "2025-12-08T11:00",
+  "questions": "2025-11-28",
+  "tender_validity_days": 45
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/51ef0832-9590-4824-90d8-6beb7e1d340f",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2025-006278",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

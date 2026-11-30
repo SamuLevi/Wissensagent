@@ -1,0 +1,49 @@
+Message-ID: <a20e9302272853db.c-kb-m-002926@lb-ingenieure.example>
+Date: Fri, 24 Nov 2023 20:53:00 +0100
+From: Oliver Winter <o.winter@lb-ingenieure.example>
+To: Erdal Hande <e.hande@lb-ingenieure.example>
+Subject: AW: Server Bielefeld langsam / VPN
+In-Reply-To: <38801be715ffed51.c-kb-m-002925@lb-ingenieure.example>
+References: <897c16f654837fcd.c-kb-m-002924@lb-ingenieure.example>
+ <38801be715ffed51.c-kb-m-002925@lb-ingenieure.example>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hallo Erdal,
+
+ich habe den MTU-Test durchgef=C3=BChrt und den Wert auf 1500 Byte angepasst.=
+ Ergebnis:
+- Durchsatz steigt auf 18 Mbit/s
+- Latenz sinkt auf 190 ms
+- CPU-Spitze bei 82 % (kurzzeitig, w=C3=A4hrend Rekonstruktion)
+
+Der Load-Balancer ist jetzt aktiv; die Verteilung erfolgt zu 60 % auf Server =
+A und zu 40 % auf Server B (gem=C3=A4=C3=9F Gewichtung 3:2). Das verbessert d=
+ie Gesamtperformance, jedoch bleibt die CPU-Grenze =C3=BCberschritten. Wir so=
+llten pr=C3=BCfen, ob ein zus=C3=A4tzlicher Kern (2 GHz, 4 Cores, IEC 60027) =
+hinzugef=C3=BCgt werden kann.
+
+Beste Gr=C3=BC=C3=9Fe
+
+-----Urspr=C3=BCngliche Nachricht-----
+Von: Erdal Hande <e.hande@lb-ingenieure.example>
+Gesendet: 24.11.2023 19:12
+
+> Hi Oliver,
+>=20
+> danke f=C3=BCr die Aufstellung. Ich habe die VPN-Parameter auf dem Bielefel=
+der Router =C3=BCberpr=C3=BCft:
+> - Verschl=C3=BCsselungsalgorithmus: AES-256-CBC, korrekt
+> - Schl=C3=BCsselgr=C3=B6=C3=9Fe: 2048 Bit DH, aktiv
+> - MTU: 1400 Byte (empfohlen f=C3=BCr IPSec)
+>=20
+> Zus=C3=A4tzlich habe ich den Datenbank-Cache auf 8 GB erh=C3=B6ht, was die =
+RAM-Auslastung von 68 % auf 55 % gesenkt hat. Die Latenz bleibt jedoch bei ca=
+. 300 ms, was auf Paketfragmentierung hindeutet. Ich schlage vor, den MTU-Wer=
+t auf 1500 Byte zu testen und den VPN-Server-Load-Balancer zu aktivieren (Rou=
+nd-Robin, RFC 2782).
+>=20
+> Lass mich wissen, ob du weitere Messungen ben=C3=B6tigst.
+>=20
+> Gru=C3=9F

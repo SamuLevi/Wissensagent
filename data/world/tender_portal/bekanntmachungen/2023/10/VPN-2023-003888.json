@@ -1,0 +1,123 @@
+{
+ "notice_id": "VPN-2023-003888",
+ "notice_uuid": "5dd7602a-e0ab-42d2-cee2-13f0c3280001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "UVgO"
+ },
+ "publication_date": "2023-10-10",
+ "dispatch_date": "2023-10-07",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-029",
+  "name": "Gemeinde Borrode",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Brunnenweg 51a",
+   "postal_code": "57629",
+   "city": "Borrode",
+   "nuts": "DEA5",
+   "country": "DEU"
+  },
+  "contact_point": "Zentrale Vergabestelle",
+  "contact_name": "Hella Bender",
+  "email": "h.bender@borrode.example",
+  "phone": "+49 3705 322847",
+  "url": "https://www.borrode.example"
+ },
+ "procedure": {
+  "id": "5dd7602a-e0ab-42d2-cee2-13f0c32829fb",
+  "internal_id": "ZV23028",
+  "type": "oeff",
+  "type_label": "Öffentliche Ausschreibung",
+  "regime": "UVgO",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Vergabe 2023/077 – Toner, Los 1 – Bauamt – Borrode",
+  "description": "Versorgung des Bauamts in Borrode mit Tonerkartuschen für alle Büro- und Feld-Drucker für das Jahr 2023.",
+  "nature": "supplies",
+  "main_cpv": {
+   "code": "30192000",
+   "label": "Büroartikel"
+  },
+  "additional_cpv": [
+   {
+    "code": "30197630",
+    "label": "Druckpapier"
+   }
+  ],
+  "estimated_value": {
+   "amount": 13500,
+   "currency": "EUR"
+  },
+  "place_of_performance": {
+   "town": "Borrode",
+   "postal_code": "57629",
+   "nuts": "DEA5",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": {
+    "amount": 13500,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 50
+    },
+    {
+     "type": "quality",
+     "name": "Qualifikation des eingesetzten Personals",
+     "weight": 50
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Borrode",
+    "postal_code": "57629",
+    "nuts": "DEA5",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false
+  }
+ ],
+ "deadlines": {
+  "receipt_tenders": "2023-11-01T11:00",
+  "questions": "2023-10-26",
+  "tender_validity_days": 30
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/5dd7602a-e0ab-42d2-cee2-13f0c32829fb",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2023-003888",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

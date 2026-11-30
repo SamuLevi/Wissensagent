@@ -1,0 +1,117 @@
+{
+ "notice_id": "VPN-2024-005908",
+ "notice_uuid": "6a842d5e-755d-4fa3-974a-02bcd6500001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "UVgO"
+ },
+ "publication_date": "2024-11-27",
+ "dispatch_date": "2024-11-24",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-V-140",
+  "name": "Wasserverband Fellmünde",
+  "legal_type": "pub-undert",
+  "activity": "env",
+  "address": {
+   "street": "Otto-Hahn-Straße 74",
+   "postal_code": "38667",
+   "city": "Fellmünde",
+   "nuts": "DE91",
+   "country": "DEU"
+  },
+  "contact_point": "Betriebsleiter/in",
+  "contact_name": "Gesa Flantz",
+  "email": "gesa.flantz@wasserverband-fellmuende.example",
+  "phone": "+49 6734 826550",
+  "url": "https://www.wasserverband-fellmuende.example"
+ },
+ "procedure": {
+  "id": "6a842d5e-755d-4fa3-974a-02bcd650ff78",
+  "internal_id": "ZV24013",
+  "type": "oeff",
+  "type_label": "Öffentliche Ausschreibung",
+  "regime": "UVgO",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Rahmenvertrag 2024/012 – Pumpeninstandsetzung, Südviertel Fellmünde",
+  "description": "Jährliche Inspektion und Reparatur von bis zu 22 Pumpenanlagen, Leistungsumfang nach Technischer Richtlinie.",
+  "nature": "supplies",
+  "main_cpv": {
+   "code": "42122000",
+   "label": "Pumpen"
+  },
+  "additional_cpv": [
+   {
+    "code": "42122130",
+    "label": "Wasserpumpen"
+   }
+  ],
+  "estimated_value": null,
+  "place_of_performance": {
+   "town": "Fellmünde",
+   "postal_code": "38667",
+   "nuts": "DE91",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": null,
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 70
+    },
+    {
+     "type": "quality",
+     "name": "Lieferzeit und Service",
+     "weight": 30
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Fellmünde",
+    "postal_code": "38667",
+    "nuts": "DE91",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false
+  }
+ ],
+ "deadlines": {
+  "receipt_tenders": "2024-12-16T10:00",
+  "questions": "2024-12-10",
+  "tender_validity_days": 45
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/6a842d5e-755d-4fa3-974a-02bcd650ff78",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2024-005908",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

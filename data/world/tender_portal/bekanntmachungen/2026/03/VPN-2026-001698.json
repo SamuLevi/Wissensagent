@@ -1,0 +1,117 @@
+{
+ "notice_id": "VPN-2026-001698",
+ "notice_uuid": "a9a11194-cff3-4c8a-fb30-9400ceba0001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "UVgO"
+ },
+ "publication_date": "2026-03-11",
+ "dispatch_date": "2026-03-10",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-032",
+  "name": "Stadt Brunhorst",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Schulstraße 41a",
+   "postal_code": "35398",
+   "city": "Brunhorst",
+   "nuts": "DE72",
+   "country": "DEU"
+  },
+  "contact_point": "Zentrale Vergabestelle",
+  "contact_name": "Lothar Hofmann",
+  "email": "l.hofmann@brunhorst.example",
+  "phone": "+49 9376 228898",
+  "url": "https://www.brunhorst.example"
+ },
+ "procedure": {
+  "id": "a9a11194-cff3-4c8a-fb30-9400cebabf7d",
+  "internal_id": "ZV26182",
+  "type": "oeff",
+  "type_label": "Öffentliche Ausschreibung",
+  "regime": "UVgO",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "HOAI 2026 – Los 3: Feuerwehrhaus Brunhorst – VN 2026-11",
+  "description": "Objektplanung für ein neues Feuerwehrhaus mit Schulungs- und Technikräumen, Ausführungszeitraum 2026-2028.",
+  "nature": "services",
+  "main_cpv": {
+   "code": "71221000",
+   "label": "Dienstleistungen von Architekturbüros für Gebäude"
+  },
+  "additional_cpv": [
+   {
+    "code": "71220000",
+    "label": "Architekturentwurf"
+   }
+  ],
+  "estimated_value": null,
+  "place_of_performance": {
+   "town": "Brunhorst",
+   "postal_code": "35398",
+   "nuts": "DE72",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": null,
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 60
+    },
+    {
+     "type": "quality",
+     "name": "Nachhaltigkeit",
+     "weight": 40
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Brunhorst",
+    "postal_code": "35398",
+    "nuts": "DE72",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false
+  }
+ ],
+ "deadlines": {
+  "receipt_tenders": "2026-03-30T14:00",
+  "questions": "2026-03-23",
+  "tender_validity_days": 90
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/a9a11194-cff3-4c8a-fb30-9400cebabf7d",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2026-001698",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

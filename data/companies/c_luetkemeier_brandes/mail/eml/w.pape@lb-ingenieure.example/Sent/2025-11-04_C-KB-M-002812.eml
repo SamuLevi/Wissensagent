@@ -1,0 +1,50 @@
+Message-ID: <da11e35a8dc27fe1.c-kb-m-002812@lb-ingenieure.example>
+Date: Tue, 04 Nov 2025 13:02:00 +0100
+From: Wolfgang Pape <w.pape@lb-ingenieure.example>
+To: Matthias Tegeler <m.tegeler@lb-ingenieure.example>
+Subject: AW: Bielefeld: =?utf-8?q?Projekt=C3=BCbergabe?=
+In-Reply-To: <6bf594ace608b3fe.c-kb-m-002811@lb-ingenieure.example>
+References: <6bf594ace608b3fe.c-kb-m-002811@lb-ingenieure.example>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hey Matthias,
+
+
+Zu den Punkten: Ich habe die Artefakte im Repository gepr=C3=BCft, das letzte=
+ Build-Artifact fehlt noch. Kannst du das bitte nachreichen? Au=C3=9Ferdem br=
+=C3=A4uchte ich noch die aktuelle Risiko-Matrix, damit ich sie im n=C3=A4chst=
+en Review-Meeting vorstellen kann.
+
+Ich melde mich, sobald ich das fehlende Artefakt habe. Und lass uns bald mal =
+wieder auf einen Kaffee treffen =E2=80=93 ich habe das neue Caf=C3=A9 an der =
+Wilhelmstra=C3=9Fe ausprobiert und das ist ein echter Geheimtipp!
+
+Beste Gr=C3=BC=C3=9Fe,
+Wolfgang
+
+-----Urspr=C3=BCngliche Nachricht-----
+Von: Matthias Tegeler <m.tegeler@lb-ingenieure.example>
+Gesendet: 30.10.2025 09:25
+
+> Hallo Wolfgang,
+>=20
+> wie besprochen, hier die wichtigsten Infos zur Projekt=C3=BCbergabe in Biel=
+efeld. Ich habe die aktuelle Build-Version und das Log-File angeh=C3=A4ngt, d=
+amit du sofort loslegen kannst.
+>=20
+> ```bash
+> # Build-Version
+> VERSION=3D2.3.1
+> # Log-Ausschnitt der letzten 100 Zeilen
+> tail -n 100 /var/log/project/transfer.log
+> ```
+>=20
+> Bitte pr=C3=BCfe, ob alle Artefakte im Artefakt-Repository (repo-bielefeld)=
+ vorhanden sind und gib mir kurz R=C3=BCckmeldung, falls etwas fehlt. Die =C3=
+=9Cbergabe-Checkliste liegt im Docuvault-Space unter *Bielefeld/Projekt=C3=BC=
+bergabe*.
+>=20
+> Viele Gr=C3=BC=C3=9Fe,
+> Matthias

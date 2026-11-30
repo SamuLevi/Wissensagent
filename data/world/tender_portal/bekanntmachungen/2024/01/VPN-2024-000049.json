@@ -1,0 +1,141 @@
+{
+ "notice_id": "VPN-2024-000049",
+ "notice_uuid": "35960339-c25a-4dbd-884b-8e877b7c0001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "UVgO"
+ },
+ "publication_date": "2024-01-02",
+ "dispatch_date": "2024-01-01",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-070",
+  "name": "Stadt Riepstadt",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Borsigstraße 33b",
+   "postal_code": "50585",
+   "city": "Riepstadt",
+   "nuts": "DEA2",
+   "country": "DEU"
+  },
+  "contact_point": "Bauamt, Sachgebiet Tiefbau",
+  "contact_name": "Norman Tlustek",
+  "email": "n.tlustek@riepstadt.example",
+  "phone": "+49 3068 294698",
+  "url": "https://www.riepstadt.example"
+ },
+ "procedure": {
+  "id": "35960339-c25a-4dbd-884b-8e877b7cdd30",
+  "internal_id": "WV-2024-157",
+  "type": "oeff",
+  "type_label": "Öffentliche Ausschreibung",
+  "regime": "UVgO",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Starkregenrisikomanagement Riepstadt – Planungsleistungen",
+  "description": "Gegenstand: Starkregengefahrenanalyse (2D-Oberflächenabflussmodell), Risikoanalyse und Handlungskonzept. Geplanter Leistungsbeginn: 04/2024.",
+  "nature": "services",
+  "main_cpv": {
+   "code": "71800000",
+   "label": "Beratung im Bereich Wasserversorgung und Abfallentsorgung"
+  },
+  "additional_cpv": [
+   {
+    "code": "90712000",
+    "label": "Umweltplanung"
+   },
+   {
+    "code": "71241000",
+    "label": "Durchführbarkeitsstudie, Beratung, Analyse"
+   }
+  ],
+  "estimated_value": {
+   "amount": 65400,
+   "currency": "EUR"
+  },
+  "place_of_performance": {
+   "town": "Riepstadt",
+   "postal_code": "50585",
+   "nuts": "DEA2",
+   "country": "DEU"
+  },
+  "duration": {
+   "start": "2024-04-25",
+   "months": 36
+  }
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": {
+    "amount": 65400,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Honorar",
+     "weight": 100
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eintragung in das Berufs- oder Handelsregister bzw. Nachweis der Berufszulassung; Eigenerklärung zu Ausschlussgründen nach §§ 123, 124 GWB."
+    },
+    {
+     "type": "ef-stand",
+     "description": "Wirtschaftliche Leistungsfähigkeit: Gesamtumsatz (netto) im Durchschnitt der letzten drei abgeschlossenen Geschäftsjahre mindestens 750.000 €."
+    },
+    {
+     "type": "ef-stand",
+     "description": "Berufshaftpflichtversicherung mit Deckungssummen von mindestens 3.000.000 € für Personenschäden und 1.000.000 € für sonstige Schäden (Sach- und Vermögensschäden), mindestens zweifach maximiert pro Versicherungsjahr. Liegt die Deckung derzeit niedriger, genügt die Erklärung eines Versicherers, im Auftragsfall eine entsprechende Versicherung abzuschließen."
+    },
+    {
+     "type": "tp-abil",
+     "description": "Technische Leistungsfähigkeit: mindestens 1 vergleichbare Referenz(en) „Starkregenrisikomanagement / Starkregengefahrenkarten“, deren Leistungen innerhalb der letzten 8 Jahre vor Ablauf der Angebotsfrist abgeschlossen wurden (Referenzblatt mit Ansprechpartner des Auftraggebers)."
+    },
+    {
+     "type": "tp-abil",
+     "description": "Projektleitung mit mindestens 10 Jahren Berufserfahrung im Bereich der Regenwasserbewirtschaftung (Lebenslauf)."
+    }
+   ],
+   "place_of_performance": {
+    "town": "Riepstadt",
+    "postal_code": "50585",
+    "nuts": "DEA2",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false
+  }
+ ],
+ "deadlines": {
+  "receipt_tenders": "2024-01-19T12:00",
+  "questions": "2024-01-11",
+  "tender_validity_days": 60
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/35960339-c25a-4dbd-884b-8e877b7cdd30",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2024-000049",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

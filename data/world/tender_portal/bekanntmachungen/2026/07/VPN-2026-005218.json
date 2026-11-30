@@ -1,0 +1,114 @@
+{
+ "notice_id": "VPN-2026-005218",
+ "notice_uuid": "a80cdd0c-e0b9-4327-8d21-fecbe4a20001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "UVgO"
+ },
+ "publication_date": "2026-07-21",
+ "dispatch_date": "2026-07-20",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-025",
+  "name": "Stadt Hagingen",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Rathausplatz 131",
+   "postal_code": "38271",
+   "city": "Hagingen",
+   "nuts": "DE91",
+   "country": "DEU"
+  },
+  "contact_point": "Zentrale Vergabestelle",
+  "contact_name": "Slavko Tintzmann",
+  "email": "slavko.tintzmann@hagingen.example",
+  "phone": "+49 5082 256781",
+  "url": "https://www.hagingen.example"
+ },
+ "procedure": {
+  "id": "a80cdd0c-e0b9-4327-8d21-fecbe4a2e6f8",
+  "internal_id": "ZV26221",
+  "type": "oeff",
+  "type_label": "Öffentliche Ausschreibung",
+  "regime": "UVgO",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Kantinenbewirtschaftung – Los L – Realschule Hagingen – Vergabenummer 2026-18",
+  "description": "Betrieb einer Kantine mit Selbstbedienungs-Stationen, Angebot von warmen und kalten Speisen, 350 Personen täglich, Vertragslaufzeit 3 Jahre.",
+  "nature": "services",
+  "main_cpv": {
+   "code": "55524000",
+   "label": "Verpflegung von Schulen"
+  },
+  "additional_cpv": [],
+  "estimated_value": {
+   "amount": 186000,
+   "currency": "EUR"
+  },
+  "place_of_performance": {
+   "town": "Hagingen",
+   "postal_code": "38271",
+   "nuts": "DE91",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": {
+    "amount": 186000,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 100
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Hagingen",
+    "postal_code": "38271",
+    "nuts": "DE91",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false
+  }
+ ],
+ "deadlines": {
+  "receipt_tenders": "2026-07-29T12:00",
+  "questions": "2026-07-22",
+  "tender_validity_days": 90
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/a80cdd0c-e0b9-4327-8d21-fecbe4a2e6f8",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2026-005218",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ },
+ "additional_information": "Es gelten die vergaberechtlichen Vorschriften in der Fassung des Vergabebeschleunigungsgesetzes (in Kraft seit 01.07.2026). Zur Eignung sind zunächst Eigenerklärungen vorzulegen; Nachweise werden nur von dem Bieter angefordert, der für den Zuschlag vorgesehen ist."
+}

@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2025-006860",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "29",
+ "publication_date": "2025-12-22",
+ "language": "DEU",
+ "related_notice": "VPN-2025-004842",
+ "buyer": {
+  "org_id": "ORG-M-099",
+  "name": "Stadt Eschburg",
+  "email": "marisa.neuschaefer@eschburg.example"
+ },
+ "procedure": {
+  "id": "74edf68c-d3bd-44c6-e612-851df98af12d",
+  "internal_id": "66.4-2025-0215",
+  "type": "neg-w-call",
+  "type_label": "Verhandlungsverfahren mit Teilnahmewettbewerb"
+ },
+ "contract": {
+  "title": "Vergabe 2025-18 – Unterhaltsreinigung Sporthalle Eschburg – Los 4C",
+  "main_cpv": {
+   "code": "90911200",
+   "label": "Gebäudereinigung"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2025-12-12",
+  "tenders_received": 12,
+  "winner": {
+   "org_id": "ORG-C_OPS-F-T434",
+   "name": "Stuckenberg Gebäudeservice AG",
+   "city": "Eschburg",
+   "sme": true
+  },
+  "contract_value": {
+   "amount": 1380000,
+   "currency": "EUR"
+  }
+ }
+}

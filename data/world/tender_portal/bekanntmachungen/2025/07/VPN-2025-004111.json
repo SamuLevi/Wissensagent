@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2025-004111",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "29",
+ "publication_date": "2025-07-28",
+ "language": "DEU",
+ "related_notice": "VPN-2025-001141",
+ "buyer": {
+  "org_id": "ORG-V-128",
+  "name": "Trink- und Abwasserverband Korshof",
+  "email": "joerg-peter.geisler@trink--und-abwasserverband-korshof.example"
+ },
+ "procedure": {
+  "id": "eef7f4d8-78a5-46cb-e66d-298bbdd66e72",
+  "internal_id": "WV-2025-209",
+  "type": "neg-w-call",
+  "type_label": "Verhandlungsverfahren mit Teilnahmewettbewerb"
+ },
+ "contract": {
+  "title": "Aufbau Leitungsinformationssystem – Los 4 – Korshof – Ausschreibung 2025-23",
+  "main_cpv": {
+   "code": "71354000",
+   "label": "Kartierungsdienste"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2025-07-12",
+  "tenders_received": 6,
+  "winner": {
+   "org_id": "ORG-CC-02",
+   "name": "Aquaplan Nord Ingenieure GmbH",
+   "city": "Dernlage",
+   "sme": true
+  },
+  "contract_value": {
+   "amount": 203000,
+   "currency": "EUR"
+  }
+ }
+}

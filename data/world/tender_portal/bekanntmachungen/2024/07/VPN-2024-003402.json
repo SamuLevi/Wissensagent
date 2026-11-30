@@ -1,0 +1,122 @@
+{
+ "notice_id": "VPN-2024-003402",
+ "notice_uuid": "ed3dd39c-77ba-40dc-f0a6-46cf55730001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "UVgO"
+ },
+ "publication_date": "2024-07-10",
+ "dispatch_date": "2024-07-09",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-U-108",
+  "name": "Stadtwerke Frieberg GmbH",
+  "legal_type": "pub-undert",
+  "activity": "env",
+  "address": {
+   "street": "Gewerbering 40",
+   "postal_code": "44357",
+   "city": "Frieberg",
+   "nuts": "DEA5",
+   "country": "DEU"
+  },
+  "contact_point": "Leitung Wasserversorgung",
+  "contact_name": "Therese Hölzenbecher",
+  "email": "therese.hoelzenbecher@stadtwerke-frieberg.example",
+  "phone": "+49 3243 16446",
+  "url": "https://www.stadtwerke-frieberg.example"
+ },
+ "procedure": {
+  "id": "ed3dd39c-77ba-40dc-f0a6-46cf5573de97",
+  "internal_id": "V 25/2024",
+  "type": "beschr-tw",
+  "type_label": "Beschränkte Ausschreibung mit Teilnahmewettbewerb",
+  "regime": "UVgO",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Mobilitätskonzept für Quartier Nord Frieberg – Los C",
+  "description": "Erarbeitung eines Mobilitätskonzepts für das Quartier Nord, inklusive Car-Sharing- und Fahrradverleihsystem, Lieferfrist 20.10.2024.",
+  "nature": "services",
+  "main_cpv": {
+   "code": "71311200",
+   "label": "Beratung im Verkehrswesen"
+  },
+  "additional_cpv": [
+   {
+    "code": "71311210",
+    "label": "Beratung im Straßenbau"
+   }
+  ],
+  "estimated_value": {
+   "amount": 26700,
+   "currency": "EUR"
+  },
+  "place_of_performance": {
+   "town": "Frieberg",
+   "postal_code": "44357",
+   "nuts": "DEA5",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": {
+    "amount": 26700,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 100
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Frieberg",
+    "postal_code": "44357",
+    "nuts": "DEA5",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false,
+   "candidates": {
+    "min": 3,
+    "max": 5
+   }
+  }
+ ],
+ "deadlines": {
+  "receipt_requests": "2024-07-25T11:00",
+  "questions": "2024-07-19",
+  "tender_validity_days": 45
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/ed3dd39c-77ba-40dc-f0a6-46cf5573de97",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2024-003402",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

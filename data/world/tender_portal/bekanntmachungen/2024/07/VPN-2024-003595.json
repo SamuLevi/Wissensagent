@@ -1,0 +1,112 @@
+{
+ "notice_id": "VPN-2024-003595",
+ "notice_uuid": "9b2ec859-b955-43be-9912-ad15161c0001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "VOB/A"
+ },
+ "publication_date": "2024-07-18",
+ "dispatch_date": "2024-07-15",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-096",
+  "name": "Gemeinde Gersloh",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Am Wasserwerk 110",
+   "postal_code": "15345",
+   "city": "Gersloh",
+   "nuts": "DE40",
+   "country": "DEU"
+  },
+  "contact_point": "Zentrale Vergabestelle",
+  "contact_name": "Wally Scheel",
+  "email": "wally.scheel@gersloh.example",
+  "phone": "+49 5472 258732",
+  "url": "https://www.gersloh.example"
+ },
+ "procedure": {
+  "id": "9b2ec859-b955-43be-9912-ad15161c0118",
+  "internal_id": "2024/130-V",
+  "type": "oeff",
+  "type_label": "Öffentliche Ausschreibung",
+  "regime": "VOB/A",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "2024/021 – Erneuerung Versorgungsleitung Gersloh – Los 1",
+  "description": "Erneuerung von 260 m Versorgungsleitung für Trinkwasser, Ausführungszeitraum 01.04.–31.06.2024.",
+  "nature": "works",
+  "main_cpv": {
+   "code": "45231300",
+   "label": "Bauarbeiten für Wasser- und Abwasserrohrleitungen"
+  },
+  "additional_cpv": [
+   {
+    "code": "45232150",
+    "label": "Arbeiten an Wasserleitungen"
+   }
+  ],
+  "estimated_value": null,
+  "place_of_performance": {
+   "town": "Gersloh",
+   "postal_code": "15345",
+   "nuts": "DE40",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": null,
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 100
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Gersloh",
+    "postal_code": "15345",
+    "nuts": "DE40",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false
+  }
+ ],
+ "deadlines": {
+  "receipt_tenders": "2024-07-30T11:30",
+  "questions": "2024-07-24",
+  "tender_validity_days": 60
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/9b2ec859-b955-43be-9912-ad15161c0118",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2024-003595",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

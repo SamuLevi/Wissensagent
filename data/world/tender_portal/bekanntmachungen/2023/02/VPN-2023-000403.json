@@ -1,0 +1,122 @@
+{
+ "notice_id": "VPN-2023-000403",
+ "notice_uuid": "97ca80e7-ab65-4ff1-a5a7-1a01f5e80001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "UVgO"
+ },
+ "publication_date": "2023-02-07",
+ "dispatch_date": "2023-02-04",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-017",
+  "name": "Gemeinde Elsborn",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Werkstraße 62",
+   "postal_code": "59061",
+   "city": "Elsborn",
+   "nuts": "DEA5",
+   "country": "DEU"
+  },
+  "contact_point": "Zentrale Vergabestelle",
+  "contact_name": "Hellmuth Kobelt",
+  "email": "h.kobelt@elsborn.example",
+  "phone": "+49 3709 752574",
+  "url": "https://www.elsborn.example"
+ },
+ "procedure": {
+  "id": "97ca80e7-ab65-4ff1-a5a7-1a01f5e88735",
+  "internal_id": "VgSt-2023-067",
+  "type": "oeff",
+  "type_label": "Öffentliche Ausschreibung",
+  "regime": "UVgO",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Schulverwaltung – Los 5 – 2023/201 – Schulring",
+  "description": "Erweiterung der Schulverwaltungssoftware um Modul für Prüfungsverwaltung und Ergebnisexport. Lizenz für 400 Schüler, Laufzeit 5 Jahre.",
+  "nature": "services",
+  "main_cpv": {
+   "code": "48000000",
+   "label": "Softwarepaket und Informationssysteme"
+  },
+  "additional_cpv": [
+   {
+    "code": "48311000",
+    "label": "Dokumentenverwaltungssoftware"
+   },
+   {
+    "code": "72268000",
+    "label": "Software-Lieferung"
+   }
+  ],
+  "estimated_value": {
+   "amount": 102000,
+   "currency": "EUR"
+  },
+  "place_of_performance": {
+   "town": "Elsborn",
+   "postal_code": "59061",
+   "nuts": "DEA5",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": {
+    "amount": 102000,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 100
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Elsborn",
+    "postal_code": "59061",
+    "nuts": "DEA5",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false
+  }
+ ],
+ "deadlines": {
+  "receipt_tenders": "2023-03-03T10:00",
+  "questions": "2023-02-24",
+  "tender_validity_days": 90
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/97ca80e7-ab65-4ff1-a5a7-1a01f5e88735",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2023-000403",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

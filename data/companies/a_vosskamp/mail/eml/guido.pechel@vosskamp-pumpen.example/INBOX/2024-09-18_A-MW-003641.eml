@@ -1,0 +1,66 @@
+Message-ID: <d09d50359bbd6af3.a-mw-003641@vosskamp-pumpen.example>
+Date: Wed, 18 Sep 2024 12:05:00 +0200
+From: Jens-Peter Heidrich <jens-peter.heidrich@vosskamp-pumpen.example>
+To: Guido Pechel <guido.pechel@vosskamp-pumpen.example>
+Subject: AW: Ladepunkte und Parkplatzordnung =?utf-8?b?4oCTIFLDvGNrZnJh?=
+ =?utf-8?q?ge?=
+In-Reply-To: <29a75b655d651942.a-mw-003639@vosskamp-pumpen.example>
+References: <29a75b655d651942.a-mw-003639@vosskamp-pumpen.example>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+```markdown
+# Ticket: Ladepunkte Parkplatz Nord
+
+## Beschreibung
+- 6 neue E-Auto-Ladepunkte installiert
+- neue Parkplatzordnung muss im System aktiviert werden
+
+## Schritte
+1. **Systemcheck**:
+   ```bash
+   curl -X GET=20
+   ```
+   - R=C3=BCckgabe: 200 OK, aber **rule_id** fehlt.
+2. **Datenbank-Update**:
+   ```sql
+   INSERT INTO parking_rules (zone, rule, effective_date)
+   VALUES ('Nord', 'Nur f=C3=BCr E-Auto-Ladepunkte reserviert', '2024-09-20');
+   ```
+3. **Dokumentation** anh=C3=A4ngen:
+   - Datei: `Stromversorgung_Ladepunkte_Nord.pdf`
+   - Pfad: `/files/infrastruktur/`
+
+## Logs
+```
+2024-09-18 10:12:34 INFO  Update started
+2024-09-18 10:12:36 ERROR Rule ID missing
+2024-09-18 10:13:01 INFO  Rule inserted successfully
+```
+
+Bitte best=C3=A4tige, sobald alles im System ist.
+
+---
+*Automatisierte Antwort vom IT-Support*
+
+-----Urspr=C3=BCngliche Nachricht-----
+Von: Guido Pechel
+Gesendet: 18.09.2024
+Betreff: Ladepunkte und Parkplatzordnung =E2=80=93 R=C3=BCckfrage
+
+Hallo Jens-Peter,
+
+ich habe gerade die Installation der sechs neuen E-Auto-Ladepunkte auf dem Mi=
+tarbeiterparkplatz Nord abgeschlossen. W=C3=A4hrend der Arbeiten erinnerte ic=
+h mich daran, wie wir im letzten Sommer beim Betriebsausflug im See campen wa=
+ren =E2=80=93 das war echt ein Highlight! Wie war dein Urlaub? Hast du die Ze=
+it mit deiner Familie genie=C3=9Fen k=C3=B6nnen?
+
+Zum Thema: Bitte pr=C3=BCfe, ob die neue Parkplatzordnung im System korrekt h=
+interlegt ist und ob die Beschilderung bereits im Workflow eingepflegt wurde.=
+ Au=C3=9Ferdem br=C3=A4uchte ich noch die aktuelle Dokumentation der Stromver=
+sorgung f=C3=BCr die Ladepunkte.
+
+Viele Gr=C3=BC=C3=9Fe
+Guido Pechel

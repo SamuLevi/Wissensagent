@@ -1,0 +1,40 @@
+Message-ID: <91a65e6ab870f637.a-mw-003730@vosskamp-pumpen.example>
+Date: Fri, 09 May 2025 10:32:00 +0200
+From: Jose Aumann <jose.aumann@vosskamp-pumpen.example>
+To: Berthold =?utf-8?q?D=C3=B6rschner?=
+ <berthold.doerschner@vosskamp-pumpen.example>
+Subject: =?utf-8?q?=C3=9Cberarbeitete?= Passwortrichtlinie
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hallo Berthold,
+
+wie bereits angek=C3=BCndigt, haben wir die Passwortrichtlinie aktualisiert. =
+
+
+* Passphrasen sind jetzt verpflichtend.
+* Zwei-Faktor (2FA) aktiviert f=C3=BCr alle Konten.
+* Passwortwechsel nur bei konkretem Anlass.
+
+Bitte pr=C3=BCfe die neuen Vorgaben in unserem Wiki. Falls Fragen offen sind,=
+ ping mich.
+
+```bash
+# Beispiel-Login mit 2FA
+ssh -i id_rsa_user user@server
+```
+
+Logs:=20
+```
+2025-05-09 14:32:07 INFO 2FA aktiviert f=C3=BCr user
+2025-05-09 14:32:07 WARN Passwortwechsel nicht erforderlich
+```
+
+LG,
+Jose
+
+---
+Jose Aumann
+Pr=C3=BCffeldtechniker | Vo=C3=9Fkamp Pumpenwerk GmbH & Co. KG
+E: jose@vosskamp-pumpen.example | T: +49 5246 9230-293

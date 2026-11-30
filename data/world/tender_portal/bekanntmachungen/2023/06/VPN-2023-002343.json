@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2023-002343",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "E4",
+ "publication_date": "2023-06-27",
+ "language": "DEU",
+ "related_notice": "VPN-2023-001212",
+ "buyer": {
+  "org_id": "ORG-M-074",
+  "name": "Stadt Oldensen",
+  "email": "cilli.eimer@oldensen.example"
+ },
+ "procedure": {
+  "id": "996f5ec6-e9ab-4e33-c6ef-558b65d1e2d3",
+  "internal_id": "V 172/2023",
+  "type": "verh-tw",
+  "type_label": "Verhandlungsvergabe mit Teilnahmewettbewerb"
+ },
+ "contract": {
+  "title": "Vergabe 2023-04 – Netzwerkkomponenten, Los 3, Technikweg Oldensen",
+  "main_cpv": {
+   "code": "30213000",
+   "label": "Personalcomputer"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2023-06-09",
+  "tenders_received": 11,
+  "winner": {
+   "org_id": "ORG-C_OPS-F-T111",
+   "name": "Ebeling IT-Systemhaus GmbH",
+   "city": "Oldensen",
+   "sme": true
+  },
+  "contract_value": {
+   "amount": 23700,
+   "currency": "EUR"
+  }
+ }
+}

@@ -1,0 +1,117 @@
+{
+ "notice_id": "VPN-2023-002059",
+ "notice_uuid": "4be9ef11-123c-4d4f-9e42-48f54b260001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "16",
+ "legal_basis": {
+  "code": "32014L0024",
+  "national": "VgV"
+ },
+ "publication_date": "2023-06-09",
+ "dispatch_date": "2023-06-08",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-U-023",
+  "name": "Gemeindewerke Bretkamp AöR",
+  "legal_type": "pub-undert",
+  "activity": "env",
+  "address": {
+   "street": "Werkstraße 53a",
+   "postal_code": "21720",
+   "city": "Bretkamp",
+   "nuts": "DE93",
+   "country": "DEU"
+  },
+  "contact_point": "Einkauf",
+  "contact_name": "Edmund Hecker",
+  "email": "edmund.hecker@gemeindewerke-bretkamp-aoer.example",
+  "phone": "+49 8881 810119",
+  "url": "https://www.gemeindewerke-bretkamp-aoer.example"
+ },
+ "procedure": {
+  "id": "4be9ef11-123c-4d4f-9e42-48f54b262ce8",
+  "internal_id": "Az. 60-107/2023",
+  "type": "open",
+  "type_label": "Offenes Verfahren",
+  "regime": "VgV",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Ausschreibung 2023-015 – Kfz-Flotte – Leasingfahrzeuge, 15 Stück, Los D",
+  "description": "Versicherung für 15 Leasingfahrzeuge, Vollkasko, Schadenfreiheitsklasse 2, Vertragslaufzeit 12 Monate ab 2023.",
+  "nature": "services",
+  "main_cpv": {
+   "code": "66510000",
+   "label": "Versicherungsdienstleistungen"
+  },
+  "additional_cpv": [
+   {
+    "code": "66516000",
+    "label": "Haftpflichtversicherungen"
+   }
+  ],
+  "estimated_value": null,
+  "place_of_performance": {
+   "town": "Bretkamp",
+   "postal_code": "21720",
+   "nuts": "DE93",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": null,
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 70
+    },
+    {
+     "type": "quality",
+     "name": "Lieferzeit und Service",
+     "weight": 30
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Bretkamp",
+    "postal_code": "21720",
+    "nuts": "DE93",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false
+  }
+ ],
+ "deadlines": {
+  "receipt_tenders": "2023-07-13T10:30",
+  "questions": "2023-07-04",
+  "tender_validity_days": 45
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/4be9ef11-123c-4d4f-9e42-48f54b262ce8",
+  "languages": [
+   "DEU"
+  ],
+  "form": "elektronisch über die Vergabeplattform"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2023-002059",
+  "restricted": false
+ },
+ "review": {
+  "body": "Vergabekammer Niedersachsen, Lüneburg"
+ }
+}

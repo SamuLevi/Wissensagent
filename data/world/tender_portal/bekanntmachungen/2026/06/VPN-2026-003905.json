@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2026-003905",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "29",
+ "publication_date": "2026-06-02",
+ "language": "DEU",
+ "related_notice": "VPN-2026-001328",
+ "buyer": {
+  "org_id": "ORG-M-034",
+  "name": "Stadt Eschhorst",
+  "email": "yasmin.hethur@eschhorst.example"
+ },
+ "procedure": {
+  "id": "1b5197fd-e595-488d-faa0-2b4e5ecfdc8c",
+  "internal_id": "VgSt-2026-248",
+  "type": "neg-w-call",
+  "type_label": "Verhandlungsverfahren mit Teilnahmewettbewerb"
+ },
+ "contract": {
+  "title": "Auftrag 2026-09 – Gebäudereinigung Sportkomplex Eschhorst – Los 1A",
+  "main_cpv": {
+   "code": "90911200",
+   "label": "Gebäudereinigung"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2026-05-21",
+  "tenders_received": 4,
+  "winner": {
+   "org_id": "ORG-C_OPS-F-T1232",
+   "name": "Uhde Gebäudeservice GmbH",
+   "city": "Eschhorst",
+   "sme": true
+  },
+  "contract_value": {
+   "amount": 366000,
+   "currency": "EUR"
+  }
+ }
+}

@@ -1,0 +1,122 @@
+{
+ "notice_id": "VPN-2025-000591",
+ "notice_uuid": "0043a5f5-0508-495d-8208-d9d84f230001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "UVgO"
+ },
+ "publication_date": "2025-02-05",
+ "dispatch_date": "2025-02-04",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-032",
+  "name": "Stadt Brunhorst",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Schulstraße 41a",
+   "postal_code": "35398",
+   "city": "Brunhorst",
+   "nuts": "DE72",
+   "country": "DEU"
+  },
+  "contact_point": "Zentrale Vergabestelle",
+  "contact_name": "Lothar Hofmann",
+  "email": "l.hofmann@brunhorst.example",
+  "phone": "+49 9376 228898",
+  "url": "https://www.brunhorst.example"
+ },
+ "procedure": {
+  "id": "0043a5f5-0508-495d-8208-d9d84f23affb",
+  "internal_id": "ZV25072",
+  "type": "oeff",
+  "type_label": "Öffentliche Ausschreibung",
+  "regime": "UVgO",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Finanzsoftware – Vg 2025-184, Los 4, Sonnenallee – Brunhorst",
+  "description": "Lizenzierung einer Finanzbuchhaltungssoftware für 55 Anwender, Support bis Ende 2025+1.",
+  "nature": "services",
+  "main_cpv": {
+   "code": "48000000",
+   "label": "Softwarepaket und Informationssysteme"
+  },
+  "additional_cpv": [
+   {
+    "code": "48311000",
+    "label": "Dokumentenverwaltungssoftware"
+   },
+   {
+    "code": "72268000",
+    "label": "Software-Lieferung"
+   }
+  ],
+  "estimated_value": {
+   "amount": 147000,
+   "currency": "EUR"
+  },
+  "place_of_performance": {
+   "town": "Brunhorst",
+   "postal_code": "35398",
+   "nuts": "DE72",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": {
+    "amount": 147000,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 100
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Brunhorst",
+    "postal_code": "35398",
+    "nuts": "DE72",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false
+  }
+ ],
+ "deadlines": {
+  "receipt_tenders": "2025-03-06T10:00",
+  "questions": "2025-02-26",
+  "tender_validity_days": 90
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/0043a5f5-0508-495d-8208-d9d84f23affb",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2025-000591",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

@@ -1,0 +1,119 @@
+{
+ "notice_id": "VPN-2026-006654",
+ "notice_uuid": "2d5ab08d-32b3-4fa9-e08e-796523a60001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "16",
+ "legal_basis": {
+  "code": "32014L0024",
+  "national": "VgV"
+ },
+ "publication_date": "2026-09-17",
+ "dispatch_date": "2026-09-14",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-080",
+  "name": "Stadt Hollfurt",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Schulstraße 4",
+   "postal_code": "15868",
+   "city": "Hollfurt",
+   "nuts": "DE40",
+   "country": "DEU"
+  },
+  "contact_point": "Vergabestelle",
+  "contact_name": null,
+  "email": "rathaus@hollfurt.example",
+  "phone": "+49 5918 270252",
+  "url": "https://www.hollfurt.example"
+ },
+ "procedure": {
+  "id": "2d5ab08d-32b3-4fa9-e08e-796523a6a82b",
+  "internal_id": "Az. 60-035/2026",
+  "type": "open",
+  "type_label": "Offenes Verfahren",
+  "regime": "VgV",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Mobilitätskonzept für das Stadtzentrum Hollfurt Los A",
+  "description": "Entwicklung eines integrierten Mobilitätskonzepts für das Stadtzentrum, inklusive Fußgänger- und Radverkehr, Fertigstellung bis 15.11.2026.",
+  "nature": "services",
+  "main_cpv": {
+   "code": "71311200",
+   "label": "Beratung im Verkehrswesen"
+  },
+  "additional_cpv": [],
+  "estimated_value": {
+   "amount": 451000,
+   "currency": "EUR"
+  },
+  "place_of_performance": {
+   "town": "Hollfurt",
+   "postal_code": "15868",
+   "nuts": "DE40",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": {
+    "amount": 451000,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 60
+    },
+    {
+     "type": "quality",
+     "name": "Qualität des Konzepts",
+     "weight": 40
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Hollfurt",
+    "postal_code": "15868",
+    "nuts": "DE40",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false
+  }
+ ],
+ "deadlines": {
+  "receipt_tenders": "2026-10-19T12:00",
+  "questions": "2026-10-09",
+  "tender_validity_days": 90
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/2d5ab08d-32b3-4fa9-e08e-796523a6a82b",
+  "languages": [
+   "DEU"
+  ],
+  "form": "elektronisch über die Vergabeplattform"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2026-006654",
+  "restricted": false
+ },
+ "review": {
+  "body": "Vergabekammer des Landes Brandenburg, Potsdam"
+ },
+ "additional_information": "Es gelten die vergaberechtlichen Vorschriften in der Fassung des Vergabebeschleunigungsgesetzes (in Kraft seit 01.07.2026). Zur Eignung sind zunächst Eigenerklärungen vorzulegen; Nachweise werden nur von dem Bieter angefordert, der für den Zuschlag vorgesehen ist."
+}

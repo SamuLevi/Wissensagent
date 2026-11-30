@@ -1,0 +1,121 @@
+{
+ "notice_id": "VPN-2025-002943",
+ "notice_uuid": "b82982f2-e243-4d4e-d722-064667cf0001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "UVgO"
+ },
+ "publication_date": "2025-05-28",
+ "dispatch_date": "2025-05-25",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-131",
+  "name": "Gemeinde Lütingen",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Mühlenweg 133a",
+   "postal_code": "44285",
+   "city": "Lütingen",
+   "nuts": "DEA5",
+   "country": "DEU"
+  },
+  "contact_point": "Zentrale Vergabestelle",
+  "contact_name": "Cornelius Käster",
+  "email": "c.kaester@luetingen.example",
+  "phone": "+49 2025 329516",
+  "url": "https://www.luetingen.example"
+ },
+ "procedure": {
+  "id": "b82982f2-e243-4d4e-d722-064667cf7d37",
+  "internal_id": "WV-2025-258",
+  "type": "verh-tw",
+  "type_label": "Verhandlungsvergabe mit Teilnahmewettbewerb",
+  "regime": "UVgO",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Radwegplanung – Hauptverkehrsstraße Lütingen Los 4",
+  "description": "Entwurf eines durchgängigen Radwegs entlang der Hauptverkehrsstraße, Gesamtlänge 4,2 km, Fertigstellung bis 31.07.2025.",
+  "nature": "services",
+  "main_cpv": {
+   "code": "71311200",
+   "label": "Beratung im Verkehrswesen"
+  },
+  "additional_cpv": [
+   {
+    "code": "71311000",
+    "label": "Beratung im Bereich Tiefbau"
+   }
+  ],
+  "estimated_value": null,
+  "place_of_performance": {
+   "town": "Lütingen",
+   "postal_code": "44285",
+   "nuts": "DEA5",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": null,
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 60
+    },
+    {
+     "type": "quality",
+     "name": "Lieferzeit und Service",
+     "weight": 40
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Lütingen",
+    "postal_code": "44285",
+    "nuts": "DEA5",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false,
+   "candidates": {
+    "min": 3,
+    "max": 3
+   }
+  }
+ ],
+ "deadlines": {
+  "receipt_requests": "2025-06-17T11:00",
+  "questions": "2025-06-10",
+  "tender_validity_days": 30
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/b82982f2-e243-4d4e-d722-064667cf7d37",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2025-002943",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

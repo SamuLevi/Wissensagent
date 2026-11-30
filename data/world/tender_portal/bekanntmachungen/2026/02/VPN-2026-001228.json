@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2026-001228",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "E4",
+ "publication_date": "2026-02-23",
+ "language": "DEU",
+ "related_notice": "VPN-2025-006070",
+ "buyer": {
+  "org_id": "ORG-M-087",
+  "name": "Stadt Osterrode",
+  "email": "konstanze.gertz@osterrode.example"
+ },
+ "procedure": {
+  "id": "da198fe1-c10c-4127-f8f8-995c393a40b3",
+  "internal_id": "VgSt-2025-215",
+  "type": "interesse",
+  "type_label": "Verhandlungsvergabe – Aufforderung zur Interessenbekundung"
+ },
+ "contract": {
+  "title": "Kommunales Starkregenrisikomanagement Osterrode",
+  "main_cpv": {
+   "code": "71800000",
+   "label": "Beratung im Bereich Wasserversorgung und Abfallentsorgung"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2026-02-08",
+  "tenders_received": 2,
+  "winner": {
+   "org_id": "ORG-C_OPS-IB-T013",
+   "name": "Ingenieurbüro Brinkmann",
+   "city": "Schwarzkamp",
+   "sme": true
+  },
+  "contract_value": {
+   "amount": 97800,
+   "currency": "EUR"
+  }
+ }
+}

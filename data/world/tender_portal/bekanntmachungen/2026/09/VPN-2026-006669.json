@@ -1,0 +1,113 @@
+{
+ "notice_id": "VPN-2026-006669",
+ "notice_uuid": "d541856c-ddb7-4cf6-a105-f3243c330001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "UVgO"
+ },
+ "publication_date": "2026-09-17",
+ "dispatch_date": "2026-09-14",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-U-120",
+  "name": "Gemeindewerke Oldenborn AöR",
+  "legal_type": "pub-undert",
+  "activity": "env",
+  "address": {
+   "street": "Lindenallee 11b",
+   "postal_code": "06925",
+   "city": "Oldenborn",
+   "nuts": "DEE0",
+   "country": "DEU"
+  },
+  "contact_point": "Leitung Wasserversorgung",
+  "contact_name": "Anne Karz",
+  "email": "a.karz@gemeindewerke-oldenborn-aoer.example",
+  "phone": "+49 3224 348940",
+  "url": "https://www.gemeindewerke-oldenborn-aoer.example"
+ },
+ "procedure": {
+  "id": "d541856c-ddb7-4cf6-a105-f3243c339f86",
+  "internal_id": "VgSt-2026-250",
+  "type": "oeff",
+  "type_label": "Öffentliche Ausschreibung",
+  "regime": "UVgO",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Vg.-Nr. 2026/13 – Rechtsberatung zum Umweltrecht, Los 3, Waldweg – Oldenborn",
+  "description": "Rechtliche Bewertung von Umweltauflagen für das Bauvorhaben Oldenborn. 2 Fachgutachten, Frist 15.09.2026.",
+  "nature": "services",
+  "main_cpv": {
+   "code": "79100000",
+   "label": "Rechtsberatung"
+  },
+  "additional_cpv": [
+   {
+    "code": "79200000",
+    "label": "Buchführung, Buchprüfung und Steuerwesen"
+   }
+  ],
+  "estimated_value": null,
+  "place_of_performance": {
+   "town": "Oldenborn",
+   "postal_code": "06925",
+   "nuts": "DEE0",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": null,
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 100
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Oldenborn",
+    "postal_code": "06925",
+    "nuts": "DEE0",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false
+  }
+ ],
+ "deadlines": {
+  "receipt_tenders": "2026-10-05T10:00",
+  "questions": "2026-09-29",
+  "tender_validity_days": 90
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/d541856c-ddb7-4cf6-a105-f3243c339f86",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2026-006669",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ },
+ "additional_information": "Es gelten die vergaberechtlichen Vorschriften in der Fassung des Vergabebeschleunigungsgesetzes (in Kraft seit 01.07.2026). Zur Eignung sind zunächst Eigenerklärungen vorzulegen; Nachweise werden nur von dem Bieter angefordert, der für den Zuschlag vorgesehen ist."
+}

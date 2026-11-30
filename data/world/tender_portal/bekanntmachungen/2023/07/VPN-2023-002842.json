@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2023-002842",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "29",
+ "publication_date": "2023-07-28",
+ "language": "DEU",
+ "related_notice": "VPN-2023-000679",
+ "buyer": {
+  "org_id": "ORG-U-079",
+  "name": "Stadtwerke Gersrode GmbH",
+  "email": "hans-rudolf.schuchhardt@stadtwerke-gersrode.example"
+ },
+ "procedure": {
+  "id": "55762505-bcbd-4b61-8e08-7ea5d4a20ea4",
+  "internal_id": "ZV23195",
+  "type": "open",
+  "type_label": "Offenes Verfahren"
+ },
+ "contract": {
+  "title": "Vergabe 2023/001 – Lieferung von Ökostrom für kommunale Abnahmestellen Gersrode",
+  "main_cpv": {
+   "code": "09310000",
+   "label": "Elektrizität"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2023-07-20",
+  "tenders_received": 5,
+  "winner": {
+   "org_id": "ORG-C_OPS-F-T061",
+   "name": "Albers Handel und Service KG",
+   "city": "Gersrode",
+   "sme": true
+  },
+  "contract_value": {
+   "amount": 1530000,
+   "currency": "EUR"
+  }
+ }
+}

@@ -1,0 +1,127 @@
+{
+ "notice_id": "VPN-2025-006323",
+ "notice_uuid": "76937180-d863-42ac-9cd8-8e9163840001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "UVgO"
+ },
+ "publication_date": "2025-11-21",
+ "dispatch_date": "2025-11-20",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-U-032",
+  "name": "Stadtwerke Brunhorst GmbH",
+  "legal_type": "pub-undert",
+  "activity": "env",
+  "address": {
+   "street": "Brunnenweg 68",
+   "postal_code": "35398",
+   "city": "Brunhorst",
+   "nuts": "DE72",
+   "country": "DEU"
+  },
+  "contact_point": "Leitung Wasserversorgung",
+  "contact_name": "Jasmina Scheibe",
+  "email": "jasmina.scheibe@stadtwerke-brunhorst.example",
+  "phone": "+49 6220 596244",
+  "url": "https://www.stadtwerke-brunhorst.example"
+ },
+ "procedure": {
+  "id": "76937180-d863-42ac-9cd8-8e916384c0c1",
+  "internal_id": "ZV25239",
+  "type": "verh-tw",
+  "type_label": "Verhandlungsvergabe mit Teilnahmewettbewerb",
+  "regime": "UVgO",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Vergabe 2025/009 – Tauchmotorpumpen für Tiefbauprojekt, Kanalstraße Brunhorst",
+  "description": "5 Stück, Installation bis 30.09.2025, inkl. Schulung des Betriebspersonals.",
+  "nature": "supplies",
+  "main_cpv": {
+   "code": "42122000",
+   "label": "Pumpen"
+  },
+  "additional_cpv": [
+   {
+    "code": "42122130",
+    "label": "Wasserpumpen"
+   }
+  ],
+  "estimated_value": {
+   "amount": 53900,
+   "currency": "EUR"
+  },
+  "place_of_performance": {
+   "town": "Brunhorst",
+   "postal_code": "35398",
+   "nuts": "DE72",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": {
+    "amount": 53900,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 70
+    },
+    {
+     "type": "quality",
+     "name": "Lieferzeit und Service",
+     "weight": 30
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Brunhorst",
+    "postal_code": "35398",
+    "nuts": "DE72",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false,
+   "candidates": {
+    "min": 3,
+    "max": 5
+   }
+  }
+ ],
+ "deadlines": {
+  "receipt_requests": "2025-12-04T12:30",
+  "questions": "2025-11-28",
+  "tender_validity_days": 60
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/76937180-d863-42ac-9cd8-8e916384c0c1",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2025-006323",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

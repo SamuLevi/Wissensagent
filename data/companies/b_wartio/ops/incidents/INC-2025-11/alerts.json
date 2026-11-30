@@ -1,0 +1,17 @@
+{
+ "alerts": [
+  {
+   "labels": {
+    "alertname": "ApiLatencyHigh",
+    "severity": "page",
+    "namespace": "wartio-prod"
+   },
+   "annotations": {
+    "summary": "ApiLatencyHigh firing during INC-2025-11"
+   },
+   "state": "firing",
+   "activeAt": "2025-11-03T08:45:00.000Z",
+   "resolvedAt": "2025-11-03T15:10:00.000Z"
+  }
+ ]
+}

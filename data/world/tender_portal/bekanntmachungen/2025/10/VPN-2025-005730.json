@@ -1,0 +1,122 @@
+{
+ "notice_id": "VPN-2025-005730",
+ "notice_uuid": "09baa998-8cf6-4390-e83a-7a8290b50001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "UVgO"
+ },
+ "publication_date": "2025-10-23",
+ "dispatch_date": "2025-10-20",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-U-116",
+  "name": "Gemeindewerke Renlage AöR",
+  "legal_type": "pub-undert",
+  "activity": "env",
+  "address": {
+   "street": "Siemensring 73",
+   "postal_code": "33801",
+   "city": "Renlage",
+   "nuts": "DEA4",
+   "country": "DEU"
+  },
+  "contact_point": "Einkauf",
+  "contact_name": "Swantje Schuster",
+  "email": "swantje.schuster@gemeindewerke-renlage-aoer.example",
+  "phone": "+49 3200 26916",
+  "url": "https://www.gemeindewerke-renlage-aoer.example"
+ },
+ "procedure": {
+  "id": "09baa998-8cf6-4390-e83a-7a8290b54adb",
+  "internal_id": "Az. 60-086/2025",
+  "type": "beschr-tw",
+  "type_label": "Beschränkte Ausschreibung mit Teilnahmewettbewerb",
+  "regime": "UVgO",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Vergabe 2025-03 – Stimmzettel für Kommunalwahl Renlage",
+  "description": "Herstellung von 10 000 Stimmzetteln inkl. Briefwahl-Beilage, Lieferung bis 15. Juni 2025.",
+  "nature": "services",
+  "main_cpv": {
+   "code": "79800000",
+   "label": "Druckereidienste"
+  },
+  "additional_cpv": [],
+  "estimated_value": {
+   "amount": 24100,
+   "currency": "EUR"
+  },
+  "place_of_performance": {
+   "town": "Renlage",
+   "postal_code": "33801",
+   "nuts": "DEA4",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": {
+    "amount": 24100,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 70
+    },
+    {
+     "type": "quality",
+     "name": "Qualifikation des eingesetzten Personals",
+     "weight": 30
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Renlage",
+    "postal_code": "33801",
+    "nuts": "DEA4",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false,
+   "candidates": {
+    "min": 3,
+    "max": 6
+   }
+  }
+ ],
+ "deadlines": {
+  "receipt_requests": "2025-11-17T12:00",
+  "questions": "2025-11-07",
+  "tender_validity_days": 60
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/09baa998-8cf6-4390-e83a-7a8290b54adb",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2025-005730",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

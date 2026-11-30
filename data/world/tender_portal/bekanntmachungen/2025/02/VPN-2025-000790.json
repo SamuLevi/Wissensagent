@@ -1,0 +1,118 @@
+{
+ "notice_id": "VPN-2025-000790",
+ "notice_uuid": "f7948070-f9c2-4d98-807c-c73ad0530001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "16",
+ "legal_basis": {
+  "code": "32014L0024",
+  "national": "VgV"
+ },
+ "publication_date": "2025-02-13",
+ "dispatch_date": "2025-02-11",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-107",
+  "name": "Gemeinde Brethagen",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Im Gewerbepark 103",
+   "postal_code": "44285",
+   "city": "Brethagen",
+   "nuts": "DEA5",
+   "country": "DEU"
+  },
+  "contact_point": "Zentrale Vergabestelle",
+  "contact_name": "Inge Margraf",
+  "email": "i.margraf@brethagen.example",
+  "phone": "+49 8301 358038",
+  "url": "https://www.brethagen.example"
+ },
+ "procedure": {
+  "id": "f7948070-f9c2-4d98-807c-c73ad053a804",
+  "internal_id": "VgSt-2025-095",
+  "type": "open",
+  "type_label": "Offenes Verfahren",
+  "regime": "VgV",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Vergabe 2025-13 – HLF-Fahrzeug, Einsatzbereich Brethagen",
+  "description": "Ein HLF mit zusätzlicher Wasserversorgung, Lieferfrist bis 31.10.2025.",
+  "nature": "supplies",
+  "main_cpv": {
+   "code": "34144210",
+   "label": "Feuerwehrfahrzeuge"
+  },
+  "additional_cpv": [
+   {
+    "code": "34144710",
+    "label": "Radlader"
+   }
+  ],
+  "estimated_value": {
+   "amount": 362000,
+   "currency": "EUR"
+  },
+  "place_of_performance": {
+   "town": "Brethagen",
+   "postal_code": "44285",
+   "nuts": "DEA5",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": {
+    "amount": 362000,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 100
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Brethagen",
+    "postal_code": "44285",
+    "nuts": "DEA5",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false
+  }
+ ],
+ "deadlines": {
+  "receipt_tenders": "2025-03-25T12:00",
+  "questions": "2025-03-17",
+  "tender_validity_days": 90
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/f7948070-f9c2-4d98-807c-c73ad053a804",
+  "languages": [
+   "DEU"
+  ],
+  "form": "elektronisch über die Vergabeplattform"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2025-000790",
+  "restricted": false
+ },
+ "review": {
+  "body": "Vergabekammer Westfalen, Münster"
+ }
+}

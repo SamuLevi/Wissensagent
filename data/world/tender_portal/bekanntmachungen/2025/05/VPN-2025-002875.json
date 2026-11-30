@@ -1,0 +1,123 @@
+{
+ "notice_id": "VPN-2025-002875",
+ "notice_uuid": "755bccbe-5c90-4fca-b434-8278be100001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "UVgO"
+ },
+ "publication_date": "2025-05-26",
+ "dispatch_date": "2025-05-24",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-U-008",
+  "name": "Stadtwerke Ullborn GmbH",
+  "legal_type": "pub-undert",
+  "activity": "env",
+  "address": {
+   "street": "Uferstraße 83a",
+   "postal_code": "94312",
+   "city": "Ullborn",
+   "nuts": "DE22",
+   "country": "DEU"
+  },
+  "contact_point": "Einkauf",
+  "contact_name": "Viola Spieß",
+  "email": "viola.spiess@stadtwerke-ullborn.example",
+  "phone": "+49 5815 586598",
+  "url": "https://www.stadtwerke-ullborn.example"
+ },
+ "procedure": {
+  "id": "755bccbe-5c90-4fca-b434-8278be1006c6",
+  "internal_id": "WV-2025-256",
+  "type": "oeff",
+  "type_label": "Öffentliche Ausschreibung",
+  "regime": "UVgO",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Ausschreibung 2025-12 – Hygieneartikel für Sanitäranlagen, Objekt Ullborn",
+  "description": "Lieferung von Toilettenpapier, Seifenspendern und Papierhandtüchern, Laufzeit 24 Monate ab 2025.",
+  "nature": "supplies",
+  "main_cpv": {
+   "code": "30192000",
+   "label": "Büroartikel"
+  },
+  "additional_cpv": [
+   {
+    "code": "30197630",
+    "label": "Druckpapier"
+   }
+  ],
+  "estimated_value": {
+   "amount": 18000,
+   "currency": "EUR"
+  },
+  "place_of_performance": {
+   "town": "Ullborn",
+   "postal_code": "94312",
+   "nuts": "DE22",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": {
+    "amount": 18000,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 60
+    },
+    {
+     "type": "quality",
+     "name": "Lieferzeit und Service",
+     "weight": 40
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Ullborn",
+    "postal_code": "94312",
+    "nuts": "DE22",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false
+  }
+ ],
+ "deadlines": {
+  "receipt_tenders": "2025-06-23T12:30",
+  "questions": "2025-06-13",
+  "tender_validity_days": 60
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/755bccbe-5c90-4fca-b434-8278be1006c6",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2025-002875",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

@@ -1,0 +1,39 @@
+Message-ID:
+ <6a6806ce61133ad6.b-m-sup-00771@wasserverband-dallsiek-land.example>
+Date: Mon, 04 Dec 2023 10:38:14 +0100
+From: Eckhart Seifert <e.seifert@wasserverband-dallsiek-land.example>
+To: Wartio Support <support@wartio.example>
+Subject: Negative Lagerbestand nach Inventur
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Betreff: Negative Lagerbestand nach Inventur
+
+Sehr geehrte Damen und Herren,
+
+Ich m=C3=B6chte ein Problem melden:
+1. In der Wartio-Instanz wv-dallsiek-land.app.wartio.example (Version Wartio =
+3.6.1) wurde bei der letzten Inventur ein negativer Lagerbestand f=C3=BCr 30 =
+Assets ermittelt.
+2. Schritte zur Reproduktion:
+   1. Logge mich als Administrator im Web-App ein.
+   2. Gehe zu "Inventur" =E2=86=92 "Bestandsaufnahme".
+   3. W=C3=A4hle die Kontenliste, die 30 betroffene Assets enth=C3=A4lt.
+   4. F=C3=BChre die Inventur aus.
+3. Erwartetes Ergebnis: Alle 30 Assets sollten einen nicht-negativen Bestand =
+(=E2=89=A5 0) anzeigen.
+4. Tats=C3=A4chliches Ergebnis: 30 Assets weisen einen negativen Lagerbestand=
+ an, was nicht zul=C3=A4ssig ist.
+
+Ich habe einen Screenshot angeh=C3=A4ngt, der die negativen Werte zeigt, aber=
+ er ist nicht sichtbar.
+
+Ich bitte um Kl=C3=A4rung und L=C3=B6sung.
+
+Mit freundlichen Gr=C3=BC=C3=9Fen,
+
+Eckhart Seifert
+Kl=C3=A4rwerksmeister
+Wasserverband Dallsiek-Land
+Telefon +49 8091 601463

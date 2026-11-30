@@ -1,0 +1,142 @@
+{
+ "notice_id": "VPN-2023-001340",
+ "notice_uuid": "91cba065-148d-4057-b2e0-0c3724000001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "16",
+ "legal_basis": {
+  "code": "32014L0024",
+  "national": "VgV"
+ },
+ "publication_date": "2023-04-20",
+ "dispatch_date": "2023-04-18",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-002",
+  "name": "Stadt Hollensiek",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Feldweg 18",
+   "postal_code": "51578",
+   "city": "Hollensiek",
+   "nuts": "DEA2",
+   "country": "DEU"
+  },
+  "contact_point": "Zentrale Vergabestelle",
+  "contact_name": "Christopher Patberg",
+  "email": "christopher.patberg@hollensiek.example",
+  "phone": "+49 9569 580462",
+  "url": "https://www.hollensiek.example"
+ },
+ "procedure": {
+  "id": "91cba065-148d-4057-b2e0-0c372400bc0b",
+  "internal_id": "VgSt-2023-117",
+  "type": "neg-w-call",
+  "type_label": "Verhandlungsverfahren mit Teilnahmewettbewerb",
+  "regime": "VgV",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Vorplanung Spurenstoffelimination und Filtration KA Hollensiek",
+  "description": "Gegenstand: Studien- und Planungsleistungen zur Spurenstoffelimination einschließlich Variantenvergleich und Kostenschätzung. Die Kläranlage Hollensiek ist für 18.000 EW ausgelegt. Leistungsphasen 1-2 HOAI; beauftragt werden zunächst die LPH 1-2, weitere Leistungsphasen stufenweise. Geplanter Leistungsbeginn: 06/2023.",
+  "nature": "services",
+  "main_cpv": {
+   "code": "71241000",
+   "label": "Durchführbarkeitsstudie, Beratung, Analyse"
+  },
+  "additional_cpv": [
+   {
+    "code": "71322000",
+    "label": "Planung von Ingenieurbauwerken (Tiefbau)"
+   }
+  ],
+  "estimated_value": null,
+  "place_of_performance": {
+   "town": "Hollensiek",
+   "postal_code": "51578",
+   "nuts": "DEA2",
+   "country": "DEU"
+  },
+  "duration": {
+   "start": "2023-06-20",
+   "months": 18
+  }
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": null,
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Honorar",
+     "weight": 30
+    },
+    {
+     "type": "quality",
+     "name": "Qualifikation und Erfahrung des Projektleiters",
+     "weight": 5
+    },
+    {
+     "type": "quality",
+     "name": "Erreichbarkeit und Präsenz vor Ort",
+     "weight": 30
+    },
+    {
+     "type": "quality",
+     "name": "Konzept zur Termin- und Kostensicherheit",
+     "weight": 35
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eintragung in das Berufs- oder Handelsregister bzw. Nachweis der Berufszulassung; Eigenerklärung zu Ausschlussgründen nach §§ 123, 124 GWB."
+    },
+    {
+     "type": "ef-stand",
+     "description": "Berufshaftpflichtversicherung mit Deckungssummen von mindestens 2.000.000 € für Personenschäden und 1.500.000 € für sonstige Schäden (Sach- und Vermögensschäden), mindestens zweifach maximiert pro Versicherungsjahr. Nachzuweisen ist eine bestehende Versicherung durch aktuelle Versicherungsbestätigung; Absichtserklärungen werden nicht anerkannt."
+    },
+    {
+     "type": "tp-abil",
+     "description": "Technische Leistungsfähigkeit: mindestens 2 vergleichbare Referenz(en) „Studien/Planung Spurenstoffelimination oder Kläranlagen“ für Anlagen/Kommunen ab 30.000 EW, deren Leistungen innerhalb der letzten 5 Jahre vor Ablauf der Bewerbungsfrist abgeschlossen wurden (Referenzblatt mit Ansprechpartner des Auftraggebers)."
+    }
+   ],
+   "place_of_performance": {
+    "town": "Hollensiek",
+    "postal_code": "51578",
+    "nuts": "DEA2",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false,
+   "candidates": {
+    "min": 3,
+    "max": 5
+   }
+  }
+ ],
+ "deadlines": {
+  "receipt_requests": "2023-05-30T11:30",
+  "questions": "2023-05-22",
+  "tender_validity_days": 45
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/91cba065-148d-4057-b2e0-0c372400bc0b",
+  "languages": [
+   "DEU"
+  ],
+  "form": "elektronisch über die Vergabeplattform"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2023-001340",
+  "restricted": false
+ },
+ "review": {
+  "body": "Vergabekammer Westfalen, Münster"
+ }
+}

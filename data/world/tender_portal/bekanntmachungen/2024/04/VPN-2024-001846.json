@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2024-001846",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "29",
+ "publication_date": "2024-04-15",
+ "language": "DEU",
+ "related_notice": "VPN-2023-004624",
+ "buyer": {
+  "org_id": "ORG-M-097",
+  "name": "Gemeinde Hagborn",
+  "email": "heinrich.schacht@hagborn.example"
+ },
+ "procedure": {
+  "id": "a5ff8bd3-f58d-4c8a-f09a-b819886e822a",
+  "internal_id": "Az. 60-217/2023",
+  "type": "neg-w-call",
+  "type_label": "Verhandlungsverfahren mit Teilnahmewettbewerb"
+ },
+ "contract": {
+  "title": "Neubau Schlammbehandlung / Faulung Kläranlage Hagborn – Ingenieurleistungen",
+  "main_cpv": {
+   "code": "71322000",
+   "label": "Planung von Ingenieurbauwerken (Tiefbau)"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2024-04-05",
+  "tenders_received": 3,
+  "winner": {
+   "org_id": "ORG-C_OPS-IB-T019",
+   "name": "Ingenieurbüro Ziemer & Pieper",
+   "city": "Hagborn",
+   "sme": true
+  },
+  "contract_value": {
+   "amount": 387000,
+   "currency": "EUR"
+  }
+ }
+}

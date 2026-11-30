@@ -1,0 +1,45 @@
+Message-ID: <692b051fa8fa3e0c.c-kb-m-001809@lb-ingenieure.example>
+Date: Tue, 03 Feb 2026 18:24:00 +0100
+From: Emmy Stumpf <e.stumpf@lb-ingenieure.example>
+To: Norman Tlustek <n.tlustek@riepstadt.example>
+Subject: Entwurfsplanung =?utf-8?b?4oCT?= Abstimmung Details
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hallo Norman,
+
+ich habe den aktuellen Entwurf f=C3=BCr das Projekt **LB-25-020 =E2=80=93 Bau=
+=C3=BCberwachung Kanalbau Riepstadt** fertiggestellt und in unser Git-Repo ge=
+pusht. Bitte sieh dir die =C3=84nderungen im Branch `feature/entwurfsplanung`=
+ an:
+
+```
+git checkout feature/entwurfsplanung
+git diff origin/main
+```
+
+Wichtige Punkte:
+- **Tiefe-Bau-Schacht**: Position X=3D124.5 m, Y=3D78.3 m (siehe `schacht_pos=
+ition.geojson`).
+- **Materialwahl**: PE-HD 630 mm, Kosten ca. 12.400 =E2=82=AC pro Laufmeter (=
+Log-Datei `costs.log`).
+- **Abstimmung mit den Leitungen**: Koordinaten in `leitungen.csv` pr=C3=BCfe=
+n.
+
+K=C3=B6nntest du bitte bis zum 07.02.2026 pr=C3=BCfen, ob das Projekt im aktu=
+ellen Haushaltsplan ber=C3=BCcksichtigt ist und ob es ggf. R=C3=BCckfragen au=
+s dem Gremium gibt? Falls du Anmerkungen hast, kommentiere direkt im Pull-Req=
+uest.
+
+Viele Gr=C3=BC=C3=9Fe
+Emmy
+
+--=20
+Emmy Stumpf
+Bauleiterin
+L=C3=BCtkemeier + Brandes Ingenieurgesellschaft mbH
+Am Sparrenhang 4, 33602 Bielefeld
+Tel. +49 511 338620-55
+e.stumpf@lb-ingenieure.example
+www.lb-ingenieure.example

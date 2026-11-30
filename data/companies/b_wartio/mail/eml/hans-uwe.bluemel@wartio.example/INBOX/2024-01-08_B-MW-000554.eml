@@ -1,0 +1,78 @@
+Message-ID: <366b414e9f032cb9.b-mw-000554@wartio.example>
+Date: Mon, 08 Jan 2024 09:11:00 +0100
+From: Mira Okafor <mira.okafor@wartio.example>
+To: Team <team@wartio.example>
+Subject: Document: MFA everywhere before the ISO audit  
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Document: MFA everywhere before the ISO audit =20
+Date: 2024-01-08 =20
+Author: Mira Okafor =E2=80=93 CTO & Co-founder =20
+
+--- =20
+
+Goal =20
+Ensure that multi-factor authentication (MFA) is enforced for all Wartio empl=
+oyees and service accounts before the upcoming ISO audit.
+
+Current State =20
+
+| User group | MFA method | Status |
+|------------|------------|--------|
+| Admins (infrastructure, platform) | Hardware security keys (Vaultkey) | Dep=
+loyed to 100 % of admin accounts |
+| All other employees | Authenticator app (TOTP) | Distributed to 78 % of use=
+rs; remaining devices in transit |
+| Service / integration accounts | Service-specific tokens (Vaultkey) | Pendi=
+ng final rollout |
+
+Action Items (to be completed by 31 January 2024) =20
+
+1. Complete Authenticator App rollout =20
+   - Send reminder emails to the 22 % of users who have not yet installed the=
+ app. =20
+   - Provide step-by-step guide in the Handbook (section *Security =E2=86=92 =
+MFA*). =20
+
+2. Enable SSO for internal tools =20
+   - Integrate SSO with Gitea, Dealbook CRM, DeviceHub, Parley, Peoplebase, a=
+nd the internal Handbook. =20
+   - Target go-live: 31 January 2024. =20
+   - Assign a dedicated point of contact in each product team to validate SSO=
+ login flows. =20
+
+3. Audit service-account MFA =20
+   - Identify any remaining service accounts lacking hardware-key protection.=
+ =20
+   - Generate a one-time token list in Vaultkey and replace password-based ac=
+cess. =20
+
+4. Verification & Reporting =20
+   - Run the MFA compliance script (provided in the Vaultkey repo) on 1 Febru=
+ary 2024. =20
+   - Compile results into the ISO audit readiness checklist and circulate to =
+the audit lead. =20
+
+Risks & Mitigations =20
+
+| Risk | Impact | Mitigation |
+|------|--------|------------|
+| Delayed app installation on personal devices | Non-compliant user accounts =
+| Offer on-site assistance sessions; allow temporary use of backup codes. |
+| SSO integration bugs | Disruption of daily workflows | Conduct a staged rol=
+lout (pilot group of 5 users) before full deployment. |
+| Forgotten service accounts | Security gap | Perform a cross-reference betwe=
+en Peoplebase and Vaultkey inventories. |
+
+Owner & Contacts =20
+
+- Mira Okafor =E2=80=93 Overall responsibility, escalation point. =20
+- Security Lead =E2=80=93 MFA rollout coordination. =20
+- Tool-Specific Leads =E2=80=93 SSO integration for each internal system. =20
+
+--- =20
+
+*All teams must confirm completion of their respective tasks by the end of Ja=
+nuary. The audit team will review the final compliance report on 5 February.*

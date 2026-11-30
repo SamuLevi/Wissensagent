@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2024-003860",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "E4",
+ "publication_date": "2024-08-05",
+ "language": "DEU",
+ "related_notice": "VPN-2024-001809",
+ "buyer": {
+  "org_id": "ORG-U-048",
+  "name": "Stadtwerke Elsstedt GmbH",
+  "email": "jaroslaw.rohleder@stadtwerke-elsstedt.example"
+ },
+ "procedure": {
+  "id": "9b94fa45-b024-4d3c-bfbb-858133a60bf5",
+  "internal_id": "ZV24216",
+  "type": "verh-tw",
+  "type_label": "Verhandlungsvergabe mit Teilnahmewettbewerb"
+ },
+ "contract": {
+  "title": "Erneuerung Druckrohrleitung Pumpwerk Am Mühlenbach – Ingenieurleistungen",
+  "main_cpv": {
+   "code": "71322000",
+   "label": "Planung von Ingenieurbauwerken (Tiefbau)"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2024-07-19",
+  "tenders_received": 7,
+  "winner": {
+   "org_id": "ORG-CC-07",
+   "name": "Dr. Pahlke Ingenieure GmbH",
+   "city": "Oldenheide",
+   "sme": true
+  },
+  "contract_value": {
+   "amount": 139000,
+   "currency": "EUR"
+  }
+ }
+}

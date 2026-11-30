@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2026-005840",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "E4",
+ "publication_date": "2026-08-17",
+ "language": "DEU",
+ "related_notice": "VPN-2026-002561",
+ "buyer": {
+  "org_id": "ORG-M-118",
+  "name": "Stadt Kronstadt",
+  "email": "carlos.ortmann@kronstadt.example"
+ },
+ "procedure": {
+  "id": "12eac920-cbd1-42a2-b4df-42da999936d1",
+  "internal_id": "V 118/2026",
+  "type": "beschr-tw",
+  "type_label": "Beschränkte Ausschreibung mit Teilnahmewettbewerb"
+ },
+ "contract": {
+  "title": "Vergabe Nr. 2026-10 – Tiefbau, Los 6, Kronstadt Südost",
+  "main_cpv": {
+   "code": "45231600",
+   "label": "Bauarbeiten für Kommunikationsleitungen"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2026-07-31",
+  "tenders_received": 3,
+  "winner": {
+   "org_id": "ORG-C_OPS-F-T1299",
+   "name": "Bödeker Tiefbau GmbH & Co. KG",
+   "city": "Kronstadt",
+   "sme": true
+  },
+  "contract_value": {
+   "amount": 241000,
+   "currency": "EUR"
+  }
+ }
+}

@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2026-006555",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "29",
+ "publication_date": "2026-09-14",
+ "language": "DEU",
+ "related_notice": "VPN-2026-004713",
+ "buyer": {
+  "org_id": "ORG-M-078",
+  "name": "Stadt Schwarzdorf",
+  "email": "michaela.van-der-dussen@schwarzdorf.example"
+ },
+ "procedure": {
+  "id": "65f17b1c-656e-4f9d-b215-ec58c5787143",
+  "internal_id": "Az. 60-085/2026",
+  "type": "neg-w-call",
+  "type_label": "Verhandlungsverfahren mit Teilnahmewettbewerb"
+ },
+ "contract": {
+  "title": "Ausschreibung 2026-007 – Feuerwehrhaus Neubau, Los 3, Ringstraße, Schwarzdorf",
+  "main_cpv": {
+   "code": "71221000",
+   "label": "Dienstleistungen von Architekturbüros für Gebäude"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2026-08-25",
+  "tenders_received": 11,
+  "winner": {
+   "org_id": "ORG-C_OPS-F-T1387",
+   "name": "Wittkopp Architekten GmbH",
+   "city": "Schwarzdorf",
+   "sme": true
+  },
+  "contract_value": {
+   "amount": 539000,
+   "currency": "EUR"
+  }
+ }
+}

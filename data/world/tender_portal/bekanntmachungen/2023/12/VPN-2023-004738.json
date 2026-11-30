@@ -1,0 +1,117 @@
+{
+ "notice_id": "VPN-2023-004738",
+ "notice_uuid": "9de2e6aa-5e2a-4ef2-fa08-3d65c4260001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "16",
+ "legal_basis": {
+  "code": "32014L0024",
+  "national": "VgV"
+ },
+ "publication_date": "2023-12-01",
+ "dispatch_date": "2023-11-28",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-134",
+  "name": "Stadt Kaltrode",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Carl-Benz-Straße 8",
+   "postal_code": "50171",
+   "city": "Kaltrode",
+   "nuts": "DEA2",
+   "country": "DEU"
+  },
+  "contact_point": "Zentrale Vergabestelle",
+  "contact_name": "Angela Kitzmann",
+  "email": "angela.kitzmann@kaltrode.example",
+  "phone": "+49 2639 180454",
+  "url": "https://www.kaltrode.example"
+ },
+ "procedure": {
+  "id": "9de2e6aa-5e2a-4ef2-fa08-3d65c426eafb",
+  "internal_id": "Az. 60-077/2023",
+  "type": "open",
+  "type_label": "Offenes Verfahren",
+  "regime": "VgV",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Ausschreibung 2023/072 – Gebäudeversicherung für Verwaltungsgebäude Kaltrode – Los E",
+  "description": "Umfassender Schutz von Verwaltungsgebäuden inkl. Technikanlagen, Deckung bis 10 Mio. €, Laufzeit 4 Jahre.",
+  "nature": "services",
+  "main_cpv": {
+   "code": "66510000",
+   "label": "Versicherungsdienstleistungen"
+  },
+  "additional_cpv": [
+   {
+    "code": "66516000",
+    "label": "Haftpflichtversicherungen"
+   }
+  ],
+  "estimated_value": null,
+  "place_of_performance": {
+   "town": "Kaltrode",
+   "postal_code": "50171",
+   "nuts": "DEA2",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": null,
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 60
+    },
+    {
+     "type": "quality",
+     "name": "Lieferzeit und Service",
+     "weight": 40
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Kaltrode",
+    "postal_code": "50171",
+    "nuts": "DEA2",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false
+  }
+ ],
+ "deadlines": {
+  "receipt_tenders": "2024-01-08T12:30",
+  "questions": "2023-12-29",
+  "tender_validity_days": 60
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/9de2e6aa-5e2a-4ef2-fa08-3d65c426eafb",
+  "languages": [
+   "DEU"
+  ],
+  "form": "elektronisch über die Vergabeplattform"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2023-004738",
+  "restricted": false
+ },
+ "review": {
+  "body": "Vergabekammer Westfalen, Münster"
+ }
+}

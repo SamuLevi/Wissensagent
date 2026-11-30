@@ -1,0 +1,127 @@
+{
+ "notice_id": "VPN-2026-000212",
+ "notice_uuid": "aa831045-9105-4bcb-a61c-e362ca210001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "16",
+ "legal_basis": {
+  "code": "32014L0024",
+  "national": "VgV"
+ },
+ "publication_date": "2026-01-09",
+ "dispatch_date": "2026-01-08",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-099",
+  "name": "Stadt Eschburg",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Werkstraße 45a",
+   "postal_code": "32255",
+   "city": "Eschburg",
+   "nuts": "DEA4",
+   "country": "DEU"
+  },
+  "contact_point": "Zentrale Vergabestelle",
+  "contact_name": "Marisa Neuschäfer",
+  "email": "marisa.neuschaefer@eschburg.example",
+  "phone": "+49 3320 224236",
+  "url": "https://www.eschburg.example"
+ },
+ "procedure": {
+  "id": "aa831045-9105-4bcb-a61c-e362ca217d1c",
+  "internal_id": "66.4-2026-0125",
+  "type": "open",
+  "type_label": "Offenes Verfahren",
+  "regime": "VgV",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Schulverwaltung – Los 1 – Ausschreibung 2026/078 – Schulweg",
+  "description": "Einführung einer cloud-basierten Schulverwaltungslösung mit Anbindung an Lernplattformen. Lizenz für 500 Schüler, Vertragsdauer 4 Jahre.",
+  "nature": "services",
+  "main_cpv": {
+   "code": "48000000",
+   "label": "Softwarepaket und Informationssysteme"
+  },
+  "additional_cpv": [
+   {
+    "code": "48311000",
+    "label": "Dokumentenverwaltungssoftware"
+   },
+   {
+    "code": "72268000",
+    "label": "Software-Lieferung"
+   }
+  ],
+  "estimated_value": {
+   "amount": 302000,
+   "currency": "EUR"
+  },
+  "place_of_performance": {
+   "town": "Eschburg",
+   "postal_code": "32255",
+   "nuts": "DEA4",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": {
+    "amount": 302000,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 80
+    },
+    {
+     "type": "quality",
+     "name": "Lieferzeit und Service",
+     "weight": 20
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Eschburg",
+    "postal_code": "32255",
+    "nuts": "DEA4",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false
+  }
+ ],
+ "deadlines": {
+  "receipt_tenders": "2026-02-20T12:00",
+  "questions": "2026-02-13",
+  "tender_validity_days": 90
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/aa831045-9105-4bcb-a61c-e362ca217d1c",
+  "languages": [
+   "DEU"
+  ],
+  "form": "elektronisch über die Vergabeplattform"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2026-000212",
+  "restricted": false
+ },
+ "review": {
+  "body": "Vergabekammer Westfalen, Münster"
+ }
+}

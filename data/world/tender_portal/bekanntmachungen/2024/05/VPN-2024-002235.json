@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2024-002235",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "30",
+ "publication_date": "2024-05-06",
+ "language": "DEU",
+ "related_notice": "VPN-2024-000989",
+ "buyer": {
+  "org_id": "ORG-U-103",
+  "name": "Stadtwerke Uttrode GmbH",
+  "email": "h.hering@stadtwerke-uttrode.example"
+ },
+ "procedure": {
+  "id": "088aee2a-d25b-42b4-9e21-628ab41561f4",
+  "internal_id": "ZV24128",
+  "type": "neg-w-call",
+  "type_label": "Verhandlungsverfahren mit Teilnahmewettbewerb"
+ },
+ "contract": {
+  "title": "Wasserwerk Uttrode: Erneuerung Aufbereitung und Pumpentechnik",
+  "main_cpv": {
+   "code": "71322000",
+   "label": "Planung von Ingenieurbauwerken (Tiefbau)"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2024-04-19",
+  "tenders_received": 9,
+  "winner": {
+   "org_id": "ORG-C_OPS-IB-T026",
+   "name": "Ingenieurbüro Kuhlmann",
+   "city": "Uttrode",
+   "sme": true
+  },
+  "contract_value": {
+   "amount": 703000,
+   "currency": "EUR"
+  }
+ }
+}

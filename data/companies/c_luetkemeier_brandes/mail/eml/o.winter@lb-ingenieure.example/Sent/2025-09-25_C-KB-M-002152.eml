@@ -1,0 +1,30 @@
+Message-ID: <34110e8075eaf01e.c-kb-m-002152@lb-ingenieure.example>
+Date: Thu, 25 Sep 2025 17:35:00 +0200
+From: Oliver Winter <o.winter@lb-ingenieure.example>
+To: Monja Segebahn <m.segebahn@lb-ingenieure.example>
+Subject: AW: DMS-Migration =?utf-8?b?4oCT?= Ordner fehlen nach Umzug
+In-Reply-To: <097ac6fcecf7c4b3.c-kb-m-002151@lb-ingenieure.example>
+References: <b4670dbc76c5d218.c-kb-m-002150@lb-ingenieure.example>
+ <097ac6fcecf7c4b3.c-kb-m-002151@lb-ingenieure.example>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Monja,
+
+Schreibschutz auf Laufwerk G aktivieren:=20
+1. Rechtsklick auf G =E2=86=92 Eigenschaften =E2=86=92 Registerkarte "Allgeme=
+in" =E2=86=92 Schreibschutz deaktivieren.=20
+2. Laufwerk neu mounten.
+
+Migrationsprozess neu starten:=20
+- Befehl: docuvault migrate =E2=80=93source=3D"_Migration_Rest" =E2=80=93targ=
+et=3D"/Projektordner" =E2=80=93log=3Dlog.txt
+
+Erwartete Laufzeit: 12h bei 1,5 GB Daten.=20
+
+Bitte best=C3=A4tige, dass der Schreibschutz deaktiviert ist, damit ich die L=
+ogdatei pr=C3=BCfen kann.
+
+Viele Gr=C3=BC=C3=9Fe,
+Oliver

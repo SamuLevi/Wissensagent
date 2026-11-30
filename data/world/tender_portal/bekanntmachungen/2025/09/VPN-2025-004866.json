@@ -1,0 +1,123 @@
+{
+ "notice_id": "VPN-2025-004866",
+ "notice_uuid": "b6c9bff0-8112-49d3-928a-fabb6ab80001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "16",
+ "legal_basis": {
+  "code": "32014L0024",
+  "national": "VgV"
+ },
+ "publication_date": "2025-09-08",
+ "dispatch_date": "2025-09-05",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-V-035",
+  "name": "Trink- und Abwasserverband Ilmholz",
+  "legal_type": "pub-undert",
+  "activity": "env",
+  "address": {
+   "street": "An der Pumpstation 85a",
+   "postal_code": "06268",
+   "city": "Ilmholz",
+   "nuts": "DEE0",
+   "country": "DEU"
+  },
+  "contact_point": "Betriebsleiter/in",
+  "contact_name": "Ljubica Fliegner",
+  "email": "l.fliegner@trink--und-abwasserverband-ilmholz.example",
+  "phone": "+49 6424 366210",
+  "url": "https://www.trink--und-abwasserverband-ilmholz.example"
+ },
+ "procedure": {
+  "id": "b6c9bff0-8112-49d3-928a-fabb6ab8e31d",
+  "internal_id": "WV-2025-40",
+  "type": "open",
+  "type_label": "Offenes Verfahren",
+  "regime": "VgV",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Los 1 – Sandfanggut-Entsorgung – Bereich Südost Ilmholz",
+  "description": "Entsorgung von 260 t Sandfanggut, vierteljährlich, Projektzeitraum 2025-2026.",
+  "nature": "services",
+  "main_cpv": {
+   "code": "90513000",
+   "label": "Behandlung und Beseitigung von ungefährlichen Abfällen"
+  },
+  "additional_cpv": [
+   {
+    "code": "90513600",
+    "label": "Schlammbeseitigung"
+   }
+  ],
+  "estimated_value": {
+   "amount": 252000,
+   "currency": "EUR"
+  },
+  "place_of_performance": {
+   "town": "Ilmholz",
+   "postal_code": "06268",
+   "nuts": "DEE0",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": {
+    "amount": 252000,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 70
+    },
+    {
+     "type": "quality",
+     "name": "Lieferzeit und Service",
+     "weight": 30
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Ilmholz",
+    "postal_code": "06268",
+    "nuts": "DEE0",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false
+  }
+ ],
+ "deadlines": {
+  "receipt_tenders": "2025-10-13T12:00",
+  "questions": "2025-10-06",
+  "tender_validity_days": 90
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/b6c9bff0-8112-49d3-928a-fabb6ab8e31d",
+  "languages": [
+   "DEU"
+  ],
+  "form": "elektronisch über die Vergabeplattform"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2025-004866",
+  "restricted": false
+ },
+ "review": {
+  "body": "Vergabekammer des Landes Sachsen-Anhalt, Halle (Saale)"
+ }
+}

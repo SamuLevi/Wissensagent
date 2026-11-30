@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2023-002404",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "E4",
+ "publication_date": "2023-06-30",
+ "language": "DEU",
+ "related_notice": "VPN-2023-000714",
+ "buyer": {
+  "org_id": "ORG-U-082",
+  "name": "Gemeindewerke Elsrode AöR",
+  "email": "aloys.geisler@gemeindewerke-elsrode-aoer.example"
+ },
+ "procedure": {
+  "id": "a2e98b5b-59c3-4363-ed97-b91f274fd6b0",
+  "internal_id": "Az. 60-012/2023",
+  "type": "oeff",
+  "type_label": "Öffentliche Ausschreibung"
+ },
+ "contract": {
+  "title": "Vergabe 2023-174 – Glasreinigung Fachschule Elsrode",
+  "main_cpv": {
+   "code": "90911200",
+   "label": "Gebäudereinigung"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2023-06-06",
+  "tenders_received": 3,
+  "winner": {
+   "org_id": "ORG-C_OPS-F-T065",
+   "name": "Pieper Gebäudeservice KG",
+   "city": "Elsrode",
+   "sme": true
+  },
+  "contract_value": {
+   "amount": 131000,
+   "currency": "EUR"
+  }
+ }
+}

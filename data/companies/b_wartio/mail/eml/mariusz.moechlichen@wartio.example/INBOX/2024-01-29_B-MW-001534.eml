@@ -1,0 +1,19 @@
+Message-ID: <ef6e2eb94aa11a40.b-mw-001534@wartio.example>
+Date: Mon, 29 Jan 2024 08:38:00 +0100
+From: Arjun Patel <arjun.patel@wartio.example>
+To: Mariusz =?utf-8?q?M=C3=B6chlichen?= <mariusz.moechlichen@wartio.example>
+Subject: Release 4.0: Permission Model & SSO
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+
+Hi Mariusz,
+
+- 4.0 Release: new role-based permissions per site.
+- SSO via OIDC added, need to sync with Auth0.
+- Frontend changes: update user context, add role checks.
+
+Please review the PR #112 and test integration.
+
+asap,
+Arjun

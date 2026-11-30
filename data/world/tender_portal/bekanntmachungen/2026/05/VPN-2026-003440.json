@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2026-003440",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "29",
+ "publication_date": "2026-05-18",
+ "language": "DEU",
+ "related_notice": "VPN-2026-000732",
+ "buyer": {
+  "org_id": "ORG-U-094",
+  "name": "Stadtwerke Holllage GmbH",
+  "email": "gotthard.hentschel@stadtwerke-holllage.example"
+ },
+ "procedure": {
+  "id": "14fd2262-f32a-44e4-ffa6-545e3167b1a9",
+  "internal_id": "WV-2026-231",
+  "type": "neg-w-call",
+  "type_label": "Verhandlungsverfahren mit Teilnahmewettbewerb"
+ },
+ "contract": {
+  "title": "Vergabe 2026-08 – Netzwerkrouter für Schulnetz Holllage – Los 1",
+  "main_cpv": {
+   "code": "30213000",
+   "label": "Personalcomputer"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2026-05-06",
+  "tenders_received": 4,
+  "winner": {
+   "org_id": "ORG-C_OPS-F-T1197",
+   "name": "Janssen IT-Systemhaus AG",
+   "city": "Holllage",
+   "sme": true
+  },
+  "contract_value": {
+   "amount": 427000,
+   "currency": "EUR"
+  }
+ }
+}

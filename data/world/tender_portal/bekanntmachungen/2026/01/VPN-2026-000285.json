@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2026-000285",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "29",
+ "publication_date": "2026-01-14",
+ "language": "DEU",
+ "related_notice": "VPN-2025-004961",
+ "buyer": {
+  "org_id": "ORG-M-004",
+  "name": "Gemeinde Trebstedt",
+  "email": "k.froehlich@trebstedt.example"
+ },
+ "procedure": {
+  "id": "fe61176f-4924-4147-bc47-3f0277097388",
+  "internal_id": "66.1-2025-0210",
+  "type": "neg-w-call",
+  "type_label": "Verhandlungsverfahren mit Teilnahmewettbewerb"
+ },
+ "contract": {
+  "title": "Kläranlage Trebstedt: Erneuerung biologische Stufe und Nachklärung – Planungsleistungen",
+  "main_cpv": {
+   "code": "71322000",
+   "label": "Planung von Ingenieurbauwerken (Tiefbau)"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2026-01-06",
+  "tenders_received": 3,
+  "winner": {
+   "org_id": "ORG-CC-02",
+   "name": "Aquaplan Nord Ingenieure GmbH",
+   "city": "Dernlage",
+   "sme": true
+  },
+  "contract_value": {
+   "amount": 242000,
+   "currency": "EUR"
+  }
+ }
+}

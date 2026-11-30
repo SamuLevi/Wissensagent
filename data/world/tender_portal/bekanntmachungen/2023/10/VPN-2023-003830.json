@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2023-003830",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "E4",
+ "publication_date": "2023-10-06",
+ "language": "DEU",
+ "related_notice": "VPN-2023-001899",
+ "buyer": {
+  "org_id": "ORG-U-071",
+  "name": "Stadtwerke Grevheide GmbH",
+  "email": "veronika.klingelhoefer@stadtwerke-grevheide.example"
+ },
+ "procedure": {
+  "id": "a6b07761-501b-4b79-9374-38295add5b48",
+  "internal_id": "66.1-2023-0214",
+  "type": "verh-tw",
+  "type_label": "Verhandlungsvergabe mit Teilnahmewettbewerb"
+ },
+ "contract": {
+  "title": "Regenrückhaltung Lindenweg – Objektplanung LPH 2-8",
+  "main_cpv": {
+   "code": "71322000",
+   "label": "Planung von Ingenieurbauwerken (Tiefbau)"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2023-09-16",
+  "tenders_received": 5,
+  "winner": {
+   "org_id": "ORG-C_OPS-IB-T008",
+   "name": "Ingenieurbüro Rehbein & Pieper",
+   "city": "Grevheide",
+   "sme": true
+  },
+  "contract_value": {
+   "amount": 35400,
+   "currency": "EUR"
+  }
+ }
+}

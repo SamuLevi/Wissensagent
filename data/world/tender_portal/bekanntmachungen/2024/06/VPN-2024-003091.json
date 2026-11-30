@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2024-003091",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "E4",
+ "publication_date": "2024-06-20",
+ "language": "DEU",
+ "related_notice": "VPN-2024-001392",
+ "buyer": {
+  "org_id": "ORG-U-103",
+  "name": "Stadtwerke Uttrode GmbH",
+  "email": "h.hering@stadtwerke-uttrode.example"
+ },
+ "procedure": {
+  "id": "5f98ad8a-23aa-4afa-fc9c-5e87880ea35e",
+  "internal_id": "ZV24027",
+  "type": "oeff",
+  "type_label": "Öffentliche Ausschreibung"
+ },
+ "contract": {
+  "title": "Vergabe Nr. 2024/01 – Los 1 – Heizungsplanung Grundschule Uttrode",
+  "main_cpv": {
+   "code": "71321000",
+   "label": "Technische Planungsleistungen für maschinen- und elektrotechnische Gebäudeanlagen"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2024-06-07",
+  "tenders_received": 9,
+  "winner": {
+   "org_id": "ORG-C_OPS-F-T009",
+   "name": "Ebeling Haustechnikplanung e.K.",
+   "city": "Wendelstedt",
+   "sme": true
+  },
+  "contract_value": {
+   "amount": 203000,
+   "currency": "EUR"
+  }
+ }
+}

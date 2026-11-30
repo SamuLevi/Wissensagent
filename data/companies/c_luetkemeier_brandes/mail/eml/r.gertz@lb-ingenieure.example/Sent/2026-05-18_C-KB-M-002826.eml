@@ -1,0 +1,48 @@
+Message-ID: <077fe494c03fd304.c-kb-m-002826@lb-ingenieure.example>
+Date: Mon, 18 May 2026 17:37:00 +0200
+From: Rosa Gertz <r.gertz@lb-ingenieure.example>
+To: Matthias Tegeler <m.tegeler@lb-ingenieure.example>
+Subject: AW: Bielefeld: =?utf-8?q?Projekt=C3=BCbergabe?=
+In-Reply-To: <bd1c43ef565cba58.c-kb-m-002825@lb-ingenieure.example>
+References: <bd1c43ef565cba58.c-kb-m-002825@lb-ingenieure.example>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Matthias,=20
+
+klingt gut. Ich schaue mir die Schnittstellen an. Die Latency auf Node 4 ist =
+mir auch aufgefallen, aber im Testlauf war es unkritisch. Ich gebe dir bis mi=
+ttags Bescheid, ob ich die Doku freigeben kann oder ob wir noch was am Setup =
+drehen m=C3=BCssen.=20
+
+Du kannst mich dann morgen anrufen.
+
+Gesendet von meinem iPhone
+
+-----Urspr=C3=BCngliche Nachricht-----
+Von: Matthias Tegeler <m.tegeler@lb-ingenieure.example>
+Gesendet: 18.05.2026 13:39
+
+> Hallo Rosa,
+>=20
+> hier der Status zur =C3=9Cbergabe in Bielefeld. Ich habe die Datenpunkte ko=
+nsolidiert. Bitte pr=C3=BCfe die letzten Systemanforderungen, bevor wir das T=
+icket schlie=C3=9Fen. Die Logfile-Analyse sieht sauber aus, aber ich will sic=
+her gehen, dass keine Legacy-Interfaces mehr h=C3=A4ngen bleiben.
+>=20
+> **TODO:**
+> - [ ] Check AS-IS vs. TO-BE
+> - [ ] Freigabe der Schnittstellen-Doku
+> - [ ] =C3=9Cbergabe an den Kunden (Dienstag)
+>=20
+> ```log
+> [INFO] Sync completed
+> [WARN] Latency > 200ms auf Node 4
+> [INFO] Handshake OK
+> ```
+>=20
+> Ich bin morgen ab 10:00 Uhr erreichbar, falls du Fragen zur Systemarchitekt=
+ur hast. Sonst sehe ich dich dann bei der =C3=9Cbergabe. Viele Gr=C3=BC=C3=9F=
+e,
+> Matthias

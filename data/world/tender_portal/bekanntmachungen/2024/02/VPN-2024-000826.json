@@ -1,0 +1,139 @@
+{
+ "notice_id": "VPN-2024-000826",
+ "notice_uuid": "608f6379-e492-42ed-c456-6d7e50a70001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "16",
+ "legal_basis": {
+  "code": "32014L0024",
+  "national": "VgV"
+ },
+ "publication_date": "2024-02-20",
+ "dispatch_date": "2024-02-19",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-V-140",
+  "name": "Wasserverband Fellmünde",
+  "legal_type": "pub-undert",
+  "activity": "env",
+  "address": {
+   "street": "Otto-Hahn-Straße 74",
+   "postal_code": "38667",
+   "city": "Fellmünde",
+   "nuts": "DE91",
+   "country": "DEU"
+  },
+  "contact_point": "Betriebsleiter/in",
+  "contact_name": "Gesa Flantz",
+  "email": "gesa.flantz@wasserverband-fellmuende.example",
+  "phone": "+49 6734 826550",
+  "url": "https://www.wasserverband-fellmuende.example"
+ },
+ "procedure": {
+  "id": "608f6379-e492-42ed-c456-6d7e50a71ee6",
+  "internal_id": "ZV24191",
+  "type": "neg-w-call",
+  "type_label": "Verhandlungsverfahren mit Teilnahmewettbewerb",
+  "regime": "VgV",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "GIS-Datenerfassung – Los 6 – Fellmünde – Objektgebiet",
+  "description": "Erfassung und Aufbereitung von Leitungsdaten, 180 km Netz, Bereitstellung im GeoPackage, Abschluss bis 31.10.2024.",
+  "nature": "services",
+  "main_cpv": {
+   "code": "71354000",
+   "label": "Kartierungsdienste"
+  },
+  "additional_cpv": [
+   {
+    "code": "72319000",
+    "label": "Datenbereitstellung"
+   }
+  ],
+  "estimated_value": null,
+  "place_of_performance": {
+   "town": "Fellmünde",
+   "postal_code": "38667",
+   "nuts": "DE91",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": null,
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Honorar",
+     "weight": 30
+    },
+    {
+     "type": "quality",
+     "name": "Erreichbarkeit und Präsenz vor Ort",
+     "weight": 20
+    },
+    {
+     "type": "quality",
+     "name": "Konzept zur Termin- und Kostensicherheit",
+     "weight": 20
+    },
+    {
+     "type": "quality",
+     "name": "Qualifikation und Erfahrung des Projektteams",
+     "weight": 30
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eintragung in das Berufs- oder Handelsregister bzw. Nachweis der Berufszulassung; Eigenerklärung zu Ausschlussgründen nach §§ 123, 124 GWB."
+    },
+    {
+     "type": "ef-stand",
+     "description": "Berufshaftpflichtversicherung mit Deckungssummen von mindestens 2.000.000 € für Personenschäden und 500.000 € für sonstige Schäden (Sach- und Vermögensschäden), mindestens zweifach maximiert pro Versicherungsjahr. Liegt die Deckung derzeit niedriger, genügt die Erklärung eines Versicherers, im Auftragsfall eine entsprechende Versicherung abzuschließen."
+    },
+    {
+     "type": "tp-abil",
+     "description": "Technische Leistungsfähigkeit: mindestens 3 vergleichbare Referenz(en) „Kanalnetzdokumentation / Generalentwässerungsplanung“, deren Leistungen innerhalb der letzten 3 Jahre vor Ablauf der Bewerbungsfrist abgeschlossen wurden (Referenzblatt mit Ansprechpartner des Auftraggebers)."
+    }
+   ],
+   "place_of_performance": {
+    "town": "Fellmünde",
+    "postal_code": "38667",
+    "nuts": "DE91",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false,
+   "candidates": {
+    "min": 3,
+    "max": 3
+   }
+  }
+ ],
+ "deadlines": {
+  "receipt_requests": "2024-03-28T12:00",
+  "questions": "2024-03-22",
+  "tender_validity_days": 60
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/608f6379-e492-42ed-c456-6d7e50a71ee6",
+  "languages": [
+   "DEU"
+  ],
+  "form": "elektronisch über die Vergabeplattform"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2024-000826",
+  "restricted": false
+ },
+ "review": {
+  "body": "Vergabekammer Niedersachsen, Lüneburg"
+ }
+}

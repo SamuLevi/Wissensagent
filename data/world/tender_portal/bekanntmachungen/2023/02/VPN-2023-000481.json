@@ -1,0 +1,122 @@
+{
+ "notice_id": "VPN-2023-000481",
+ "notice_uuid": "be89228c-d7c3-4122-e613-0f97faf60001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "UVgO"
+ },
+ "publication_date": "2023-02-13",
+ "dispatch_date": "2023-02-12",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-U-134",
+  "name": "Stadtwerke Kaltrode GmbH",
+  "legal_type": "pub-undert",
+  "activity": "env",
+  "address": {
+   "street": "Lindenallee 106",
+   "postal_code": "50171",
+   "city": "Kaltrode",
+   "nuts": "DEA2",
+   "country": "DEU"
+  },
+  "contact_point": "Einkauf",
+  "contact_name": "Ruben Wagenknecht",
+  "email": "ruben.wagenknecht@stadtwerke-kaltrode.example",
+  "phone": "+49 7983 971312",
+  "url": "https://www.stadtwerke-kaltrode.example"
+ },
+ "procedure": {
+  "id": "be89228c-d7c3-4122-e613-0f97faf63927",
+  "internal_id": "WV-2023-38",
+  "type": "verh-tw",
+  "type_label": "Verhandlungsvergabe mit Teilnahmewettbewerb",
+  "regime": "UVgO",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Vergabe 2024/013 – LED-Beleuchtung Hafen Kaltrode, Los B",
+  "description": "Lieferung und Installation von 210 LED-Leuchten, Projektlaufzeit 5 Monate, Abschluss bis 31.12.2023.",
+  "nature": "supplies",
+  "main_cpv": {
+   "code": "34928500",
+   "label": "Straßenbeleuchtungsausrüstung"
+  },
+  "additional_cpv": [
+   {
+    "code": "45316110",
+    "label": "Installation von Straßenbeleuchtung"
+   }
+  ],
+  "estimated_value": {
+   "amount": 41400,
+   "currency": "EUR"
+  },
+  "place_of_performance": {
+   "town": "Kaltrode",
+   "postal_code": "50171",
+   "nuts": "DEA2",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": {
+    "amount": 41400,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 100
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Kaltrode",
+    "postal_code": "50171",
+    "nuts": "DEA2",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false,
+   "candidates": {
+    "min": 3,
+    "max": 6
+   }
+  }
+ ],
+ "deadlines": {
+  "receipt_requests": "2023-03-06T10:00",
+  "questions": "2023-02-24",
+  "tender_validity_days": 90
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/be89228c-d7c3-4122-e613-0f97faf63927",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2023-000481",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

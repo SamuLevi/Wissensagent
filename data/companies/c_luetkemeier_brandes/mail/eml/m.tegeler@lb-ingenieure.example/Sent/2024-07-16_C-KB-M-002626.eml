@@ -1,0 +1,34 @@
+Message-ID: <c450b866cdff0d7b.c-kb-m-002626@lb-ingenieure.example>
+Date: Tue, 16 Jul 2024 12:01:00 +0200
+From: Matthias Tegeler <m.tegeler@lb-ingenieure.example>
+To: Gunter Fischer <g.fischer@lb-ingenieure.example>
+Subject: AW: Telemetrie im Betriebskonzept (Wartio Connect)
+In-Reply-To: <cf346aac5a1c50f4.c-kb-m-002625@lb-ingenieure.example>
+References: <6d51998f0c7fbdb3.c-kb-m-002623@lb-ingenieure.example>
+ <14b126bf7f7a95fb.c-kb-m-002624@lb-ingenieure.example>
+ <cf346aac5a1c50f4.c-kb-m-002625@lb-ingenieure.example>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hallo Gunter,
+
+der Netzwerk-Throughput wird wie folgt erg=C3=A4nzt:
+
+```json
+{
+  "sensors": ["cpu", "memory", "disk_io", "net_throughput"],
+  "net_throughput": {
+    "interface": "eth0",
+    "threshold_warn": "800Mbps"
+  }
+}
+```
+
+Damit ist das Telemetrie-Setup vollst=C3=A4ndig. Ich habe das Update bereits =
+auf den Test-Server ausgerollt und die ersten Messwerte laufen stabil. Bitte =
+pr=C3=BCfe im Testlauf, ob die Alarm-Schwelle f=C3=BCr das Netzwerk passend i=
+st, und gib mir ein kurzes Feedback.
+
+Viele Gr=C3=BC=C3=9Fe
+Matthias

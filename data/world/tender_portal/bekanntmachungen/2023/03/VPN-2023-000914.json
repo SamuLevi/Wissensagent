@@ -1,0 +1,117 @@
+{
+ "notice_id": "VPN-2023-000914",
+ "notice_uuid": "c36bf673-7fbd-41fc-ab38-2d40a2bc0001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "16",
+ "legal_basis": {
+  "code": "32014L0024",
+  "national": "VgV"
+ },
+ "publication_date": "2023-03-24",
+ "dispatch_date": "2023-03-21",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-087",
+  "name": "Stadt Osterrode",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Gewerbering 129",
+   "postal_code": "49163",
+   "city": "Osterrode",
+   "nuts": "DE94",
+   "country": "DEU"
+  },
+  "contact_point": "Zentrale Vergabestelle",
+  "contact_name": "Konstanze Gertz",
+  "email": "konstanze.gertz@osterrode.example",
+  "phone": "+49 3832 945616",
+  "url": "https://www.osterrode.example"
+ },
+ "procedure": {
+  "id": "c36bf673-7fbd-41fc-ab38-2d40a2bc7431",
+  "internal_id": "VgSt-2023-073",
+  "type": "open",
+  "type_label": "Offenes Verfahren",
+  "regime": "VgV",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Vg. 2023-22 – Netzwerkkomponenten für Sporthalle, Objekt Osterrode",
+  "description": "Lieferung von 30 Switches und 10 Access-Points für die WLAN-Abdeckung der Sporthalle, Installation Q4 2023.",
+  "nature": "supplies",
+  "main_cpv": {
+   "code": "30213000",
+   "label": "Personalcomputer"
+  },
+  "additional_cpv": [
+   {
+    "code": "32420000",
+    "label": "Netzwerkausrüstung"
+   }
+  ],
+  "estimated_value": null,
+  "place_of_performance": {
+   "town": "Osterrode",
+   "postal_code": "49163",
+   "nuts": "DE94",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": null,
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 70
+    },
+    {
+     "type": "quality",
+     "name": "Lieferzeit und Service",
+     "weight": 30
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Osterrode",
+    "postal_code": "49163",
+    "nuts": "DE94",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false
+  }
+ ],
+ "deadlines": {
+  "receipt_tenders": "2023-04-28T14:00",
+  "questions": "2023-04-19",
+  "tender_validity_days": 60
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/c36bf673-7fbd-41fc-ab38-2d40a2bc7431",
+  "languages": [
+   "DEU"
+  ],
+  "form": "elektronisch über die Vergabeplattform"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2023-000914",
+  "restricted": false
+ },
+ "review": {
+  "body": "Vergabekammer Niedersachsen, Lüneburg"
+ }
+}

@@ -1,0 +1,119 @@
+{
+ "notice_id": "VPN-2026-006238",
+ "notice_uuid": "6c3d289a-b0eb-4871-c9fd-a6f4cc9d0001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "UVgO"
+ },
+ "publication_date": "2026-09-02",
+ "dispatch_date": "2026-08-30",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-U-148",
+  "name": "Stadtwerke Nieburg GmbH",
+  "legal_type": "pub-undert",
+  "activity": "env",
+  "address": {
+   "street": "Brunnenweg 3",
+   "postal_code": "48135",
+   "city": "Nieburg",
+   "nuts": "DEA3",
+   "country": "DEU"
+  },
+  "contact_point": "Einkauf",
+  "contact_name": "Justina Tlustek",
+  "email": "justina.tlustek@stadtwerke-nieburg.example",
+  "phone": "+49 7530 377194",
+  "url": "https://www.stadtwerke-nieburg.example"
+ },
+ "procedure": {
+  "id": "6c3d289a-b0eb-4871-c9fd-a6f4cc9d649e",
+  "internal_id": "Az. 60-020/2026",
+  "type": "oeff",
+  "type_label": "Öffentliche Ausschreibung",
+  "regime": "UVgO",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Broschüren für Bürgerinformation – Los B – Nieburg 2026",
+  "description": "Auflage von 8.000 dreiseitigen Informationsbroschüren zu neuen kommunalen Dienstleistungen, Druck in Vollfarbe.",
+  "nature": "services",
+  "main_cpv": {
+   "code": "79800000",
+   "label": "Druckereidienste"
+  },
+  "additional_cpv": [],
+  "estimated_value": {
+   "amount": 40100,
+   "currency": "EUR"
+  },
+  "place_of_performance": {
+   "town": "Nieburg",
+   "postal_code": "48135",
+   "nuts": "DEA3",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": {
+    "amount": 40100,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 60
+    },
+    {
+     "type": "quality",
+     "name": "Qualität des Konzepts",
+     "weight": 40
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Nieburg",
+    "postal_code": "48135",
+    "nuts": "DEA3",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false
+  }
+ ],
+ "deadlines": {
+  "receipt_tenders": "2026-09-24T10:00",
+  "questions": "2026-09-17",
+  "tender_validity_days": 90
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/6c3d289a-b0eb-4871-c9fd-a6f4cc9d649e",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2026-006238",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ },
+ "additional_information": "Es gelten die vergaberechtlichen Vorschriften in der Fassung des Vergabebeschleunigungsgesetzes (in Kraft seit 01.07.2026). Zur Eignung sind zunächst Eigenerklärungen vorzulegen; Nachweise werden nur von dem Bieter angefordert, der für den Zuschlag vorgesehen ist."
+}

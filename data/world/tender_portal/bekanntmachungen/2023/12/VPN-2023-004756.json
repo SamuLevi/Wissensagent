@@ -1,0 +1,123 @@
+{
+ "notice_id": "VPN-2023-004756",
+ "notice_uuid": "01d4d941-191e-4060-c9c1-64cc5b810001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "UVgO"
+ },
+ "publication_date": "2023-12-04",
+ "dispatch_date": "2023-12-01",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-070",
+  "name": "Stadt Riepstadt",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Borsigstraße 33b",
+   "postal_code": "50585",
+   "city": "Riepstadt",
+   "nuts": "DEA2",
+   "country": "DEU"
+  },
+  "contact_point": "Bauamt, Sachgebiet Tiefbau",
+  "contact_name": "Norman Tlustek",
+  "email": "n.tlustek@riepstadt.example",
+  "phone": "+49 3068 294698",
+  "url": "https://www.riepstadt.example"
+ },
+ "procedure": {
+  "id": "01d4d941-191e-4060-c9c1-64cc5b814922",
+  "internal_id": "WV-2023-126",
+  "type": "oeff",
+  "type_label": "Öffentliche Ausschreibung",
+  "regime": "UVgO",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "VgV-Nr. 2023/03 – Wirtschaftsprüfung Jahresabschluss 2023, Los A, Rathausplatz",
+  "description": "Durchführung einer ordnungsgemäßen Prüfung des Jahresabschlusses der Kommune Riepstadt für das Geschäftsjahr 2023.",
+  "nature": "services",
+  "main_cpv": {
+   "code": "79100000",
+   "label": "Rechtsberatung"
+  },
+  "additional_cpv": [
+   {
+    "code": "79411000",
+    "label": "Allgemeine Managementberatung"
+   }
+  ],
+  "estimated_value": {
+   "amount": 22400,
+   "currency": "EUR"
+  },
+  "place_of_performance": {
+   "town": "Riepstadt",
+   "postal_code": "50585",
+   "nuts": "DEA2",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": {
+    "amount": 22400,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 50
+    },
+    {
+     "type": "quality",
+     "name": "Qualität des Konzepts",
+     "weight": 50
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Riepstadt",
+    "postal_code": "50585",
+    "nuts": "DEA2",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false
+  }
+ ],
+ "deadlines": {
+  "receipt_tenders": "2023-12-21T10:30",
+  "questions": "2023-12-13",
+  "tender_validity_days": 45
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/01d4d941-191e-4060-c9c1-64cc5b814922",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2023-004756",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

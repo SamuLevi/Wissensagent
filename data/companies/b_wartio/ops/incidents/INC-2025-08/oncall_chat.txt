@@ -1,0 +1,41 @@
+09:20 Bianka: Alright, something weird – mqtt_lag spiking on tenant X, ingest_rows dropping. All gateways offline?
+ 09:21 Marta: The VC3s are still sending. Only rev A behind firewall seem down.
+ 09:22 Bianka: 9% of fleet offline. Check the dashboard – red bar on gateway count.
+ 09:23 Arjun: Was there any deploy yesterday? 13th was a connect-ingest update.
+ 09:24 Bianka: No, we pushed firmware 2.3.0 last night to rev A.
+ 09:25 Marta: The boards got 2.3.0 on 14th morning.
+ 09:26 Bianka: Maybe the NTP server went down. All logs show NTP sync failure at 09:15.
+ 09:27 Marta: Our NTP pool is fine – ping the NTP pool returns in 5 ms.
+ 09:28 Bianka: Logs: 2025-08-14T09:15:32Z ERROR NTP sync: host not reachable.
+ 09:29 Arjun: Could the firewall be blocking UDP 123?
+ 09:30 Bianka: The firewall rules have not changed.
+ 09:31 Marta: Wait, we rotated broker cert on 10th. Did that affect anything?
+ 09:32 Bianka: Not sure. The board's clock is 2025-08-01 because no RTC.
+ 09:33 Arjun: So the board thinks the cert isn't valid yet? TLS fails, so it goes offline.
+ 09:34 Marta: But that would affect all rev A, not just the 11% with strict firewalls.
+ 09:35 Bianka: Right, the others use LTE and still work.
+ 09:36 Arjun: Let's roll back firmware 2.3.0 to 2.2.9 for the affected boards.
+ 09:37 Bianka: Doing that now… will take a minute.
+ 09:38 Marta: The rollback script is stuck on gateway 7B3.
+ 09:39 Bianka: Trying manual update… still hangs.
+ 09:40 Arjun: Any chance it's the database? We see weird lag in ingest_rows metric.
+ 09:41 Marta: The DB is up, latency normal.
+ 09:42 Bianka: Past 10% of gateways still offline after rollback.
+ 09:43 Arjun: Is anyone else on call?
+ 09:44 Jonas (CEO): Quick check – any tenant complaining?
+ 09:45 Bianka: Tenant X and Y report high latency, but we see only 11% offline.
+ 09:46 Marta: Could be the connect-ingest deploy from the 13th messing with the broker?
+ 09:47 Arjun: No, that was a cloud-side change, shouldn't touch TLS.
+ 09:48 Bianka: Let's add an NITZ fallback to the firmware and see if that syncs clock.
+ 09:49 Marta: Already set NITZ in config, but the boards never hit it.
+ 09:50 Bianka: The boards are trying TLS before clock is > build time. Add a pre-check.
+ 09:51 Arjun: Yes, refuse TLS if clock < 2025-08-01. That will prevent the handshake.
+ 09:52 Bianka: Implementing new 2.3.1 build now.
+ 09:53 Marta: Deploying to rev A behind firewall only.
+ 09:54 Bianka: After deploy, gateways come back online.
+ 09:55 Arjun: All good – metrics back to baseline.
+ 09:56 Bianka: The root cause was the missing RTC and cert rotation.
+ 09:57 Marta: Glad we caught that.
+ 09:58 Arjun: Next step – add the date fallback in the firmware, and update the NTP pool.
+ 09:59 Bianka: Done. All gateways healthy.
+ 10:00 Jonas: Thanks, team. Let's get a post‑mortem soon.

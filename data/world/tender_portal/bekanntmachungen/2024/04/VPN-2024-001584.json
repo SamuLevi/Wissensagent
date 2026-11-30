@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2024-001584",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "29",
+ "publication_date": "2024-04-02",
+ "language": "DEU",
+ "related_notice": "VPN-2023-004939",
+ "buyer": {
+  "org_id": "ORG-U-002",
+  "name": "Stadtwerke Hollensiek GmbH",
+  "email": "p.hethur@stadtwerke-hollensiek.example"
+ },
+ "procedure": {
+  "id": "985a82e1-2d6d-48ea-887b-128ebd00de5a",
+  "internal_id": "2023/257-V",
+  "type": "neg-w-call",
+  "type_label": "Verhandlungsverfahren mit Teilnahmewettbewerb"
+ },
+ "contract": {
+  "title": "Ausschreibung Nr. 2023-07 – Baumpflege – Parkanlage Hollensiek",
+  "main_cpv": {
+   "code": "77310000",
+   "label": "Pflanz- und Pflegearbeiten an Grünflächen"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2024-03-15",
+  "tenders_received": 6,
+  "winner": {
+   "org_id": "ORG-C_OPS-F-T374",
+   "name": "Rehbein Garten- und Landschaftsbau GmbH",
+   "city": "Hollensiek",
+   "sme": true
+  },
+  "contract_value": {
+   "amount": 409000,
+   "currency": "EUR"
+  }
+ }
+}

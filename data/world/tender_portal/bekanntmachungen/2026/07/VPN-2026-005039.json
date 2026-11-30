@@ -1,0 +1,148 @@
+{
+ "notice_id": "VPN-2026-005039",
+ "notice_uuid": "fbf40df8-5817-4e1f-bccd-fc147cf80001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "17",
+ "legal_basis": {
+  "code": "32014L0025",
+  "national": "SektVO"
+ },
+ "publication_date": "2026-07-13",
+ "dispatch_date": "2026-07-10",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-V-038",
+  "name": "Wasserverband Quermühlen",
+  "legal_type": "pub-undert",
+  "activity": "water",
+  "address": {
+   "street": "Rathausplatz 128",
+   "postal_code": "65617",
+   "city": "Quermühlen",
+   "nuts": "DE71",
+   "country": "DEU"
+  },
+  "contact_point": "Verbandsvorsteher/in",
+  "contact_name": "Hella Hänel",
+  "email": "hella.haenel@wasserverband-quermuehlen.example",
+  "phone": "+49 4009 671868",
+  "url": "https://www.wasserverband-quermuehlen.example"
+ },
+ "procedure": {
+  "id": "fbf40df8-5817-4e1f-bccd-fc147cf8f96a",
+  "internal_id": "V 253/2026",
+  "type": "open",
+  "type_label": "Offenes Verfahren",
+  "regime": "SektVO",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Ertüchtigung Wasserwerk Quermühlen – Objektplanung und Technische Ausrüstung",
+  "description": "Gegenstand: Objektplanung Ingenieurbauwerke und Technische Ausrüstung (Anlagengruppe 7 verfahrenstechnische Anlagen). Leistungsphasen 1-4 HOAI; beauftragt werden zunächst die LPH 1-4, weitere Leistungsphasen stufenweise. Geplanter Leistungsbeginn: 10/2026.",
+  "nature": "services",
+  "main_cpv": {
+   "code": "71322000",
+   "label": "Planung von Ingenieurbauwerken (Tiefbau)"
+  },
+  "additional_cpv": [
+   {
+    "code": "71800000",
+    "label": "Beratung im Bereich Wasserversorgung und Abfallentsorgung"
+   }
+  ],
+  "estimated_value": {
+   "amount": 710000,
+   "currency": "EUR"
+  },
+  "place_of_performance": {
+   "town": "Quermühlen",
+   "postal_code": "65617",
+   "nuts": "DE71",
+   "country": "DEU"
+  },
+  "duration": {
+   "start": "2026-10-13",
+   "months": 12
+  }
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": {
+    "amount": 710000,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Honorar",
+     "weight": 30
+    },
+    {
+     "type": "quality",
+     "name": "Projektorganisation und Methodik der Auftragsdurchführung",
+     "weight": 25
+    },
+    {
+     "type": "quality",
+     "name": "Konzept zur Termin- und Kostensicherheit",
+     "weight": 45
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eintragung in das Berufs- oder Handelsregister bzw. Nachweis der Berufszulassung; Eigenerklärung zu Ausschlussgründen nach §§ 123, 124 GWB."
+    },
+    {
+     "type": "ef-stand",
+     "description": "Wirtschaftliche Leistungsfähigkeit: Gesamtumsatz (netto) in jedem der letzten drei abgeschlossenen Geschäftsjahre mindestens 1.000.000 €."
+    },
+    {
+     "type": "ef-stand",
+     "description": "Berufshaftpflichtversicherung mit Deckungssummen von mindestens 3.000.000 € für Personenschäden und 1.000.000 € für sonstige Schäden (Sach- und Vermögensschäden), mindestens zweifach maximiert pro Versicherungsjahr. Nachzuweisen ist eine bestehende Versicherung durch aktuelle Versicherungsbestätigung; Absichtserklärungen werden nicht anerkannt."
+    },
+    {
+     "type": "tp-abil",
+     "description": "Technische Leistungsfähigkeit: mindestens 2 vergleichbare Referenz(en) „Planung Wasserwerke/Aufbereitungsanlagen“, deren Leistungen innerhalb der letzten 5 Jahre vor Ablauf der Angebotsfrist abgeschlossen wurden (Referenzblatt mit Ansprechpartner des Auftraggebers)."
+    },
+    {
+     "type": "tp-abil",
+     "description": "Projektleitung mit mindestens 5 Jahren Berufserfahrung im Bereich der Wasserversorgung (Lebenslauf)."
+    }
+   ],
+   "place_of_performance": {
+    "town": "Quermühlen",
+    "postal_code": "65617",
+    "nuts": "DE71",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false
+  }
+ ],
+ "deadlines": {
+  "receipt_tenders": "2026-07-29T12:00",
+  "questions": "2026-07-22",
+  "tender_validity_days": 45
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/fbf40df8-5817-4e1f-bccd-fc147cf8f96a",
+  "languages": [
+   "DEU"
+  ],
+  "form": "elektronisch über die Vergabeplattform"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2026-005039",
+  "restricted": false
+ },
+ "review": {
+  "body": "Vergabekammer des Landes Hessen, Darmstadt"
+ },
+ "additional_information": "Es gelten die vergaberechtlichen Vorschriften in der Fassung des Vergabebeschleunigungsgesetzes (in Kraft seit 01.07.2026). Zur Eignung sind zunächst Eigenerklärungen vorzulegen; Nachweise werden nur von dem Bieter angefordert, der für den Zuschlag vorgesehen ist."
+}

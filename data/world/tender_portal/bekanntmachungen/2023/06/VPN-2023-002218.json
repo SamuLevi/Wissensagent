@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2023-002218",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "E4",
+ "publication_date": "2023-06-19",
+ "language": "DEU",
+ "related_notice": "VPN-2023-001013",
+ "buyer": {
+  "org_id": "ORG-M-115",
+  "name": "Stadt Gershof",
+  "email": "hellmut.heintze@gershof.example"
+ },
+ "procedure": {
+  "id": "862d8d31-e707-4b33-de07-432ac5c96c36",
+  "internal_id": "V 137/2023",
+  "type": "oeff",
+  "type_label": "Öffentliche Ausschreibung"
+ },
+ "contract": {
+  "title": "Vergabenummer 2023-001 – Kanalreinigung Hauptstraße Los 1 Gershof",
+  "main_cpv": {
+   "code": "90491000",
+   "label": "Inspektion von Abwasserkanälen"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2023-06-10",
+  "tenders_received": 9,
+  "winner": {
+   "org_id": "ORG-C_OPS-F-T094",
+   "name": "Oltmann Kanalservice KG",
+   "city": "Gershof",
+   "sme": true
+  },
+  "contract_value": {
+   "amount": 45600,
+   "currency": "EUR"
+  }
+ }
+}

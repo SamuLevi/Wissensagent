@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2023-004290",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "29",
+ "publication_date": "2023-11-06",
+ "language": "DEU",
+ "related_notice": "VPN-2023-002954",
+ "buyer": {
+  "org_id": "ORG-M-073",
+  "name": "Gemeinde Zellrode",
+  "email": "m.meyer@zellrode.example"
+ },
+ "procedure": {
+  "id": "b54a42b3-d86c-446c-c5fa-408b6261b0b1",
+  "internal_id": "V 207/2023",
+  "type": "neg-w-call",
+  "type_label": "Verhandlungsverfahren mit Teilnahmewettbewerb"
+ },
+ "contract": {
+  "title": "Vergabe 2023-15 – Server für Verwaltungs-Backoffice, Los 5, Amtsgebäude Zellrode",
+  "main_cpv": {
+   "code": "30213000",
+   "label": "Personalcomputer"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2023-10-16",
+  "tenders_received": 1,
+  "winner": {
+   "org_id": "ORG-C_OPS-F-T233",
+   "name": "Brinkmann IT-Systemhaus GmbH & Co. KG",
+   "city": "Zellrode",
+   "sme": true
+  },
+  "contract_value": {
+   "amount": 600000,
+   "currency": "EUR"
+  }
+ }
+}

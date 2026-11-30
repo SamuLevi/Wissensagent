@@ -1,0 +1,137 @@
+{
+ "notice_id": "VPN-2025-003157",
+ "notice_uuid": "e13194f6-de93-4fd2-f3b6-c380f9260001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "UVgO"
+ },
+ "publication_date": "2025-06-10",
+ "dispatch_date": "2025-06-09",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-V-139",
+  "name": "Wasserverband Orbhausen",
+  "legal_type": "pub-undert",
+  "activity": "env",
+  "address": {
+   "street": "Am Bauhof 20b",
+   "postal_code": "93495",
+   "city": "Orbhausen",
+   "nuts": "DE23",
+   "country": "DEU"
+  },
+  "contact_point": "Betriebsleiter/in",
+  "contact_name": "Juan Ruppersberger",
+  "email": "j.ruppersberger@wasserverband-orbhausen.example",
+  "phone": "+49 6641 854870",
+  "url": "https://www.wasserverband-orbhausen.example"
+ },
+ "procedure": {
+  "id": "e13194f6-de93-4fd2-f3b6-c380f926d603",
+  "internal_id": "2025/082-V",
+  "type": "oeff",
+  "type_label": "Öffentliche Ausschreibung",
+  "regime": "UVgO",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Machbarkeitsstudie Spurenstoffelimination (4. Reinigungsstufe) Kläranlage Orbhausen",
+  "description": "Gegenstand: Studien- und Planungsleistungen zur Spurenstoffelimination einschließlich Variantenvergleich und Kostenschätzung. Die Kläranlage Orbhausen ist für 8.000 EW ausgelegt. Leistungsphasen 1-3 HOAI; beauftragt werden zunächst die LPH 1-3, weitere Leistungsphasen stufenweise. Geplanter Leistungsbeginn: 10/2025.",
+  "nature": "services",
+  "main_cpv": {
+   "code": "71241000",
+   "label": "Durchführbarkeitsstudie, Beratung, Analyse"
+  },
+  "additional_cpv": [
+   {
+    "code": "71322000",
+    "label": "Planung von Ingenieurbauwerken (Tiefbau)"
+   }
+  ],
+  "estimated_value": null,
+  "place_of_performance": {
+   "town": "Orbhausen",
+   "postal_code": "93495",
+   "nuts": "DE23",
+   "country": "DEU"
+  },
+  "duration": {
+   "start": "2025-10-03",
+   "months": 48
+  }
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": null,
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Honorar",
+     "weight": 60
+    },
+    {
+     "type": "quality",
+     "name": "Erreichbarkeit und Präsenz vor Ort",
+     "weight": 30
+    },
+    {
+     "type": "quality",
+     "name": "Konzept zur Termin- und Kostensicherheit",
+     "weight": 10
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eintragung in das Berufs- oder Handelsregister bzw. Nachweis der Berufszulassung; Eigenerklärung zu Ausschlussgründen nach §§ 123, 124 GWB."
+    },
+    {
+     "type": "ef-stand",
+     "description": "Berufshaftpflichtversicherung mit Deckungssummen von mindestens 2.000.000 € für Personenschäden und 1.000.000 € für sonstige Schäden (Sach- und Vermögensschäden), mindestens zweifach maximiert pro Versicherungsjahr. Liegt die Deckung derzeit niedriger, genügt die Erklärung eines Versicherers, im Auftragsfall eine entsprechende Versicherung abzuschließen."
+    },
+    {
+     "type": "tp-abil",
+     "description": "Technische Leistungsfähigkeit: mindestens 2 vergleichbare Referenz(en) „Studien/Planung Spurenstoffelimination oder Kläranlagen“ für Anlagen/Kommunen ab 20.000 EW, deren Leistungen innerhalb der letzten 6 Jahre vor Ablauf der Angebotsfrist abgeschlossen wurden (Referenzblatt mit Ansprechpartner des Auftraggebers)."
+    },
+    {
+     "type": "tp-abil",
+     "description": "Projektleitung mit mindestens 20 Jahren Berufserfahrung im Bereich der Siedlungswasserwirtschaft (Abwasser) (Lebenslauf)."
+    }
+   ],
+   "place_of_performance": {
+    "town": "Orbhausen",
+    "postal_code": "93495",
+    "nuts": "DE23",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false
+  }
+ ],
+ "deadlines": {
+  "receipt_tenders": "2025-07-03T12:00",
+  "questions": "2025-06-25",
+  "tender_validity_days": 30
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/e13194f6-de93-4fd2-f3b6-c380f926d603",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2025-003157",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

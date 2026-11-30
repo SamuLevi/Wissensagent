@@ -1,0 +1,43 @@
+Message-ID: <668ceb2f9debe899.b-m-sup-01285@stadtwerke-lindfurt.example>
+Date: Tue, 14 Jan 2025 13:53:12 +0100
+From: "Dr. Lisa Holt" <lisa.holt@stadtwerke-lindfurt.example>
+To: Wartio Support <support@wartio.example>
+Subject: Anfrage: Alarm mit kurzer =?utf-8?q?Verz=C3=B6gerung_f=C3=BCr?=
+ Spike-Filterung
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Sehr geehrtes Wartio-Support-Team,
+
+ich hoffe, Sie k=C3=B6nnen mir bei folgendem Anliegen weiterhelfen. Im Rahmen=
+ unserer t=C3=A4glichen Betriebs=C3=BCberwachung m=C3=B6chten wir Alarme in W=
+artio so konfigurieren, dass kurze Spannungsspitzen nicht sofort zu einer Ala=
+rmmeldung f=C3=BChren. Konkret geht es um die Einrichtung einer Verz=C3=B6ger=
+ungszeit, die nur bei l=C3=A4nger anhaltenden Abweichungen greift.
+
+1. Gibt es in Wartio (Web-App) eine M=C3=B6glichkeit, eine "Debounce-Time" od=
+er "Delay" f=C3=BCr Alarme einzustellen?
+2. Falls ja, welche Schritte sind daf=C3=BCr im Men=C3=BC "Alarmkonfiguration=
+" n=C3=B6tig?
+3. K=C3=B6nnen wir diese Einstellung auch =C3=BCber die mobile Techniker-App =
+(Android/iOS) vornehmen, oder ist sie ausschlie=C3=9Flich =C3=BCber die Web-O=
+berfl=C3=A4che verf=C3=BCgbar?
+4. Welche Auswirkungen hat die Verz=C3=B6gerungszeit auf bereits ausgel=C3=B6=
+ste Alarme (z. B. im Dashboard wird ein "Active Alarm" angezeigt, bevor die V=
+erz=C3=B6gerung wirksam wird)?
+5. Gibt es Hinweise im Systemlog (z. B. "Alarm suppressed due to debounce"), =
+die uns best=C3=A4tigen, dass die Verz=C3=B6gerung funktioniert?
+
+Bitte geben Sie mir detaillierte Anweisungen, idealerweise mit den genauen Me=
+n=C3=BCpunkten und Feldnamen, damit wir die Konfiguration schnell in unserem =
+Produktionsumfeld umsetzen k=C3=B6nnen.
+
+Vielen Dank im Voraus f=C3=BCr Ihre Unterst=C3=BCtzung.
+
+Mit freundlichen Gr=C3=BC=C3=9Fen,
+
+Dr. Lisa Holt
+Netzmeister
+Stadtwerke Lindfurt GmbH
+phone +49 3583 545532

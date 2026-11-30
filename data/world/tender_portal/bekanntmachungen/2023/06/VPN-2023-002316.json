@@ -1,0 +1,111 @@
+{
+ "notice_id": "VPN-2023-002316",
+ "notice_uuid": "3f67e02b-4fe1-489d-f833-4c5d892c0001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "VOB/A"
+ },
+ "publication_date": "2023-06-23",
+ "dispatch_date": "2023-06-21",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-U-021",
+  "name": "Stadtwerke Lütfeld GmbH",
+  "legal_type": "pub-undert",
+  "activity": "env",
+  "address": {
+   "street": "Carl-Benz-Straße 62",
+   "postal_code": "22949",
+   "city": "Lütfeld",
+   "nuts": "DEF0",
+   "country": "DEU"
+  },
+  "contact_point": "Einkauf",
+  "contact_name": "Alfred Ebert",
+  "email": "alfred.ebert@stadtwerke-luetfeld.example",
+  "phone": "+49 9785 760585",
+  "url": "https://www.stadtwerke-luetfeld.example"
+ },
+ "procedure": {
+  "id": "3f67e02b-4fe1-489d-f833-4c5d892c8ca5",
+  "internal_id": "66.3-2023-0178",
+  "type": "beschr-tw",
+  "type_label": "Beschränkte Ausschreibung mit Teilnahmewettbewerb",
+  "regime": "VOB/A",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Ausschreibung 2023-04/005 – Gehwegarbeiten \"Kirchweg\" Los II – Lütfeld",
+  "description": "Erneuerung von 2,3 km Gehwegen, Anlegen von Bordsteinen und Lichtsignalanlagen, Ausführungszeitraum 01.05.–31.07. 2023.",
+  "nature": "works",
+  "main_cpv": {
+   "code": "45233120",
+   "label": "Straßenbauarbeiten"
+  },
+  "additional_cpv": [],
+  "estimated_value": null,
+  "place_of_performance": {
+   "town": "Lütfeld",
+   "postal_code": "22949",
+   "nuts": "DEF0",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": null,
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 100
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Lütfeld",
+    "postal_code": "22949",
+    "nuts": "DEF0",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false,
+   "candidates": {
+    "min": 3,
+    "max": 5
+   }
+  }
+ ],
+ "deadlines": {
+  "receipt_requests": "2023-07-18T10:00",
+  "questions": "2023-07-12",
+  "tender_validity_days": 90
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/3f67e02b-4fe1-489d-f833-4c5d892c8ca5",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2023-002316",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

@@ -1,0 +1,118 @@
+{
+ "notice_id": "VPN-2023-004892",
+ "notice_uuid": "03ca2952-a144-4346-9949-8f00b4170001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "UVgO"
+ },
+ "publication_date": "2023-12-12",
+ "dispatch_date": "2023-12-10",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-033",
+  "name": "Stadt Marsen",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Brunnenweg 128",
+   "postal_code": "39448",
+   "city": "Marsen",
+   "nuts": "DEE0",
+   "country": "DEU"
+  },
+  "contact_point": "Bauamt, Sachgebiet Tiefbau",
+  "contact_name": "Hans-Wilhelm Rohleder",
+  "email": "hans-wilhelm.rohleder@marsen.example",
+  "phone": "+49 9620 517479",
+  "url": "https://www.marsen.example"
+ },
+ "procedure": {
+  "id": "03ca2952-a144-4346-9949-8f00b417463b",
+  "internal_id": "V 191/2023",
+  "type": "oeff",
+  "type_label": "Öffentliche Ausschreibung",
+  "regime": "UVgO",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Los 4 – E-Pkw, 4-türig, Service-Abteilung Marsen",
+  "description": "Drei Elektro-Dienstwagen für die Service-Abteilung, Auslieferung bis Ende 2023.",
+  "nature": "supplies",
+  "main_cpv": {
+   "code": "34144210",
+   "label": "Feuerwehrfahrzeuge"
+  },
+  "additional_cpv": [
+   {
+    "code": "34144511",
+    "label": "Müllsammelfahrzeuge"
+   }
+  ],
+  "estimated_value": {
+   "amount": 119000,
+   "currency": "EUR"
+  },
+  "place_of_performance": {
+   "town": "Marsen",
+   "postal_code": "39448",
+   "nuts": "DEE0",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": {
+    "amount": 119000,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 100
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Marsen",
+    "postal_code": "39448",
+    "nuts": "DEE0",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false
+  }
+ ],
+ "deadlines": {
+  "receipt_tenders": "2024-01-04T11:00",
+  "questions": "2023-12-22",
+  "tender_validity_days": 90
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/03ca2952-a144-4346-9949-8f00b417463b",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2023-004892",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

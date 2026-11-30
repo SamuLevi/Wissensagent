@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2026-002622",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "29",
+ "publication_date": "2026-04-17",
+ "language": "DEU",
+ "related_notice": "VPN-2026-000281",
+ "buyer": {
+  "org_id": "ORG-M-051",
+  "name": "Stadt Bretmünde",
+  "email": "o.haenel@bretmuende.example"
+ },
+ "procedure": {
+  "id": "1813b12f-cba6-40ee-a7e5-6bfdaa8268e3",
+  "internal_id": "Az. 60-136/2026",
+  "type": "neg-w-call",
+  "type_label": "Verhandlungsverfahren mit Teilnahmewettbewerb"
+ },
+ "contract": {
+  "title": "Umstellung Misch- auf Trennsystem Bergstraße – Planungsleistungen",
+  "main_cpv": {
+   "code": "71322000",
+   "label": "Planung von Ingenieurbauwerken (Tiefbau)"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2026-03-28",
+  "tenders_received": 3,
+  "winner": {
+   "org_id": "ORG-CC-02",
+   "name": "Aquaplan Nord Ingenieure GmbH",
+   "city": "Dernlage",
+   "sme": true
+  },
+  "contract_value": {
+   "amount": 464000,
+   "currency": "EUR"
+  }
+ }
+}

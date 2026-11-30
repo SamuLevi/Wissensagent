@@ -1,0 +1,123 @@
+{
+ "notice_id": "VPN-2025-002657",
+ "notice_uuid": "7f1c1a4e-bde8-4d5d-fdb2-b5a73fb30001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "16",
+ "legal_basis": {
+  "code": "32014L0024",
+  "national": "VgV"
+ },
+ "publication_date": "2025-05-15",
+ "dispatch_date": "2025-05-13",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-063",
+  "name": "Stadt Rahlbach",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Bahnhofstraße 18a",
+   "postal_code": "45122",
+   "city": "Rahlbach",
+   "nuts": "DEA1",
+   "country": "DEU"
+  },
+  "contact_point": "Zentrale Vergabestelle",
+  "contact_name": "Hans-Ulrich Schottin",
+  "email": "hans-ulrich.schottin@rahlbach.example",
+  "phone": "+49 2748 239317",
+  "url": "https://www.rahlbach.example"
+ },
+ "procedure": {
+  "id": "7f1c1a4e-bde8-4d5d-fdb2-b5a73fb37c22",
+  "internal_id": "2025/101-V",
+  "type": "open",
+  "type_label": "Offenes Verfahren",
+  "regime": "VgV",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Vergabe 2025-10 – Müllfahrzeug, Sonderfahrzeugklasse, Rahlbach",
+  "description": "Drei Müllfahrzeuge für die Stadtteil-Abfallentsorgung, Übergabe bis Q3 2025.",
+  "nature": "supplies",
+  "main_cpv": {
+   "code": "34144210",
+   "label": "Feuerwehrfahrzeuge"
+  },
+  "additional_cpv": [
+   {
+    "code": "34144511",
+    "label": "Müllsammelfahrzeuge"
+   }
+  ],
+  "estimated_value": {
+   "amount": 720000,
+   "currency": "EUR"
+  },
+  "place_of_performance": {
+   "town": "Rahlbach",
+   "postal_code": "45122",
+   "nuts": "DEA1",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": {
+    "amount": 720000,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 70
+    },
+    {
+     "type": "quality",
+     "name": "Qualifikation des eingesetzten Personals",
+     "weight": 30
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Rahlbach",
+    "postal_code": "45122",
+    "nuts": "DEA1",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false
+  }
+ ],
+ "deadlines": {
+  "receipt_tenders": "2025-06-24T12:30",
+  "questions": "2025-06-18",
+  "tender_validity_days": 45
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/7f1c1a4e-bde8-4d5d-fdb2-b5a73fb37c22",
+  "languages": [
+   "DEU"
+  ],
+  "form": "elektronisch über die Vergabeplattform"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2025-002657",
+  "restricted": false
+ },
+ "review": {
+  "body": "Vergabekammer Westfalen, Münster"
+ }
+}

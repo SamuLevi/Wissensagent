@@ -1,0 +1,118 @@
+{
+ "notice_id": "VPN-2026-002591",
+ "notice_uuid": "6c409375-4611-4e01-abdd-e1b1a9040001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "VOB/A"
+ },
+ "publication_date": "2026-04-16",
+ "dispatch_date": "2026-04-15",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-134",
+  "name": "Stadt Kaltrode",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Carl-Benz-Straße 8",
+   "postal_code": "50171",
+   "city": "Kaltrode",
+   "nuts": "DEA2",
+   "country": "DEU"
+  },
+  "contact_point": "Zentrale Vergabestelle",
+  "contact_name": "Angela Kitzmann",
+  "email": "angela.kitzmann@kaltrode.example",
+  "phone": "+49 2639 180454",
+  "url": "https://www.kaltrode.example"
+ },
+ "procedure": {
+  "id": "6c409375-4611-4e01-abdd-e1b1a90417d4",
+  "internal_id": "Az. 60-109/2026",
+  "type": "oeff",
+  "type_label": "Öffentliche Ausschreibung",
+  "regime": "VOB/A",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Rathaus Kaltrode – Fensteraustausch, Vergabe-Nr. 2026/014, Los 2",
+  "description": "Erneuerung von 48 Fenstern (U-Wert 0,8 W/m²K) im historischen Rathaus, Liefer- und Montagezeitraum 4 Monate.",
+  "nature": "works",
+  "main_cpv": {
+   "code": "45210000",
+   "label": "Bauleistungen im Hochbau"
+  },
+  "additional_cpv": [
+   {
+    "code": "45421000",
+    "label": "Bautischlerarbeiten"
+   }
+  ],
+  "estimated_value": {
+   "amount": 651000,
+   "currency": "EUR"
+  },
+  "place_of_performance": {
+   "town": "Kaltrode",
+   "postal_code": "50171",
+   "nuts": "DEA2",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": {
+    "amount": 651000,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 100
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Kaltrode",
+    "postal_code": "50171",
+    "nuts": "DEA2",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false
+  }
+ ],
+ "deadlines": {
+  "receipt_tenders": "2026-04-28T10:00",
+  "questions": "2026-04-22",
+  "tender_validity_days": 30
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/6c409375-4611-4e01-abdd-e1b1a90417d4",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2026-002591",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

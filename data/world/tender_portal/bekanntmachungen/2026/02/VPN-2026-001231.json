@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2026-001231",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "29",
+ "publication_date": "2026-02-23",
+ "language": "DEU",
+ "related_notice": "VPN-2025-006102",
+ "buyer": {
+  "org_id": "ORG-M-020",
+  "name": "Gemeinde Bretdorf",
+  "email": "flora.trommler@bretdorf.example"
+ },
+ "procedure": {
+  "id": "0dd5c988-c474-4dd1-86a3-6244096fdbfb",
+  "internal_id": "2025/149-V",
+  "type": "neg-w-call",
+  "type_label": "Verhandlungsverfahren mit Teilnahmewettbewerb"
+ },
+ "contract": {
+  "title": "Finanzsoftware – Vg 2025-184, Los 3, Sonnenallee",
+  "main_cpv": {
+   "code": "48000000",
+   "label": "Softwarepaket und Informationssysteme"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2026-02-02",
+  "tenders_received": 11,
+  "winner": {
+   "org_id": "ORG-C_OPS-F-T1099",
+   "name": "Ziemer Software GmbH & Co. KG",
+   "city": "Bretdorf",
+   "sme": true
+  },
+  "contract_value": {
+   "amount": 274000,
+   "currency": "EUR"
+  }
+ }
+}

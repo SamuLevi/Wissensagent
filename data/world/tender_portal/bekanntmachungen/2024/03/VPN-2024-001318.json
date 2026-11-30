@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2024-001318",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "29",
+ "publication_date": "2024-03-18",
+ "language": "DEU",
+ "related_notice": "VPN-2023-004894",
+ "buyer": {
+  "org_id": "ORG-M-131",
+  "name": "Gemeinde Lütingen",
+  "email": "c.kaester@luetingen.example"
+ },
+ "procedure": {
+  "id": "d0fc2abb-8829-4ea2-84b0-27fd9cb12c39",
+  "internal_id": "WV-2023-101",
+  "type": "neg-w-call",
+  "type_label": "Verhandlungsverfahren mit Teilnahmewettbewerb"
+ },
+ "contract": {
+  "title": "Los 1 – Technische Ausrüstung – Neubau Sporthalle Lütingen, Auftrags-ID 2023-77",
+  "main_cpv": {
+   "code": "71321000",
+   "label": "Technische Planungsleistungen für maschinen- und elektrotechnische Gebäudeanlagen"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2024-02-27",
+  "tenders_received": 5,
+  "winner": {
+   "org_id": "ORG-C_OPS-F-T369",
+   "name": "Uhde Haustechnikplanung AG",
+   "city": "Lütingen",
+   "sme": true
+  },
+  "contract_value": {
+   "amount": 178000,
+   "currency": "EUR"
+  }
+ }
+}

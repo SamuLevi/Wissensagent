@@ -1,0 +1,127 @@
+{
+ "notice_id": "VPN-2026-004073",
+ "notice_uuid": "a7198718-b0c0-40a2-b657-1c84aad60001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "UVgO"
+ },
+ "publication_date": "2026-06-05",
+ "dispatch_date": "2026-06-04",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-025",
+  "name": "Stadt Hagingen",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Rathausplatz 131",
+   "postal_code": "38271",
+   "city": "Hagingen",
+   "nuts": "DE91",
+   "country": "DEU"
+  },
+  "contact_point": "Zentrale Vergabestelle",
+  "contact_name": "Slavko Tintzmann",
+  "email": "slavko.tintzmann@hagingen.example",
+  "phone": "+49 5082 256781",
+  "url": "https://www.hagingen.example"
+ },
+ "procedure": {
+  "id": "a7198718-b0c0-40a2-b657-1c84aad68d2a",
+  "internal_id": "ZV26145",
+  "type": "oeff",
+  "type_label": "Öffentliche Ausschreibung",
+  "regime": "UVgO",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Vg.-Nr. 2026/19 – Wirtschaftsprüfung, Los 5, Flottenweg – Hagingen",
+  "description": "Prüfung des Fuhrparkmanagements der Stadt Hagingen für das Geschäftsjahr 2026. Abschlussbericht 10.10.2026.",
+  "nature": "services",
+  "main_cpv": {
+   "code": "79100000",
+   "label": "Rechtsberatung"
+  },
+  "additional_cpv": [
+   {
+    "code": "79200000",
+    "label": "Buchführung, Buchprüfung und Steuerwesen"
+   },
+   {
+    "code": "79411000",
+    "label": "Allgemeine Managementberatung"
+   }
+  ],
+  "estimated_value": {
+   "amount": 24000,
+   "currency": "EUR"
+  },
+  "place_of_performance": {
+   "town": "Hagingen",
+   "postal_code": "38271",
+   "nuts": "DE91",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": {
+    "amount": 24000,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 50
+    },
+    {
+     "type": "quality",
+     "name": "Qualität des Konzepts",
+     "weight": 50
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Hagingen",
+    "postal_code": "38271",
+    "nuts": "DE91",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false
+  }
+ ],
+ "deadlines": {
+  "receipt_tenders": "2026-06-24T14:00",
+  "questions": "2026-06-15",
+  "tender_validity_days": 60
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/a7198718-b0c0-40a2-b657-1c84aad68d2a",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2026-004073",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

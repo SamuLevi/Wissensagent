@@ -1,0 +1,4 @@
+Wartio – Mobile Sync Issue (Severity 3)
+ Current status: Resolved  
+
+   Time (UTC) Update     2025-01-29 10:12 UTC Investigating – Our monitoring systems flagged unexpected changes in checklist data during mobile sync operations.   2025-01-29 11:45 UTC Identified – The issue was traced to a synchronization path that could overwrite existing checklist answers when multiple users edited the same checklist within a short window.   2025-01-29 13:30 UTC Monitoring – A fix was deployed to prevent unintended overwrites and we are closely observing the system for any further anomalies.   2025-01-29 15:05 UTC Resolved – The synchronization behavior has been corrected. All checklist data is now being retained as expected.   

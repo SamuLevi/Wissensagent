@@ -1,0 +1,124 @@
+{
+ "notice_id": "VPN-2026-005945",
+ "notice_uuid": "596603cd-901f-4bcc-9266-1a48fbaa0001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "16",
+ "legal_basis": {
+  "code": "32014L0024",
+  "national": "VgV"
+ },
+ "publication_date": "2026-08-20",
+ "dispatch_date": "2026-08-18",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-U-116",
+  "name": "Gemeindewerke Renlage AöR",
+  "legal_type": "pub-undert",
+  "activity": "env",
+  "address": {
+   "street": "Siemensring 73",
+   "postal_code": "33801",
+   "city": "Renlage",
+   "nuts": "DEA4",
+   "country": "DEU"
+  },
+  "contact_point": "Einkauf",
+  "contact_name": "Swantje Schuster",
+  "email": "swantje.schuster@gemeindewerke-renlage-aoer.example",
+  "phone": "+49 3200 26916",
+  "url": "https://www.gemeindewerke-renlage-aoer.example"
+ },
+ "procedure": {
+  "id": "596603cd-901f-4bcc-9266-1a48fbaa6158",
+  "internal_id": "Az. 60-147/2026",
+  "type": "open",
+  "type_label": "Offenes Verfahren",
+  "regime": "VgV",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Ausschreibung 2026-21 – Fahrdienste, Los T, Renlage",
+  "description": "Bereitstellung von Sonderfahrdiensten für inkl. Klassen, 2 Einsätze pro Woche, 12 Monate Laufzeit.",
+  "nature": "services",
+  "main_cpv": {
+   "code": "60130000",
+   "label": "Sonderpersonenbeförderung im Straßenverkehr"
+  },
+  "additional_cpv": [
+   {
+    "code": "60112000",
+    "label": "Öffentlicher Verkehr (Straße)"
+   }
+  ],
+  "estimated_value": {
+   "amount": 956000,
+   "currency": "EUR"
+  },
+  "place_of_performance": {
+   "town": "Renlage",
+   "postal_code": "33801",
+   "nuts": "DEA4",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": {
+    "amount": 956000,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 70
+    },
+    {
+     "type": "quality",
+     "name": "Nachhaltigkeit",
+     "weight": 30
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Renlage",
+    "postal_code": "33801",
+    "nuts": "DEA4",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false
+  }
+ ],
+ "deadlines": {
+  "receipt_tenders": "2026-09-30T10:00",
+  "questions": "2026-09-21",
+  "tender_validity_days": 60
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/596603cd-901f-4bcc-9266-1a48fbaa6158",
+  "languages": [
+   "DEU"
+  ],
+  "form": "elektronisch über die Vergabeplattform"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2026-005945",
+  "restricted": false
+ },
+ "review": {
+  "body": "Vergabekammer Westfalen, Münster"
+ },
+ "additional_information": "Es gelten die vergaberechtlichen Vorschriften in der Fassung des Vergabebeschleunigungsgesetzes (in Kraft seit 01.07.2026). Zur Eignung sind zunächst Eigenerklärungen vorzulegen; Nachweise werden nur von dem Bieter angefordert, der für den Zuschlag vorgesehen ist."
+}

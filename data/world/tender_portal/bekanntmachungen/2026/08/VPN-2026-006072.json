@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2026-006072",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "29",
+ "publication_date": "2026-08-27",
+ "language": "DEU",
+ "related_notice": "VPN-2026-002481",
+ "buyer": {
+  "org_id": "ORG-V-128",
+  "name": "Trink- und Abwasserverband Korshof",
+  "email": "joerg-peter.geisler@trink--und-abwasserverband-korshof.example"
+ },
+ "procedure": {
+  "id": "59c7ee9a-ba6b-4203-c247-9ff54647779b",
+  "internal_id": "WV-2026-225",
+  "type": "neg-w-call",
+  "type_label": "Verhandlungsverfahren mit Teilnahmewettbewerb"
+ },
+ "contract": {
+  "title": "Ertüchtigung Wasserwerk Korshof – Objektplanung und Technische Ausrüstung",
+  "main_cpv": {
+   "code": "71322000",
+   "label": "Planung von Ingenieurbauwerken (Tiefbau)"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2026-08-05",
+  "tenders_received": 4,
+  "winner": {
+   "org_id": "ORG-CC-10",
+   "name": "Bauer Kühn Partner Ingenieure",
+   "city": "Hammdorf",
+   "sme": true
+  },
+  "contract_value": {
+   "amount": 332000,
+   "currency": "EUR"
+  }
+ }
+}

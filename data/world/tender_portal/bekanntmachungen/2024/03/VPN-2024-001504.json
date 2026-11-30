@@ -1,0 +1,113 @@
+{
+ "notice_id": "VPN-2024-001504",
+ "notice_uuid": "3ada1137-2959-49f0-e52f-a96cd7b20001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "VOB/A"
+ },
+ "publication_date": "2024-03-25",
+ "dispatch_date": "2024-03-23",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-V-003",
+  "name": "Trink- und Abwasserverband Wendelstedt",
+  "legal_type": "pub-undert",
+  "activity": "env",
+  "address": {
+   "street": "Rathausplatz 9a",
+   "postal_code": "26524",
+   "city": "Wendelstedt",
+   "nuts": "DE94",
+   "country": "DEU"
+  },
+  "contact_point": "Betriebsleiter/in",
+  "contact_name": "Olga Lorch",
+  "email": "olga.lorch@trink--und-abwasserverband-wendelstedt.example",
+  "phone": "+49 6382 602880",
+  "url": "https://www.trink--und-abwasserverband-wendelstedt.example"
+ },
+ "procedure": {
+  "id": "3ada1137-2959-49f0-e52f-a96cd7b27059",
+  "internal_id": "66.3-2024-0164",
+  "type": "oeff",
+  "type_label": "Öffentliche Ausschreibung",
+  "regime": "VOB/A",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Bauleistung Pumpenwerk, Vg-Nr. 2024-101, Wendelstedt",
+  "description": "Ausführung von Pumpen, Schachtbau und elektrischer Anbindung. 4 Pumpen, Projektlaufzeit 6 Monate.",
+  "nature": "works",
+  "main_cpv": {
+   "code": "45252100",
+   "label": "Bau von Abwasserbehandlungsanlagen"
+  },
+  "additional_cpv": [],
+  "estimated_value": {
+   "amount": 1060000,
+   "currency": "EUR"
+  },
+  "place_of_performance": {
+   "town": "Wendelstedt",
+   "postal_code": "26524",
+   "nuts": "DE94",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": {
+    "amount": 1060000,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 100
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Wendelstedt",
+    "postal_code": "26524",
+    "nuts": "DE94",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false
+  }
+ ],
+ "deadlines": {
+  "receipt_tenders": "2024-04-16T12:30",
+  "questions": "2024-04-09",
+  "tender_validity_days": 60
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/3ada1137-2959-49f0-e52f-a96cd7b27059",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2024-001504",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

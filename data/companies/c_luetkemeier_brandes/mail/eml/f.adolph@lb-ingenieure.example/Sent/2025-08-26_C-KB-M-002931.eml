@@ -1,0 +1,37 @@
+Message-ID: <3067f69b099b9c6a.c-kb-m-002931@lb-ingenieure.example>
+Date: Tue, 26 Aug 2025 11:50:00 +0200
+From: Friedrich-Wilhelm Adolph <f.adolph@lb-ingenieure.example>
+To: Oliver Winter <o.winter@lb-ingenieure.example>
+Subject: AW: Server in Bielefeld reagiert langsam, =?utf-8?q?VPN=E2=80=91Ver?=
+ =?utf-8?q?bindung_pr=C3=BCfen?=
+In-Reply-To: <08db0cedcd173ba0.c-kb-m-002930@lb-ingenieure.example>
+References: <08db0cedcd173ba0.c-kb-m-002930@lb-ingenieure.example>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Sehr geehrter Herr Winter,
+
+vielen Dank f=C3=BCr die detaillierte Auflistung. Ich habe die VPN-Appliance =
+bereits auf Version 3.2.1 aktualisiert und die QoS-Profile gepr=C3=BCft =E2=
+=80=93 beides entspricht den Vorgaben der DIN EN 50600-2-1. Der Server-CPU-Lo=
+ad bleibt jedoch hoch.
+
+Ich veranlasse sofort einen Neustart des VPN-Tunnels und setze ein Monitoring=
+-Intervall von 5 Minuten f=C3=BCr die Latenz. Sollte die Performance danach n=
+icht im Sollbereich liegen, werde ich den Load-Balancer-Cluster aktivieren.
+
+Bitte informieren Sie mich, sobald Sie die Messwerte nach dem Neustart vorlie=
+gen haben.
+
+Mit freundlichen Gr=C3=BC=C3=9Fen
+Friedrich-Wilhelm Adolph
+
+--=20
+Friedrich-Wilhelm Adolph
+Projektingenieur
+L=C3=BCtkemeier + Brandes Ingenieurgesellschaft mbH
+Am Sparrenhang 4, 33602 Bielefeld
+Tel. +49 511 338620-36
+f.adolph@lb-ingenieure.example
+www.lb-ingenieure.example

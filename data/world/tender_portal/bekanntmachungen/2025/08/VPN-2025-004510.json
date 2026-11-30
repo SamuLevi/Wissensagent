@@ -1,0 +1,123 @@
+{
+ "notice_id": "VPN-2025-004510",
+ "notice_uuid": "ba290603-4114-4a59-b01b-2b432d350001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "UVgO"
+ },
+ "publication_date": "2025-08-19",
+ "dispatch_date": "2025-08-16",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-107",
+  "name": "Gemeinde Brethagen",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Im Gewerbepark 103",
+   "postal_code": "44285",
+   "city": "Brethagen",
+   "nuts": "DEA5",
+   "country": "DEU"
+  },
+  "contact_point": "Zentrale Vergabestelle",
+  "contact_name": "Inge Margraf",
+  "email": "i.margraf@brethagen.example",
+  "phone": "+49 8301 358038",
+  "url": "https://www.brethagen.example"
+ },
+ "procedure": {
+  "id": "ba290603-4114-4a59-b01b-2b432d35ea7a",
+  "internal_id": "VgSt-2025-086",
+  "type": "oeff",
+  "type_label": "Öffentliche Ausschreibung",
+  "regime": "UVgO",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Ausschreibung 2025-140 – Büromöbel für das Finanzamt Brethagen",
+  "description": "Erstausstattung von 50 Arbeitsplätzen inkl. Tresen, Schränke und Sitzmöbel, Auslieferung bis 01.06.2025.",
+  "nature": "supplies",
+  "main_cpv": {
+   "code": "39160000",
+   "label": "Schulmöbel"
+  },
+  "additional_cpv": [
+   {
+    "code": "39130000",
+    "label": "Büromöbel"
+   }
+  ],
+  "estimated_value": {
+   "amount": 120000,
+   "currency": "EUR"
+  },
+  "place_of_performance": {
+   "town": "Brethagen",
+   "postal_code": "44285",
+   "nuts": "DEA5",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": {
+    "amount": 120000,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 60
+    },
+    {
+     "type": "quality",
+     "name": "Qualität des Konzepts",
+     "weight": 40
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Brethagen",
+    "postal_code": "44285",
+    "nuts": "DEA5",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false
+  }
+ ],
+ "deadlines": {
+  "receipt_tenders": "2025-09-11T11:00",
+  "questions": "2025-09-01",
+  "tender_validity_days": 30
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/ba290603-4114-4a59-b01b-2b432d35ea7a",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2025-004510",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

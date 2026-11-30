@@ -1,0 +1,116 @@
+{
+ "notice_id": "VPN-2025-001495",
+ "notice_uuid": "0a657208-9f24-4f1c-8441-5b580ec70001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "UVgO"
+ },
+ "publication_date": "2025-03-19",
+ "dispatch_date": "2025-03-16",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-078",
+  "name": "Stadt Schwarzdorf",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Kirchstraße 118",
+   "postal_code": "64385",
+   "city": "Schwarzdorf",
+   "nuts": "DE71",
+   "country": "DEU"
+  },
+  "contact_point": "Zentrale Vergabestelle",
+  "contact_name": "Michaela van der Dussen",
+  "email": "michaela.van-der-dussen@schwarzdorf.example",
+  "phone": "+49 9937 666375",
+  "url": "https://www.schwarzdorf.example"
+ },
+ "procedure": {
+  "id": "0a657208-9f24-4f1c-8441-5b580ec71df8",
+  "internal_id": "Az. 60-232/2025",
+  "type": "verh-tw",
+  "type_label": "Verhandlungsvergabe mit Teilnahmewettbewerb",
+  "regime": "UVgO",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Ausschreibung 2025-22 – Erdgas für kommunale Einrichtungen, Los Schwarzdorf",
+  "description": "Erdgaslieferung für kommunale Küchen und Kantinen, geschätzte Menge 22 GWh pro Jahr, Lieferzeitraum 2025.",
+  "nature": "supplies",
+  "main_cpv": {
+   "code": "09310000",
+   "label": "Elektrizität"
+  },
+  "additional_cpv": [
+   {
+    "code": "09123000",
+    "label": "Erdgas"
+   }
+  ],
+  "estimated_value": null,
+  "place_of_performance": {
+   "town": "Schwarzdorf",
+   "postal_code": "64385",
+   "nuts": "DE71",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": null,
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 100
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Schwarzdorf",
+    "postal_code": "64385",
+    "nuts": "DE71",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false,
+   "candidates": {
+    "min": 3,
+    "max": 5
+   }
+  }
+ ],
+ "deadlines": {
+  "receipt_requests": "2025-04-14T11:00",
+  "questions": "2025-04-04",
+  "tender_validity_days": 45
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/0a657208-9f24-4f1c-8441-5b580ec71df8",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2025-001495",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

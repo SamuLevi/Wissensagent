@@ -1,0 +1,31 @@
+Message-ID: <d083565a8daefab1.c-kb-m-002314@lb-ingenieure.example>
+Date: Tue, 21 Jul 2026 16:59:00 +0200
+From: Leonie Schwertfeger <l.schwertfeger@lb-ingenieure.example>
+To: Claudia Meyerhoff <c.meyerhoff@lb-ingenieure.example>
+Subject: AW: Wissenstransfer: Interviewtermine
+In-Reply-To: <ff90447e97e182a9.c-kb-m-002313@lb-ingenieure.example>
+References: <d88d1ce1ca4b10cd.c-kb-m-002312@lb-ingenieure.example>
+ <ff90447e97e182a9.c-kb-m-002313@lb-ingenieure.example>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hallo Claudia,
+
+Super, die Termine passen. Ich schicke den offiziellen Einladungstext per E-M=
+ail an Dr. Brandes.
+
+Hier ein kurzer Code-Snippet, um die Einladung zu generieren:
+
+```
+import datetime
+
+def generate_invite(name, date, time):
+    return f"Sehr geehrter {name},\n\nWir freuen uns, Sie zum Interview am {d=
+ate} um {time} einzuladen.\n\nMit freundlichen Gr=C3=BC=C3=9Fen"=20
+```
+
+Alles klar, danke f=C3=BCr die schnelle Koordination.
+
+Viele Gr=C3=BC=C3=9Fe,
+Leonie

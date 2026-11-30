@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2025-000737",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "29",
+ "publication_date": "2025-02-12",
+ "language": "DEU",
+ "related_notice": "VPN-2024-005314",
+ "buyer": {
+  "org_id": "ORG-M-044",
+  "name": "Gemeinde Hammstedt",
+  "email": "h.rogner@hammstedt.example"
+ },
+ "procedure": {
+  "id": "c3606837-0415-4f0b-dcf2-593abbd2b70c",
+  "internal_id": "VgSt-2024-174",
+  "type": "neg-w-call",
+  "type_label": "Verhandlungsverfahren mit Teilnahmewettbewerb"
+ },
+ "contract": {
+  "title": "Hydraulische Kanalnetzberechnung und Generalentwässerungsplanung Hammstedt",
+  "main_cpv": {
+   "code": "71800000",
+   "label": "Beratung im Bereich Wasserversorgung und Abfallentsorgung"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2025-01-31",
+  "tenders_received": 3,
+  "winner": {
+   "org_id": "ORG-C_OPS-IB-T038",
+   "name": "Ingenieurbüro Gerdes & Bödeker",
+   "city": "Hammstedt",
+   "sme": true
+  },
+  "contract_value": {
+   "amount": 275000,
+   "currency": "EUR"
+  }
+ }
+}

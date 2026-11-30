@@ -1,0 +1,117 @@
+{
+ "notice_id": "VPN-2024-002407",
+ "notice_uuid": "054517d6-47bb-40b1-fcf4-711a0ddf0001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "16",
+ "legal_basis": {
+  "code": "32014L0024",
+  "national": "VgV"
+ },
+ "publication_date": "2024-05-15",
+ "dispatch_date": "2024-05-13",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-041",
+  "name": "Stadt Zellholz",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Bahnhofstraße 84",
+   "postal_code": "34112",
+   "city": "Zellholz",
+   "nuts": "DE73",
+   "country": "DEU"
+  },
+  "contact_point": "Bauamt, Sachgebiet Tiefbau",
+  "contact_name": "Gertrud Neureuther",
+  "email": "gertrud.neureuther@zellholz.example",
+  "phone": "+49 6015 418643",
+  "url": "https://www.zellholz.example"
+ },
+ "procedure": {
+  "id": "054517d6-47bb-40b1-fcf4-711a0ddfc887",
+  "internal_id": "66.2-2024-0079",
+  "type": "open",
+  "type_label": "Offenes Verfahren",
+  "regime": "VgV",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Auftrag 2024-089: Gebäudereinigung kommunale Sportanlagen Zellholz",
+  "description": "Reinigung von Tribünen, Umkleideräumen und Glasflächen an allen kommunalen Sportanlagen in Zellholz im Jahr 2024.",
+  "nature": "services",
+  "main_cpv": {
+   "code": "90911200",
+   "label": "Gebäudereinigung"
+  },
+  "additional_cpv": [
+   {
+    "code": "90911300",
+    "label": "Fensterreinigung"
+   }
+  ],
+  "estimated_value": null,
+  "place_of_performance": {
+   "town": "Zellholz",
+   "postal_code": "34112",
+   "nuts": "DE73",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": null,
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 60
+    },
+    {
+     "type": "quality",
+     "name": "Nachhaltigkeit",
+     "weight": 40
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Zellholz",
+    "postal_code": "34112",
+    "nuts": "DE73",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false
+  }
+ ],
+ "deadlines": {
+  "receipt_tenders": "2024-06-20T10:00",
+  "questions": "2024-06-11",
+  "tender_validity_days": 90
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/054517d6-47bb-40b1-fcf4-711a0ddfc887",
+  "languages": [
+   "DEU"
+  ],
+  "form": "elektronisch über die Vergabeplattform"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2024-002407",
+  "restricted": false
+ },
+ "review": {
+  "body": "Vergabekammer des Landes Hessen, Darmstadt"
+ }
+}

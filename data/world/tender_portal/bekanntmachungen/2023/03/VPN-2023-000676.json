@@ -1,0 +1,117 @@
+{
+ "notice_id": "VPN-2023-000676",
+ "notice_uuid": "ad94e1e2-1f6f-47a8-a52b-a576316e0001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "UVgO"
+ },
+ "publication_date": "2023-03-02",
+ "dispatch_date": "2023-02-27",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-089",
+  "name": "Stadt Grevstadt",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Hafenstraße 27b",
+   "postal_code": "30821",
+   "city": "Grevstadt",
+   "nuts": "DE92",
+   "country": "DEU"
+  },
+  "contact_point": "Zentrale Vergabestelle",
+  "contact_name": "Christel Binner",
+  "email": "christel.binner@grevstadt.example",
+  "phone": "+49 5365 810349",
+  "url": "https://www.grevstadt.example"
+ },
+ "procedure": {
+  "id": "ad94e1e2-1f6f-47a8-a52b-a576316ec503",
+  "internal_id": "VgSt-2023-216",
+  "type": "oeff",
+  "type_label": "Öffentliche Ausschreibung",
+  "regime": "UVgO",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "2023-012 Laboranalysen Trinkwasser Grevstadt – Los B",
+  "description": "Laboruntersuchungen von Trinkwasserproben aus öffentlichen Brunnen Grevstadt, 100 Analysen im 2023.",
+  "nature": "services",
+  "main_cpv": {
+   "code": "71900000",
+   "label": "Laborleistungen"
+  },
+  "additional_cpv": [
+   {
+    "code": "71610000",
+    "label": "Prüfung und Analyse von Zusammensetzung und Reinheit"
+   }
+  ],
+  "estimated_value": null,
+  "place_of_performance": {
+   "town": "Grevstadt",
+   "postal_code": "30821",
+   "nuts": "DE92",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": null,
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 70
+    },
+    {
+     "type": "quality",
+     "name": "Qualität des Konzepts",
+     "weight": 30
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Grevstadt",
+    "postal_code": "30821",
+    "nuts": "DE92",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false
+  }
+ ],
+ "deadlines": {
+  "receipt_tenders": "2023-03-20T10:00",
+  "questions": "2023-03-13",
+  "tender_validity_days": 30
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/ad94e1e2-1f6f-47a8-a52b-a576316ec503",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2023-000676",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

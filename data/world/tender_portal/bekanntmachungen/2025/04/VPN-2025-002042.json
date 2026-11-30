@@ -1,0 +1,123 @@
+{
+ "notice_id": "VPN-2025-002042",
+ "notice_uuid": "384d87f7-c91e-471a-8223-e29b73c20001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "UVgO"
+ },
+ "publication_date": "2025-04-15",
+ "dispatch_date": "2025-04-13",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-107",
+  "name": "Gemeinde Brethagen",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Im Gewerbepark 103",
+   "postal_code": "44285",
+   "city": "Brethagen",
+   "nuts": "DEA5",
+   "country": "DEU"
+  },
+  "contact_point": "Zentrale Vergabestelle",
+  "contact_name": "Inge Margraf",
+  "email": "i.margraf@brethagen.example",
+  "phone": "+49 8301 358038",
+  "url": "https://www.brethagen.example"
+ },
+ "procedure": {
+  "id": "384d87f7-c91e-471a-8223-e29b73c20092",
+  "internal_id": "VgSt-2025-036",
+  "type": "oeff",
+  "type_label": "Öffentliche Ausschreibung",
+  "regime": "UVgO",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Friedhofspflege-Los 4 – Pflege von Gräbern und Wegen – Friedhof Brethagen",
+  "description": "Regelmäßige Grabpflege, Wegekehrung, Laubbeseitigung, viermal jährlich im Jahr 2025.",
+  "nature": "services",
+  "main_cpv": {
+   "code": "77310000",
+   "label": "Pflanz- und Pflegearbeiten an Grünflächen"
+  },
+  "additional_cpv": [
+   {
+    "code": "77211500",
+    "label": "Baumpflege"
+   }
+  ],
+  "estimated_value": {
+   "amount": 82600,
+   "currency": "EUR"
+  },
+  "place_of_performance": {
+   "town": "Brethagen",
+   "postal_code": "44285",
+   "nuts": "DEA5",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": {
+    "amount": 82600,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 80
+    },
+    {
+     "type": "quality",
+     "name": "Qualität des Konzepts",
+     "weight": 20
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Brethagen",
+    "postal_code": "44285",
+    "nuts": "DEA5",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false
+  }
+ ],
+ "deadlines": {
+  "receipt_tenders": "2025-05-02T12:00",
+  "questions": "2025-04-25",
+  "tender_validity_days": 60
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/384d87f7-c91e-471a-8223-e29b73c20092",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2025-002042",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

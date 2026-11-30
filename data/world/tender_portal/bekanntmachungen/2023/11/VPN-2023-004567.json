@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2023-004567",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "E4",
+ "publication_date": "2023-11-22",
+ "language": "DEU",
+ "related_notice": "VPN-2023-003570",
+ "buyer": {
+  "org_id": "ORG-U-048",
+  "name": "Stadtwerke Elsstedt GmbH",
+  "email": "jaroslaw.rohleder@stadtwerke-elsstedt.example"
+ },
+ "procedure": {
+  "id": "a5455877-dd82-40fa-a669-3d86fe530be1",
+  "internal_id": "ZV23146",
+  "type": "beschr-tw",
+  "type_label": "Beschränkte Ausschreibung mit Teilnahmewettbewerb"
+ },
+ "contract": {
+  "title": "Los 6 – Rechenanlage, Vergabe 2023-99, Elsstedt",
+  "main_cpv": {
+   "code": "45252100",
+   "label": "Bau von Abwasserbehandlungsanlagen"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2023-11-09",
+  "tenders_received": 4,
+  "winner": {
+   "org_id": "ORG-K-141",
+   "name": "Bohlander Kanalbau AG",
+   "city": "Woltstadt",
+   "sme": true
+  },
+  "contract_value": {
+   "amount": 689000,
+   "currency": "EUR"
+  }
+ }
+}

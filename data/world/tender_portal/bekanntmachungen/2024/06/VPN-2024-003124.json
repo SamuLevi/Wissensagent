@@ -1,0 +1,122 @@
+{
+ "notice_id": "VPN-2024-003124",
+ "notice_uuid": "fa4463e6-82a6-45e3-b9f4-d2ae3a0c0001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "VOB/A"
+ },
+ "publication_date": "2024-06-21",
+ "dispatch_date": "2024-06-18",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-126",
+  "name": "Stadt Lemrode",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Bahnhofstraße 91",
+   "postal_code": "36035",
+   "city": "Lemrode",
+   "nuts": "DE73",
+   "country": "DEU"
+  },
+  "contact_point": "Bauamt, Sachgebiet Tiefbau",
+  "contact_name": "Kornelia Sager",
+  "email": "kornelia.sager@lemrode.example",
+  "phone": "+49 4080 613346",
+  "url": "https://www.lemrode.example"
+ },
+ "procedure": {
+  "id": "fa4463e6-82a6-45e3-b9f4-d2ae3a0c74af",
+  "internal_id": "66.3-2024-0078",
+  "type": "beschr-tw",
+  "type_label": "Beschränkte Ausschreibung mit Teilnahmewettbewerb",
+  "regime": "VOB/A",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Vergabeverfahren 2024-152 – Kreisverkehr Ost – Los 1",
+  "description": "Bau eines einspurigen Kreisverkehrs mit Entwässerungsrinne, Beleuchtung, Markierung, geplante Fertigstellung 30.09.2024.",
+  "nature": "works",
+  "main_cpv": {
+   "code": "45233120",
+   "label": "Straßenbauarbeiten"
+  },
+  "additional_cpv": [
+   {
+    "code": "45233161",
+    "label": "Bau von Gehwegen"
+   }
+  ],
+  "estimated_value": {
+   "amount": 238000,
+   "currency": "EUR"
+  },
+  "place_of_performance": {
+   "town": "Lemrode",
+   "postal_code": "36035",
+   "nuts": "DE73",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": {
+    "amount": 238000,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 100
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Lemrode",
+    "postal_code": "36035",
+    "nuts": "DE73",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false,
+   "candidates": {
+    "min": 3,
+    "max": 5
+   }
+  }
+ ],
+ "deadlines": {
+  "receipt_requests": "2024-07-15T12:00",
+  "questions": "2024-07-05",
+  "tender_validity_days": 30
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/fa4463e6-82a6-45e3-b9f4-d2ae3a0c74af",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2024-003124",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

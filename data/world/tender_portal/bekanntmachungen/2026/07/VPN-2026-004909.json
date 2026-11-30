@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2026-004909",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "29",
+ "publication_date": "2026-07-08",
+ "language": "DEU",
+ "related_notice": "VPN-2026-003183",
+ "buyer": {
+  "org_id": "ORG-M-104",
+  "name": "Gemeinde Lemholz",
+  "email": "malte.metz@lemholz.example"
+ },
+ "procedure": {
+  "id": "f0dbdb87-f840-47ec-bebb-35216cbc844d",
+  "internal_id": "ZV26078",
+  "type": "neg-w-call",
+  "type_label": "Verhandlungsverfahren mit Teilnahmewettbewerb"
+ },
+ "contract": {
+  "title": "Mobilitätskonzept für das Stadtzentrum Lemholz Los A",
+  "main_cpv": {
+   "code": "71311200",
+   "label": "Beratung im Verkehrswesen"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2026-06-27",
+  "tenders_received": 12,
+  "winner": {
+   "org_id": "ORG-C_OPS-F-T1333",
+   "name": "Pieper Verkehrsplanung AG",
+   "city": "Lemholz",
+   "sme": true
+  },
+  "contract_value": {
+   "amount": 225000,
+   "currency": "EUR"
+  }
+ }
+}

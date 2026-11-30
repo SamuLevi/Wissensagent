@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2023-003974",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "E4",
+ "publication_date": "2023-10-16",
+ "language": "DEU",
+ "related_notice": "VPN-2023-002194",
+ "buyer": {
+  "org_id": "ORG-U-058",
+  "name": "Stadtwerke Tannbrück GmbH",
+  "email": "s.niemeier@stadtwerke-tannbrueck.example"
+ },
+ "procedure": {
+  "id": "5412bf5f-1c19-462f-fadc-3b617915e629",
+  "internal_id": "Az. 60-128/2023",
+  "type": "sekt-neg",
+  "type_label": "Verhandlungsverfahren mit Teilnahmewettbewerb (Sektorenauftraggeber, unterhalb EU-Schwellenwert)"
+ },
+ "contract": {
+  "title": "Erweiterung der Aufbereitung (Enthärtung) Wasserwerk Tannbrück",
+  "main_cpv": {
+   "code": "71322000",
+   "label": "Planung von Ingenieurbauwerken (Tiefbau)"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2023-10-08",
+  "tenders_received": 5,
+  "winner": {
+   "org_id": "ORG-C_OPS-IB-T010",
+   "name": "Ingenieurbüro Rehbein + Partner",
+   "city": "Tannbrück",
+   "sme": true
+  },
+  "contract_value": {
+   "amount": 289000,
+   "currency": "EUR"
+  }
+ }
+}

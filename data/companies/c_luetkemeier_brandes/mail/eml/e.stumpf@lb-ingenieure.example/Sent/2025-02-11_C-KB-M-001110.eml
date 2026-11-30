@@ -1,0 +1,61 @@
+Message-ID: <08f5175a9e1474d6.c-kb-m-001110@lb-ingenieure.example>
+Date: Tue, 11 Feb 2025 13:51:00 +0100
+From: Emmy Stumpf <e.stumpf@lb-ingenieure.example>
+To: Malte Eckbauer <m.eckbauer@lb-ingenieure.example>
+Subject: AW: =?utf-8?q?R=C3=BCckfrage?= zu LV-Positionen
+In-Reply-To:
+ <2122bf768919fc63.c-kb-m-001109@abwasserzweckverband-elsrode.example>
+References: <22aab0e91d492f55.c-kb-m-001108@lb-ingenieure.example>
+ <2122bf768919fc63.c-kb-m-001109@abwasserzweckverband-elsrode.example>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hallo Malte,
+
+ich habe die Infos von Franz in ein Ticket =C3=BCbernommen, damit wir die Nac=
+hweise automatisiert pr=C3=BCfen k=C3=B6nnen. Hier ein kurzer =C3=9Cberblick =
+im Markdown-Format:
+
+```markdown
+## LV-Positionen =E2=80=93 Checkliste
+- **4.3**: DIN EN 752-2 =E2=9C=94
+- **7.1**: VDI 6020 =E2=80=93 Dichtheitsprotokoll (m=C2=B3/h) =E2=9C=94
+- **9.5**: Verlegungstiefe =E2=89=A5 1.20 m =E2=9C=94
+```
+
+Log-Auszug aus unserem System (Stand 05.02.2025 09:15):
+```
+[2025-02-05 09:12] INFO: Anfrage von P1 erhalten
+[2025-02-05 09:13] FETCH: LV-Datenbank =E2=80=93 Positionen 4.3,7.1,9.5
+[2025-02-05 09:14] VALIDATE: Normen-Abgleich abgeschlossen
+[2025-02-05 09:15] RESULT: Alle Punkte konform
+```
+
+Damit sollten wir im Projekt LB-24-015 weiterarbeiten k=C3=B6nnen. Falls du n=
+och weitere Felder brauchst, einfach melden.
+
+Emmy
+
+-----Urspr=C3=BCngliche Nachricht-----
+Von: Franz Seifert <franz.seifert@abwasserzweckverband-elsrode.example>
+Gesendet: 10.02.2025 07:43
+
+> Sehr geehrter Herr Eckbauer,
+>=20
+> zu Ihren Punkten:
+> 1. **Position 4.3** =E2=80=93 Ja, die Rohrleitungsdimensionierung ist nach =
+**DIN EN 752-2** (Kanal- und Rohrsysteme) durchzuf=C3=BChren. Die zul=C3=A4ss=
+ige Druckbelastung ist mit 1,6 bar zu pr=C3=BCfen.
+> 2. **Position 7.1** =E2=80=93 F=C3=BCr die Dichtheitspr=C3=BCfung ben=C3=B6=
+tigen wir das **Dichtheitsprotokoll nach VDI 6020** sowie die **Messwerte in =
+m=C2=B3/h** f=C3=BCr jede Pr=C3=BCfl=C3=A4nge.
+> 3. **Position 9.5** =E2=80=93 Die Verlegungstiefe im Bestandsbereich muss m=
+indestens **1,20 m =C3=BCber Grund** betragen, sofern nicht durch vorhandene =
+Leitungen eine gr=C3=B6=C3=9Fere Tiefe erforderlich ist.
+>=20
+> Bitte geben Sie Bescheid, falls weitere Details n=C3=B6tig sind.
+>=20
+> Franz Seifert
+> Betriebsleiter
+> Abwasserzweckverband Elsrode

@@ -1,0 +1,111 @@
+{
+ "notice_id": "VPN-2025-006767",
+ "notice_uuid": "8b734044-3775-4851-e496-dc12cedf0001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "UVgO"
+ },
+ "publication_date": "2025-12-16",
+ "dispatch_date": "2025-12-14",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-113",
+  "name": "Stadt Tielage",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Am Wasserwerk 54",
+   "postal_code": "52445",
+   "city": "Tielage",
+   "nuts": "DEA2",
+   "country": "DEU"
+  },
+  "contact_point": "Bauamt, Sachgebiet Tiefbau",
+  "contact_name": "Wolf-Dietrich Bien",
+  "email": "wolf-dietrich.bien@tielage.example",
+  "phone": "+49 5726 569131",
+  "url": "https://www.tielage.example"
+ },
+ "procedure": {
+  "id": "8b734044-3775-4851-e496-dc12cedf04f1",
+  "internal_id": "VgSt-2025-069",
+  "type": "verh-tw",
+  "type_label": "Verhandlungsvergabe mit Teilnahmewettbewerb",
+  "regime": "UVgO",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Vergabestelle 2025/01 – Bestandsvermessung im Stadtgebiet Tielage – Los 1",
+  "description": "Durchführung einer flächendeckenden Bestandsvermessung von 12 km² im Zeitraum Q2–Q3 2025.",
+  "nature": "services",
+  "main_cpv": {
+   "code": "71355000",
+   "label": "Vermessungsarbeiten"
+  },
+  "additional_cpv": [],
+  "estimated_value": null,
+  "place_of_performance": {
+   "town": "Tielage",
+   "postal_code": "52445",
+   "nuts": "DEA2",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": null,
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 100
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Tielage",
+    "postal_code": "52445",
+    "nuts": "DEA2",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false,
+   "candidates": {
+    "min": 3,
+    "max": 6
+   }
+  }
+ ],
+ "deadlines": {
+  "receipt_requests": "2026-01-12T14:30",
+  "questions": "2026-01-02",
+  "tender_validity_days": 60
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/8b734044-3775-4851-e496-dc12cedf04f1",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2025-006767",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

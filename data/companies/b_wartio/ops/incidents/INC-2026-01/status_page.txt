@@ -1,0 +1,4 @@
+Incident: Cross‑tenant asset visibility in Customer Portal
+ Current Status: Resolved  
+
+   Time (UTC) Update     2026-01-20 11:30 Z Investigating – Our monitoring systems flagged unexpected asset listings in the customer portal.   2026-01-20 12:05 Z Identified – The issue was traced to a caching configuration that keyed asset data by site_id only, which is unique per tenant but not globally unique. This caused two tenants with the same site_id to see each other’s asset names.   2026-01-20 13:45 Z Monitoring – A fix was deployed to adjust the cache key to include tenant identifiers. We continued to monitor the portal for any further anomalies.   2026-01-20 15:30 Z Resolved – The cache key change is confirmed to be working correctly and no further cross‑tenant disclosures have been observed.   

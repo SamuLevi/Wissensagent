@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2023-004295",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "29",
+ "publication_date": "2023-11-06",
+ "language": "DEU",
+ "related_notice": "VPN-2023-003004",
+ "buyer": {
+  "org_id": "ORG-M-064",
+  "name": "Stadt Grevborn",
+  "email": "ayten.mude@grevborn.example"
+ },
+ "procedure": {
+  "id": "53d3d28a-daf6-4b68-c165-fc9c4800e85b",
+  "internal_id": "VgSt-2023-100",
+  "type": "neg-w-call",
+  "type_label": "Verhandlungsverfahren mit Teilnahmewettbewerb"
+ },
+ "contract": {
+  "title": "Vergabe Nr. 2023-06 – Netzwerkbetreuung – Fachbereich Soziales Grevborn",
+  "main_cpv": {
+   "code": "72000000",
+   "label": "IT-Dienste"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2023-10-13",
+  "tenders_received": 6,
+  "winner": {
+   "org_id": "ORG-C_OPS-F-T236",
+   "name": "Rehbein IT-Service AG",
+   "city": "Grevborn",
+   "sme": true
+  },
+  "contract_value": {
+   "amount": 241000,
+   "currency": "EUR"
+  }
+ }
+}

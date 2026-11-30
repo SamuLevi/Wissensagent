@@ -1,0 +1,117 @@
+{
+ "notice_id": "VPN-2024-001325",
+ "notice_uuid": "3d172d85-43d7-4543-d0b1-60822d310001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "UVgO"
+ },
+ "publication_date": "2024-03-18",
+ "dispatch_date": "2024-03-16",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-141",
+  "name": "Gemeinde Tierode",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Siemensring 14",
+   "postal_code": "46397",
+   "city": "Tierode",
+   "nuts": "DEA3",
+   "country": "DEU"
+  },
+  "contact_point": "Zentrale Vergabestelle",
+  "contact_name": "Selim Gutknecht",
+  "email": "selim.gutknecht@tierode.example",
+  "phone": "+49 6163 564187",
+  "url": "https://www.tierode.example"
+ },
+ "procedure": {
+  "id": "3d172d85-43d7-4543-d0b1-60822d31714f",
+  "internal_id": "Az. 60-137/2024",
+  "type": "oeff",
+  "type_label": "Öffentliche Ausschreibung",
+  "regime": "UVgO",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Friedhofspflege Los 4 – Objekt „Alte Friedhofsanlage“ Tierode – 2024/08",
+  "description": "Umfassende Pflege von Grabanlagen, Grünflächen und Wege, 2-maliger Jahresrhythmus, Materialbereitstellung inkl. Ersatzpflanzen, Zeitraum März bis November 2024.",
+  "nature": "services",
+  "main_cpv": {
+   "code": "77310000",
+   "label": "Pflanz- und Pflegearbeiten an Grünflächen"
+  },
+  "additional_cpv": [
+   {
+    "code": "77211500",
+    "label": "Baumpflege"
+   }
+  ],
+  "estimated_value": null,
+  "place_of_performance": {
+   "town": "Tierode",
+   "postal_code": "46397",
+   "nuts": "DEA3",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": null,
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 80
+    },
+    {
+     "type": "quality",
+     "name": "Lieferzeit und Service",
+     "weight": 20
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Tierode",
+    "postal_code": "46397",
+    "nuts": "DEA3",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false
+  }
+ ],
+ "deadlines": {
+  "receipt_tenders": "2024-04-08T11:00",
+  "questions": "2024-03-28",
+  "tender_validity_days": 60
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/3d172d85-43d7-4543-d0b1-60822d31714f",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2024-001325",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

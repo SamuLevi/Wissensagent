@@ -1,0 +1,129 @@
+{
+ "notice_id": "VPN-2024-003667",
+ "notice_uuid": "666e31f0-f997-4a19-e16e-7c793b7d0001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "UVgO"
+ },
+ "publication_date": "2024-07-23",
+ "dispatch_date": "2024-07-20",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-019",
+  "name": "Stadt Ostmünde",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Hauptstraße 73",
+   "postal_code": "25333",
+   "city": "Ostmünde",
+   "nuts": "DEF0",
+   "country": "DEU"
+  },
+  "contact_point": "Bauamt, Sachgebiet Tiefbau",
+  "contact_name": "Klaus-Günter Beyer",
+  "email": "klaus-guenter.beyer@ostmuende.example",
+  "phone": "+49 6702 717442",
+  "url": "https://www.ostmuende.example"
+ },
+ "procedure": {
+  "id": "666e31f0-f997-4a19-e16e-7c793b7d1fbd",
+  "internal_id": "VgSt-2024-026",
+  "type": "interesse",
+  "type_label": "Verhandlungsvergabe – Aufforderung zur Interessenbekundung",
+  "regime": "UVgO",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Wasserversorgungskonzept Ostmünde 2024",
+  "description": "Gegenstand: Analyse Bestand und Bedarf, Prognose bis 2040/2050, Resilienz- und Variantenbetrachtung der Trinkwasserversorgung. Geplanter Leistungsbeginn: 10/2024.",
+  "nature": "services",
+  "main_cpv": {
+   "code": "71800000",
+   "label": "Beratung im Bereich Wasserversorgung und Abfallentsorgung"
+  },
+  "additional_cpv": [
+   {
+    "code": "71241000",
+    "label": "Durchführbarkeitsstudie, Beratung, Analyse"
+   }
+  ],
+  "estimated_value": {
+   "amount": 32700,
+   "currency": "EUR"
+  },
+  "place_of_performance": {
+   "town": "Ostmünde",
+   "postal_code": "25333",
+   "nuts": "DEF0",
+   "country": "DEU"
+  },
+  "duration": {
+   "start": "2024-10-24",
+   "months": 24
+  }
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": {
+    "amount": 32700,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Honorar",
+     "weight": 100
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eintragung in das Berufs- oder Handelsregister bzw. Nachweis der Berufszulassung; Eigenerklärung zu Ausschlussgründen nach §§ 123, 124 GWB."
+    },
+    {
+     "type": "ef-stand",
+     "description": "Berufshaftpflichtversicherung mit Deckungssummen von mindestens 2.000.000 € für Personenschäden und 500.000 € für sonstige Schäden (Sach- und Vermögensschäden), mindestens zweifach maximiert pro Versicherungsjahr. Liegt die Deckung derzeit niedriger, genügt die Erklärung eines Versicherers, im Auftragsfall eine entsprechende Versicherung abzuschließen."
+    }
+   ],
+   "place_of_performance": {
+    "town": "Ostmünde",
+    "postal_code": "25333",
+    "nuts": "DEF0",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false,
+   "candidates": {
+    "min": 3,
+    "max": 5
+   }
+  }
+ ],
+ "deadlines": {
+  "receipt_requests": "2024-08-06T10:30",
+  "questions": "2024-07-31",
+  "tender_validity_days": 90
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/666e31f0-f997-4a19-e16e-7c793b7d1fbd",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2024-003667",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

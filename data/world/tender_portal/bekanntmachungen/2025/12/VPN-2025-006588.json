@@ -1,0 +1,150 @@
+{
+ "notice_id": "VPN-2025-006588",
+ "notice_uuid": "89b20763-1c20-467a-8d8c-cbb307a30001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "VOB/A"
+ },
+ "publication_date": "2025-12-08",
+ "dispatch_date": "2025-12-06",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-001",
+  "name": "Stadt Brunsmühlen",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "An der Pumpstation 65a",
+   "postal_code": "37355",
+   "city": "Brunsmühlen",
+   "nuts": "DE91",
+   "country": "DEU"
+  },
+  "contact_point": "Zentrale Vergabestelle",
+  "contact_name": "Alexandra Sölzer",
+  "email": "a.soelzer@brunsmuehlen.example",
+  "phone": "+49 3817 901936",
+  "url": "https://www.brunsmuehlen.example"
+ },
+ "procedure": {
+  "id": "89b20763-1c20-467a-8d8c-cbb307a36398",
+  "internal_id": "VgSt-2025-176",
+  "type": "beschr-tw",
+  "type_label": "Beschränkte Ausschreibung mit Teilnahmewettbewerb",
+  "regime": "VOB/A",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Los 2 – Schaltanlagen, Vergabe 2025-77, Brunsmühlen",
+  "description": "Ausführung von Schaltanlagen in der Kläranlage. 6 Einheiten, Lieferzeit bis 30.11.2025.",
+  "nature": "works",
+  "main_cpv": {
+   "code": "45252100",
+   "label": "Bau von Abwasserbehandlungsanlagen"
+  },
+  "additional_cpv": [],
+  "estimated_value": {
+   "amount": 896000,
+   "currency": "EUR"
+  },
+  "place_of_performance": {
+   "town": "Brunsmühlen",
+   "postal_code": "37355",
+   "nuts": "DE91",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Los 1",
+   "estimated_value": {
+    "amount": 233000,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 100
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Brunsmühlen",
+    "postal_code": "37355",
+    "nuts": "DE91",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false,
+   "candidates": {
+    "min": 3,
+    "max": 5
+   }
+  },
+  {
+   "lot_id": "LOT-0002",
+   "title": "Los 2",
+   "estimated_value": {
+    "amount": 663000,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 100
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Brunsmühlen",
+    "postal_code": "37355",
+    "nuts": "DE91",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false,
+   "candidates": {
+    "min": 3,
+    "max": 5
+   }
+  }
+ ],
+ "deadlines": {
+  "receipt_requests": "2025-12-29T12:00",
+  "questions": "2025-12-23",
+  "tender_validity_days": 30
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/89b20763-1c20-467a-8d8c-cbb307a36398",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2025-006588",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

@@ -1,0 +1,127 @@
+{
+ "notice_id": "VPN-2024-005024",
+ "notice_uuid": "9a6e93c2-e297-4239-8a9b-59fbc89a0001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "16",
+ "legal_basis": {
+  "code": "32014L0024",
+  "national": "VgV"
+ },
+ "publication_date": "2024-10-10",
+ "dispatch_date": "2024-10-08",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-118",
+  "name": "Stadt Kronstadt",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Carl-Benz-Straße 106",
+   "postal_code": "46348",
+   "city": "Kronstadt",
+   "nuts": "DEA3",
+   "country": "DEU"
+  },
+  "contact_point": "Bauamt, Sachgebiet Tiefbau",
+  "contact_name": "Carlos Ortmann",
+  "email": "carlos.ortmann@kronstadt.example",
+  "phone": "+49 4600 809825",
+  "url": "https://www.kronstadt.example"
+ },
+ "procedure": {
+  "id": "9a6e93c2-e297-4239-8a9b-59fbc89a2717",
+  "internal_id": "V 85/2024",
+  "type": "open",
+  "type_label": "Offenes Verfahren",
+  "regime": "VgV",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "A-2024-012 – IT-Sicherheitsaudit für das Bildungsministerium Kronstadt – Los F",
+  "description": "Audit gemäß KRITIS-Anforderungen, Dokumentation von Schwachstellen und Maßnahmenplan, Durchführung in 5 Wochen.",
+  "nature": "services",
+  "main_cpv": {
+   "code": "72000000",
+   "label": "IT-Dienste"
+  },
+  "additional_cpv": [
+   {
+    "code": "72611000",
+    "label": "Technische Computerunterstützung"
+   },
+   {
+    "code": "72222300",
+    "label": "IT-Dienstleistungen"
+   }
+  ],
+  "estimated_value": {
+   "amount": 460000,
+   "currency": "EUR"
+  },
+  "place_of_performance": {
+   "town": "Kronstadt",
+   "postal_code": "46348",
+   "nuts": "DEA3",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": {
+    "amount": 460000,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 70
+    },
+    {
+     "type": "quality",
+     "name": "Qualität des Konzepts",
+     "weight": 30
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Kronstadt",
+    "postal_code": "46348",
+    "nuts": "DEA3",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false
+  }
+ ],
+ "deadlines": {
+  "receipt_tenders": "2024-11-15T12:00",
+  "questions": "2024-11-05",
+  "tender_validity_days": 90
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/9a6e93c2-e297-4239-8a9b-59fbc89a2717",
+  "languages": [
+   "DEU"
+  ],
+  "form": "elektronisch über die Vergabeplattform"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2024-005024",
+  "restricted": false
+ },
+ "review": {
+  "body": "Vergabekammer Westfalen, Münster"
+ }
+}

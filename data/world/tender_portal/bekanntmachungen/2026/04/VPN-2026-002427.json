@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2026-002427",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "E4",
+ "publication_date": "2026-04-10",
+ "language": "DEU",
+ "related_notice": "VPN-2025-006326",
+ "buyer": {
+  "org_id": "ORG-V-128",
+  "name": "Trink- und Abwasserverband Korshof",
+  "email": "joerg-peter.geisler@trink--und-abwasserverband-korshof.example"
+ },
+ "procedure": {
+  "id": "0727b3e3-4f33-4da4-87ee-4277d055489c",
+  "internal_id": "WV-2025-224",
+  "type": "beschr-tw",
+  "type_label": "Beschränkte Ausschreibung mit Teilnahmewettbewerb"
+ },
+ "contract": {
+  "title": "Versorgungsleitungen Erneuerung Korshof (Objektplanung)",
+  "main_cpv": {
+   "code": "71322000",
+   "label": "Planung von Ingenieurbauwerken (Tiefbau)"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2026-03-25",
+  "tenders_received": 6,
+  "winner": {
+   "org_id": "ORG-C",
+   "name": "Lütkemeier + Brandes Ingenieurgesellschaft mbH",
+   "city": "Hannover",
+   "sme": true
+  },
+  "contract_value": {
+   "amount": 78100.0,
+   "currency": "EUR"
+  }
+ }
+}

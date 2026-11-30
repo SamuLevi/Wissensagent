@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2025-001525",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "E4",
+ "publication_date": "2025-03-21",
+ "language": "DEU",
+ "related_notice": "VPN-2024-006451",
+ "buyer": {
+  "org_id": "ORG-M-010",
+  "name": "Stadt Querborn",
+  "email": "friedemann.siering@querborn.example"
+ },
+ "procedure": {
+  "id": "0b6979c7-8d86-4d7e-9b48-aa7f58177f4d",
+  "internal_id": "ZV24240",
+  "type": "verh-tw",
+  "type_label": "Verhandlungsvergabe mit Teilnahmewettbewerb"
+ },
+ "contract": {
+  "title": "Hydraulische Kanalnetzberechnung und Generalentwässerungsplanung Querborn",
+  "main_cpv": {
+   "code": "71800000",
+   "label": "Beratung im Bereich Wasserversorgung und Abfallentsorgung"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2025-02-25",
+  "tenders_received": 3,
+  "winner": {
+   "org_id": "ORG-CC-01",
+   "name": "Ingenieurbüro Harms & Wedekind GmbH",
+   "city": "Lütstedt",
+   "sme": true
+  },
+  "contract_value": {
+   "amount": 143000,
+   "currency": "EUR"
+  }
+ }
+}

@@ -1,0 +1,122 @@
+{
+ "notice_id": "VPN-2023-001979",
+ "notice_uuid": "37d68d1b-fdf4-4bf7-d89a-1a0a15a40001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "VOB/A"
+ },
+ "publication_date": "2023-06-05",
+ "dispatch_date": "2023-06-04",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-112",
+  "name": "Gemeinde Eschsen",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Mühlenweg 138b",
+   "postal_code": "63106",
+   "city": "Eschsen",
+   "nuts": "DE71",
+   "country": "DEU"
+  },
+  "contact_point": "Zentrale Vergabestelle",
+  "contact_name": "Aribert Zänker",
+  "email": "aribert.zaenker@eschsen.example",
+  "phone": "+49 3868 947297",
+  "url": "https://www.eschsen.example"
+ },
+ "procedure": {
+  "id": "37d68d1b-fdf4-4bf7-d89a-1a0a15a41cc2",
+  "internal_id": "ZV23086",
+  "type": "beschr-tw",
+  "type_label": "Beschränkte Ausschreibung mit Teilnahmewettbewerb",
+  "regime": "VOB/A",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Vergabe Nr. 2023-22 – Tiefbau, Los 6, Eschsen Südwestlich",
+  "description": "Durchführung von Erdarbeiten für 8 km Glasfaser-Leerrohr, geplante Durchführung Q3 2023.",
+  "nature": "works",
+  "main_cpv": {
+   "code": "45231600",
+   "label": "Bauarbeiten für Kommunikationsleitungen"
+  },
+  "additional_cpv": [
+   {
+    "code": "45314300",
+    "label": "Installation von Kabelinfrastruktur"
+   }
+  ],
+  "estimated_value": {
+   "amount": 4090000,
+   "currency": "EUR"
+  },
+  "place_of_performance": {
+   "town": "Eschsen",
+   "postal_code": "63106",
+   "nuts": "DE71",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": {
+    "amount": 4090000,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 100
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Eschsen",
+    "postal_code": "63106",
+    "nuts": "DE71",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false,
+   "candidates": {
+    "min": 3,
+    "max": 5
+   }
+  }
+ ],
+ "deadlines": {
+  "receipt_requests": "2023-06-29T14:00",
+  "questions": "2023-06-22",
+  "tender_validity_days": 45
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/37d68d1b-fdf4-4bf7-d89a-1a0a15a41cc2",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2023-001979",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

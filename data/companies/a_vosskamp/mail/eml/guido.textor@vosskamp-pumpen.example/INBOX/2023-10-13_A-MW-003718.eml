@@ -1,0 +1,45 @@
+Message-ID: <cb556d31e3528269.a-mw-003718@vosskamp-pumpen.example>
+Date: Fri, 13 Oct 2023 15:28:00 +0200
+From: Lilli =?utf-8?q?H=C3=B6lzenbecher?=
+ <lilli.hoelzenbecher@vosskamp-pumpen.example>
+To: Guido Textor <guido.textor@vosskamp-pumpen.example>
+Subject: AW: Unterlagen =?utf-8?q?f=C3=BCr?= Kundentermin
+In-Reply-To: <e7fdf49666d75d99.a-mw-003717@vosskamp-pumpen.example>
+References: <e7fdf49666d75d99.a-mw-003717@vosskamp-pumpen.example>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+MIME-Version: 1.0
+
+Hi Guido,
+Hier die Log-Datei des letzten Checks:
+```
+2023-10-13 09:15:32 INFO PDF-Check gestartet.
+2023-10-13 09:15:34 INFO MD5: d41d8cd98f00b204e9800998ecf8427e
+2023-10-13 09:15:35 INFO PDF-Check abgeschlossen.
+``` 
+Alles ok. Ich füge die Checksum zur Liste hinzu. 
+Beste Grüße,
+Lilli
+
+-----Ursprüngliche Nachricht-----
+Von: Guido Textor
+Gesendet: 13.10.2023
+Betreff: Unterlagen für Kundentermin
+
+Hi Lilli,
+Hier die aktuelle Liste der Dokumente für den Kunden-/Auftraggebertermin:
+```
+- Kundenanfrage.xlsx
+- Lieferplan.pdf
+- Projektbeschreibung.docx
+```
+Bitte prüfe die PDF-Integrität und sende mir ein PDF-Checksum-Report.
+```
+import hashlib
+with open('Lieferplan.pdf', 'rb') as f:
+    checksum = hashlib.md5(f.read()).hexdigest()
+print(checksum)
+```
+Danke!
+Best,
+Guido

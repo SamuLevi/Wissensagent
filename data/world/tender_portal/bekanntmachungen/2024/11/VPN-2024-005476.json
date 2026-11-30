@@ -1,0 +1,121 @@
+{
+ "notice_id": "VPN-2024-005476",
+ "notice_uuid": "a7312f58-3551-497c-bdbd-86893d130001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "UVgO"
+ },
+ "publication_date": "2024-11-04",
+ "dispatch_date": "2024-11-01",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-033",
+  "name": "Stadt Marsen",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Brunnenweg 128",
+   "postal_code": "39448",
+   "city": "Marsen",
+   "nuts": "DEE0",
+   "country": "DEU"
+  },
+  "contact_point": "Bauamt, Sachgebiet Tiefbau",
+  "contact_name": "Hans-Wilhelm Rohleder",
+  "email": "hans-wilhelm.rohleder@marsen.example",
+  "phone": "+49 9620 517479",
+  "url": "https://www.marsen.example"
+ },
+ "procedure": {
+  "id": "a7312f58-3551-497c-bdbd-86893d13beb2",
+  "internal_id": "V 72/2024",
+  "type": "oeff",
+  "type_label": "Öffentliche Ausschreibung",
+  "regime": "UVgO",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Ausschreibung 2024/14 – TLF-Kleinlöschfahrzeug, Los 5, Markt Marsen",
+  "description": "Ein TLF-Modell für das Marktgebiet, Lieferung bis 31.08.2024.",
+  "nature": "supplies",
+  "main_cpv": {
+   "code": "34144210",
+   "label": "Feuerwehrfahrzeuge"
+  },
+  "additional_cpv": [
+   {
+    "code": "34144710",
+    "label": "Radlader"
+   },
+   {
+    "code": "34144511",
+    "label": "Müllsammelfahrzeuge"
+   }
+  ],
+  "estimated_value": null,
+  "place_of_performance": {
+   "town": "Marsen",
+   "postal_code": "39448",
+   "nuts": "DEE0",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": null,
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 60
+    },
+    {
+     "type": "quality",
+     "name": "Qualität des Konzepts",
+     "weight": 40
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Marsen",
+    "postal_code": "39448",
+    "nuts": "DEE0",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false
+  }
+ ],
+ "deadlines": {
+  "receipt_tenders": "2024-11-19T12:00",
+  "questions": "2024-11-08",
+  "tender_validity_days": 90
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/a7312f58-3551-497c-bdbd-86893d13beb2",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2024-005476",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

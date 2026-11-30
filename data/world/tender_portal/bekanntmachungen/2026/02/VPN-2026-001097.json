@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2026-001097",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "E4",
+ "publication_date": "2026-02-18",
+ "language": "DEU",
+ "related_notice": "VPN-2025-006564",
+ "buyer": {
+  "org_id": "ORG-M-131",
+  "name": "Gemeinde Lütingen",
+  "email": "c.kaester@luetingen.example"
+ },
+ "procedure": {
+  "id": "cfc3dd53-d400-4987-ddc7-fa583ea2f0c8",
+  "internal_id": "WV-2025-86",
+  "type": "verh-tw",
+  "type_label": "Verhandlungsvergabe mit Teilnahmewettbewerb"
+ },
+ "contract": {
+  "title": "Neubau Abwasserdruckleitung Lütingen – Rahlholz",
+  "main_cpv": {
+   "code": "71322000",
+   "label": "Planung von Ingenieurbauwerken (Tiefbau)"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2026-02-02",
+  "tenders_received": 6,
+  "winner": {
+   "org_id": "ORG-CC-05",
+   "name": "Ingenieurgesellschaft Nordwasser mbH",
+   "city": "Dörrode",
+   "sme": true
+  },
+  "contract_value": {
+   "amount": 85700,
+   "currency": "EUR"
+  }
+ }
+}

@@ -1,0 +1,30 @@
+{
+ "alerts": [
+  {
+   "labels": {
+    "alertname": "ConnectIngestLag",
+    "severity": "page",
+    "namespace": "wartio-prod"
+   },
+   "annotations": {
+    "summary": "ConnectIngestLag firing during INC-2026-04"
+   },
+   "state": "firing",
+   "activeAt": "2026-04-02T06:10:00.000Z",
+   "resolvedAt": "2026-04-02T12:10:00.000Z"
+  },
+  {
+   "labels": {
+    "alertname": "ConnectIngestRestarting",
+    "severity": "warning",
+    "namespace": "wartio-prod"
+   },
+   "annotations": {
+    "summary": "ConnectIngestRestarting firing during INC-2026-04"
+   },
+   "state": "firing",
+   "activeAt": "2026-04-02T06:10:00.000Z",
+   "resolvedAt": "2026-04-02T12:10:00.000Z"
+  }
+ ]
+}

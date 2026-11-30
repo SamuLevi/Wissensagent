@@ -1,0 +1,121 @@
+{
+ "notice_id": "VPN-2026-002924",
+ "notice_uuid": "a2de6da8-4d02-4572-aec2-3ee05dd00001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "UVgO"
+ },
+ "publication_date": "2026-04-28",
+ "dispatch_date": "2026-04-26",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-V-093",
+  "name": "Wasserverband Falkstadt",
+  "legal_type": "pub-undert",
+  "activity": "env",
+  "address": {
+   "street": "Robert-Bosch-Straße 36a",
+   "postal_code": "65582",
+   "city": "Falkstadt",
+   "nuts": "DE71",
+   "country": "DEU"
+  },
+  "contact_point": "Betriebsleiter/in",
+  "contact_name": "Walfried Mans",
+  "email": "walfried.mans@wasserverband-falkstadt.example",
+  "phone": "+49 3640 321240",
+  "url": "https://www.wasserverband-falkstadt.example"
+ },
+ "procedure": {
+  "id": "a2de6da8-4d02-4572-aec2-3ee05dd0ea57",
+  "internal_id": "V 109/2026",
+  "type": "beschr-tw",
+  "type_label": "Beschränkte Ausschreibung mit Teilnahmewettbewerb",
+  "regime": "UVgO",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Ausschreibung 2026/0888 – Rahmenvertrag Pumpeninstandsetzung, Stadtzentrum",
+  "description": "Instandsetzung von bis zu 70 Tauchmotorpumpen, inklusive Inspektion, Austausch von Verschleißteilen und Funktionsprüfung.",
+  "nature": "supplies",
+  "main_cpv": {
+   "code": "42122000",
+   "label": "Pumpen"
+  },
+  "additional_cpv": [
+   {
+    "code": "42122130",
+    "label": "Wasserpumpen"
+   }
+  ],
+  "estimated_value": null,
+  "place_of_performance": {
+   "town": "Falkstadt",
+   "postal_code": "65582",
+   "nuts": "DE71",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": null,
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 50
+    },
+    {
+     "type": "quality",
+     "name": "Qualität des Konzepts",
+     "weight": 50
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Falkstadt",
+    "postal_code": "65582",
+    "nuts": "DE71",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false,
+   "candidates": {
+    "min": 3,
+    "max": 5
+   }
+  }
+ ],
+ "deadlines": {
+  "receipt_requests": "2026-05-11T12:30",
+  "questions": "2026-05-04",
+  "tender_validity_days": 30
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/a2de6da8-4d02-4572-aec2-3ee05dd0ea57",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2026-002924",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

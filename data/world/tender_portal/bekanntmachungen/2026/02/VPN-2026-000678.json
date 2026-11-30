@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2026-000678",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "29",
+ "publication_date": "2026-02-03",
+ "language": "DEU",
+ "related_notice": "VPN-2025-005500",
+ "buyer": {
+  "org_id": "ORG-M-140",
+  "name": "Gemeinde Fellmünde",
+  "email": "diethelm.heinz@fellmuende.example"
+ },
+ "procedure": {
+  "id": "4b088c80-f512-43e6-f43c-1ecfb8e7c0b5",
+  "internal_id": "2025/253-V",
+  "type": "open",
+  "type_label": "Offenes Verfahren"
+ },
+ "contract": {
+  "title": "Vergabe 2025-230: Unterhaltsreinigung Grundschule Fellmünde",
+  "main_cpv": {
+   "code": "90911200",
+   "label": "Gebäudereinigung"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2026-01-19",
+  "tenders_received": 1,
+  "winner": {
+   "org_id": "ORG-C_OPS-F-T1071",
+   "name": "Sievers Gebäudeservice GmbH",
+   "city": "Fellmünde",
+   "sme": true
+  },
+  "contract_value": {
+   "amount": 702000,
+   "currency": "EUR"
+  }
+ }
+}

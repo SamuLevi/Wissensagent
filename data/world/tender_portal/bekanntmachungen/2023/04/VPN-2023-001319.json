@@ -1,0 +1,127 @@
+{
+ "notice_id": "VPN-2023-001319",
+ "notice_uuid": "ae148b73-14df-4ad9-9a28-def6f6810001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "UVgO"
+ },
+ "publication_date": "2023-04-19",
+ "dispatch_date": "2023-04-17",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-V-067",
+  "name": "Wasserverband Ahnstadt",
+  "legal_type": "pub-undert",
+  "activity": "env",
+  "address": {
+   "street": "Feldweg 39",
+   "postal_code": "77813",
+   "city": "Ahnstadt",
+   "nuts": "DE13",
+   "country": "DEU"
+  },
+  "contact_point": "Betriebsleiter/in",
+  "contact_name": "Marjan Liebelt",
+  "email": "marjan.liebelt@wasserverband-ahnstadt.example",
+  "phone": "+49 2682 167241",
+  "url": "https://www.wasserverband-ahnstadt.example"
+ },
+ "procedure": {
+  "id": "ae148b73-14df-4ad9-9a28-def6f681c8b8",
+  "internal_id": "2023/076-V",
+  "type": "beschr-tw",
+  "type_label": "Beschränkte Ausschreibung mit Teilnahmewettbewerb",
+  "regime": "UVgO",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Vg-Nr. 2023-019 – Trinkwasser-Analyse, Los 3, Feldstraße Ahnstadt",
+  "description": "Laboruntersuchungen für Trinkwasserproben aus Neubaugebieten, 18 Proben, Analyse von pH, Härte und Chlorid, Abschlussbericht 2023.",
+  "nature": "services",
+  "main_cpv": {
+   "code": "71900000",
+   "label": "Laborleistungen"
+  },
+  "additional_cpv": [
+   {
+    "code": "71610000",
+    "label": "Prüfung und Analyse von Zusammensetzung und Reinheit"
+   }
+  ],
+  "estimated_value": {
+   "amount": 20000,
+   "currency": "EUR"
+  },
+  "place_of_performance": {
+   "town": "Ahnstadt",
+   "postal_code": "77813",
+   "nuts": "DE13",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": {
+    "amount": 20000,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 60
+    },
+    {
+     "type": "quality",
+     "name": "Nachhaltigkeit",
+     "weight": 40
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Ahnstadt",
+    "postal_code": "77813",
+    "nuts": "DE13",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false,
+   "candidates": {
+    "min": 3,
+    "max": 6
+   }
+  }
+ ],
+ "deadlines": {
+  "receipt_requests": "2023-05-02T12:30",
+  "questions": "2023-04-26",
+  "tender_validity_days": 60
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/ae148b73-14df-4ad9-9a28-def6f681c8b8",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2023-001319",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

@@ -1,0 +1,118 @@
+{
+ "notice_id": "VPN-2024-002891",
+ "notice_uuid": "90946b8f-ab1a-406e-c700-015d7fe90001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "UVgO"
+ },
+ "publication_date": "2024-06-07",
+ "dispatch_date": "2024-06-05",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-063",
+  "name": "Stadt Rahlbach",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Bahnhofstraße 18a",
+   "postal_code": "45122",
+   "city": "Rahlbach",
+   "nuts": "DEA1",
+   "country": "DEU"
+  },
+  "contact_point": "Zentrale Vergabestelle",
+  "contact_name": "Hans-Ulrich Schottin",
+  "email": "hans-ulrich.schottin@rahlbach.example",
+  "phone": "+49 2748 239317",
+  "url": "https://www.rahlbach.example"
+ },
+ "procedure": {
+  "id": "90946b8f-ab1a-406e-c700-015d7fe9bbe6",
+  "internal_id": "2024/236-V",
+  "type": "oeff",
+  "type_label": "Öffentliche Ausschreibung",
+  "regime": "UVgO",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Werbemittel – Flyer und Plakate – Los 3 – Rahlbach 2024",
+  "description": "Druck von 10.000 Flyern (210 × 297 mm) und 2.000 Plakaten (594 × 841 mm) für die Informationskampagne des Jahres.",
+  "nature": "services",
+  "main_cpv": {
+   "code": "79800000",
+   "label": "Druckereidienste"
+  },
+  "additional_cpv": [
+   {
+    "code": "79810000",
+    "label": "Druckdienste"
+   }
+  ],
+  "estimated_value": {
+   "amount": 43600,
+   "currency": "EUR"
+  },
+  "place_of_performance": {
+   "town": "Rahlbach",
+   "postal_code": "45122",
+   "nuts": "DEA1",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": {
+    "amount": 43600,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 100
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Rahlbach",
+    "postal_code": "45122",
+    "nuts": "DEA1",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false
+  }
+ ],
+ "deadlines": {
+  "receipt_tenders": "2024-06-25T12:00",
+  "questions": "2024-06-19",
+  "tender_validity_days": 45
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/90946b8f-ab1a-406e-c700-015d7fe9bbe6",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2024-002891",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

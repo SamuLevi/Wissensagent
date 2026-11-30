@@ -1,0 +1,72 @@
+Message-ID: <666b50771a775611.c-kb-m-002463@lb-ingenieure.example>
+Date: Fri, 07 Jun 2024 16:56:00 +0200
+From: Elizabeth =?utf-8?q?R=C3=A4del?= <e.raedel@lb-ingenieure.example>
+To: Oliver Winter <o.winter@lb-ingenieure.example>,
+ Tobias Rehkopf <t.rehkopf@lb-ingenieure.example>
+Subject: AW: Passwortwechsel und VPN
+In-Reply-To: <c452ae0af519545e.c-kb-m-002462@lb-ingenieure.example>
+References: <400019f30de86962.c-kb-m-002461@lb-ingenieure.example>
+ <c452ae0af519545e.c-kb-m-002462@lb-ingenieure.example>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hi Oliver, hi Tobias,
+
+ich habe das Log-File des VPN-Updates im Markdown-Format angeh=C3=A4ngt, dami=
+t wir es im Ticket-System direkt referenzieren k=C3=B6nnen.
+
+```markdown
+# VPN Update Log =E2=80=93 02.06.2024
+- 02:00 UTC =E2=80=93 Update gestartet (Cisco ASA 5506-X, FW 9.12)
+- 02:12 UTC =E2=80=93 Firmware checksum OK (SHA-256: a1b2c3d4...)
+- 02:30 UTC =E2=80=93 Tunnel teardown
+- 02:45 UTC =E2=80=93 Update abgeschlossen
+- 02:50 UTC =E2=80=93 Tunnel re-established (status: UP)
+- 03:00 UTC =E2=80=93 Post-update health check (no errors)
+```
+
+Die aktuelle VPN-Verbindung zeigt im Monitoring-Dashboard (Grafana, Panel ID =
+42) einen Durchsatz von 120 Mbps (Norm: =E2=89=A5100 Mbps) und Latenz von 22 =
+ms (Norm: =E2=89=A430 ms). Damit liegt alles im Soll.
+
+Falls das engere Zeitfenster (02:30-03:30 UTC) realisierbar ist, setze ich de=
+n automatischen Rollback-Timer auf 15 min, um bei Problemen sofort zur=C3=BCc=
+kzurollen.
+
+Bitte gebt mir Bescheid, ob wir das so umsetzen.
+
+Gru=C3=9F,
+Elizabeth
+
+--=20
+Elizabeth R=C3=A4del
+Bauingenieurin
+L=C3=BCtkemeier + Brandes Ingenieurgesellschaft mbH
+Am Sparrenhang 4, 33602 Bielefeld
+Tel. +49 511 338620-30
+e.raedel@lb-ingenieure.example
+www.lb-ingenieure.example
+
+-----Urspr=C3=BCngliche Nachricht-----
+Von: Tobias Rehkopf <t.rehkopf@lb-ingenieure.example>
+Gesendet: 07.06.2024 08:39
+
+> Hallo Oliver,
+>=20
+> danke f=C3=BCr die klare Vorgabe. Ich habe den Passwortwechsel bereits init=
+iiert (Neues Passwort: **[gesichert]**). Die =C3=84nderung wird voraussichtli=
+ch um 09:15 UTC am 05.06.2024 abgeschlossen sein.
+>=20
+> Bez=C3=BCglich des VPN-Updates: Die geplante Downtime =C3=BCberschneidet si=
+ch mit unserem geplanten Pumpen-Start am 03.06.2024, 03:30 UTC (Leistung 2,5 =
+MW). Wir ben=C3=B6tigen daher eine kurze Best=C3=A4tigung, ob die VPN-Verbind=
+ung bis 03:45 UTC wieder online sein kann. Alternativ k=C3=B6nnten wir den Pu=
+mpen-Start um 04:30 UTC verschieben.
+>=20
+> Bitte pr=C3=BCfe, ob ein engeres Zeitfenster (02:30-03:30 UTC) f=C3=BCr das=
+ Update m=C3=B6glich ist, um die Betriebsabl=C3=A4ufe nicht zu beeintr=C3=A4c=
+htigen.
+>=20
+> Gru=C3=9F,
+> Tobias

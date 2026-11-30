@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2024-004076",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "E4",
+ "publication_date": "2024-08-19",
+ "language": "DEU",
+ "related_notice": "VPN-2024-001933",
+ "buyer": {
+  "org_id": "ORG-M-004",
+  "name": "Gemeinde Trebstedt",
+  "email": "k.froehlich@trebstedt.example"
+ },
+ "procedure": {
+  "id": "2006c1b7-3fec-4eb1-c0ee-fa2f6c1d0204",
+  "internal_id": "66.2-2024-0125",
+  "type": "beschr-tw",
+  "type_label": "Beschränkte Ausschreibung mit Teilnahmewettbewerb"
+ },
+ "contract": {
+  "title": "Bauleistung 2024-08: Errichtung von Schaltanlagen im Klärwerk Trebstedt",
+  "main_cpv": {
+   "code": "45252100",
+   "label": "Bau von Abwasserbehandlungsanlagen"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2024-08-02",
+  "tenders_received": 3,
+  "winner": {
+   "org_id": "ORG-K-162",
+   "name": "Klemt Anlagenbau e.K.",
+   "city": "Ahlburg",
+   "sme": true
+  },
+  "contract_value": {
+   "amount": 1860000,
+   "currency": "EUR"
+  }
+ }
+}

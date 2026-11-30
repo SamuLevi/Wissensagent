@@ -1,0 +1,48 @@
+Message-ID: <771231cd7f7e9ade.c-aq-000538@lb-ingenieure.example>
+Date: Wed, 13 May 2026 10:59:00 +0200
+From: Emmy Stumpf <e.stumpf@lb-ingenieure.example>
+To: Claudia Meyerhoff <c.meyerhoff@lb-ingenieure.example>
+Subject: AW: Ausschreibung =?utf-8?q?Fellm=C3=BCnde=3A_SiGeKo_f=C3=BCr?=
+ Leitungsbau Los A =?utf-8?q?=E2=80=93_Bahnhofsvorplatz_Fellm=C3=BCnde?=
+In-Reply-To: <176664fae2a7f58b.c-aq-000537@lb-ingenieure.example>
+References: <176664fae2a7f58b.c-aq-000537@lb-ingenieure.example>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hi Claudia,
+
+```json
+{
+  "Ausschreibung": "SiGeKo Leitungsbau Los A",
+  "Frist": "2026-06-04",
+  "Bewertung": {
+    "Fachliche Passung": "teilweise",
+    "Umsatz": "erf=C3=BCllt",
+    "Versicherung": "erf=C3=BCllt",
+    "Referenzen": "erf=C3=BCllt",
+    "Personal": "erf=C3=BCllt",
+    "Frist": "15 Arbeitstage",
+    "Entfernung": "100 km ab Hannover",
+    "Auslastung": "102 %",
+    "Preisgewicht": "70 %",
+    "Bestandskunde": "ja",
+    "Wert": "14400 =E2=82=AC"
+  }
+}
+```
+Log-Auszug (relevant f=C3=BCr Personal=E2=80=91 und Kapazit=C3=A4tscheck):
+```
+2026-05-01 08:15:32 INFO  Kapazit=C3=A4tsplan: Projekt A =E2=80=93 98 % Ausla=
+stung
+2026-05-01 08:16:05 WARN  Projekt B =E2=80=93 105 % Auslastung (geplant)
+2026-05-01 08:17:12 INFO  Gesamt: 102 % (Prognose BU)
+```
+Kurz=E2=80=91Fazit: Wir erf=C3=BCllen die formalen Kriterien, haben die n=C3=
+=B6tigen Referenzen und die Distanz ist unkritisch. Die aktuelle Auslastung l=
+iegt leicht =C3=BCber 100=E2=80=AF%, jedoch k=C3=B6nnen wir Ressourcen umschi=
+chten.
+
+Beste Gr=C3=BC=C3=9Fe
+Emmy Stumpf
+Ingenieurb=C3=BCro Meyerhoff GmbH

@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2025-006575",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "29",
+ "publication_date": "2025-12-08",
+ "language": "DEU",
+ "related_notice": "VPN-2025-003814",
+ "buyer": {
+  "org_id": "ORG-M-131",
+  "name": "Gemeinde Lütingen",
+  "email": "c.kaester@luetingen.example"
+ },
+ "procedure": {
+  "id": "57c7ca04-a428-4d26-f3ba-b35678a6e1e2",
+  "internal_id": "WV-2025-157",
+  "type": "neg-w-call",
+  "type_label": "Verhandlungsverfahren mit Teilnahmewettbewerb"
+ },
+ "contract": {
+  "title": "Los 3 – LED-Straßenbeleuchtung Schulweg Lütingen (2025)",
+  "main_cpv": {
+   "code": "34928500",
+   "label": "Straßenbeleuchtungsausrüstung"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2025-11-29",
+  "tenders_received": 4,
+  "winner": {
+   "org_id": "ORG-C_OPS-F-T973",
+   "name": "Ebeling Handel und Service GmbH",
+   "city": "Lütingen",
+   "sme": true
+  },
+  "contract_value": {
+   "amount": 303000,
+   "currency": "EUR"
+  }
+ }
+}

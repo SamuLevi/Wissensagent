@@ -1,0 +1,49 @@
+Message-ID: <0fa50ed3274107d8.b-m-sup-00285@stadtwerke-osterstadt.example>
+Date: Thu, 14 Aug 2025 19:36:23 +0200
+From: Claus Aumann <c.aumann@stadtwerke-osterstadt.example>
+To: Wartio Support <support@wartio.example>
+Subject: Urgent: Pumping stations offline after firmware update
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Subject: Urgent: Pumping stations offline after firmware update
+
+To: support@wartio.example
+
+Hi Wartio Support Team,
+
+We just finished the Gateway-Firmware 2.1.0 update on our WG-200 units. Now s=
+everal pumping stations are offline in Connect, and VOSS-Control 3 displays e=
+rror E50. The gateway clocks are wrong too. Need this fixed ASAP.
+
+Instance URL / tenant: sw-osterstadt
+
+Steps to reproduce:
+1. Log into Wartio Connect.
+2. Navigate to the tenant sw-osterstadt.
+3. View the WG-200 gateway status.
+4. Observe that the gateway shows E50 and the timestamp is off by several hou=
+rs.
+
+Expected outcome: The gateway should come online with correct time and no err=
+or.
+Actual outcome: Gateway remains offline, shows E50, and time is incorrect.
+
+Log excerpt (UTC):
+```
+2025-08-15 08:12:01.345 UTC - Gateway firmware update initiated.
+2025-08-15 08:13:12.789 UTC - Firmware update completed.
+2025-08-15 08:14:05.123 UTC - Gateway status: E50.
+2025-08-15 08:14:07.456 UTC - Clock discrepancy detected: +02:15.
+2025-08-15 08:14:10.678 UTC - Gateway offline.
+```
+
+Please advise on how to resolve this.
+
+Thanks,
+
+Claus Aumann
+Techniker Pumpwerke
+Stadtwerke Osterstadt GmbH
+Phone +49 5561 238533

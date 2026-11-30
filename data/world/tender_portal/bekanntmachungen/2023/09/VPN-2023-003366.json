@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2023-003366",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "29",
+ "publication_date": "2023-09-07",
+ "language": "DEU",
+ "related_notice": "VPN-2023-001914",
+ "buyer": {
+  "org_id": "ORG-M-064",
+  "name": "Stadt Grevborn",
+  "email": "ayten.mude@grevborn.example"
+ },
+ "procedure": {
+  "id": "ce029d8f-b736-4701-d78f-59802b2f6b41",
+  "internal_id": "VgSt-2023-155",
+  "type": "neg-w-call",
+  "type_label": "Verhandlungsverfahren mit Teilnahmewettbewerb"
+ },
+ "contract": {
+  "title": "Vergabe 2023-119: Unterhaltsreinigung Schulhof Grevborn",
+  "main_cpv": {
+   "code": "90911200",
+   "label": "Gebäudereinigung"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2023-08-13",
+  "tenders_received": 1,
+  "winner": {
+   "org_id": "ORG-C_OPS-F-T166",
+   "name": "Dreyer Gebäudeservice GmbH",
+   "city": "Grevborn",
+   "sme": true
+  },
+  "contract_value": {
+   "amount": 510000,
+   "currency": "EUR"
+  }
+ }
+}

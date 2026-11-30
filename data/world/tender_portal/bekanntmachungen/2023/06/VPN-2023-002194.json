@@ -1,0 +1,148 @@
+{
+ "notice_id": "VPN-2023-002194",
+ "notice_uuid": "5412bf5f-1c19-462f-fadc-3b6179150001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "Sektorenauftraggeber (unterschwellig)"
+ },
+ "publication_date": "2023-06-16",
+ "dispatch_date": "2023-06-14",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-U-058",
+  "name": "Stadtwerke Tannbrück GmbH",
+  "legal_type": "pub-undert",
+  "activity": "water",
+  "address": {
+   "street": "Uferstraße 12b",
+   "postal_code": "54655",
+   "city": "Tannbrück",
+   "nuts": "DEB2",
+   "country": "DEU"
+  },
+  "contact_point": "Einkauf",
+  "contact_name": "Sibel Niemeier",
+  "email": "s.niemeier@stadtwerke-tannbrueck.example",
+  "phone": "+49 7785 84844",
+  "url": "https://www.stadtwerke-tannbrueck.example"
+ },
+ "procedure": {
+  "id": "5412bf5f-1c19-462f-fadc-3b617915e629",
+  "internal_id": "Az. 60-128/2023",
+  "type": "sekt-neg",
+  "type_label": "Verhandlungsverfahren mit Teilnahmewettbewerb (Sektorenauftraggeber, unterhalb EU-Schwellenwert)",
+  "regime": "Sektorenauftraggeber (unterschwellig)",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Erweiterung der Aufbereitung (Enthärtung) Wasserwerk Tannbrück",
+  "description": "Gegenstand: Objektplanung Ingenieurbauwerke und Technische Ausrüstung (Anlagengruppe 7 verfahrenstechnische Anlagen). Leistungsphasen 1-4 HOAI; beauftragt werden zunächst die LPH 1-4, weitere Leistungsphasen stufenweise. Geplanter Leistungsbeginn: 09/2023.",
+  "nature": "services",
+  "main_cpv": {
+   "code": "71322000",
+   "label": "Planung von Ingenieurbauwerken (Tiefbau)"
+  },
+  "additional_cpv": [
+   {
+    "code": "71320000",
+    "label": "Planungsleistungen im Bauwesen"
+   }
+  ],
+  "estimated_value": {
+   "amount": 354000,
+   "currency": "EUR"
+  },
+  "place_of_performance": {
+   "town": "Tannbrück",
+   "postal_code": "54655",
+   "nuts": "DEB2",
+   "country": "DEU"
+  },
+  "duration": {
+   "start": "2023-09-17",
+   "months": 12
+  }
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": {
+    "amount": 354000,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Honorar",
+     "weight": 60
+    },
+    {
+     "type": "quality",
+     "name": "Konzept zur Termin- und Kostensicherheit",
+     "weight": 5
+    },
+    {
+     "type": "quality",
+     "name": "Qualifikation und Erfahrung des Projektteams",
+     "weight": 5
+    },
+    {
+     "type": "quality",
+     "name": "Erreichbarkeit und Präsenz vor Ort",
+     "weight": 30
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eintragung in das Berufs- oder Handelsregister bzw. Nachweis der Berufszulassung; Eigenerklärung zu Ausschlussgründen nach §§ 123, 124 GWB."
+    },
+    {
+     "type": "ef-stand",
+     "description": "Wirtschaftliche Leistungsfähigkeit: Umsatz mit vergleichbaren Leistungen (netto) im Durchschnitt der letzten drei abgeschlossenen Geschäftsjahre mindestens 750.000 €."
+    },
+    {
+     "type": "tp-abil",
+     "description": "Technische Leistungsfähigkeit: mindestens 2 vergleichbare Referenz(en) „Planung Wasserwerke/Aufbereitungsanlagen“ mit mindestens 20000 m³/d, deren Leistungen innerhalb der letzten 8 Jahre vor Ablauf der Bewerbungsfrist abgeschlossen wurden (Referenzblatt mit Ansprechpartner des Auftraggebers)."
+    }
+   ],
+   "place_of_performance": {
+    "town": "Tannbrück",
+    "postal_code": "54655",
+    "nuts": "DEB2",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false,
+   "candidates": {
+    "min": 3,
+    "max": 6
+   }
+  }
+ ],
+ "deadlines": {
+  "receipt_requests": "2023-06-30T10:00",
+  "questions": "2023-06-23",
+  "tender_validity_days": 45
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/5412bf5f-1c19-462f-fadc-3b617915e629",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2023-002194",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

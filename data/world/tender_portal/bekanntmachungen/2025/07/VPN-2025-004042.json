@@ -1,0 +1,29 @@
+{
+ "notice_id": "VPN-2025-004042",
+ "notice_type": "corr",
+ "form_type": "change",
+ "notice_subtype": "E3",
+ "publication_date": "2025-07-23",
+ "language": "DEU",
+ "changed_notice": "VPN-2025-003791",
+ "buyer": {
+  "org_id": "ORG-M-082",
+  "name": "Gemeinde Elsrode",
+  "email": "ernest.neureuther@elsrode.example"
+ },
+ "procedure": {
+  "id": "cf1c982e-766b-45bb-ef39-797fd4c20a36",
+  "internal_id": "V 149/2025"
+ },
+ "contract": {
+  "title": "Erstellung eines kommunalen Wärmeplans nach WPG – Elsrode"
+ },
+ "change_reason": "Änderung der Eignungskriterien (Referenzen)",
+ "changes": [
+  {
+   "section": "lots.selection_criteria",
+   "old": "mindestens 3 Referenz(en), letzte 8 Jahre",
+   "new": "mindestens 2 Referenz(en), letzte 10 Jahre"
+  }
+ ]
+}

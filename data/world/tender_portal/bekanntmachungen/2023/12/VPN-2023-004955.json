@@ -1,0 +1,107 @@
+{
+ "notice_id": "VPN-2023-004955",
+ "notice_uuid": "afe03ebf-e6db-4f66-ff34-adf4cff30001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "UVgO"
+ },
+ "publication_date": "2023-12-18",
+ "dispatch_date": "2023-12-15",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-047",
+  "name": "Stadt Grevstedt",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Robert-Bosch-Straße 14",
+   "postal_code": "27404",
+   "city": "Grevstedt",
+   "nuts": "DE93",
+   "country": "DEU"
+  },
+  "contact_point": "Zentrale Vergabestelle",
+  "contact_name": "Bekir Tröst",
+  "email": "bekir.troest@grevstedt.example",
+  "phone": "+49 7155 17869",
+  "url": "https://www.grevstedt.example"
+ },
+ "procedure": {
+  "id": "afe03ebf-e6db-4f66-ff34-adf4cff3a9bf",
+  "internal_id": "V 102/2023",
+  "type": "oeff",
+  "type_label": "Öffentliche Ausschreibung",
+  "regime": "UVgO",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "IT-Dienstleistung – Dokumentenmanagement – Los 1 – 2023/034 – Lindenweg",
+  "description": "Wartung, Pflege und Weiterentwicklung des bestehenden Dokumentenmanagementsystems. Service Level Agreement über 12 Monate.",
+  "nature": "services",
+  "main_cpv": {
+   "code": "48000000",
+   "label": "Softwarepaket und Informationssysteme"
+  },
+  "additional_cpv": [],
+  "estimated_value": null,
+  "place_of_performance": {
+   "town": "Grevstedt",
+   "postal_code": "27404",
+   "nuts": "DE93",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": null,
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 100
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Grevstedt",
+    "postal_code": "27404",
+    "nuts": "DE93",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false
+  }
+ ],
+ "deadlines": {
+  "receipt_tenders": "2024-01-16T14:30",
+  "questions": "2024-01-09",
+  "tender_validity_days": 45
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/afe03ebf-e6db-4f66-ff34-adf4cff3a9bf",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2023-004955",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

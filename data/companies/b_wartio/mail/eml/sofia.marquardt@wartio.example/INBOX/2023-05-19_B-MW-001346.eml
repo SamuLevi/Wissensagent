@@ -1,0 +1,48 @@
+Message-ID: <8767fd0a922479e0.b-mw-001346@wartio.example>
+Date: Fri, 19 May 2023 13:39:00 +0200
+From: Anastazja Humeniuk <anastazja.humeniuk@wartio.example>
+To: Sofia Marquardt <sofia.marquardt@wartio.example>
+Subject: Re: Football betting pool =?utf-8?b?4oCT?= join now!
+In-Reply-To: <cb66da4abfb091d4.b-mw-001345@wartio.example>
+References: <cb66da4abfb091d4.b-mw-001345@wartio.example>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+MIME-Version: 1.0
+
+Hey Sofia,
+
+Got it. Adding a simple component:
+
+```html
+<div class="betting-pool">
+  <form action="/api/betting" method="POST">
+    <input type="number" name="amount" value="10" hidden>
+    <button type="submit">Join Pool</button>
+  </form>
+</div>
+```
+
+Deploying in #42: https://git.example.example/warteam/ui/commit/def456
+
+Cheers!
+
+-----Original message-----
+Von: Sofia Marquardt
+Gesendet: 19.05.2023
+Betreff: Football betting pool – join now!
+
+Anastazja,
+
+We’re setting up a football betting pool for the upcoming weekend. Details:
+
+- Entry fee: €10 per person (collected via payroll deduction)
+- Payout: 80% of pool, 20% charity
+- Deadline to join: Friday 5 PM CET
+- Sign-up form: https://intranet.example.example/betting-pool
+
+Please add the UI component to the internal dashboard.
+
+asap.
+
+Best,
+Sofia

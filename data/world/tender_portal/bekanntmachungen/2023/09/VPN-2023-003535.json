@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2023-003535",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "E4",
+ "publication_date": "2023-09-18",
+ "language": "DEU",
+ "related_notice": "VPN-2023-002053",
+ "buyer": {
+  "org_id": "ORG-M-066",
+  "name": "Stadt Fellfeld",
+  "email": "m.oderwald@fellfeld.example"
+ },
+ "procedure": {
+  "id": "cc00d64e-3b74-4a1e-fd9a-081894c0ba14",
+  "internal_id": "Az. 60-044/2023",
+  "type": "oeff",
+  "type_label": "Öffentliche Ausschreibung"
+ },
+ "contract": {
+  "title": "Bauauftrag 2024-02 – Schlauchlinerverfahren Hauptstraße Fellfeld",
+  "main_cpv": {
+   "code": "45232410",
+   "label": "Kanalisationsarbeiten"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2023-09-01",
+  "tenders_received": 8,
+  "winner": {
+   "org_id": "ORG-C_OPS-F-T180",
+   "name": "Uhde Tiefbau e.K.",
+   "city": "Fellfeld",
+   "sme": true
+  },
+  "contract_value": {
+   "amount": 1450000,
+   "currency": "EUR"
+  }
+ }
+}

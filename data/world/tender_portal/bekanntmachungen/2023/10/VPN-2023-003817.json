@@ -1,0 +1,122 @@
+{
+ "notice_id": "VPN-2023-003817",
+ "notice_uuid": "95a89f87-e8ad-49c2-aca8-fc300e3b0001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "UVgO"
+ },
+ "publication_date": "2023-10-05",
+ "dispatch_date": "2023-10-03",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-091",
+  "name": "Stadt Zellburg",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Schulstraße 140",
+   "postal_code": "85071",
+   "city": "Zellburg",
+   "nuts": "DE21",
+   "country": "DEU"
+  },
+  "contact_point": "Bauamt, Sachgebiet Tiefbau",
+  "contact_name": "Thilo Loos",
+  "email": "thilo.loos@zellburg.example",
+  "phone": "+49 6530 538841",
+  "url": "https://www.zellburg.example"
+ },
+ "procedure": {
+  "id": "95a89f87-e8ad-49c2-aca8-fc300e3b2724",
+  "internal_id": "66.4-2023-0054",
+  "type": "verh-tw",
+  "type_label": "Verhandlungsvergabe mit Teilnahmewettbewerb",
+  "regime": "UVgO",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Ausschreibung 2023-03/03 – Altlastenuntersuchung – Gewerbepark Süd Zellburg",
+  "description": "Ermittlung von kontaminierten Flächen, Probenahme und Analyse gem. BImSchG. Zeitraum: 01.07.–31.08.2023.",
+  "nature": "services",
+  "main_cpv": {
+   "code": "71351000",
+   "label": "Geologische Dienstleistungen"
+  },
+  "additional_cpv": [
+   {
+    "code": "90722200",
+    "label": "Umweltsanierungsmanagement"
+   }
+  ],
+  "estimated_value": {
+   "amount": 96500,
+   "currency": "EUR"
+  },
+  "place_of_performance": {
+   "town": "Zellburg",
+   "postal_code": "85071",
+   "nuts": "DE21",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": {
+    "amount": 96500,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 100
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Zellburg",
+    "postal_code": "85071",
+    "nuts": "DE21",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false,
+   "candidates": {
+    "min": 3,
+    "max": 5
+   }
+  }
+ ],
+ "deadlines": {
+  "receipt_requests": "2023-10-19T10:00",
+  "questions": "2023-10-09",
+  "tender_validity_days": 45
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/95a89f87-e8ad-49c2-aca8-fc300e3b2724",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2023-003817",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

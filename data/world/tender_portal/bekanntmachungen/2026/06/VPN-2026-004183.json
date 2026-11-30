@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2026-004183",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "E4",
+ "publication_date": "2026-06-11",
+ "language": "DEU",
+ "related_notice": "VPN-2026-001282",
+ "buyer": {
+  "org_id": "ORG-M-003",
+  "name": "Stadt Wendelstedt",
+  "email": "erica.kambs@wendelstedt.example"
+ },
+ "procedure": {
+  "id": "3249512c-4c40-4c62-b5dc-b5e96f516ac6",
+  "internal_id": "Az. 60-229/2026",
+  "type": "verh-tw",
+  "type_label": "Verhandlungsvergabe mit Teilnahmewettbewerb"
+ },
+ "contract": {
+  "title": "Wasserversorgungskonzept Wendelstedt 2026",
+  "main_cpv": {
+   "code": "71800000",
+   "label": "Beratung im Bereich Wasserversorgung und Abfallentsorgung"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2026-05-26",
+  "tenders_received": 6,
+  "winner": {
+   "org_id": "ORG-C_OPS-IB-T011",
+   "name": "Ingenieurbüro Bödeker",
+   "city": "Niemünde",
+   "sme": true
+  },
+  "contract_value": {
+   "amount": 65400,
+   "currency": "EUR"
+  }
+ }
+}

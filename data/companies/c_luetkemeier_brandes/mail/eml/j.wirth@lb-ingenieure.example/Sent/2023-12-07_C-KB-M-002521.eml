@@ -1,0 +1,40 @@
+Message-ID: <3d43f9564208b448.c-kb-m-002521@lb-ingenieure.example>
+Date: Thu, 07 Dec 2023 09:55:00 +0100
+From: =?utf-8?q?J=C3=B6rg-Peter?= Wirth <j.wirth@lb-ingenieure.example>
+To: Hanns Boucsein <h.boucsein@lb-ingenieure.example>
+Subject: Projektbesprechung Abteilung
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hallo Hanns,
+
+ich habe die aktuelle Projekt=C3=BCbersicht in unser Git-Repo gepusht (branch=
+ `proj-abt-2023`).
+
+```bash
+git checkout -b proj-abt-2023
+git pull origin main
+```
+
+Bitte pr=C3=BCfe die **README.md** =E2=80=93 dort stehen die offenen Tasks un=
+d die zugeh=C3=B6rigen Issue-Nummern. Die wichtigsten Punkte sind:
+
+- `#45` =E2=80=93 Detailplanung Rohbau (Deadline 15.12.)
+- `#46` =E2=80=93 Statik-Review (geplant f=C3=BCr 12.12.)
+- `#47` =E2=80=93 Materialbestellung (noch keine Freigabe)
+
+Im Anhang findest du das aktuelle Logfile (`log_20231207.txt`). Die letzten E=
+intr=C3=A4ge zeigen, dass die Sensorik-Daten von der Baustelle korrekt empfan=
+gen werden:
+
+```
+[2023-12-07 09:12] INFO: Sensor A1 =E2=80=93 Temperatur 22.4=C2=B0C
+[2023-12-07 09:13] WARN: Sensor B3 =E2=80=93 Datenverlust erkannt
+```
+
+Lass mich wissen, ob du Erg=C3=A4nzungen hast oder ob wir ein kurzes Sync-Mee=
+ting f=C3=BCr morgen einplanen sollen.
+
+Viele Gr=C3=BC=C3=9Fe
+J=C3=B6rg-Peter

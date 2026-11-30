@@ -1,0 +1,118 @@
+{
+ "notice_id": "VPN-2026-003089",
+ "notice_uuid": "cc07b5e2-8792-43ef-a955-65462d6d0001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "VOB/A"
+ },
+ "publication_date": "2026-05-05",
+ "dispatch_date": "2026-05-03",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-107",
+  "name": "Gemeinde Brethagen",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Im Gewerbepark 103",
+   "postal_code": "44285",
+   "city": "Brethagen",
+   "nuts": "DEA5",
+   "country": "DEU"
+  },
+  "contact_point": "Zentrale Vergabestelle",
+  "contact_name": "Inge Margraf",
+  "email": "i.margraf@brethagen.example",
+  "phone": "+49 8301 358038",
+  "url": "https://www.brethagen.example"
+ },
+ "procedure": {
+  "id": "cc07b5e2-8792-43ef-a955-65462d6d53a3",
+  "internal_id": "VgSt-2026-057",
+  "type": "oeff",
+  "type_label": "Öffentliche Ausschreibung",
+  "regime": "VOB/A",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Gebäudetechnik-Bauleistungen – KITA Brethagen – Los 6 – Vg-2026-13",
+  "description": "Erneuerung der gesamten Sanitärinstallation, inkl. 80 Waschbecken, Ausführungszeitraum 01.10.–31.12.2026.",
+  "nature": "works",
+  "main_cpv": {
+   "code": "45330000",
+   "label": "Klempner- und Installationsarbeiten"
+  },
+  "additional_cpv": [
+   {
+    "code": "45331000",
+    "label": "Installation von Heizungs-, Lüftungs- und Klimaanlagen"
+   }
+  ],
+  "estimated_value": {
+   "amount": 856000,
+   "currency": "EUR"
+  },
+  "place_of_performance": {
+   "town": "Brethagen",
+   "postal_code": "44285",
+   "nuts": "DEA5",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": {
+    "amount": 856000,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 100
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Brethagen",
+    "postal_code": "44285",
+    "nuts": "DEA5",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false
+  }
+ ],
+ "deadlines": {
+  "receipt_tenders": "2026-05-26T10:30",
+  "questions": "2026-05-20",
+  "tender_validity_days": 30
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/cc07b5e2-8792-43ef-a955-65462d6d53a3",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2026-003089",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

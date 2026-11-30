@@ -1,0 +1,117 @@
+{
+ "notice_id": "VPN-2023-003769",
+ "notice_uuid": "c7d5fb48-2259-45da-f758-107b46e90001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "UVgO"
+ },
+ "publication_date": "2023-10-02",
+ "dispatch_date": "2023-10-01",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-087",
+  "name": "Stadt Osterrode",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Gewerbering 129",
+   "postal_code": "49163",
+   "city": "Osterrode",
+   "nuts": "DE94",
+   "country": "DEU"
+  },
+  "contact_point": "Zentrale Vergabestelle",
+  "contact_name": "Konstanze Gertz",
+  "email": "konstanze.gertz@osterrode.example",
+  "phone": "+49 3832 945616",
+  "url": "https://www.osterrode.example"
+ },
+ "procedure": {
+  "id": "c7d5fb48-2259-45da-f758-107b46e9474c",
+  "internal_id": "VgSt-2023-011",
+  "type": "oeff",
+  "type_label": "Öffentliche Ausschreibung",
+  "regime": "UVgO",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Auftragsvergabe 2023-02 – Integrationskurse für Zugewanderte, Straße Hauptstraße Osterrode – Los A",
+  "description": "Durchführung von Integrationskursen (Sprach- und Orientierungstraining) für max. 150 Teilnehmende, 20 Stunden pro Kurs, Zeitraum 01.01.2023 bis 31.12.2023.",
+  "nature": "services",
+  "main_cpv": {
+   "code": "85312000",
+   "label": "Sozialfürsorgeleistungen"
+  },
+  "additional_cpv": [
+   {
+    "code": "80400000",
+    "label": "Erwachsenenbildung"
+   }
+  ],
+  "estimated_value": null,
+  "place_of_performance": {
+   "town": "Osterrode",
+   "postal_code": "49163",
+   "nuts": "DE94",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": null,
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 50
+    },
+    {
+     "type": "quality",
+     "name": "Nachhaltigkeit",
+     "weight": 50
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Osterrode",
+    "postal_code": "49163",
+    "nuts": "DE94",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false
+  }
+ ],
+ "deadlines": {
+  "receipt_tenders": "2023-10-16T12:30",
+  "questions": "2023-10-10",
+  "tender_validity_days": 90
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/c7d5fb48-2259-45da-f758-107b46e9474c",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2023-003769",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

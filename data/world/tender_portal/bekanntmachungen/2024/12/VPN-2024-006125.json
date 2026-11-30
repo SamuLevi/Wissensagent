@@ -1,0 +1,113 @@
+{
+ "notice_id": "VPN-2024-006125",
+ "notice_uuid": "e5ae10b4-068d-421c-d053-a84bce0b0001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "VOB/A"
+ },
+ "publication_date": "2024-12-10",
+ "dispatch_date": "2024-12-07",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-084",
+  "name": "Gemeinde Rendorf",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Werkstraße 72",
+   "postal_code": "75323",
+   "city": "Rendorf",
+   "nuts": "DE12",
+   "country": "DEU"
+  },
+  "contact_point": "Zentrale Vergabestelle",
+  "contact_name": "Mohamed Mende",
+  "email": "m.mende@rendorf.example",
+  "phone": "+49 9744 227513",
+  "url": "https://www.rendorf.example"
+ },
+ "procedure": {
+  "id": "e5ae10b4-068d-421c-d053-a84bce0ba1cb",
+  "internal_id": "66.3-2024-0106",
+  "type": "oeff",
+  "type_label": "Öffentliche Ausschreibung",
+  "regime": "VOB/A",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Bauvorhaben 2024-12 – Regenwasserkanal Schlauchliner Rendorf",
+  "description": "Einbau von 1 600 m Schlauchliner, inkl. Materialprüfung, Ausführungsdauer 3 Monate, Start Q3 2024.",
+  "nature": "works",
+  "main_cpv": {
+   "code": "45232410",
+   "label": "Kanalisationsarbeiten"
+  },
+  "additional_cpv": [],
+  "estimated_value": {
+   "amount": 4160000,
+   "currency": "EUR"
+  },
+  "place_of_performance": {
+   "town": "Rendorf",
+   "postal_code": "75323",
+   "nuts": "DE12",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": {
+    "amount": 4160000,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 100
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Rendorf",
+    "postal_code": "75323",
+    "nuts": "DE12",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false
+  }
+ ],
+ "deadlines": {
+  "receipt_tenders": "2024-12-18T12:00",
+  "questions": "2024-12-12",
+  "tender_validity_days": 45
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/e5ae10b4-068d-421c-d053-a84bce0ba1cb",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2024-006125",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

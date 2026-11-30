@@ -1,0 +1,22 @@
+Message-ID: <83dda9ea85a83e5c.c-mw-001372@lb-ingenieure.example>
+Date: Wed, 06 Sep 2023 15:39:00 +0200
+From: Vladimir Gehringer <v.gehringer@lb-ingenieure.example>
+To: Christa Hermann <c.hermann@lb-ingenieure.example>
+Subject: Fundsache: Brille, =?utf-8?q?Schl=C3=BCssel=2C?= Jacke
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+MIME-Version: 1.0
+
+Hallo Christa,
+
+im Büro habe ich deine Brille, Schlüssel und Jacke gefunden.
+
+```
+>>> inventory.search('Brille')
+[{'id': 101, 'owner': 'Christa', 'status': 'gefunden'}]
+>>> inventory.search('Jacke')
+[{'id': 102, 'owner': 'Christa', 'status': 'gefunden'}]
+```
+Bitte ruf mich an oder schreib mir zurück, falls du noch etwas brauchst.
+
+Vladimir

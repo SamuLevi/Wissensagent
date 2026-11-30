@@ -1,0 +1,117 @@
+{
+ "notice_id": "VPN-2023-005032",
+ "notice_uuid": "b0faf472-3cbf-42bc-96ad-13e3ef3d0001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "16",
+ "legal_basis": {
+  "code": "32014L0024",
+  "national": "VgV"
+ },
+ "publication_date": "2023-12-22",
+ "dispatch_date": "2023-12-19",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-069",
+  "name": "Gemeinde Bretrode",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Lindenallee 83a",
+   "postal_code": "24994",
+   "city": "Bretrode",
+   "nuts": "DEF0",
+   "country": "DEU"
+  },
+  "contact_point": "Zentrale Vergabestelle",
+  "contact_name": "Alice Vollbrecht",
+  "email": "alice.vollbrecht@bretrode.example",
+  "phone": "+49 7968 958459",
+  "url": "https://www.bretrode.example"
+ },
+ "procedure": {
+  "id": "b0faf472-3cbf-42bc-96ad-13e3ef3de088",
+  "internal_id": "Az. 60-122/2023",
+  "type": "open",
+  "type_label": "Offenes Verfahren",
+  "regime": "VgV",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Winterdienst – Los 2, Brücken und Übergänge Bretrode",
+  "description": "Räumung und Streuen aller Brücken, Übergänge und Unterführungen in Bretrode von November 2023 bis März 2023.",
+  "nature": "supplies",
+  "main_cpv": {
+   "code": "34927100",
+   "label": "Streusalz"
+  },
+  "additional_cpv": [
+   {
+    "code": "90620000",
+    "label": "Schneeräumung"
+   }
+  ],
+  "estimated_value": null,
+  "place_of_performance": {
+   "town": "Bretrode",
+   "postal_code": "24994",
+   "nuts": "DEF0",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": null,
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 80
+    },
+    {
+     "type": "quality",
+     "name": "Qualifikation des eingesetzten Personals",
+     "weight": 20
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Bretrode",
+    "postal_code": "24994",
+    "nuts": "DEF0",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false
+  }
+ ],
+ "deadlines": {
+  "receipt_tenders": "2024-01-22T12:00",
+  "questions": "2024-01-12",
+  "tender_validity_days": 30
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/b0faf472-3cbf-42bc-96ad-13e3ef3de088",
+  "languages": [
+   "DEU"
+  ],
+  "form": "elektronisch über die Vergabeplattform"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2023-005032",
+  "restricted": false
+ },
+ "review": {
+  "body": "Vergabekammer Schleswig-Holstein, Kiel"
+ }
+}

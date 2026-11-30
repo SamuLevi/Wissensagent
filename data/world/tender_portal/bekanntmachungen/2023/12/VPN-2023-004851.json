@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2023-004851",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "29",
+ "publication_date": "2023-12-11",
+ "language": "DEU",
+ "related_notice": "VPN-2023-003053",
+ "buyer": {
+  "org_id": "ORG-M-074",
+  "name": "Stadt Oldensen",
+  "email": "cilli.eimer@oldensen.example"
+ },
+ "procedure": {
+  "id": "8407d6e9-5686-4f2c-e8b4-7f3a8ca0acae",
+  "internal_id": "V 146/2023",
+  "type": "neg-w-call",
+  "type_label": "Verhandlungsverfahren mit Teilnahmewettbewerb"
+ },
+ "contract": {
+  "title": "Ingenieurleistungen Erweiterung und Ertüchtigung der Kläranlage Oldensen",
+  "main_cpv": {
+   "code": "71322000",
+   "label": "Planung von Ingenieurbauwerken (Tiefbau)"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2023-11-29",
+  "tenders_received": 9,
+  "winner": {
+   "org_id": "ORG-CC-02",
+   "name": "Aquaplan Nord Ingenieure GmbH",
+   "city": "Dernlage",
+   "sme": true
+  },
+  "contract_value": {
+   "amount": 245000,
+   "currency": "EUR"
+  }
+ }
+}

@@ -1,0 +1,107 @@
+{
+ "notice_id": "VPN-2026-000537",
+ "notice_uuid": "13d1178d-d688-487c-9302-5c9edbde0001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "VOB/A"
+ },
+ "publication_date": "2026-01-27",
+ "dispatch_date": "2026-01-25",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-036",
+  "name": "Gemeinde Varnholz",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Industriestraße 62b",
+   "postal_code": "35410",
+   "city": "Varnholz",
+   "nuts": "DE72",
+   "country": "DEU"
+  },
+  "contact_point": "Bauamt, Sachgebiet Tiefbau",
+  "contact_name": "Otmar Förster",
+  "email": "otmar.foerster@varnholz.example",
+  "phone": "+49 7751 458879",
+  "url": "https://www.varnholz.example"
+ },
+ "procedure": {
+  "id": "13d1178d-d688-487c-9302-5c9edbdeee5b",
+  "internal_id": "ZV26042",
+  "type": "oeff",
+  "type_label": "Öffentliche Ausschreibung",
+  "regime": "VOB/A",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Estricharbeiten Schulgebäude Varnholz, VN 2026/145, Los G",
+  "description": "Verlegung von Heizestrich auf 1 800 m², inkl. Feuchtigkeitsmessung, Trocknungszeit 10 Tage.",
+  "nature": "works",
+  "main_cpv": {
+   "code": "45210000",
+   "label": "Bauleistungen im Hochbau"
+  },
+  "additional_cpv": [],
+  "estimated_value": null,
+  "place_of_performance": {
+   "town": "Varnholz",
+   "postal_code": "35410",
+   "nuts": "DE72",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": null,
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 100
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Varnholz",
+    "postal_code": "35410",
+    "nuts": "DE72",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false
+  }
+ ],
+ "deadlines": {
+  "receipt_tenders": "2026-02-23T12:00",
+  "questions": "2026-02-16",
+  "tender_validity_days": 60
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/13d1178d-d688-487c-9302-5c9edbdeee5b",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2026-000537",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

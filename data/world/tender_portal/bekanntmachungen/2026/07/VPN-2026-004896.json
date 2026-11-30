@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2026-004896",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "29",
+ "publication_date": "2026-07-08",
+ "language": "DEU",
+ "related_notice": "VPN-2026-001957",
+ "buyer": {
+  "org_id": "ORG-M-013",
+  "name": "Gemeinde Schwarzkamp",
+  "email": "henny.wulf@schwarzkamp.example"
+ },
+ "procedure": {
+  "id": "3039c019-bf89-4256-af17-ac78b92e92e1",
+  "internal_id": "2026/060-V",
+  "type": "open",
+  "type_label": "Offenes Verfahren"
+ },
+ "contract": {
+  "title": "Schachtinspektion 2026/014 – Büropark Schwarzkamp – Los I",
+  "main_cpv": {
+   "code": "90491000",
+   "label": "Inspektion von Abwasserkanälen"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2026-06-17",
+  "tenders_received": 12,
+  "winner": {
+   "org_id": "ORG-C_OPS-F-T1264",
+   "name": "Pieper Kanalservice GmbH & Co. KG",
+   "city": "Schwarzkamp",
+   "sme": true
+  },
+  "contract_value": {
+   "amount": 456000,
+   "currency": "EUR"
+  }
+ }
+}

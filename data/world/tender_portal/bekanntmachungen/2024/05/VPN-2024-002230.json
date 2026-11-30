@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2024-002230",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "30",
+ "publication_date": "2024-05-06",
+ "language": "DEU",
+ "related_notice": "VPN-2023-005075",
+ "buyer": {
+  "org_id": "ORG-U-103",
+  "name": "Stadtwerke Uttrode GmbH",
+  "email": "sabine.kramer@stadtwerke-uttrode.example"
+ },
+ "procedure": {
+  "id": "53332e67-a2d9-495f-cefb-4781b74e4296",
+  "internal_id": "ZV23176",
+  "type": "neg-w-call",
+  "type_label": "Verhandlungsverfahren mit Teilnahmewettbewerb"
+ },
+ "contract": {
+  "title": "Ertüchtigung Wasserwerk Uttrode – Objektplanung und Technische Ausrüstung",
+  "main_cpv": {
+   "code": "71322000",
+   "label": "Planung von Ingenieurbauwerken (Tiefbau)"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2024-04-25",
+  "tenders_received": 4,
+  "winner": {
+   "org_id": "ORG-C_OPS-IB-T021",
+   "name": "Ingenieurbüro Wittkopp & Stuckenberg",
+   "city": "Uttrode",
+   "sme": true
+  },
+  "contract_value": {
+   "amount": 534000,
+   "currency": "EUR"
+  }
+ }
+}

@@ -1,0 +1,127 @@
+{
+ "notice_id": "VPN-2025-002046",
+ "notice_uuid": "dbc24bdd-39a0-4f22-c505-5746395c0001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "UVgO"
+ },
+ "publication_date": "2025-04-16",
+ "dispatch_date": "2025-04-13",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-078",
+  "name": "Stadt Schwarzdorf",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Kirchstraße 118",
+   "postal_code": "64385",
+   "city": "Schwarzdorf",
+   "nuts": "DE71",
+   "country": "DEU"
+  },
+  "contact_point": "Zentrale Vergabestelle",
+  "contact_name": "Michaela van der Dussen",
+  "email": "michaela.van-der-dussen@schwarzdorf.example",
+  "phone": "+49 9937 666375",
+  "url": "https://www.schwarzdorf.example"
+ },
+ "procedure": {
+  "id": "dbc24bdd-39a0-4f22-c505-5746395c4b38",
+  "internal_id": "Az. 60-156/2025",
+  "type": "verh-tw",
+  "type_label": "Verhandlungsvergabe mit Teilnahmewettbewerb",
+  "regime": "UVgO",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Friedhofspflege Los 4 – Objekt „Alte Friedhofsanlage“ Schwarzdorf – 2025/08",
+  "description": "Umfassende Pflege von Grabanlagen, Grünflächen und Wege, 2-maliger Jahresrhythmus, Materialbereitstellung inkl. Ersatzpflanzen, Zeitraum März bis November 2025.",
+  "nature": "services",
+  "main_cpv": {
+   "code": "77310000",
+   "label": "Pflanz- und Pflegearbeiten an Grünflächen"
+  },
+  "additional_cpv": [
+   {
+    "code": "77211500",
+    "label": "Baumpflege"
+   }
+  ],
+  "estimated_value": {
+   "amount": 67700,
+   "currency": "EUR"
+  },
+  "place_of_performance": {
+   "town": "Schwarzdorf",
+   "postal_code": "64385",
+   "nuts": "DE71",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": {
+    "amount": 67700,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 60
+    },
+    {
+     "type": "quality",
+     "name": "Lieferzeit und Service",
+     "weight": 40
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Schwarzdorf",
+    "postal_code": "64385",
+    "nuts": "DE71",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false,
+   "candidates": {
+    "min": 3,
+    "max": 5
+   }
+  }
+ ],
+ "deadlines": {
+  "receipt_requests": "2025-04-29T12:30",
+  "questions": "2025-04-23",
+  "tender_validity_days": 90
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/dbc24bdd-39a0-4f22-c505-5746395c4b38",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2025-002046",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

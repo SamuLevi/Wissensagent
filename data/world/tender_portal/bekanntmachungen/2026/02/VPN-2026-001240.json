@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2026-001240",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "29",
+ "publication_date": "2026-02-23",
+ "language": "DEU",
+ "related_notice": "VPN-2025-006522",
+ "buyer": {
+  "org_id": "ORG-M-017",
+  "name": "Gemeinde Elsborn",
+  "email": "h.kobelt@elsborn.example"
+ },
+ "procedure": {
+  "id": "cc8c7c1f-e44a-4daf-9931-2f2ec3ec71ae",
+  "internal_id": "VgSt-2025-196",
+  "type": "neg-w-call",
+  "type_label": "Verhandlungsverfahren mit Teilnahmewettbewerb"
+ },
+ "contract": {
+  "title": "Ratsinformationssystem – Los 6 – 2025/179 – Rathausallee – Elsborn",
+  "main_cpv": {
+   "code": "48000000",
+   "label": "Softwarepaket und Informationssysteme"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2026-02-11",
+  "tenders_received": 6,
+  "winner": {
+   "org_id": "ORG-C_OPS-F-T1135",
+   "name": "Tebbe Software KG",
+   "city": "Elsborn",
+   "sme": true
+  },
+  "contract_value": {
+   "amount": 397000,
+   "currency": "EUR"
+  }
+ }
+}

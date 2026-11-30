@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2024-004172",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "29",
+ "publication_date": "2024-08-26",
+ "language": "DEU",
+ "related_notice": "VPN-2024-001862",
+ "buyer": {
+  "org_id": "ORG-M-111",
+  "name": "Stadt Tiefeld",
+  "email": "tanja.hoffmann@tiefeld.example"
+ },
+ "procedure": {
+  "id": "031ea791-2fcc-42e7-d846-f469fe1d0c65",
+  "internal_id": "2024/241-V",
+  "type": "neg-w-call",
+  "type_label": "Verhandlungsverfahren mit Teilnahmewettbewerb"
+ },
+ "contract": {
+  "title": "Vergabe 2024-230: Unterhaltsreinigung Grundschule Tiefeld",
+  "main_cpv": {
+   "code": "90911200",
+   "label": "Gebäudereinigung"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2024-08-14",
+  "tenders_received": 9,
+  "winner": {
+   "org_id": "ORG-C_OPS-F-T484",
+   "name": "Dreyer Gebäudeservice GmbH",
+   "city": "Tiefeld",
+   "sme": true
+  },
+  "contract_value": {
+   "amount": 1660000,
+   "currency": "EUR"
+  }
+ }
+}

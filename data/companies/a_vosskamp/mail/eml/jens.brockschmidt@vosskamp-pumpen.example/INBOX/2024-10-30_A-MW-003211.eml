@@ -1,0 +1,51 @@
+Message-ID: <e05df2a8bb096d03.a-mw-003211@vosskamp-pumpen.example>
+Date: Wed, 30 Oct 2024 17:23:00 +0100
+From: Murat Radisch <murat.radisch@vosskamp-pumpen.example>
+To: Jens Brockschmidt <jens.brockschmidt@vosskamp-pumpen.example>
+Subject: AW: Abfrage: Zugriff Fileserver
+In-Reply-To: <2b4055531b6eca96.a-mw-003209@vosskamp-pumpen.example>
+References: <2b4055531b6eca96.a-mw-003209@vosskamp-pumpen.example>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hi Jens,
+
+Logfile sieht so aus:
+
+```
+[ERROR] 14:32:01 - Access Denied for SVC_SERVICE on //fs01/service/backups
+[INFO] 14:32:02 - Group Policy Update Failed
+```
+
+Hast die GPO's neu gezogen? Ich schau mal in die AD-Rechte.
+
+Gru=C3=9F
+Murat
+
+-----Urspr=C3=BCngliche Nachricht-----
+Von: Jens Brockschmidt
+Gesendet: 30.10.2024
+Betreff: Abfrage: Zugriff Fileserver
+
+Guten Tag Herr Radisch,
+
+ich ben=C3=B6tige Zugriff auf den Ordner //fs01/service/backups/vds_pumps_202=
+4. Aktuell erhalte ich den Fehler 0x80040005.
+
+Bitte pr=C3=BCfen Sie die Berechtigungen des Dienstkontos SVC_SERVICE.
+
+Mit freundlichen Gr=C3=BC=C3=9Fen
+
+Jens Brockschmidt
+Leiter Service
+Vo=C3=9Fkamp Pumpenwerk GmbH & Co. KG
+Schiffbeker Stra=C3=9Fe 0, 33415 Verl
+Telefon: +49 0000 0000
+Mobil: +49 0000 0000
+E-Mail: jens.brockschmidt@vosskamp-pumpen.example
+Internet: www.fuexemple.example
+USt-IdNr.: DE+49 5246 9230-108
+HRB 33415 Verl G=C3=BCtersloh
+Gesch=C3=A4ftsf=C3=BChrer: Murat Radisch
+Aufsichtsratsvorsitzender: Murat Radisch

@@ -1,0 +1,107 @@
+{
+ "notice_id": "VPN-2025-005477",
+ "notice_uuid": "d3951629-08c6-40c6-e45c-8adf4b090001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "VOB/A"
+ },
+ "publication_date": "2025-10-10",
+ "dispatch_date": "2025-10-08",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-139",
+  "name": "Stadt Orbhausen",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Zum Klärwerk 65b",
+   "postal_code": "93495",
+   "city": "Orbhausen",
+   "nuts": "DE23",
+   "country": "DEU"
+  },
+  "contact_point": "Bauamt, Sachgebiet Tiefbau",
+  "contact_name": "Gaetano Kruschwitz",
+  "email": "gaetano.kruschwitz@orbhausen.example",
+  "phone": "+49 9590 666221",
+  "url": "https://www.orbhausen.example"
+ },
+ "procedure": {
+  "id": "d3951629-08c6-40c6-e45c-8adf4b09b04e",
+  "internal_id": "2025/081-V",
+  "type": "oeff",
+  "type_label": "Öffentliche Ausschreibung",
+  "regime": "VOB/A",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Auftrag 2025-113 – Trockenbau Kita Orbhausen – Sanitärräume",
+  "description": "Installation von Trockenbauwänden und Deckenabhängungen in den Sanitärbereichen der Kita Orbhausen, Ausführungszeitraum 02/2025–04/2025.",
+  "nature": "works",
+  "main_cpv": {
+   "code": "45210000",
+   "label": "Bauleistungen im Hochbau"
+  },
+  "additional_cpv": [],
+  "estimated_value": null,
+  "place_of_performance": {
+   "town": "Orbhausen",
+   "postal_code": "93495",
+   "nuts": "DE23",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": null,
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 100
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Orbhausen",
+    "postal_code": "93495",
+    "nuts": "DE23",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false
+  }
+ ],
+ "deadlines": {
+  "receipt_tenders": "2025-10-22T12:00",
+  "questions": "2025-10-10",
+  "tender_validity_days": 45
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/d3951629-08c6-40c6-e45c-8adf4b09b04e",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2025-005477",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

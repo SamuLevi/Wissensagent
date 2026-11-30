@@ -1,0 +1,122 @@
+{
+ "notice_id": "VPN-2024-003187",
+ "notice_uuid": "a1dafe02-78fe-4b47-e92c-02f3207c0001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "VOB/A"
+ },
+ "publication_date": "2024-06-25",
+ "dispatch_date": "2024-06-23",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-087",
+  "name": "Stadt Osterrode",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Gewerbering 129",
+   "postal_code": "49163",
+   "city": "Osterrode",
+   "nuts": "DE94",
+   "country": "DEU"
+  },
+  "contact_point": "Zentrale Vergabestelle",
+  "contact_name": "Konstanze Gertz",
+  "email": "konstanze.gertz@osterrode.example",
+  "phone": "+49 3832 945616",
+  "url": "https://www.osterrode.example"
+ },
+ "procedure": {
+  "id": "a1dafe02-78fe-4b47-e92c-02f3207c5d9e",
+  "internal_id": "VgSt-2024-206",
+  "type": "beschr-tw",
+  "type_label": "Beschränkte Ausschreibung mit Teilnahmewettbewerb",
+  "regime": "VOB/A",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Los 4 – Wärmepumpen-System, Grundschule Osterrode – Vergabe 2024-22",
+  "description": "Installation einer hybrid betriebenen Wärmepumpe (400 kW) mit Batteriespeicher, Inbetriebnahme Q4 2024.",
+  "nature": "works",
+  "main_cpv": {
+   "code": "45330000",
+   "label": "Klempner- und Installationsarbeiten"
+  },
+  "additional_cpv": [
+   {
+    "code": "45332000",
+    "label": "Wasser- und Abwasserinstallationsarbeiten"
+   }
+  ],
+  "estimated_value": {
+   "amount": 211000,
+   "currency": "EUR"
+  },
+  "place_of_performance": {
+   "town": "Osterrode",
+   "postal_code": "49163",
+   "nuts": "DE94",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": {
+    "amount": 211000,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 100
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Osterrode",
+    "postal_code": "49163",
+    "nuts": "DE94",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false,
+   "candidates": {
+    "min": 3,
+    "max": 3
+   }
+  }
+ ],
+ "deadlines": {
+  "receipt_requests": "2024-07-15T10:00",
+  "questions": "2024-07-05",
+  "tender_validity_days": 30
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/a1dafe02-78fe-4b47-e92c-02f3207c5d9e",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2024-003187",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2023-003696",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "E4",
+ "publication_date": "2023-09-27",
+ "language": "DEU",
+ "related_notice": "VPN-2023-002389",
+ "buyer": {
+  "org_id": "ORG-U-106",
+  "name": "Stadtwerke Nieingen GmbH",
+  "email": "soenke.karge@stadtwerke-nieingen.example"
+ },
+ "procedure": {
+  "id": "585d5956-01bb-439f-821d-4d100476e3e2",
+  "internal_id": "2023/238-V",
+  "type": "oeff",
+  "type_label": "Öffentliche Ausschreibung"
+ },
+ "contract": {
+  "title": "Auftrag 2023-201 – Dachsanierung Grundschule Nieingen – Photovoltaik-Integration",
+  "main_cpv": {
+   "code": "45210000",
+   "label": "Bauleistungen im Hochbau"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2023-09-06",
+  "tenders_received": 3,
+  "winner": {
+   "org_id": "ORG-C_OPS-F-T201",
+   "name": "Bödeker Bau e.K.",
+   "city": "Nieingen",
+   "sme": true
+  },
+  "contract_value": {
+   "amount": 296000,
+   "currency": "EUR"
+  }
+ }
+}

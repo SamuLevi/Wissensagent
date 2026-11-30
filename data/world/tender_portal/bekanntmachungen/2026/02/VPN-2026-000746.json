@@ -1,0 +1,127 @@
+{
+ "notice_id": "VPN-2026-000746",
+ "notice_uuid": "9cc5800e-f7d1-4cda-b4c2-12ddef1c0001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "UVgO"
+ },
+ "publication_date": "2026-02-05",
+ "dispatch_date": "2026-02-04",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-001",
+  "name": "Stadt Brunsmühlen",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "An der Pumpstation 65a",
+   "postal_code": "37355",
+   "city": "Brunsmühlen",
+   "nuts": "DE91",
+   "country": "DEU"
+  },
+  "contact_point": "Zentrale Vergabestelle",
+  "contact_name": "Alexandra Sölzer",
+  "email": "a.soelzer@brunsmuehlen.example",
+  "phone": "+49 3817 901936",
+  "url": "https://www.brunsmuehlen.example"
+ },
+ "procedure": {
+  "id": "9cc5800e-f7d1-4cda-b4c2-12ddef1c26fd",
+  "internal_id": "VgSt-2026-157",
+  "type": "oeff",
+  "type_label": "Öffentliche Ausschreibung",
+  "regime": "UVgO",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Radwegekonzept für Fußgängerzone Brunsmühlen – Phase I",
+  "description": "Planung von Radweg-Einbindungen in die Fußgängerzone, 1,2 km Netz, Abschlussbericht bis 15.08.2026.",
+  "nature": "services",
+  "main_cpv": {
+   "code": "71311200",
+   "label": "Beratung im Verkehrswesen"
+  },
+  "additional_cpv": [
+   {
+    "code": "71311210",
+    "label": "Beratung im Straßenbau"
+   },
+   {
+    "code": "71311000",
+    "label": "Beratung im Bereich Tiefbau"
+   }
+  ],
+  "estimated_value": {
+   "amount": 51700,
+   "currency": "EUR"
+  },
+  "place_of_performance": {
+   "town": "Brunsmühlen",
+   "postal_code": "37355",
+   "nuts": "DE91",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": {
+    "amount": 51700,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 50
+    },
+    {
+     "type": "quality",
+     "name": "Qualifikation des eingesetzten Personals",
+     "weight": 50
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Brunsmühlen",
+    "postal_code": "37355",
+    "nuts": "DE91",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false
+  }
+ ],
+ "deadlines": {
+  "receipt_tenders": "2026-03-02T10:00",
+  "questions": "2026-02-20",
+  "tender_validity_days": 30
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/9cc5800e-f7d1-4cda-b4c2-12ddef1c26fd",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2026-000746",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

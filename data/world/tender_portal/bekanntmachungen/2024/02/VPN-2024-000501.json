@@ -1,0 +1,122 @@
+{
+ "notice_id": "VPN-2024-000501",
+ "notice_uuid": "b3261fed-dcde-495c-dffe-c42f8d000001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "16",
+ "legal_basis": {
+  "code": "32014L0024",
+  "national": "VgV"
+ },
+ "publication_date": "2024-02-02",
+ "dispatch_date": "2024-02-01",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-001",
+  "name": "Stadt Brunsmühlen",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "An der Pumpstation 65a",
+   "postal_code": "37355",
+   "city": "Brunsmühlen",
+   "nuts": "DE91",
+   "country": "DEU"
+  },
+  "contact_point": "Zentrale Vergabestelle",
+  "contact_name": "Alexandra Sölzer",
+  "email": "a.soelzer@brunsmuehlen.example",
+  "phone": "+49 3817 901936",
+  "url": "https://www.brunsmuehlen.example"
+ },
+ "procedure": {
+  "id": "b3261fed-dcde-495c-dffe-c42f8d00d931",
+  "internal_id": "VgSt-2024-233",
+  "type": "neg-w-call",
+  "type_label": "Verhandlungsverfahren mit Teilnahmewettbewerb",
+  "regime": "VgV",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Vergabe 2024/311 – Fachplanung TGA – Gesamtschule Brunsmühlen, Los 1",
+  "description": "Erstellung von Detailplänen für Sanitär- und Elektrotechnik, Ausführungsbeginn 15.03.2024, Laufzeit 10 Monate.",
+  "nature": "services",
+  "main_cpv": {
+   "code": "71321000",
+   "label": "Technische Planungsleistungen für maschinen- und elektrotechnische Gebäudeanlagen"
+  },
+  "additional_cpv": [],
+  "estimated_value": {
+   "amount": 322000,
+   "currency": "EUR"
+  },
+  "place_of_performance": {
+   "town": "Brunsmühlen",
+   "postal_code": "37355",
+   "nuts": "DE91",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": {
+    "amount": 322000,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 80
+    },
+    {
+     "type": "quality",
+     "name": "Qualifikation des eingesetzten Personals",
+     "weight": 20
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Brunsmühlen",
+    "postal_code": "37355",
+    "nuts": "DE91",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false,
+   "candidates": {
+    "min": 3,
+    "max": 5
+   }
+  }
+ ],
+ "deadlines": {
+  "receipt_requests": "2024-03-04T11:30",
+  "questions": "2024-02-27",
+  "tender_validity_days": 45
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/b3261fed-dcde-495c-dffe-c42f8d00d931",
+  "languages": [
+   "DEU"
+  ],
+  "form": "elektronisch über die Vergabeplattform"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2024-000501",
+  "restricted": false
+ },
+ "review": {
+  "body": "Vergabekammer Niedersachsen, Lüneburg"
+ }
+}

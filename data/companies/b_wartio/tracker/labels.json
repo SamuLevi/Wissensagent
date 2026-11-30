@@ -1,0 +1,371 @@
+[
+ {
+  "id": 1,
+  "name": "bug",
+  "exclusive": false,
+  "is_archived": false,
+  "color": "ee0701",
+  "description": "Something isn't working",
+  "url": "https://support.wartio.example/api/v1/repos/wartio/support/labels/1"
+ },
+ {
+  "id": 2,
+  "name": "duplicate",
+  "exclusive": false,
+  "is_archived": false,
+  "color": "cccccc",
+  "description": "This issue already exists",
+  "url": "https://support.wartio.example/api/v1/repos/wartio/support/labels/2"
+ },
+ {
+  "id": 3,
+  "name": "question",
+  "exclusive": false,
+  "is_archived": false,
+  "color": "cc317c",
+  "description": "Further information is requested",
+  "url": "https://support.wartio.example/api/v1/repos/wartio/support/labels/3"
+ },
+ {
+  "id": 4,
+  "name": "enhancement",
+  "exclusive": false,
+  "is_archived": false,
+  "color": "84b6eb",
+  "description": "New feature or request",
+  "url": "https://support.wartio.example/api/v1/repos/wartio/support/labels/4"
+ },
+ {
+  "id": 5,
+  "name": "wontfix",
+  "exclusive": false,
+  "is_archived": false,
+  "color": "ffffff",
+  "description": "This will not be worked on",
+  "url": "https://support.wartio.example/api/v1/repos/wartio/support/labels/5"
+ },
+ {
+  "id": 6,
+  "name": "invalid",
+  "exclusive": false,
+  "is_archived": false,
+  "color": "e6e6e6",
+  "description": "This doesn't seem right",
+  "url": "https://support.wartio.example/api/v1/repos/wartio/support/labels/6"
+ },
+ {
+  "id": 7,
+  "name": "mobile",
+  "exclusive": false,
+  "is_archived": false,
+  "color": "1d76db",
+  "description": "",
+  "url": "https://support.wartio.example/api/v1/repos/wartio/support/labels/7"
+ },
+ {
+  "id": 8,
+  "name": "web",
+  "exclusive": false,
+  "is_archived": false,
+  "color": "5319e7",
+  "description": "",
+  "url": "https://support.wartio.example/api/v1/repos/wartio/support/labels/8"
+ },
+ {
+  "id": 9,
+  "name": "connect",
+  "exclusive": false,
+  "is_archived": false,
+  "color": "0e8a16",
+  "description": "Wartio Connect",
+  "url": "https://support.wartio.example/api/v1/repos/wartio/support/labels/9"
+ },
+ {
+  "id": 10,
+  "name": "api",
+  "exclusive": false,
+  "is_archived": false,
+  "color": "fbca04",
+  "description": "",
+  "url": "https://support.wartio.example/api/v1/repos/wartio/support/labels/10"
+ },
+ {
+  "id": 11,
+  "name": "urgent",
+  "exclusive": false,
+  "is_archived": false,
+  "color": "b60205",
+  "description": "",
+  "url": "https://support.wartio.example/api/v1/repos/wartio/support/labels/11"
+ },
+ {
+  "id": 12,
+  "name": "waiting-for-customer",
+  "exclusive": false,
+  "is_archived": false,
+  "color": "d4c5f9",
+  "description": "",
+  "url": "https://support.wartio.example/api/v1/repos/wartio/support/labels/12"
+ },
+ {
+  "id": 13,
+  "name": "escalated",
+  "exclusive": false,
+  "is_archived": false,
+  "color": "e99695",
+  "description": "forwarded to engineering",
+  "url": "https://support.wartio.example/api/v1/repos/wartio/support/labels/13"
+ },
+ {
+  "id": 14,
+  "name": "billing",
+  "exclusive": false,
+  "is_archived": false,
+  "color": "c2e0c6",
+  "description": "",
+  "url": "https://support.wartio.example/api/v1/repos/wartio/support/labels/14"
+ },
+ {
+  "id": 15,
+  "name": "type/bug",
+  "exclusive": true,
+  "is_archived": false,
+  "color": "ee0701",
+  "description": "Bug report",
+  "url": "https://support.wartio.example/api/v1/repos/wartio/support/labels/15"
+ },
+ {
+  "id": 16,
+  "name": "type/question",
+  "exclusive": true,
+  "is_archived": false,
+  "color": "cc317c",
+  "description": "Question / how-to",
+  "url": "https://support.wartio.example/api/v1/repos/wartio/support/labels/16"
+ },
+ {
+  "id": 17,
+  "name": "type/feature",
+  "exclusive": true,
+  "is_archived": false,
+  "color": "84b6eb",
+  "description": "Feature request",
+  "url": "https://support.wartio.example/api/v1/repos/wartio/support/labels/17"
+ },
+ {
+  "id": 18,
+  "name": "type/incident",
+  "exclusive": true,
+  "is_archived": false,
+  "color": "b60205",
+  "description": "Platform incident",
+  "url": "https://support.wartio.example/api/v1/repos/wartio/support/labels/18"
+ },
+ {
+  "id": 19,
+  "name": "area/mobile",
+  "exclusive": false,
+  "is_archived": false,
+  "color": "1d76db",
+  "description": "Technician app",
+  "url": "https://support.wartio.example/api/v1/repos/wartio/support/labels/19"
+ },
+ {
+  "id": 20,
+  "name": "area/sync",
+  "exclusive": false,
+  "is_archived": false,
+  "color": "006b75",
+  "description": "Offline sync",
+  "url": "https://support.wartio.example/api/v1/repos/wartio/support/labels/20"
+ },
+ {
+  "id": 21,
+  "name": "area/web",
+  "exclusive": false,
+  "is_archived": false,
+  "color": "5319e7",
+  "description": "Web app",
+  "url": "https://support.wartio.example/api/v1/repos/wartio/support/labels/21"
+ },
+ {
+  "id": 22,
+  "name": "area/connect",
+  "exclusive": false,
+  "is_archived": false,
+  "color": "0e8a16",
+  "description": "Wartio Connect",
+  "url": "https://support.wartio.example/api/v1/repos/wartio/support/labels/22"
+ },
+ {
+  "id": 23,
+  "name": "area/api",
+  "exclusive": false,
+  "is_archived": false,
+  "color": "fbca04",
+  "description": "API and webhooks",
+  "url": "https://support.wartio.example/api/v1/repos/wartio/support/labels/23"
+ },
+ {
+  "id": 24,
+  "name": "area/gateway",
+  "exclusive": false,
+  "is_archived": false,
+  "color": "0b6623",
+  "description": "WG-200 / VOSS-Control 3 gateway",
+  "url": "https://support.wartio.example/api/v1/repos/wartio/support/labels/24"
+ },
+ {
+  "id": 25,
+  "name": "area/billing",
+  "exclusive": false,
+  "is_archived": false,
+  "color": "c2e0c6",
+  "description": "Plans, invoices, licenses",
+  "url": "https://support.wartio.example/api/v1/repos/wartio/support/labels/25"
+ },
+ {
+  "id": 26,
+  "name": "prio/P1",
+  "exclusive": true,
+  "is_archived": false,
+  "color": "b60205",
+  "description": "Production down",
+  "url": "https://support.wartio.example/api/v1/repos/wartio/support/labels/26"
+ },
+ {
+  "id": 27,
+  "name": "prio/P2",
+  "exclusive": true,
+  "is_archived": false,
+  "color": "d93f0b",
+  "description": "Major function impaired",
+  "url": "https://support.wartio.example/api/v1/repos/wartio/support/labels/27"
+ },
+ {
+  "id": 28,
+  "name": "prio/P3",
+  "exclusive": true,
+  "is_archived": false,
+  "color": "fbca04",
+  "description": "Minor / question",
+  "url": "https://support.wartio.example/api/v1/repos/wartio/support/labels/28"
+ },
+ {
+  "id": 29,
+  "name": "prio/P4",
+  "exclusive": true,
+  "is_archived": false,
+  "color": "0e8a16",
+  "description": "Feature / cosmetic",
+  "url": "https://support.wartio.example/api/v1/repos/wartio/support/labels/29"
+ },
+ {
+  "id": 30,
+  "name": "status/needs-info",
+  "exclusive": false,
+  "is_archived": false,
+  "color": "d4c5f9",
+  "description": "Waiting for reporter",
+  "url": "https://support.wartio.example/api/v1/repos/wartio/support/labels/30"
+ },
+ {
+  "id": 31,
+  "name": "status/escalated",
+  "exclusive": false,
+  "is_archived": false,
+  "color": "e99695",
+  "description": "With engineering",
+  "url": "https://support.wartio.example/api/v1/repos/wartio/support/labels/31"
+ },
+ {
+  "id": 32,
+  "name": "status/duplicate",
+  "exclusive": false,
+  "is_archived": false,
+  "color": "cccccc",
+  "description": "Duplicate",
+  "url": "https://support.wartio.example/api/v1/repos/wartio/support/labels/32"
+ },
+ {
+  "id": 33,
+  "name": "status/wontfix",
+  "exclusive": false,
+  "is_archived": false,
+  "color": "ffffff",
+  "description": "Not planned",
+  "url": "https://support.wartio.example/api/v1/repos/wartio/support/labels/33"
+ },
+ {
+  "id": 34,
+  "name": "via-mail",
+  "exclusive": false,
+  "is_archived": false,
+  "color": "bfdadc",
+  "description": "Copied from support@ mail",
+  "url": "https://support.wartio.example/api/v1/repos/wartio/support/labels/34"
+ },
+ {
+  "id": 35,
+  "name": "security",
+  "exclusive": false,
+  "is_archived": false,
+  "color": "000000",
+  "description": "",
+  "url": "https://support.wartio.example/api/v1/repos/wartio/support/labels/35"
+ },
+ {
+  "id": 36,
+  "name": "known-issue",
+  "exclusive": false,
+  "is_archived": false,
+  "color": "f9d0c4",
+  "description": "Listed on docs known issues",
+  "url": "https://support.wartio.example/api/v1/repos/wartio/support/labels/36"
+ },
+ {
+  "id": 37,
+  "name": "spam",
+  "exclusive": false,
+  "is_archived": false,
+  "color": "000000",
+  "description": "",
+  "url": "https://support.wartio.example/api/v1/repos/wartio/support/labels/37"
+ },
+ {
+  "id": 38,
+  "name": "Bug",
+  "exclusive": false,
+  "is_archived": false,
+  "color": "d73a4a",
+  "description": "",
+  "url": "https://support.wartio.example/api/v1/repos/wartio/support/labels/38"
+ },
+ {
+  "id": 39,
+  "name": "needs info",
+  "exclusive": false,
+  "is_archived": false,
+  "color": "d4c5f9",
+  "description": "",
+  "url": "https://support.wartio.example/api/v1/repos/wartio/support/labels/39"
+ },
+ {
+  "id": 40,
+  "name": "stale",
+  "exclusive": false,
+  "is_archived": false,
+  "color": "eeeeee",
+  "description": "No activity",
+  "url": "https://support.wartio.example/api/v1/repos/wartio/support/labels/40"
+ },
+ {
+  "id": 41,
+  "name": "sync",
+  "exclusive": false,
+  "is_archived": false,
+  "color": "006b75",
+  "description": "",
+  "url": "https://support.wartio.example/api/v1/repos/wartio/support/labels/41"
+ }
+]

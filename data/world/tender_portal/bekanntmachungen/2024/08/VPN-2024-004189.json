@@ -1,0 +1,122 @@
+{
+ "notice_id": "VPN-2024-004189",
+ "notice_uuid": "215f95ce-cc80-4cf4-d2fd-7b8d8c480001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "16",
+ "legal_basis": {
+  "code": "32014L0024",
+  "national": "VgV"
+ },
+ "publication_date": "2024-08-26",
+ "dispatch_date": "2024-08-24",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-001",
+  "name": "Stadt Brunsmühlen",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "An der Pumpstation 65a",
+   "postal_code": "37355",
+   "city": "Brunsmühlen",
+   "nuts": "DE91",
+   "country": "DEU"
+  },
+  "contact_point": "Zentrale Vergabestelle",
+  "contact_name": "Alexandra Sölzer",
+  "email": "a.soelzer@brunsmuehlen.example",
+  "phone": "+49 3817 901936",
+  "url": "https://www.brunsmuehlen.example"
+ },
+ "procedure": {
+  "id": "215f95ce-cc80-4cf4-d2fd-7b8d8c4846c6",
+  "internal_id": "VgSt-2024-102",
+  "type": "neg-w-call",
+  "type_label": "Verhandlungsverfahren mit Teilnahmewettbewerb",
+  "regime": "VgV",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Ausschreibung 2024-022 – Sanierung Grundschule Ost, Lindenweg, Brunsmühlen",
+  "description": "Umfassende Sanierungsplanung nach HOAI, inklusive energetischer Modernisierung und Barrierefreiheit. Baubeginn voraussichtlich Januar 2024+1, Laufzeit 18 Monate.",
+  "nature": "services",
+  "main_cpv": {
+   "code": "71221000",
+   "label": "Dienstleistungen von Architekturbüros für Gebäude"
+  },
+  "additional_cpv": [
+   {
+    "code": "71220000",
+    "label": "Architekturentwurf"
+   }
+  ],
+  "estimated_value": {
+   "amount": 276000,
+   "currency": "EUR"
+  },
+  "place_of_performance": {
+   "town": "Brunsmühlen",
+   "postal_code": "37355",
+   "nuts": "DE91",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": {
+    "amount": 276000,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 100
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Brunsmühlen",
+    "postal_code": "37355",
+    "nuts": "DE91",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false,
+   "candidates": {
+    "min": 3,
+    "max": 3
+   }
+  }
+ ],
+ "deadlines": {
+  "receipt_requests": "2024-10-01T12:30",
+  "questions": "2024-09-25",
+  "tender_validity_days": 60
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/215f95ce-cc80-4cf4-d2fd-7b8d8c4846c6",
+  "languages": [
+   "DEU"
+  ],
+  "form": "elektronisch über die Vergabeplattform"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2024-004189",
+  "restricted": false
+ },
+ "review": {
+  "body": "Vergabekammer Niedersachsen, Lüneburg"
+ }
+}

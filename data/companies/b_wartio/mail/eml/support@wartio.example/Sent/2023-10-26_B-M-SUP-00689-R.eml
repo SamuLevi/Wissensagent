@@ -1,0 +1,43 @@
+Message-ID: <270a26052bf04546.b-m-sup-00689-r@wartio.example>
+Date: Thu, 26 Oct 2023 15:45:46 +0200
+From: Wartio Support <support@wartio.example>
+To:
+ Hans-Hermann Liebelt <hans-hermann.liebelt@hellwig-gebaeudetechnik.example>
+Subject: AW: Fehler 401 bei API-Aufruf trotz =?utf-8?q?g=C3=BCltigem?= Token
+In-Reply-To: <631cefd474a969e9.b-m-sup-00689@hellwig-gebaeudetechnik.example>
+References: <631cefd474a969e9.b-m-sup-00689@hellwig-gebaeudetechnik.example>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hallo Hans-Hermann,
+
+vielen Dank f=C3=BCr Ihre Nachricht. Wir haben dazu ein Ticket angelegt: http=
+s://support.wartio.example/wartio/support/issues/325
+
+Viele Gr=C3=BC=C3=9Fe
+Hannah
+Wartio Support
+
+> Hallo Wartio-Support,
+>=20
+> wir beobachten bei der Anbindung unserer Systeme einen wiederkehrenden Fehl=
+er. Die API liefert trotz korrektem Token die HTTP-Status 401.
+>=20
+> Umgebung:
+> - Instanz: hellwig-gt
+> - Version: Wartio 3.6
+> - Fehlercode: 401 Unauthorized
+> - Symptom: Token wird auf unserer Seite signiert und =C3=BCbermittelt, jedo=
+ch von der API abgewiesen.
+> - Kontext: Kommunikation mit Wartio Connect Gateway.
+>=20
+> Bitte pr=C3=BCfen Sie die hinterlegten Berechtigungen f=C3=BCr den betroffe=
+nen Client.
+>=20
+> Mit freundlichen Gr=C3=BC=C3=9Fen
+>=20
+> Hans-Hermann Liebelt
+> Disponent
+> Hellwig Geb=C3=A4udetechnik GmbH
+> Telefon: +49 4023 887572

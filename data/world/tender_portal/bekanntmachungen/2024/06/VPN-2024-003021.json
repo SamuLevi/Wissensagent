@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2024-003021",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "E4",
+ "publication_date": "2024-06-17",
+ "language": "DEU",
+ "related_notice": "VPN-2024-001898",
+ "buyer": {
+  "org_id": "ORG-M-117",
+  "name": "Gemeinde Brethof",
+  "email": "diethelm.gotthard@brethof.example"
+ },
+ "procedure": {
+  "id": "56cdc7af-5640-48f6-a0ec-4620972c073c",
+  "internal_id": "ZV24169",
+  "type": "verh-tw",
+  "type_label": "Verhandlungsvergabe mit Teilnahmewettbewerb"
+ },
+ "contract": {
+  "title": "Mobilitätskonzept „Grünzone“ Brethof – Teilprojekt 1",
+  "main_cpv": {
+   "code": "71311200",
+   "label": "Beratung im Verkehrswesen"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2024-05-23",
+  "tenders_received": 4,
+  "winner": {
+   "org_id": "ORG-C_OPS-F-T487",
+   "name": "Kröger Verkehrsplanung AG",
+   "city": "Brethof",
+   "sme": true
+  },
+  "contract_value": {
+   "amount": 116000,
+   "currency": "EUR"
+  }
+ }
+}

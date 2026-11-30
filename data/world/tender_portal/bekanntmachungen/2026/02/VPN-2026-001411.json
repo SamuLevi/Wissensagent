@@ -1,0 +1,117 @@
+{
+ "notice_id": "VPN-2026-001411",
+ "notice_uuid": "649683e6-a0fb-4232-d8cf-35a0e6670001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "UVgO"
+ },
+ "publication_date": "2026-02-27",
+ "dispatch_date": "2026-02-24",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-015",
+  "name": "Gemeinde Lohmingen",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Gewerbering 44a",
+   "postal_code": "25551",
+   "city": "Lohmingen",
+   "nuts": "DEF0",
+   "country": "DEU"
+  },
+  "contact_point": "Zentrale Vergabestelle",
+  "contact_name": "Hülya Zorbach",
+  "email": "huelya.zorbach@lohmingen.example",
+  "phone": "+49 7791 86492",
+  "url": "https://www.lohmingen.example"
+ },
+ "procedure": {
+  "id": "649683e6-a0fb-4232-d8cf-35a0e667e52e",
+  "internal_id": "66.3-2026-0241",
+  "type": "oeff",
+  "type_label": "Öffentliche Ausschreibung",
+  "regime": "UVgO",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "VgV-Nr. 2026/02 – Steuerberatung für kommunale Investitionsprojekte, Los 2, Marktweg",
+  "description": "Beratung zur steuerlichen Optimierung von Investitionen im Zeitraum 01.01.–31.12.2026. Einschließlich Vorabanalyse und Jahresabschluss.",
+  "nature": "services",
+  "main_cpv": {
+   "code": "79100000",
+   "label": "Rechtsberatung"
+  },
+  "additional_cpv": [
+   {
+    "code": "79200000",
+    "label": "Buchführung, Buchprüfung und Steuerwesen"
+   }
+  ],
+  "estimated_value": null,
+  "place_of_performance": {
+   "town": "Lohmingen",
+   "postal_code": "25551",
+   "nuts": "DEF0",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": null,
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 80
+    },
+    {
+     "type": "quality",
+     "name": "Nachhaltigkeit",
+     "weight": 20
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Lohmingen",
+    "postal_code": "25551",
+    "nuts": "DEF0",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false
+  }
+ ],
+ "deadlines": {
+  "receipt_tenders": "2026-03-23T14:30",
+  "questions": "2026-03-16",
+  "tender_validity_days": 45
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/649683e6-a0fb-4232-d8cf-35a0e667e52e",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2026-001411",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

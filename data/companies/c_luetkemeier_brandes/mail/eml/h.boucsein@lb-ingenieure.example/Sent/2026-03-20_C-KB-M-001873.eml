@@ -1,0 +1,48 @@
+Message-ID: <f747647d1865e8be.c-kb-m-001873@lb-ingenieure.example>
+Date: Fri, 20 Mar 2026 09:36:00 +0100
+From: Hanns Boucsein <h.boucsein@lb-ingenieure.example>
+To: Metin Weihmann <m.weihmann@abwasserzweckverband-brethagen.example>
+Subject: =?utf-8?q?Ausf=C3=BChrungsplanung_=E2=80=93?= Planfreigabe
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hallo Metin,
+
+ich habe die aktuelle Ausf=C3=BChrungsplanung f=C3=BCr das Projekt **LB-25-02=
+5** (Bau=C3=BCberwachung Kanalbau Brethagen) fertiggestellt und in unser Git-=
+Repo gepusht. Bitte pr=C3=BCfe die folgenden Dateien:
+
+```bash
+git checkout main
+git pull origin main
+ls -R docs/LB-25-025/
+```
+
+- **01_Grundlagenermittlung.pdf** =E2=80=93 Grundlagen, Referenznorm EN 1992-=
+1-1
+- **02_Entwurfszeichnungen.dwg** =E2=80=93 CAD-Dateien, Layer "TRUNK" und "MA=
+NHOLE"
+- **03_Berechnungen.xlsx** =E2=80=93 Hydraulik, Q =3D 0,45 m=C2=B3/s, i =3D 1=
+,5
+- **04_Logfile.txt** =E2=80=93 Ausf=C3=BChrungs-Log vom 18.03.2026, siehe Anh=
+ang
+
+Die Log-Datei enth=C3=A4lt den Build-Status und eventuelle Warnungen (siehe Z=
+eile 42). Bitte gib mir bis **24.03.2026** ein kurzes Feedback, ob die Planun=
+terlagen freigegeben werden k=C3=B6nnen oder noch Anpassungen n=C3=B6tig sind.
+
+Falls du =C3=84nderungen im Code-Block brauchst, sag Bescheid =E2=80=93 ich k=
+ann das sofort committen.
+
+Viele Gr=C3=BC=C3=9Fe,
+Hanns
+
+--=20
+Hanns Boucsein
+Bauleiter
+L=C3=BCtkemeier + Brandes Ingenieurgesellschaft mbH
+Elbuferweg 21, 39104 Magdeburg
+Tel. +49 511 338620-58
+h.boucsein@lb-ingenieure.example
+www.lb-ingenieure.example

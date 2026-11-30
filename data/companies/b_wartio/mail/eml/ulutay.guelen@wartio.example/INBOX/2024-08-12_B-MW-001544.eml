@@ -1,0 +1,20 @@
+Message-ID: <84cacac09491766a.b-mw-001544@wartio.example>
+Date: Mon, 12 Aug 2024 09:04:00 +0200
+From: Tereza Okhrymovych <tereza.okhrymovych@wartio.example>
+To: Ulutay =?utf-8?q?G=C3=BClen?= <ulutay.guelen@wartio.example>
+Subject: Lost & Found =?utf-8?b?4oCT?= Mobile Bug
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+
+Hey Ulutay,
+
+Found a weird crash on commit d4f2a3:
+- Issue: Crash when user taps "Sync"
+- Fix: Updated null-check in syncHandler.
+
+Check the PR: 
+Let me know if QA sees it.
+
+Cheers,
+Tereza

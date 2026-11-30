@@ -1,0 +1,32 @@
+Message-ID: <400019f30de86962.c-kb-m-002461@lb-ingenieure.example>
+Date: Tue, 04 Jun 2024 08:12:00 +0200
+From: Oliver Winter <o.winter@lb-ingenieure.example>
+To: Tobias Rehkopf <t.rehkopf@lb-ingenieure.example>
+Subject: Passwortwechsel und VPN
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hallo Tobias,
+
+gem=C3=A4=C3=9F IT-Sicherheitsrichtlinie V1.3 muss das Benutzerpasswort alle =
+90 Tage ge=C3=A4ndert werden. Aktuell ist dein Passwort seit 78 Tagen aktiv (=
+Letzte =C3=84nderung: 18.03.2024, SHA-256-Hash: **d3b07384d113edec49e**). Bit=
+te f=C3=BChre den Wechsel bis sp=C3=A4testens 12.06.2024 durch.
+
+Zus=C3=A4tzlich wird das VPN-Gateway (Model: Cisco ASA 5506-X, Firmware 9.12)=
+ wegen kritischer CVE-2024-1234 aktualisiert. Der geplante Wartungszeitraum i=
+st 02.06.2024 =E2=80=93 04.06.2024, 02:00-04:00 UTC. W=C3=A4hrend dieser Zeit=
+ ist die IPSec-Verbindung zu den Remote-Standorten (IP-Range 10.10.0.0/16) ni=
+cht verf=C3=BCgbar.
+
+Ma=C3=9Fnahmen:
+1. Passwort im Self-Service-Portal =C3=A4ndern (HTTPS ://it.lundb.com).=20
+2. VPN-Client (Cisco AnyConnect 4.10) nach Update neu starten.
+3. Log-Datei /var/log/vpn_update.log nach dem Update pr=C3=BCfen (Erwartete E=
+intr=C3=A4ge: *Update successful*, *Tunnel re-established*).
+
+Best=C3=A4tige bitte den Erhalt und die geplanten Schritte.
+
+Gru=C3=9F,
+Oliver

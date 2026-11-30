@@ -1,0 +1,40 @@
+Message-ID: <fc95e1aceb0e5956.b-m-sup-00647@dobes-anlagenbau.example>
+Date: Thu, 21 Sep 2023 15:10:31 +0200
+From: Fred =?utf-8?q?L=C3=B6chel?= <fred.loechel@dobes-anlagenbau.example>
+To: Wartio Support <support@wartio.example>
+Subject: HTTP 429 bei Writer-Integration
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Sehr geehrtes Wartio Support Team,
+
+ich wende mich an Sie, weil wir seit gestern bei der Integration unseres Writ=
+er-Connectors ein wiederkehrendes Problem haben.
+
+1. **Beschreibung des Fehlers** =E2=80=93 Beim Versuch, Daten an Wartio Conne=
+ct zu senden, erhalten wir immer wieder den HTTP-Statuscode 429 (=E2=80=9EToo=
+ Many Requests=E2=80=9C). Das tritt auf, sobald wir mehr als 5.000 Nachrichte=
+n pro Tag verschicken.
+2. **Betroffene Systeme** =E2=80=93 Wir nutzen die VOSS-Control 3 Pumpcontrol=
+ler von Vo=C3=9Fkamp, =C3=BCber die wir die Daten per WG-200 Retrofits an War=
+tio Connect weiterleiten.
+3. **Bisherige Ma=C3=9Fnahmen** =E2=80=93 Wir haben die Rate-Limits gepr=C3=
+=BCft, die API-Keys aktualisiert und die Netzwerk-Logs analysiert. Alle ander=
+en Tests verliefen erfolgreich.
+4. **Gew=C3=BCnschte Unterst=C3=BCtzung** =E2=80=93 Bitte pr=C3=BCfen Sie, ob=
+ auf Ihrer Seite ein tempor=C3=A4res Limit f=C3=BCr unseren Tenant gesetzt is=
+t oder ob es =C3=84nderungen in den API-Richtlinien gibt, die wir ber=C3=BCck=
+sichtigen m=C3=BCssen.
+5. **Fragen** =E2=80=93 Gibt es aktuelle =C3=84nderungen in der Rate-Limit-Po=
+licy, die wir in unserem Code ber=C3=BCcksichtigen sollten? Falls n=C3=B6tig,=
+ stellen Sie bitte die aktuelle Dokumentation bereit.
+6. **Dringlichkeit** =E2=80=93 Da die Wartung unserer Anlagen zeitkritisch is=
+t, w=C3=A4re eine schnelle R=C3=BCckmeldung sehr hilfreich.
+
+Mit freundlichen Gr=C3=BC=C3=9Fen,
+
+Fred L=C3=B6chel
+Leitung Service
+Dobes Anlagenbau e.K.
+Tel: +49 5631 886312

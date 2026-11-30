@@ -1,0 +1,45 @@
+Message-ID: <49ccd6ed81d2c33d.b-m-sup-00573-r@wartio.example>
+Date: Mon, 31 Jul 2023 15:29:16 +0200
+From: Wartio Support <support@wartio.example>
+To: Hans Peter Boucsein
+ <hans-peter.boucsein@schoenland-landtechnik-service.example>
+Subject: AW: probleme mit hierarchieansicht nach klick
+In-Reply-To:
+ <326b4a04c89ad696.b-m-sup-00573@schoenland-landtechnik-service.example>
+References:
+ <326b4a04c89ad696.b-m-sup-00573@schoenland-landtechnik-service.example>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hallo Hans Peter,
+
+vielen Dank f=C3=BCr Ihre Nachricht. Wir haben dazu ein Ticket angelegt: http=
+s://support.wartio.example/wartio/support/issues/209
+
+Viele Gr=C3=BC=C3=9Fe
+Hannah
+Wartio Support
+
+> betreff: probleme mit hierarchieansicht nach klick
+>=20
+> liebe wartio support,
+> ich habe ein problem mit dem asset hierarchie view in wartio 3.4
+> nach jeder klick wird die view wieder zuck zur=C3=BCck
+>=20
+> die instance url ist schoenland-landtechnik.app.wartio.example
+> ich sehe das bei 5 nutzern
+>=20
+> schritte zur reproduktion:
+> 1. melde mich bei der web app an
+> 2. =C3=B6ffne das asset dashboard
+> 3. w=C3=A4hle ein asset aus der hierarchie aus
+> 4. klicke auf das expand icon
+> 5. die view collapsiert wieder
+> 6. wiederhole 4
+>=20
+> log:
+> ```
+> 2023-07-31 15:18:12 INFO user: hpb login successful
+> 2023-07-31 15:18:45 INFO asset: expanded id 123
+> 2

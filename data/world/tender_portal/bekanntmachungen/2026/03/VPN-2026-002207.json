@@ -1,0 +1,126 @@
+{
+ "notice_id": "VPN-2026-002207",
+ "notice_uuid": "5043bde7-a338-4ef9-89a1-4dfb1eb70001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "UVgO"
+ },
+ "publication_date": "2026-03-30",
+ "dispatch_date": "2026-03-28",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-U-111",
+  "name": "Stadtwerke Tiefeld GmbH",
+  "legal_type": "pub-undert",
+  "activity": "env",
+  "address": {
+   "street": "Brunnenweg 18a",
+   "postal_code": "95126",
+   "city": "Tiefeld",
+   "nuts": "DE24",
+   "country": "DEU"
+  },
+  "contact_point": "Einkauf",
+  "contact_name": "Alfredo Seidel",
+  "email": "a.seidel@stadtwerke-tiefeld.example",
+  "phone": "+49 8073 244132",
+  "url": "https://www.stadtwerke-tiefeld.example"
+ },
+ "procedure": {
+  "id": "5043bde7-a338-4ef9-89a1-4dfb1eb79c7c",
+  "internal_id": "2026/245-V",
+  "type": "verh-tw",
+  "type_label": "Verhandlungsvergabe mit Teilnahmewettbewerb",
+  "regime": "UVgO",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Auftrag 2026-14 – Support für Schul-IT Tiefeld",
+  "description": "Bereitstellung von Vor-Ort-Support für Hardware- und Software-Probleme an allen Schulen in Tiefeld für das Schuljahr 2026.",
+  "nature": "services",
+  "main_cpv": {
+   "code": "72000000",
+   "label": "IT-Dienste"
+  },
+  "additional_cpv": [
+   {
+    "code": "72611000",
+    "label": "Technische Computerunterstützung"
+   },
+   {
+    "code": "72222300",
+    "label": "IT-Dienstleistungen"
+   }
+  ],
+  "estimated_value": {
+   "amount": 133000,
+   "currency": "EUR"
+  },
+  "place_of_performance": {
+   "town": "Tiefeld",
+   "postal_code": "95126",
+   "nuts": "DE24",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": {
+    "amount": 133000,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 100
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Tiefeld",
+    "postal_code": "95126",
+    "nuts": "DE24",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false,
+   "candidates": {
+    "min": 3,
+    "max": 5
+   }
+  }
+ ],
+ "deadlines": {
+  "receipt_requests": "2026-04-14T14:00",
+  "questions": "2026-04-07",
+  "tender_validity_days": 90
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/5043bde7-a338-4ef9-89a1-4dfb1eb79c7c",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2026-002207",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

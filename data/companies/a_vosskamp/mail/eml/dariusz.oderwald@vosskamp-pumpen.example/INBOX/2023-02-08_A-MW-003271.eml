@@ -1,0 +1,36 @@
+Message-ID: <f5e36002bb2278bc.a-mw-003271@vosskamp-pumpen.example>
+Date: Wed, 08 Feb 2023 17:59:00 +0100
+From: Vincenzo Gude <vincenzo.gude@vosskamp-pumpen.example>
+To: Dariusz Oderwald <dariusz.oderwald@vosskamp-pumpen.example>
+Subject: =?utf-8?q?Inflationsausgleichspr=C3=A4mie_=E2=80=93_1=2E500_?=
+ =?utf-8?b?4oKs?= im Feb 2023 & Feb 2024
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+**To:** Dariusz Oderwald
+**From:** Vincenzo Gude
+**Date:** 08.02.2023
+**Subject:** Inflationsausgleichspr=C3=A4mie =E2=80=93 1.500 =E2=82=AC im Feb=
+ 2023 & Feb 2024
+
+```markdown
+# Inflation Compensation
+- Betrag: **1.500 =E2=82=AC** pro Mitarbeiter
+- G=C3=BCltigkeit: Februar 2023 und Februar 2024
+- Tarifgrundlage: Metall- und Elektroindustrie
+```
+
+Bitte pr=C3=BCfe, ob die Buchungslog-Datei die korrekten Buchungen enth=C3=A4=
+lt. Beispiel-Log-Auszug:
+```
+2023-02-01 09:12:34 INFO  SalaryAdjustment  EmployeeID=3D4523  Amount=3D1500.=
+00 EUR
+2024-02-01 09:12:34 INFO  SalaryAdjustment  EmployeeID=3D4523  Amount=3D1500.=
+00 EUR
+```
+
+Falls Abweichungen vorliegen, erstelle ein Ticket im System **#HR-Inflation**.
+
+VG,
+Vincenzo

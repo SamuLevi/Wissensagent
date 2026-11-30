@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2023-003525",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "29",
+ "publication_date": "2023-09-18",
+ "language": "DEU",
+ "related_notice": "VPN-2023-001357",
+ "buyer": {
+  "org_id": "ORG-M-004",
+  "name": "Gemeinde Trebstedt",
+  "email": "k.froehlich@trebstedt.example"
+ },
+ "procedure": {
+  "id": "b06f2c21-00dc-4c57-9e55-3d3111622a94",
+  "internal_id": "66.1-2023-0121",
+  "type": "neg-w-call",
+  "type_label": "Verhandlungsverfahren mit Teilnahmewettbewerb"
+ },
+ "contract": {
+  "title": "Vergabe Nr. 2023-02 – Tablets für Sekundarschulen, Los 2, Schulweg Trebstedt",
+  "main_cpv": {
+   "code": "30213000",
+   "label": "Personalcomputer"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2023-09-06",
+  "tenders_received": 4,
+  "winner": {
+   "org_id": "ORG-C_OPS-F-T122",
+   "name": "Sievers IT-Systemhaus GmbH & Co. KG",
+   "city": "Trebstedt",
+   "sme": true
+  },
+  "contract_value": {
+   "amount": 414000,
+   "currency": "EUR"
+  }
+ }
+}

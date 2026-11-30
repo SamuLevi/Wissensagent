@@ -1,0 +1,18 @@
+Message-ID: <84ae0b5cad56dc99.b-mw-001428@wartio.example>
+Date: Fri, 25 Sep 2026 08:54:00 +0200
+From: Fryderyk Karkut <fryderyk.karkut@wartio.example>
+To: Jonas Albrecht <jonas.albrecht@wartio.example>
+Subject: Printer Issue
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Yo Jonas,
+
+The office printer (HP LaserJet 4000) is stuck on error 0xC2. I pulled the lo=
+gs from the controller:  Looks like a driver mismatch.
+
+- Fix: Upgrade to driver v5.1.2
+- Verify: Run `printer-check` script.
+
+Any chance you can pull the new build from staging? Thanks!

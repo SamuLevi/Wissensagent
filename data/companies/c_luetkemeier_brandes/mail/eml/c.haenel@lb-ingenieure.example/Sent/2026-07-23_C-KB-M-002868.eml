@@ -1,0 +1,55 @@
+Message-ID: <3b5682b386c5a21c.c-kb-m-002868@lb-ingenieure.example>
+Date: Thu, 23 Jul 2026 20:02:00 +0200
+From: Carolina =?utf-8?q?H=C3=A4nel?= <c.haenel@lb-ingenieure.example>
+To: Matthias Tegeler <m.tegeler@lb-ingenieure.example>,
+ Hanns Boucsein <h.boucsein@lb-ingenieure.example>
+Subject: AW: AW: =?utf-8?q?Standort=C3=BCbergreifende_Teamrunde_=E2=80=93?=
+ Terminfindung
+In-Reply-To: <dc858d5b70493d89.c-kb-m-002867@lb-ingenieure.example>
+References: <8484656a699d5184.c-kb-m-002866@lb-ingenieure.example>
+ <dc858d5b70493d89.c-kb-m-002867@lb-ingenieure.example>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hi Matthias, hi Hanns,
+
+ich habe das CSV-File von Hanns in das Python-Snippet integriert und die Schn=
+ittmenge ermittelt. Hier das Ergebnis:
+
+```python
+common =3D ["2026-07-28", "2026-08-02"]
+print(f"Gemeinsame Termine: {common}")
+```
+
+Beide Termine passen in meinen Kalender, allerdings ist der 28.07. bereits f=
+=C3=BCr die Wartungsarbeiten am Hauptsystem reserviert. Deshalb schlage ich v=
+or, den 02.08.2026 um 11:00 Uhr als finalen Termin zu setzen.
+
+Bitte best=C3=A4tigt kurz, ob das f=C3=BCr euch beide passt.
+
+Beste Gr=C3=BC=C3=9Fe
+Carolina
+
+-----Urspr=C3=BCngliche Nachricht-----
+Von: Hanns Boucsein <h.boucsein@lb-ingenieure.example>
+Gesendet: 21.07.2026 11:23
+
+> Hallo Carolina,
+>=20
+> danke f=C3=BCr das Script, sieht gut aus. Ich habe gerade den CSV-Export au=
+s meinem Kalender gezogen (siehe Anhang). Die relevanten Spalten sind *Start*=
+, *End* und *Subject*.
+>=20
+> ```csv
+> Start,End,Subject
+> 2026-07-28 09:00,2026-07-28 10:00,Teammeeting
+> 2026-07-31 14:00,2026-07-31 15:00,Projekt-Review
+> 2026-08-02 11:00,2026-08-02 12:00,Standort-Sync
+> ```
+>=20
+> K=C3=B6nntest du das in dein Skript einbinden und mir die gemeinsamen Slots=
+ zur=C3=BCckschicken? Dann k=C3=B6nnen wir den finalen Termin festlegen.
+>=20
+> Viele Gr=C3=BC=C3=9Fe
+> Hanns

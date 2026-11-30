@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2026-006112",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "E4",
+ "publication_date": "2026-08-28",
+ "language": "DEU",
+ "related_notice": "VPN-2026-003487",
+ "buyer": {
+  "org_id": "ORG-U-048",
+  "name": "Stadtwerke Elsstedt GmbH",
+  "email": "jaroslaw.rohleder@stadtwerke-elsstedt.example"
+ },
+ "procedure": {
+  "id": "ccb76627-bf26-440c-96d7-3a9f3d21ea80",
+  "internal_id": "ZV26232",
+  "type": "oeff",
+  "type_label": "Öffentliche Ausschreibung"
+ },
+ "contract": {
+  "title": "Los 5 – Rohbau Feuerwehrgerätehaus Elsstedt – Betonarbeiten",
+  "main_cpv": {
+   "code": "45210000",
+   "label": "Bauleistungen im Hochbau"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2026-08-20",
+  "tenders_received": 7,
+  "winner": {
+   "org_id": "ORG-C_OPS-F-T1354",
+   "name": "Fricke Bau GmbH",
+   "city": "Elsstedt",
+   "sme": true
+  },
+  "contract_value": {
+   "amount": 204000,
+   "currency": "EUR"
+  }
+ }
+}

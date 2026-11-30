@@ -1,0 +1,118 @@
+{
+ "notice_id": "VPN-2025-005942",
+ "notice_uuid": "5f21cee5-bbec-4b17-89f3-22a474f10001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "UVgO"
+ },
+ "publication_date": "2025-11-04",
+ "dispatch_date": "2025-11-03",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-069",
+  "name": "Gemeinde Bretrode",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Lindenallee 83a",
+   "postal_code": "24994",
+   "city": "Bretrode",
+   "nuts": "DEF0",
+   "country": "DEU"
+  },
+  "contact_point": "Zentrale Vergabestelle",
+  "contact_name": "Alice Vollbrecht",
+  "email": "alice.vollbrecht@bretrode.example",
+  "phone": "+49 7968 958459",
+  "url": "https://www.bretrode.example"
+ },
+ "procedure": {
+  "id": "5f21cee5-bbec-4b17-89f3-22a474f1d435",
+  "internal_id": "Az. 60-227/2025",
+  "type": "oeff",
+  "type_label": "Öffentliche Ausschreibung",
+  "regime": "UVgO",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Friedhofspflege – Gesamte Anlage Bretrode – Los 6 – Ausschreibung 2025-03",
+  "description": "Ganzheitliche Pflege aller Friedhofsbereiche, inkl. Grünflächen, Wege, Grabpflege, 2-malige Ausführung pro Jahr, Beginn 01.03.2025.",
+  "nature": "services",
+  "main_cpv": {
+   "code": "77310000",
+   "label": "Pflanz- und Pflegearbeiten an Grünflächen"
+  },
+  "additional_cpv": [],
+  "estimated_value": {
+   "amount": 45500,
+   "currency": "EUR"
+  },
+  "place_of_performance": {
+   "town": "Bretrode",
+   "postal_code": "24994",
+   "nuts": "DEF0",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": {
+    "amount": 45500,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 70
+    },
+    {
+     "type": "quality",
+     "name": "Qualität des Konzepts",
+     "weight": 30
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Bretrode",
+    "postal_code": "24994",
+    "nuts": "DEF0",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false
+  }
+ ],
+ "deadlines": {
+  "receipt_tenders": "2025-11-28T12:00",
+  "questions": "2025-11-21",
+  "tender_validity_days": 30
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/5f21cee5-bbec-4b17-89f3-22a474f1d435",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2025-005942",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

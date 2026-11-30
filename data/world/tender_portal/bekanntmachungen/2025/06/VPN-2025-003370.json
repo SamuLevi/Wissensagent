@@ -1,0 +1,122 @@
+{
+ "notice_id": "VPN-2025-003370",
+ "notice_uuid": "f8db84c5-7898-4b2a-aecc-45eed2690001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "UVgO"
+ },
+ "publication_date": "2025-06-20",
+ "dispatch_date": "2025-06-19",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-096",
+  "name": "Gemeinde Gersloh",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Am Wasserwerk 110",
+   "postal_code": "15345",
+   "city": "Gersloh",
+   "nuts": "DE40",
+   "country": "DEU"
+  },
+  "contact_point": "Zentrale Vergabestelle",
+  "contact_name": "Wally Scheel",
+  "email": "wally.scheel@gersloh.example",
+  "phone": "+49 5472 258732",
+  "url": "https://www.gersloh.example"
+ },
+ "procedure": {
+  "id": "f8db84c5-7898-4b2a-aecc-45eed2697c37",
+  "internal_id": "2025/218-V",
+  "type": "beschr-tw",
+  "type_label": "Beschränkte Ausschreibung mit Teilnahmewettbewerb",
+  "regime": "UVgO",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Mäharbeiten – Promenaden Gersloh – Los 4 – Ausschreibung 2025-06",
+  "description": "Regelmäßige Mäh- und Randpflege entlang der Hauptpromenade, 6-malige Ausführung pro Jahr, Schnittgut umweltgerecht zu entsorgen.",
+  "nature": "services",
+  "main_cpv": {
+   "code": "77310000",
+   "label": "Pflanz- und Pflegearbeiten an Grünflächen"
+  },
+  "additional_cpv": [],
+  "estimated_value": {
+   "amount": 60900,
+   "currency": "EUR"
+  },
+  "place_of_performance": {
+   "town": "Gersloh",
+   "postal_code": "15345",
+   "nuts": "DE40",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": {
+    "amount": 60900,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 70
+    },
+    {
+     "type": "quality",
+     "name": "Lieferzeit und Service",
+     "weight": 30
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Gersloh",
+    "postal_code": "15345",
+    "nuts": "DE40",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false,
+   "candidates": {
+    "min": 3,
+    "max": 5
+   }
+  }
+ ],
+ "deadlines": {
+  "receipt_requests": "2025-07-04T12:30",
+  "questions": "2025-06-27",
+  "tender_validity_days": 30
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/f8db84c5-7898-4b2a-aecc-45eed2697c37",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2025-003370",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

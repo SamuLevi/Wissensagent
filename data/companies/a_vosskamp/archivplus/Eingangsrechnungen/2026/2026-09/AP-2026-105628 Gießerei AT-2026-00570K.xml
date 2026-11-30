@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Invoice xmlns="urn:oasis:names:specification:ubl:schema:xsd:Invoice-2" xmlns:cac="urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2" xmlns:cbc="urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2">
+  <cbc:CustomizationID>urn:cen.eu:en16931:2017#compliant#urn:xeinkauf.de:kosit:xrechnung_3.0</cbc:CustomizationID>
+  <cbc:ProfileID>urn:fdc:peppol.eu:2017:poacc:billing:01:1.0</cbc:ProfileID>
+  <cbc:ID>AT-2026-00570K</cbc:ID>
+  <cbc:IssueDate>2026-09-24</cbc:IssueDate>
+  <cbc:DueDate>2026-10-24</cbc:DueDate>
+  <cbc:InvoiceTypeCode>380</cbc:InvoiceTypeCode>
+  <cbc:DocumentCurrencyCode>EUR</cbc:DocumentCurrencyCode>
+  <cbc:BuyerReference>BE26-11165</cbc:BuyerReference>
+  <cac:OrderReference><cbc:ID>BE26-11165</cbc:ID></cac:OrderReference>
+  <cac:DespatchDocumentReference><cbc:ID>DN213037</cbc:ID></cac:DespatchDocumentReference>
+  <cac:BillingReference><cac:InvoiceDocumentReference><cbc:ID>AT-2026-00570</cbc:ID></cac:InvoiceDocumentReference></cac:BillingReference>
+  <cac:AccountingSupplierParty><cac:Party>
+    <cbc:EndpointID schemeID="EM">m.schenk@giesserei-albers--terbrack.example</cbc:EndpointID>
+    <cac:PartyName><cbc:Name>Gießerei Albers &amp; Terbrack GmbH &amp; Co. KG</cbc:Name></cac:PartyName>
+    <cac:PostalAddress><cbc:StreetName>Hauptstraße 14</cbc:StreetName><cbc:CityName>Rietberg</cbc:CityName><cbc:PostalZone>33397</cbc:PostalZone><cac:Country><cbc:IdentificationCode>DE</cbc:IdentificationCode></cac:Country></cac:PostalAddress>
+    <cac:PartyTaxScheme><cbc:CompanyID>DE691357382</cbc:CompanyID><cac:TaxScheme><cbc:ID>VAT</cbc:ID></cac:TaxScheme></cac:PartyTaxScheme>
+    <cac:PartyLegalEntity><cbc:RegistrationName>Gießerei Albers &amp; Terbrack GmbH &amp; Co. KG</cbc:RegistrationName></cac:PartyLegalEntity>
+    <cac:Contact><cbc:Name>Mirco Schenk</cbc:Name><cbc:Telephone>+49 2771 455726</cbc:Telephone><cbc:ElectronicMail>m.schenk@giesserei-albers--terbrack.example</cbc:ElectronicMail></cac:Contact>
+  </cac:Party></cac:AccountingSupplierParty>
+  <cac:AccountingCustomerParty><cac:Party>
+    <cbc:EndpointID schemeID="EM">rechnungseingang@vosskamp-pumpen.example</cbc:EndpointID>
+    <cac:PostalAddress><cbc:StreetName>Am Pumpenwerk 1</cbc:StreetName><cbc:CityName>Verl</cbc:CityName><cbc:PostalZone>33415</cbc:PostalZone><cac:Country><cbc:IdentificationCode>DE</cbc:IdentificationCode></cac:Country></cac:PostalAddress>
+    <cac:PartyTaxScheme><cbc:CompanyID>DE812407735</cbc:CompanyID><cac:TaxScheme><cbc:ID>VAT</cbc:ID></cac:TaxScheme></cac:PartyTaxScheme>
+    <cac:PartyLegalEntity><cbc:RegistrationName>Voßkamp Pumpenwerk GmbH &amp; Co. KG</cbc:RegistrationName></cac:PartyLegalEntity>
+  </cac:Party></cac:AccountingCustomerParty>
+  <cac:Delivery><cbc:ActualDeliveryDate>2026-09-17</cbc:ActualDeliveryDate></cac:Delivery>
+  <cac:PaymentMeans>
+    <cbc:PaymentMeansCode>58</cbc:PaymentMeansCode>
+    <cac:PayeeFinancialAccount><cbc:ID>DE85999800002538829217</cbc:ID><cbc:Name>Gießerei Albers &amp; Terbrack GmbH &amp; Co. KG</cbc:Name><cac:FinancialInstitutionBranch><cbc:ID>ESGBDE8HXXX</cbc:ID></cac:FinancialInstitutionBranch></cac:PayeeFinancialAccount>
+  </cac:PaymentMeans>
+  <cac:PaymentTerms><cbc:Note>#SKONTO#TAGE=14#PROZENT=3.00#
+14 Tage 3 % Skonto, 30 Tage netto</cbc:Note></cac:PaymentTerms>
+  <cac:TaxTotal><cbc:TaxAmount currencyID="EUR">2974.34</cbc:TaxAmount>
+    <cac:TaxSubtotal><cbc:TaxableAmount currencyID="EUR">15654.44</cbc:TaxableAmount><cbc:TaxAmount currencyID="EUR">2974.34</cbc:TaxAmount><cac:TaxCategory><cbc:ID>S</cbc:ID><cbc:Percent>19.00</cbc:Percent><cac:TaxScheme><cbc:ID>VAT</cbc:ID></cac:TaxScheme></cac:TaxCategory></cac:TaxSubtotal>
+  </cac:TaxTotal>
+  <cac:LegalMonetaryTotal><cbc:LineExtensionAmount currencyID="EUR">15654.44</cbc:LineExtensionAmount><cbc:TaxExclusiveAmount currencyID="EUR">15654.44</cbc:TaxExclusiveAmount><cbc:TaxInclusiveAmount currencyID="EUR">18628.78</cbc:TaxInclusiveAmount><cbc:PayableAmount currencyID="EUR">18628.78</cbc:PayableAmount></cac:LegalMonetaryTotal>
+  <cac:InvoiceLine><cbc:ID>1</cbc:ID><cbc:InvoicedQuantity unitCode="H87">3</cbc:InvoicedQuantity>
+    <cbc:LineExtensionAmount currencyID="EUR">1086.45</cbc:LineExtensionAmount>
+    <cac:OrderLineReference><cbc:LineID>10</cbc:LineID></cac:OrderLineReference>
+    <cac:Item><cbc:Name>Spiralgehäuse VN DN 100 EN-GJL-250, roh</cbc:Name><cac:SellersItemIdentification><cbc:ID>58721-13</cbc:ID></cac:SellersItemIdentification><cac:ClassifiedTaxCategory><cbc:ID>S</cbc:ID><cbc:Percent>19.00</cbc:Percent><cac:TaxScheme><cbc:ID>VAT</cbc:ID></cac:TaxScheme></cac:ClassifiedTaxCategory></cac:Item>
+    <cac:Price><cbc:PriceAmount currencyID="EUR">362.15</cbc:PriceAmount></cac:Price>
+  </cac:InvoiceLine>
+  <cac:InvoiceLine><cbc:ID>2</cbc:ID><cbc:InvoicedQuantity unitCode="H87">5</cbc:InvoicedQuantity>
+    <cbc:LineExtensionAmount currencyID="EUR">593.20</cbc:LineExtensionAmount>
+    <cac:OrderLineReference><cbc:LineID>20</cbc:LineID></cac:OrderLineReference>
+    <cac:Item><cbc:Name>Spiralgehäuse VN DN 32 EN-GJL-250, roh</cbc:Name><cac:SellersItemIdentification><cbc:ID>N27821-34</cbc:ID></cac:SellersItemIdentification><cac:ClassifiedTaxCategory><cbc:ID>S</cbc:ID><cbc:Percent>19.00</cbc:Percent><cac:TaxScheme><cbc:ID>VAT</cbc:ID></cac:TaxScheme></cac:ClassifiedTaxCategory></cac:Item>
+    <cac:Price><cbc:PriceAmount currencyID="EUR">118.64</cbc:PriceAmount></cac:Price>
+  </cac:InvoiceLine>
+  <cac:InvoiceLine><cbc:ID>3</cbc:ID><cbc:InvoicedQuantity unitCode="H87">5</cbc:InvoicedQuantity>
+    <cbc:LineExtensionAmount currencyID="EUR">686.85</cbc:LineExtensionAmount>
+    <cac:OrderLineReference><cbc:LineID>30</cbc:LineID></cac:OrderLineReference>
+    <cac:Item><cbc:Name>Spiralgehäuse VN DN 40 EN-GJL-250, roh</cbc:Name><cac:SellersItemIdentification><cbc:ID>N81324-56</cbc:ID></cac:SellersItemIdentification><cac:ClassifiedTaxCategory><cbc:ID>S</cbc:ID><cbc:Percent>19.00</cbc:Percent><cac:TaxScheme><cbc:ID>VAT</cbc:ID></cac:TaxScheme></cac:ClassifiedTaxCategory></cac:Item>
+    <cac:Price><cbc:PriceAmount currencyID="EUR">137.37</cbc:PriceAmount></cac:Price>
+  </cac:InvoiceLine>
+  <cac:InvoiceLine><cbc:ID>4</cbc:ID><cbc:InvoicedQuantity unitCode="H87">13</cbc:InvoicedQuantity>
+    <cbc:LineExtensionAmount currencyID="EUR">2191.67</cbc:LineExtensionAmount>
+    <cac:OrderLineReference><cbc:LineID>40</cbc:LineID></cac:OrderLineReference>
+    <cac:Item><cbc:Name>Spiralgehäuse VN DN 50 EN-GJL-250, roh</cbc:Name><cac:SellersItemIdentification><cbc:ID>T69854-48</cbc:ID></cac:SellersItemIdentification><cac:ClassifiedTaxCategory><cbc:ID>S</cbc:ID><cbc:Percent>19.00</cbc:Percent><cac:TaxScheme><cbc:ID>VAT</cbc:ID></cac:TaxScheme></cac:ClassifiedTaxCategory></cac:Item>
+    <cac:Price><cbc:PriceAmount currencyID="EUR">168.59</cbc:PriceAmount></cac:Price>
+  </cac:InvoiceLine>
+  <cac:InvoiceLine><cbc:ID>5</cbc:ID><cbc:InvoicedQuantity unitCode="H87">7</cbc:InvoicedQuantity>
+    <cbc:LineExtensionAmount currencyID="EUR">1486.10</cbc:LineExtensionAmount>
+    <cac:OrderLineReference><cbc:LineID>50</cbc:LineID></cac:OrderLineReference>
+    <cac:Item><cbc:Name>Spiralgehäuse VN DN 65 EN-GJL-250, roh</cbc:Name><cac:SellersItemIdentification><cbc:ID>T79759-80</cbc:ID></cac:SellersItemIdentification><cac:ClassifiedTaxCategory><cbc:ID>S</cbc:ID><cbc:Percent>19.00</cbc:Percent><cac:TaxScheme><cbc:ID>VAT</cbc:ID></cac:TaxScheme></cac:ClassifiedTaxCategory></cac:Item>
+    <cac:Price><cbc:PriceAmount currencyID="EUR">212.30</cbc:PriceAmount></cac:Price>
+  </cac:InvoiceLine>
+  <cac:InvoiceLine><cbc:ID>6</cbc:ID><cbc:InvoicedQuantity unitCode="H87">4</cbc:InvoicedQuantity>
+    <cbc:LineExtensionAmount currencyID="EUR">1073.96</cbc:LineExtensionAmount>
+    <cac:OrderLineReference><cbc:LineID>60</cbc:LineID></cac:OrderLineReference>
+    <cac:Item><cbc:Name>Spiralgehäuse VN DN 80 EN-GJL-250, roh</cbc:Name><cac:SellersItemIdentification><cbc:ID>A95898-80</cbc:ID></cac:SellersItemIdentification><cac:ClassifiedTaxCategory><cbc:ID>S</cbc:ID><cbc:Percent>19.00</cbc:Percent><cac:TaxScheme><cbc:ID>VAT</cbc:ID></cac:TaxScheme></cac:ClassifiedTaxCategory></cac:Item>
+    <cac:Price><cbc:PriceAmount currencyID="EUR">268.49</cbc:PriceAmount></cac:Price>
+  </cac:InvoiceLine>
+  <cac:InvoiceLine><cbc:ID>7</cbc:ID><cbc:InvoicedQuantity unitCode="H87">3</cbc:InvoicedQuantity>
+    <cbc:LineExtensionAmount currencyID="EUR">747.42</cbc:LineExtensionAmount>
+    <cac:OrderLineReference><cbc:LineID>70</cbc:LineID></cac:OrderLineReference>
+    <cac:Item><cbc:Name>Pumpengehäuse VT-F DN 100 EN-GJL-250, roh</cbc:Name><cac:SellersItemIdentification><cbc:ID>A65175-87</cbc:ID></cac:SellersItemIdentification><cac:ClassifiedTaxCategory><cbc:ID>S</cbc:ID><cbc:Percent>19.00</cbc:Percent><cac:TaxScheme><cbc:ID>VAT</cbc:ID></cac:TaxScheme></cac:ClassifiedTaxCategory></cac:Item>
+    <cac:Price><cbc:PriceAmount currencyID="EUR">249.14</cbc:PriceAmount></cac:Price>
+  </cac:InvoiceLine>
+  <cac:InvoiceLine><cbc:ID>8</cbc:ID><cbc:InvoicedQuantity unitCode="H87">5</cbc:InvoicedQuantity>
+    <cbc:LineExtensionAmount currencyID="EUR">1779.55</cbc:LineExtensionAmount>
+    <cac:OrderLineReference><cbc:LineID>80</cbc:LineID></cac:OrderLineReference>
+    <cac:Item><cbc:Name>Pumpengehäuse VT-F DN 150 EN-GJL-250, roh</cbc:Name><cac:SellersItemIdentification><cbc:ID>A73153-61</cbc:ID></cac:SellersItemIdentification><cac:ClassifiedTaxCategory><cbc:ID>S</cbc:ID><cbc:Percent>19.00</cbc:Percent><cac:TaxScheme><cbc:ID>VAT</cbc:ID></cac:TaxScheme></cac:ClassifiedTaxCategory></cac:Item>
+    <cac:Price><cbc:PriceAmount currencyID="EUR">355.91</cbc:PriceAmount></cac:Price>
+  </cac:InvoiceLine>
+  <cac:InvoiceLine><cbc:ID>9</cbc:ID><cbc:InvoicedQuantity unitCode="H87">4</cbc:InvoicedQuantity>
+    <cbc:LineExtensionAmount currencyID="EUR">783.00</cbc:LineExtensionAmount>
+    <cac:OrderLineReference><cbc:LineID>90</cbc:LineID></cac:OrderLineReference>
+    <cac:Item><cbc:Name>Pumpengehäuse VT-F DN 80 EN-GJL-250, roh</cbc:Name><cac:SellersItemIdentification><cbc:ID>24780-99</cbc:ID></cac:SellersItemIdentification><cac:ClassifiedTaxCategory><cbc:ID>S</cbc:ID><cbc:Percent>19.00</cbc:Percent><cac:TaxScheme><cbc:ID>VAT</cbc:ID></cac:TaxScheme></cac:ClassifiedTaxCategory></cac:Item>
+    <cac:Price><cbc:PriceAmount currencyID="EUR">195.75</cbc:PriceAmount></cac:Price>
+  </cac:InvoiceLine>
+  <cac:InvoiceLine><cbc:ID>10</cbc:ID><cbc:InvoicedQuantity unitCode="H87">3</cbc:InvoicedQuantity>
+    <cbc:LineExtensionAmount currencyID="EUR">449.58</cbc:LineExtensionAmount>
+    <cac:OrderLineReference><cbc:LineID>100</cbc:LineID></cac:OrderLineReference>
+    <cac:Item><cbc:Name>Pumpengehäuse VT-K DN 50 EN-GJL-250, roh</cbc:Name><cac:SellersItemIdentification><cbc:ID>N28808-70</cbc:ID></cac:SellersItemIdentification><cac:ClassifiedTaxCategory><cbc:ID>S</cbc:ID><cbc:Percent>19.00</cbc:Percent><cac:TaxScheme><cbc:ID>VAT</cbc:ID></cac:TaxScheme></cac:ClassifiedTaxCategory></cac:Item>
+    <cac:Price><cbc:PriceAmount currencyID="EUR">149.86</cbc:PriceAmount></cac:Price>
+  </cac:InvoiceLine>
+  <cac:InvoiceLine><cbc:ID>11</cbc:ID><cbc:InvoicedQuantity unitCode="H87">3</cbc:InvoicedQuantity>
+    <cbc:LineExtensionAmount currencyID="EUR">618.15</cbc:LineExtensionAmount>
+    <cac:OrderLineReference><cbc:LineID>110</cbc:LineID></cac:OrderLineReference>
+    <cac:Item><cbc:Name>Pumpengehäuse VT-K DN 80 EN-GJL-250, roh</cbc:Name><cac:SellersItemIdentification><cbc:ID>A99737-42</cbc:ID></cac:SellersItemIdentification><cac:ClassifiedTaxCategory><cbc:ID>S</cbc:ID><cbc:Percent>19.00</cbc:Percent><cac:TaxScheme><cbc:ID>VAT</cbc:ID></cac:TaxScheme></cac:ClassifiedTaxCategory></cac:Item>
+    <cac:Price><cbc:PriceAmount currencyID="EUR">206.05</cbc:PriceAmount></cac:Price>
+  </cac:InvoiceLine>
+  <cac:InvoiceLine><cbc:ID>12</cbc:ID><cbc:InvoicedQuantity unitCode="H87">3</cbc:InvoicedQuantity>
+    <cbc:LineExtensionAmount currencyID="EUR">412.11</cbc:LineExtensionAmount>
+    <cac:OrderLineReference><cbc:LineID>120</cbc:LineID></cac:OrderLineReference>
+    <cac:Item><cbc:Name>Pumpengehäuse VT-S 65 (DN 40) EN-GJL-250, roh</cbc:Name><cac:SellersItemIdentification><cbc:ID>N79345-26</cbc:ID></cac:SellersItemIdentification><cac:ClassifiedTaxCategory><cbc:ID>S</cbc:ID><cbc:Percent>19.00</cbc:Percent><cac:TaxScheme><cbc:ID>VAT</cbc:ID></cac:TaxScheme></cac:ClassifiedTaxCategory></cac:Item>
+    <cac:Price><cbc:PriceAmount currencyID="EUR">137.37</cbc:PriceAmount></cac:Price>
+  </cac:InvoiceLine>
+  <cac:InvoiceLine><cbc:ID>13</cbc:ID><cbc:InvoicedQuantity unitCode="H87">6</cbc:InvoicedQuantity>
+    <cbc:LineExtensionAmount currencyID="EUR">936.60</cbc:LineExtensionAmount>
+    <cac:OrderLineReference><cbc:LineID>130</cbc:LineID></cac:OrderLineReference>
+    <cac:Item><cbc:Name>Pumpengehäuse VT-S 75 (DN 50) EN-GJL-250, roh</cbc:Name><cac:SellersItemIdentification><cbc:ID>N10744-12</cbc:ID></cac:SellersItemIdentification><cac:ClassifiedTaxCategory><cbc:ID>S</cbc:ID><cbc:Percent>19.00</cbc:Percent><cac:TaxScheme><cbc:ID>VAT</cbc:ID></cac:TaxScheme></cac:ClassifiedTaxCategory></cac:Item>
+    <cac:Price><cbc:PriceAmount currencyID="EUR">156.10</cbc:PriceAmount></cac:Price>
+  </cac:InvoiceLine>
+  <cac:InvoiceLine><cbc:ID>14</cbc:ID><cbc:InvoicedQuantity unitCode="H87">15</cbc:InvoicedQuantity>
+    <cbc:LineExtensionAmount currencyID="EUR">2809.80</cbc:LineExtensionAmount>
+    <cac:OrderLineReference><cbc:LineID>140</cbc:LineID></cac:OrderLineReference>
+    <cac:Item><cbc:Name>Pumpengehäuse VT-S 90 (DN 65) EN-GJL-250, roh</cbc:Name><cac:SellersItemIdentification><cbc:ID>N78985-66</cbc:ID></cac:SellersItemIdentification><cac:ClassifiedTaxCategory><cbc:ID>S</cbc:ID><cbc:Percent>19.00</cbc:Percent><cac:TaxScheme><cbc:ID>VAT</cbc:ID></cac:TaxScheme></cac:ClassifiedTaxCategory></cac:Item>
+    <cac:Price><cbc:PriceAmount currencyID="EUR">187.32</cbc:PriceAmount></cac:Price>
+  </cac:InvoiceLine>
+</Invoice>

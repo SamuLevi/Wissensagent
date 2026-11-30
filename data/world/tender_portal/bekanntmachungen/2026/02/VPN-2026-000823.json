@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2026-000823",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "29",
+ "publication_date": "2026-02-09",
+ "language": "DEU",
+ "related_notice": "VPN-2025-005997",
+ "buyer": {
+  "org_id": "ORG-M-099",
+  "name": "Stadt Eschburg",
+  "email": "marisa.neuschaefer@eschburg.example"
+ },
+ "procedure": {
+  "id": "8753854d-1baa-4950-cb82-9dbe58375b38",
+  "internal_id": "66.4-2025-0135",
+  "type": "neg-w-call",
+  "type_label": "Verhandlungsverfahren mit Teilnahmewettbewerb"
+ },
+ "contract": {
+  "title": "Fortschreibung des Generalentwässerungsplans Eschburg",
+  "main_cpv": {
+   "code": "71800000",
+   "label": "Beratung im Bereich Wasserversorgung und Abfallentsorgung"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2026-01-30",
+  "tenders_received": 4,
+  "winner": {
+   "org_id": "ORG-CC-05",
+   "name": "Ingenieurgesellschaft Nordwasser mbH",
+   "city": "Dörrode",
+   "sme": true
+  },
+  "contract_value": {
+   "amount": 348000,
+   "currency": "EUR"
+  }
+ }
+}

@@ -1,0 +1,113 @@
+{
+ "notice_id": "VPN-2024-000263",
+ "notice_uuid": "e22d07ad-d92a-4c1a-acf1-e3e096dd0001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "16",
+ "legal_basis": {
+  "code": "32014L0024",
+  "national": "VgV"
+ },
+ "publication_date": "2024-01-12",
+ "dispatch_date": "2024-01-10",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-U-111",
+  "name": "Stadtwerke Tiefeld GmbH",
+  "legal_type": "pub-undert",
+  "activity": "env",
+  "address": {
+   "street": "Brunnenweg 18a",
+   "postal_code": "95126",
+   "city": "Tiefeld",
+   "nuts": "DE24",
+   "country": "DEU"
+  },
+  "contact_point": "Einkauf",
+  "contact_name": "Alfredo Seidel",
+  "email": "a.seidel@stadtwerke-tiefeld.example",
+  "phone": "+49 8073 244132",
+  "url": "https://www.stadtwerke-tiefeld.example"
+ },
+ "procedure": {
+  "id": "e22d07ad-d92a-4c1a-acf1-e3e096ddafd2",
+  "internal_id": "2024/087-V",
+  "type": "open",
+  "type_label": "Offenes Verfahren",
+  "regime": "VgV",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Ausschreibung Nr. 2024-020 – LED-Beleuchtung Fußweg Süd Tiefeld",
+  "description": "Umrüstung von 25 Leuchten auf LED, Lieferzeit 2 Wochen, Montage innerhalb von 30 Tagen.",
+  "nature": "supplies",
+  "main_cpv": {
+   "code": "34928500",
+   "label": "Straßenbeleuchtungsausrüstung"
+  },
+  "additional_cpv": [],
+  "estimated_value": {
+   "amount": 239000,
+   "currency": "EUR"
+  },
+  "place_of_performance": {
+   "town": "Tiefeld",
+   "postal_code": "95126",
+   "nuts": "DE24",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": {
+    "amount": 239000,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 100
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Tiefeld",
+    "postal_code": "95126",
+    "nuts": "DE24",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false
+  }
+ ],
+ "deadlines": {
+  "receipt_tenders": "2024-02-15T10:00",
+  "questions": "2024-02-06",
+  "tender_validity_days": 45
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/e22d07ad-d92a-4c1a-acf1-e3e096ddafd2",
+  "languages": [
+   "DEU"
+  ],
+  "form": "elektronisch über die Vergabeplattform"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2024-000263",
+  "restricted": false
+ },
+ "review": {
+  "body": "Vergabekammer Südbayern, München"
+ }
+}

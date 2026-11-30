@@ -1,0 +1,45 @@
+Message-ID: <98940c87d5f04641.b-m-sup-00848@vosskamp-pumpen.example>
+Date: Fri, 02 Feb 2024 11:05:59 +0100
+From: Mirko Albers <mirko.albers@vosskamp-pumpen.example>
+To: Wartio Support <support@wartio.example>
+Subject: VOSS-Control 3 Display frozen =?utf-8?b?4oCT?= Pumpen nicht starten
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Sehr geehrtes Wartio Support Team,
+
+am Montag, 05.02.2024, um 08:43 Uhr ist bei unserem VOSS-Control 3 in der Anl=
+age 12b ein Display-Glaszustand aufgetreten. Das Ger=C3=A4t bleibt seitdem im=
+ Startzustand h=C3=A4ngen und die Pumpen 12b-P1, 12b-P2 sowie 12b-P3 reagiere=
+n nicht mehr auf Steuerbefehle.
+
+Ich habe die Standarddiagnose durchgegangen:
+```
+# 1. Ger=C3=A4t neu starten (Power-Cycle)
+# 2. Firmware-Check:  v3.2.1 =E2=80=93 aktuell
+# 3. Kommunikationslog:
+   [2024-02-05 08:15] INFO: Connection to pump 12b-P1 established.
+   [2024-02-05 08:16] WARN: Unexpected reset detected.
+   [2024-02-05 08:17] ERROR: Pump 12b-P1 does not acknowledge start command.
+   [2024-02-05 08:18] WARN: Pump 12b-P2 timeout.
+   [2024-02-05 08:19] ERROR: Pump 12b-P3 unreachable.
+```
+
+Da die Firmware aktuell ist und keine Fehlermeldung im Wartio-Dashboard ersch=
+eint, vermute ich ein Firmware-Level Problem oder ein Hardware-Fehler im VOSS=
+-Controller selbst.
+
+Bitte pr=C3=BCfen Sie, ob Wartio Connect irgendwelche Konfigurationsparameter=
+ =C3=BCberschreibt, die das Starten der Pumpen verhindern k=C3=B6nnten. Falls=
+ notwendig, bitte ich um Anweisungen f=C3=BCr einen Firmware-Reset oder einen=
+ Hardware-Check.
+
+Vielen Dank f=C3=BCr Ihre Unterst=C3=BCtzung.
+
+Mit freundlichen Gr=C3=BC=C3=9Fen,
+
+Mirko Albers
+Servicetechniker
+Vo=C3=9Fkamp Pumpenwerk GmbH & Co. KG
+Telefon +49 5246 9230-174

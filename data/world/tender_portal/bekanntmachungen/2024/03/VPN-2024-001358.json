@@ -1,0 +1,118 @@
+{
+ "notice_id": "VPN-2024-001358",
+ "notice_uuid": "aed797a4-d3bf-4298-8ec5-b83928800001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "16",
+ "legal_basis": {
+  "code": "32014L0024",
+  "national": "VgV"
+ },
+ "publication_date": "2024-03-19",
+ "dispatch_date": "2024-03-18",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-125",
+  "name": "Stadt Rahlholz",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Werkstraße 18",
+   "postal_code": "33600",
+   "city": "Rahlholz",
+   "nuts": "DEA4",
+   "country": "DEU"
+  },
+  "contact_point": "Bauamt, Sachgebiet Tiefbau",
+  "contact_name": "Jana Huhn",
+  "email": "jana.huhn@rahlholz.example",
+  "phone": "+49 7467 331447",
+  "url": "https://www.rahlholz.example"
+ },
+ "procedure": {
+  "id": "aed797a4-d3bf-4298-8ec5-b83928803fda",
+  "internal_id": "WV-2024-48",
+  "type": "open",
+  "type_label": "Offenes Verfahren",
+  "regime": "VgV",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Los 3 – Webseitenrelaunch – Kultur- und Freizeitportal Rahlholz",
+  "description": "Neugestaltung des Kultur- und Freizeitportals mit barrierefreiem Design, Veranstaltungskalender und API-Schnittstellen bis zum 2024.",
+  "nature": "services",
+  "main_cpv": {
+   "code": "72000000",
+   "label": "IT-Dienste"
+  },
+  "additional_cpv": [],
+  "estimated_value": {
+   "amount": 756000,
+   "currency": "EUR"
+  },
+  "place_of_performance": {
+   "town": "Rahlholz",
+   "postal_code": "33600",
+   "nuts": "DEA4",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": {
+    "amount": 756000,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 80
+    },
+    {
+     "type": "quality",
+     "name": "Qualität des Konzepts",
+     "weight": 20
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Rahlholz",
+    "postal_code": "33600",
+    "nuts": "DEA4",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false
+  }
+ ],
+ "deadlines": {
+  "receipt_tenders": "2024-04-25T10:00",
+  "questions": "2024-04-18",
+  "tender_validity_days": 60
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/aed797a4-d3bf-4298-8ec5-b83928803fda",
+  "languages": [
+   "DEU"
+  ],
+  "form": "elektronisch über die Vergabeplattform"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2024-001358",
+  "restricted": false
+ },
+ "review": {
+  "body": "Vergabekammer Westfalen, Münster"
+ }
+}

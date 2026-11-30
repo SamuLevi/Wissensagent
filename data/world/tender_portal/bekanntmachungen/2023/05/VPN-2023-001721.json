@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2023-001721",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "29",
+ "publication_date": "2023-05-19",
+ "language": "DEU",
+ "related_notice": "VPN-2023-000412",
+ "buyer": {
+  "org_id": "ORG-U-121",
+  "name": "Stadtwerke Dernborn GmbH",
+  "email": "marco.putz@stadtwerke-dernborn.example"
+ },
+ "procedure": {
+  "id": "b9065b27-fc53-4820-a339-a5316999e229",
+  "internal_id": "ZV23046",
+  "type": "neg-w-call",
+  "type_label": "Verhandlungsverfahren mit Teilnahmewettbewerb"
+ },
+ "contract": {
+  "title": "Sperrmüll-Abfuhr 2023-06 – Sonderaktion Dernborn Nord",
+  "main_cpv": {
+   "code": "90511000",
+   "label": "Abfuhr von Siedlungsabfällen"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2023-05-08",
+  "tenders_received": 8,
+  "winner": {
+   "org_id": "ORG-C_OPS-F-T033",
+   "name": "Rüter Entsorgung GmbH",
+   "city": "Dernborn",
+   "sme": true
+  },
+  "contract_value": {
+   "amount": 374000,
+   "currency": "EUR"
+  }
+ }
+}

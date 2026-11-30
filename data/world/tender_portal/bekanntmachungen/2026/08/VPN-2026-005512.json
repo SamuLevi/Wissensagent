@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2026-005512",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "29",
+ "publication_date": "2026-08-03",
+ "language": "DEU",
+ "related_notice": "VPN-2026-002259",
+ "buyer": {
+  "org_id": "ORG-U-148",
+  "name": "Stadtwerke Nieburg GmbH",
+  "email": "justina.tlustek@stadtwerke-nieburg.example"
+ },
+ "procedure": {
+  "id": "eae167d9-9329-4a26-be23-36bacddfcbf3",
+  "internal_id": "Az. 60-036/2026",
+  "type": "neg-w-call",
+  "type_label": "Verhandlungsverfahren mit Teilnahmewettbewerb"
+ },
+ "contract": {
+  "title": "HOAI 2026 – Los 1: Kita Neubau Nieburg – VN 2026-01",
+  "main_cpv": {
+   "code": "71221000",
+   "label": "Dienstleistungen von Architekturbüros für Gebäude"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2026-07-22",
+  "tenders_received": 12,
+  "winner": {
+   "org_id": "ORG-C_OPS-F-T1278",
+   "name": "Stuckenberg Architekten e.K.",
+   "city": "Nieburg",
+   "sme": true
+  },
+  "contract_value": {
+   "amount": 1080000,
+   "currency": "EUR"
+  }
+ }
+}

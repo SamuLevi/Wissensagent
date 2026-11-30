@@ -1,0 +1,114 @@
+{
+ "notice_id": "VPN-2026-006213",
+ "notice_uuid": "434f21c2-b79c-4fdf-b39d-f458722f0001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "UVgO"
+ },
+ "publication_date": "2026-08-31",
+ "dispatch_date": "2026-08-30",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-005",
+  "name": "Stadt Elsingen",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Industriestraße 20",
+   "postal_code": "31683",
+   "city": "Elsingen",
+   "nuts": "DE92",
+   "country": "DEU"
+  },
+  "contact_point": "Zentrale Vergabestelle",
+  "contact_name": "Berthold Patberg",
+  "email": "b.patberg@elsingen.example",
+  "phone": "+49 2995 951466",
+  "url": "https://www.elsingen.example"
+ },
+ "procedure": {
+  "id": "434f21c2-b79c-4fdf-b39d-f458722f863a",
+  "internal_id": "VgSt-2026-100",
+  "type": "oeff",
+  "type_label": "Öffentliche Ausschreibung",
+  "regime": "UVgO",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Sanitär- und Trinkwasserplanung – Grundschule Elsingen – VK-2026-06, Los 5",
+  "description": "Planung der Trinkwasser- und Abwasseranlagen, Ausführungszeitraum 2026/2026.",
+  "nature": "services",
+  "main_cpv": {
+   "code": "71321000",
+   "label": "Technische Planungsleistungen für maschinen- und elektrotechnische Gebäudeanlagen"
+  },
+  "additional_cpv": [],
+  "estimated_value": {
+   "amount": 195000,
+   "currency": "EUR"
+  },
+  "place_of_performance": {
+   "town": "Elsingen",
+   "postal_code": "31683",
+   "nuts": "DE92",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": {
+    "amount": 195000,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 100
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Elsingen",
+    "postal_code": "31683",
+    "nuts": "DE92",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false
+  }
+ ],
+ "deadlines": {
+  "receipt_tenders": "2026-09-14T11:00",
+  "questions": "2026-09-08",
+  "tender_validity_days": 60
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/434f21c2-b79c-4fdf-b39d-f458722f863a",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2026-006213",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ },
+ "additional_information": "Es gelten die vergaberechtlichen Vorschriften in der Fassung des Vergabebeschleunigungsgesetzes (in Kraft seit 01.07.2026). Zur Eignung sind zunächst Eigenerklärungen vorzulegen; Nachweise werden nur von dem Bieter angefordert, der für den Zuschlag vorgesehen ist."
+}

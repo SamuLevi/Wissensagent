@@ -1,0 +1,119 @@
+{
+ "notice_id": "VPN-2026-005232",
+ "notice_uuid": "5224f0dc-b70d-4cfb-c53c-47a733590001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "16",
+ "legal_basis": {
+  "code": "32014L0024",
+  "national": "VgV"
+ },
+ "publication_date": "2026-07-22",
+ "dispatch_date": "2026-07-21",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-U-002",
+  "name": "Stadtwerke Hollensiek GmbH",
+  "legal_type": "pub-undert",
+  "activity": "env",
+  "address": {
+   "street": "Im Gewerbepark 35",
+   "postal_code": "51578",
+   "city": "Hollensiek",
+   "nuts": "DEA2",
+   "country": "DEU"
+  },
+  "contact_point": "Einkauf",
+  "contact_name": "Pero Hethur",
+  "email": "p.hethur@stadtwerke-hollensiek.example",
+  "phone": "+49 5784 724661",
+  "url": "https://www.stadtwerke-hollensiek.example"
+ },
+ "procedure": {
+  "id": "5224f0dc-b70d-4cfb-c53c-47a73359aa8e",
+  "internal_id": "2026/028-V",
+  "type": "open",
+  "type_label": "Offenes Verfahren",
+  "regime": "VgV",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Ausschreibung 2026-08/Los H – Integrationskurs Berufsvorbereitung, Hollensiek",
+  "description": "Kombinierter Sprach- und Berufsorientierungskurs für 40 Teilnehmende, 10 Wochen, Beginn September 2026.",
+  "nature": "services",
+  "main_cpv": {
+   "code": "85312000",
+   "label": "Sozialfürsorgeleistungen"
+  },
+  "additional_cpv": [
+   {
+    "code": "80400000",
+    "label": "Erwachsenenbildung"
+   }
+  ],
+  "estimated_value": {
+   "amount": 268000,
+   "currency": "EUR"
+  },
+  "place_of_performance": {
+   "town": "Hollensiek",
+   "postal_code": "51578",
+   "nuts": "DEA2",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": {
+    "amount": 268000,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 100
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Hollensiek",
+    "postal_code": "51578",
+    "nuts": "DEA2",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false
+  }
+ ],
+ "deadlines": {
+  "receipt_tenders": "2026-09-02T12:00",
+  "questions": "2026-08-25",
+  "tender_validity_days": 60
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/5224f0dc-b70d-4cfb-c53c-47a73359aa8e",
+  "languages": [
+   "DEU"
+  ],
+  "form": "elektronisch über die Vergabeplattform"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2026-005232",
+  "restricted": false
+ },
+ "review": {
+  "body": "Vergabekammer Westfalen, Münster"
+ },
+ "additional_information": "Es gelten die vergaberechtlichen Vorschriften in der Fassung des Vergabebeschleunigungsgesetzes (in Kraft seit 01.07.2026). Zur Eignung sind zunächst Eigenerklärungen vorzulegen; Nachweise werden nur von dem Bieter angefordert, der für den Zuschlag vorgesehen ist."
+}

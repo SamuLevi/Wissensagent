@@ -1,0 +1,58 @@
+Message-ID: <570c67f80beacadc.c-kb-m-002748@lb-ingenieure.example>
+Date: Fri, 10 Mar 2023 19:55:00 +0100
+From: Matthias Tegeler <m.tegeler@lb-ingenieure.example>
+To: Carolina =?utf-8?q?H=C3=A4nel?= <c.haenel@lb-ingenieure.example>
+Subject: AW: Bielefeld: =?utf-8?q?Unterst=C3=BCtzung?= CAD gesucht
+In-Reply-To: <d40890d51d776b46.c-kb-m-002747@lb-ingenieure.example>
+References: <71d1356e2da43426.c-kb-m-002746@lb-ingenieure.example>
+ <d40890d51d776b46.c-kb-m-002747@lb-ingenieure.example>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hey Carolina,
+
+super, das klingt nach einem Plan. Sobald das Repo live ist, schick mir bitte=
+ den Link, dann kann ich das Skript direkt im CI-Pipeline-Job einbinden. Ich =
+habe bereits einen Jenkins-Job vorbereitet, der das Skript nach jedem Commit =
+ausf=C3=BChrt und das Ergebnis in unser Artefakt-Repository legt.
+
+```
+stage('CAD Clean') {
+    steps {
+        git url: 'git@repo:l+b/cad-cleanup.git'
+        sh 'python clean.py model.step cleaned_model.step'
+    }
+}
+```
+
+Falls du beim Testen auf Probleme st=C3=B6=C3=9Ft, melde dich einfach. Wir ha=
+lten den Zeitplan f=C3=BCr das n=C3=A4chste Review-Meeting am 15.03.2023 ein.
+
+Viele Gr=C3=BC=C3=9Fe
+Matthias
+
+-----Urspr=C3=BCngliche Nachricht-----
+Von: Carolina H=C3=A4nel <c.haenel@lb-ingenieure.example>
+Gesendet: 10.03.2023 19:57
+
+> Hi Matthias,
+>=20
+> danke f=C3=BCr die Info. Ich habe mir das Log-Snippet angesehen und die nic=
+ht-manifold Kanten lassen sich mit einem kleinen Python-Tool automatisch bere=
+inigen. Ich lege gleich ein Repository an und pushe ein erstes Skript dort hi=
+n. Hier ein kurzer Auszug aus dem Code-Block, den ich verwenden m=C3=B6chte:
+>=20
+> ```python
+> import cadquery as cq
+>=20
+> def clean_model(model):
+>     return model.fix().removeNonManifoldEdges()
+> ```
+>=20
+> Ich kann bis Ende der Woche das Skript fertigstellen und das Modell erneut =
+exportieren. Falls du noch weitere Details zum aktuellen Stand brauchst, lass=
+ es mich wissen.
+>=20
+> Beste Gr=C3=BC=C3=9Fe
+> Carolina

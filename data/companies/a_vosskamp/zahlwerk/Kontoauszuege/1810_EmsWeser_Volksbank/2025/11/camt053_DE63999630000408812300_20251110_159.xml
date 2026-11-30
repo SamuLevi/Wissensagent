@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Document xmlns="urn:iso:std:iso:20022:tech:xsd:camt.053.001.08" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+<BkToCstmrStmt>
+<GrpHdr><MsgId>999630002025111000159</MsgId><CreDtTm>2025-11-10T21:51:00+01:00</CreDtTm></GrpHdr>
+<Stmt><Id>202500159</Id><ElctrncSeqNb>159</ElctrncSeqNb><CreDtTm>2025-11-10T21:51:00+01:00</CreDtTm>
+<FrToDt><FrDtTm>2025-11-10T00:00:00+01:00</FrDtTm><ToDtTm>2025-11-10T23:59:59+01:00</ToDtTm></FrToDt>
+<Acct><Id><IBAN>DE63999630000408812300</IBAN></Id><Ccy>EUR</Ccy><Ownr><Nm>Voßkamp Pumpenwerk GmbH &amp; Co. KG</Nm></Ownr><Svcr><FinInstnId><BICFI>EWVBDE3MXXX</BICFI><Nm>Ems-Weser Volksbank eG</Nm></FinInstnId></Svcr></Acct>
+<Bal><Tp><CdOrPrtry><Cd>PRCD</Cd></CdOrPrtry></Tp><Amt Ccy="EUR">672554.03</Amt><CdtDbtInd>CRDT</CdtDbtInd><Dt><Dt>2025-11-09</Dt></Dt></Bal>
+<Bal><Tp><CdOrPrtry><Cd>CLBD</Cd></CdOrPrtry></Tp><Amt Ccy="EUR">255100.80</Amt><CdtDbtInd>CRDT</CdtDbtInd><Dt><Dt>2025-11-10</Dt></Dt></Bal>
+<TxsSummry><TtlNtries><NbOfNtries>3</NbOfNtries></TtlNtries></TxsSummry>
+<Ntry><Amt Ccy="EUR">4495.01</Amt><CdtDbtInd>CRDT</CdtDbtInd><Sts><Cd>BOOK</Cd></Sts><BookgDt><Dt>2025-11-10</Dt></BookgDt><ValDt><Dt>2025-11-10</Dt></ValDt><AcctSvcrRef>251110400001</AcctSvcrRef><BkTxCd><Domn><Cd>PMNT</Cd><Fmly><Cd>RCDT</Cd><SubFmlyCd>ESCT</SubFmlyCd></Fmly></Domn><Prtry><Cd>NTRF+166+00931</Cd><Issr>DK</Issr></Prtry></BkTxCd>
+<NtryDtls><TxDtls><Refs><EndToEndId>NOTPROVIDED</EndToEndId></Refs><Amt Ccy="EUR">4495.01</Amt><CdtDbtInd>CRDT</CdtDbtInd><RltdPties><Dbtr><Pty><Nm>GEMEINDEWERKE KALTSTEDT AOE</Nm></Pty></Dbtr><DbtrAcct><Id><IBAN>DE15999700004667321221</IBAN></Id></DbtrAcct></RltdPties><RltdAgts><DbtrAgt><FinInstnId><BICFI>IGBKDE7MXXX</BICFI></FinInstnId></DbtrAgt></RltdAgts><RmtInf><Ustrd>Rechnung RE25-15292</Ustrd></RmtInf></TxDtls></NtryDtls>
+<AddtlNtryInf>GUTSCHR. UEBERWEISUNG</AddtlNtryInf></Ntry>
+<Ntry><Amt Ccy="EUR">176433.10</Amt><CdtDbtInd>DBIT</CdtDbtInd><Sts><Cd>BOOK</Cd></Sts><BookgDt><Dt>2025-11-10</Dt></BookgDt><ValDt><Dt>2025-11-10</Dt></ValDt><AcctSvcrRef>251110400002</AcctSvcrRef><BkTxCd><Domn><Cd>PMNT</Cd><Fmly><Cd>ICDT</Cd><SubFmlyCd>ESCT</SubFmlyCd></Fmly></Domn><Prtry><Cd>NTRF+116+00931</Cd><Issr>DK</Issr></Prtry></BkTxCd>
+<NtryDtls><TxDtls><Refs><EndToEndId>NOTPROVIDED</EndToEndId></Refs><Amt Ccy="EUR">176433.10</Amt><CdtDbtInd>DBIT</CdtDbtInd><RltdPties><Cdtr><Pty><Nm>FINANZAMT GÜTERSLOH</Nm></Pty></Cdtr><CdtrAcct><Id><IBAN>DE47999400000000400350</IBAN></Id></CdtrAcct></RltdPties><RmtInf><Ustrd>STNR 347/5712/0448 UMSATZSTEUER 09/2025</Ustrd></RmtInf></TxDtls></NtryDtls>
+<AddtlNtryInf>SEPA-UEBERWEISUNG</AddtlNtryInf></Ntry>
+<Ntry><Amt Ccy="EUR">245515.14</Amt><CdtDbtInd>DBIT</CdtDbtInd><Sts><Cd>BOOK</Cd></Sts><BookgDt><Dt>2025-11-10</Dt></BookgDt><ValDt><Dt>2025-11-10</Dt></ValDt><AcctSvcrRef>251110400003</AcctSvcrRef><BkTxCd><Domn><Cd>PMNT</Cd><Fmly><Cd>ICDT</Cd><SubFmlyCd>ESCT</SubFmlyCd></Fmly></Domn><Prtry><Cd>NTRF+116+00931</Cd><Issr>DK</Issr></Prtry></BkTxCd>
+<NtryDtls><TxDtls><Refs><EndToEndId>NOTPROVIDED</EndToEndId></Refs><Amt Ccy="EUR">245515.14</Amt><CdtDbtInd>DBIT</CdtDbtInd><RltdPties><Cdtr><Pty><Nm>FINANZAMT GÜTERSLOH</Nm></Pty></Cdtr><CdtrAcct><Id><IBAN>DE47999400000000400350</IBAN></Id></CdtrAcct></RltdPties><RmtInf><Ustrd>STNR 347/5712/0448 LOHNSTEUER 10/2025</Ustrd></RmtInf></TxDtls></NtryDtls>
+<AddtlNtryInf>SEPA-UEBERWEISUNG</AddtlNtryInf></Ntry>
+</Stmt>
+</BkToCstmrStmt>
+</Document>

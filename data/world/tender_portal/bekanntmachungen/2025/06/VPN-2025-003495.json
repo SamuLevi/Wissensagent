@@ -1,0 +1,118 @@
+{
+ "notice_id": "VPN-2025-003495",
+ "notice_uuid": "f9a0876f-e0a6-4d59-8d2c-a0b51e2b0001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "16",
+ "legal_basis": {
+  "code": "32014L0024",
+  "national": "VgV"
+ },
+ "publication_date": "2025-06-25",
+ "dispatch_date": "2025-06-24",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-005",
+  "name": "Stadt Elsingen",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Industriestraße 20",
+   "postal_code": "31683",
+   "city": "Elsingen",
+   "nuts": "DE92",
+   "country": "DEU"
+  },
+  "contact_point": "Zentrale Vergabestelle",
+  "contact_name": "Berthold Patberg",
+  "email": "b.patberg@elsingen.example",
+  "phone": "+49 2995 951466",
+  "url": "https://www.elsingen.example"
+ },
+ "procedure": {
+  "id": "f9a0876f-e0a6-4d59-8d2c-a0b51e2bb8f6",
+  "internal_id": "VgSt-2025-196",
+  "type": "open",
+  "type_label": "Offenes Verfahren",
+  "regime": "VgV",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Los 6 – Spielplatzgeräte für die Seniorenresidenz Elsingen – Vergabenummer 2025/22",
+  "description": "Installation von 8 seniorengerechten Spielgeräten, Abschluss bis 15.09.2025.",
+  "nature": "supplies",
+  "main_cpv": {
+   "code": "37535200",
+   "label": "Spielplatzausrüstung"
+  },
+  "additional_cpv": [
+   {
+    "code": "37440000",
+    "label": "Fitnessgeräte"
+   }
+  ],
+  "estimated_value": {
+   "amount": 241000,
+   "currency": "EUR"
+  },
+  "place_of_performance": {
+   "town": "Elsingen",
+   "postal_code": "31683",
+   "nuts": "DE92",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": {
+    "amount": 241000,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 100
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Elsingen",
+    "postal_code": "31683",
+    "nuts": "DE92",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false
+  }
+ ],
+ "deadlines": {
+  "receipt_tenders": "2025-08-06T12:00",
+  "questions": "2025-07-28",
+  "tender_validity_days": 60
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/f9a0876f-e0a6-4d59-8d2c-a0b51e2bb8f6",
+  "languages": [
+   "DEU"
+  ],
+  "form": "elektronisch über die Vergabeplattform"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2025-003495",
+  "restricted": false
+ },
+ "review": {
+  "body": "Vergabekammer Niedersachsen, Lüneburg"
+ }
+}

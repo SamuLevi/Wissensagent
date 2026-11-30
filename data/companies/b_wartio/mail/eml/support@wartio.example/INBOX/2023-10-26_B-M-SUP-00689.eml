@@ -1,0 +1,32 @@
+Message-ID: <631cefd474a969e9.b-m-sup-00689@hellwig-gebaeudetechnik.example>
+Date: Thu, 26 Oct 2023 14:04:45 +0200
+From:
+ Hans-Hermann Liebelt <hans-hermann.liebelt@hellwig-gebaeudetechnik.example>
+To: Wartio Support <support@wartio.example>
+Subject: Fehler 401 bei API-Aufruf trotz =?utf-8?q?g=C3=BCltigem?= Token
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hallo Wartio-Support,
+
+wir beobachten bei der Anbindung unserer Systeme einen wiederkehrenden Fehler=
+. Die API liefert trotz korrektem Token die HTTP-Status 401.
+
+Umgebung:
+- Instanz: hellwig-gt
+- Version: Wartio 3.6
+- Fehlercode: 401 Unauthorized
+- Symptom: Token wird auf unserer Seite signiert und =C3=BCbermittelt, jedoch=
+ von der API abgewiesen.
+- Kontext: Kommunikation mit Wartio Connect Gateway.
+
+Bitte pr=C3=BCfen Sie die hinterlegten Berechtigungen f=C3=BCr den betroffene=
+n Client.
+
+Mit freundlichen Gr=C3=BC=C3=9Fen
+
+Hans-Hermann Liebelt
+Disponent
+Hellwig Geb=C3=A4udetechnik GmbH
+Telefon: +49 4023 887572

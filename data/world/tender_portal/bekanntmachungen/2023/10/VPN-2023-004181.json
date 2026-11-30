@@ -1,0 +1,112 @@
+{
+ "notice_id": "VPN-2023-004181",
+ "notice_uuid": "a22c86c5-7dc7-4b2a-85cf-68667c250001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "VOB/A"
+ },
+ "publication_date": "2023-10-26",
+ "dispatch_date": "2023-10-24",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-119",
+  "name": "Stadt Wendfurt",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Marktplatz 52",
+   "postal_code": "36452",
+   "city": "Wendfurt",
+   "nuts": "DE73",
+   "country": "DEU"
+  },
+  "contact_point": "Zentrale Vergabestelle",
+  "contact_name": "Leander Vollbrecht",
+  "email": "leander.vollbrecht@wendfurt.example",
+  "phone": "+49 3103 683386",
+  "url": "https://www.wendfurt.example"
+ },
+ "procedure": {
+  "id": "a22c86c5-7dc7-4b2a-85cf-68667c25348a",
+  "internal_id": "VgSt-2023-081",
+  "type": "oeff",
+  "type_label": "Öffentliche Ausschreibung",
+  "regime": "VOB/A",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Los 2 – Heizungsinstallation Schule Wendfurt – Vg-2023-23",
+  "description": "Installation einer Biomasseheizung, 350 kW, Fertigstellung bis 30.11.2023.",
+  "nature": "works",
+  "main_cpv": {
+   "code": "45330000",
+   "label": "Klempner- und Installationsarbeiten"
+  },
+  "additional_cpv": [
+   {
+    "code": "45331000",
+    "label": "Installation von Heizungs-, Lüftungs- und Klimaanlagen"
+   }
+  ],
+  "estimated_value": null,
+  "place_of_performance": {
+   "town": "Wendfurt",
+   "postal_code": "36452",
+   "nuts": "DE73",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": null,
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 100
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Wendfurt",
+    "postal_code": "36452",
+    "nuts": "DE73",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false
+  }
+ ],
+ "deadlines": {
+  "receipt_tenders": "2023-11-20T14:00",
+  "questions": "2023-11-10",
+  "tender_validity_days": 90
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/a22c86c5-7dc7-4b2a-85cf-68667c25348a",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2023-004181",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

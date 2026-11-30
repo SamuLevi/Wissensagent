@@ -1,0 +1,32 @@
+11:30 Arjun: Uh oh, the portal dashboards are spiking – RPS is 3× the norm, and we’re seeing asset names that look out of place.
+ 11:31 Henni: Check the logs from the beta tenant (site_id=1). It’s showing a bunch of “Asset: Laptop” lines that belong to another tenant.
+ 11:32 Kevin: Is the DB doing something weird? I see a lot of “SELECT * FROM assets” in the query logs.
+ 11:33 Arjun: The query count is up, but the latency is fine. No errors.
+ 11:34 Henni: Could be the new cache we added on 01-13. It’s keyed only by site_id.
+ 11:35 Kevin: But site_id=1 is unique per tenant, right? No overlap.
+ 11:36 Arjun: Wait, there are two tenants with site_id=1 in beta. They’re on different slugs.
+ 11:37 Henni: That explains the cross-tenant data leak. The cache key is wrong.
+ 11:38 Arjun: Got it. But why is this only happening now?
+ 11:39 Kevin: The traffic is low and bursty. Maybe it only hit a stale cache entry.
+ 11:40 Henni: Let’s clear the cache for the affected sites. redis-cli DEL portal:{slug}:site:1:assets.
+ 11:41 Arjun: Running it… it worked, but the RPS spike still persists.
+ 11:42 Kevin: I’ll kill the portal process and restart.
+ 11:43 Arjun: RPS is still high. The error logs show TenantMismatchError 1200 times.
+ 11:44 Henni: That’s the custom error we throw when the asset list contains foreign tenant IDs.
+ 11:45 Arjun: Maybe we should rollback the 01-13 deploy?
+ 11:46 Kevin: That might drop the cache entirely, but could cause downtime.
+ 11:47 Arjun: Let’s just patch the key: portal:{slug}:site:{id}:assets.
+ 11:48 Henni: I’ll push the fix. Deploy to staging first.
+ 11:49 Kevin: Deploying… commit cafebabe.
+ 11:50 Arjun: Staging looks good. RPS down to baseline.
+ 11:51 Henni: Time to roll out to production.
+ 11:52 Arjun: Rolling back the old cache key in prod now.
+ 11:53 Kevin: Done. Watching metrics… the spike is gone.
+ 11:54 Henni: Cross-tenant leak fixed.
+ 11:55 Arjun: Great. Any other symptoms?
+ 11:56 Henni: No.
+ 11:57 Mira (CTO): Quick question – why did we key on site_id only?
+ 11:58 Arjun: Oops, oversight during the 01-13 cache refactor.
+ 11:59 Jonas (CEO): Thanks for catching that. Make sure the next release is more rigorous.
+ 12:00 Henni: Will do. Also, the low traffic pattern is weird; we’ll add a TTL to the cache.
+ 12:01 Arjun: Done. All good.  Incident closed.

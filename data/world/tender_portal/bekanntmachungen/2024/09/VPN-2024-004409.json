@@ -1,0 +1,127 @@
+{
+ "notice_id": "VPN-2024-004409",
+ "notice_uuid": "42460a4a-ac83-45fa-92d5-8c04596c0001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "UVgO"
+ },
+ "publication_date": "2024-09-06",
+ "dispatch_date": "2024-09-05",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-040",
+  "name": "Stadt Müntborn",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Mühlenweg 28",
+   "postal_code": "04654",
+   "city": "Müntborn",
+   "nuts": "DED5",
+   "country": "DEU"
+  },
+  "contact_point": "Bauamt, Sachgebiet Tiefbau",
+  "contact_name": "Brian Trüb",
+  "email": "brian.trueb@muentborn.example",
+  "phone": "+49 5062 205715",
+  "url": "https://www.muentborn.example"
+ },
+ "procedure": {
+  "id": "42460a4a-ac83-45fa-92d5-8c04596c3fd0",
+  "internal_id": "Az. 60-044/2024",
+  "type": "beschr-tw",
+  "type_label": "Beschränkte Ausschreibung mit Teilnahmewettbewerb",
+  "regime": "UVgO",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Vergabe 2024/003 – Kommunaltraktor für Kommunalverwaltung Müntborn – Los 3",
+  "description": "Beschaffung eines kommunal einsetzbaren Traktors, inklusive Anbaugeräte, Lieferfrist bis zum 31.12.2024.",
+  "nature": "supplies",
+  "main_cpv": {
+   "code": "34144210",
+   "label": "Feuerwehrfahrzeuge"
+  },
+  "additional_cpv": [
+   {
+    "code": "34144710",
+    "label": "Radlader"
+   }
+  ],
+  "estimated_value": {
+   "amount": 185000,
+   "currency": "EUR"
+  },
+  "place_of_performance": {
+   "town": "Müntborn",
+   "postal_code": "04654",
+   "nuts": "DED5",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": {
+    "amount": 185000,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 50
+    },
+    {
+     "type": "quality",
+     "name": "Qualität des Konzepts",
+     "weight": 50
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Müntborn",
+    "postal_code": "04654",
+    "nuts": "DED5",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false,
+   "candidates": {
+    "min": 3,
+    "max": 5
+   }
+  }
+ ],
+ "deadlines": {
+  "receipt_requests": "2024-09-24T11:30",
+  "questions": "2024-09-18",
+  "tender_validity_days": 45
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/42460a4a-ac83-45fa-92d5-8c04596c3fd0",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2024-004409",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

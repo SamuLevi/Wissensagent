@@ -1,0 +1,28 @@
+Message-ID: <bc28f89127ae0230.c-kb-m-002949@lb-ingenieure.example>
+Date: Wed, 13 Dec 2023 14:04:00 +0100
+From: Hanns Boucsein <h.boucsein@lb-ingenieure.example>
+To: Oliver Winter <o.winter@lb-ingenieure.example>
+Subject: AW: Server Bielefeld langsam / VPN
+In-Reply-To: <85090a299d0763de.c-kb-m-002948@lb-ingenieure.example>
+References: <85090a299d0763de.c-kb-m-002948@lb-ingenieure.example>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hey Oliver,
+
+```log
+2023-12-11 09:14:23 INFO  VPN tunnel established (MTU=3D1500)
+2023-12-11 09:16:02 WARN  Packet loss detected: 12%
+2023-12-11 09:18:45 DEBUG MTU negotiation failed, fallback to 1400
+2023-12-11 09:20:10 INFO  New MTU set to 1400
+```
+
+Ich habe den MTU bereits auf 1400 Byte angepasst (siehe Log-Auszug). Die Late=
+nz sank auf 112 ms, aber die CPU-Last bleibt bei ~90 %. Eventuell gibt es ein=
+ Bottleneck bei der Disk-I/O (IOPS-Rate 150 vs. 300 Soll). K=C3=B6nntest du e=
+inen Disk-Benchmark (fio) starten und mir die Ergebnisse schicken? Au=C3=9Fer=
+dem, k=C3=B6nntest du pr=C3=BCfen, ob das VPN-Profil auf dem Client-Ende dies=
+elben Cipher-Suiten verwendet?
+
+Danke und Gru=C3=9F

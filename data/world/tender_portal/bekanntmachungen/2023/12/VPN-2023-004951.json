@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2023-004951",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "29",
+ "publication_date": "2023-12-18",
+ "language": "DEU",
+ "related_notice": "VPN-2023-003450",
+ "buyer": {
+  "org_id": "ORG-U-094",
+  "name": "Stadtwerke Holllage GmbH",
+  "email": "gotthard.hentschel@stadtwerke-holllage.example"
+ },
+ "procedure": {
+  "id": "c9d5106e-3db6-4bc8-b52c-ad972d2451cf",
+  "internal_id": "WV-2023-21",
+  "type": "open",
+  "type_label": "Offenes Verfahren"
+ },
+ "contract": {
+  "title": "Vergabe Nr. 2023-01 – Gebäudereinigung Rathaus Holllage – Los 1",
+  "main_cpv": {
+   "code": "90911200",
+   "label": "Gebäudereinigung"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2023-11-28",
+  "tenders_received": 6,
+  "winner": {
+   "org_id": "ORG-C_OPS-F-T264",
+   "name": "Wessels Gebäudeservice GmbH",
+   "city": "Holllage",
+   "sme": true
+  },
+  "contract_value": {
+   "amount": 827000,
+   "currency": "EUR"
+  }
+ }
+}

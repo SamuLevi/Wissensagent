@@ -1,0 +1,122 @@
+{
+ "notice_id": "VPN-2026-002542",
+ "notice_uuid": "abc9923e-1203-42f1-a132-61ca81690001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "16",
+ "legal_basis": {
+  "code": "32014L0024",
+  "national": "VgV"
+ },
+ "publication_date": "2026-04-14",
+ "dispatch_date": "2026-04-13",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-U-148",
+  "name": "Stadtwerke Nieburg GmbH",
+  "legal_type": "pub-undert",
+  "activity": "env",
+  "address": {
+   "street": "Brunnenweg 3",
+   "postal_code": "48135",
+   "city": "Nieburg",
+   "nuts": "DEA3",
+   "country": "DEU"
+  },
+  "contact_point": "Einkauf",
+  "contact_name": "Justina Tlustek",
+  "email": "justina.tlustek@stadtwerke-nieburg.example",
+  "phone": "+49 7530 377194",
+  "url": "https://www.stadtwerke-nieburg.example"
+ },
+ "procedure": {
+  "id": "abc9923e-1203-42f1-a132-61ca816903cc",
+  "internal_id": "Az. 60-030/2026",
+  "type": "neg-w-call",
+  "type_label": "Verhandlungsverfahren mit Teilnahmewettbewerb",
+  "regime": "VgV",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Vg. 2026-017 – Objektplanung Neubau Kita „Waldlicht“, Los 4, Nieburg",
+  "description": "Entwurfs- und Ausführungsplanung für ein energieeffizientes Kita-Gebäude mit 120 Plätzen. Bauzeit 22 Monate, Beginn voraussichtlich April 2026.",
+  "nature": "services",
+  "main_cpv": {
+   "code": "71221000",
+   "label": "Dienstleistungen von Architekturbüros für Gebäude"
+  },
+  "additional_cpv": [],
+  "estimated_value": {
+   "amount": 505000,
+   "currency": "EUR"
+  },
+  "place_of_performance": {
+   "town": "Nieburg",
+   "postal_code": "48135",
+   "nuts": "DEA3",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": {
+    "amount": 505000,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 70
+    },
+    {
+     "type": "quality",
+     "name": "Nachhaltigkeit",
+     "weight": 30
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Nieburg",
+    "postal_code": "48135",
+    "nuts": "DEA3",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false,
+   "candidates": {
+    "min": 3,
+    "max": 4
+   }
+  }
+ ],
+ "deadlines": {
+  "receipt_requests": "2026-05-18T11:00",
+  "questions": "2026-05-08",
+  "tender_validity_days": 60
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/abc9923e-1203-42f1-a132-61ca816903cc",
+  "languages": [
+   "DEU"
+  ],
+  "form": "elektronisch über die Vergabeplattform"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2026-002542",
+  "restricted": false
+ },
+ "review": {
+  "body": "Vergabekammer Westfalen, Münster"
+ }
+}

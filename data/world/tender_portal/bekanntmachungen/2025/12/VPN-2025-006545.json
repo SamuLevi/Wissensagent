@@ -1,0 +1,113 @@
+{
+ "notice_id": "VPN-2025-006545",
+ "notice_uuid": "ff31795d-5ccd-4cfa-9d4d-a3f416010001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "VOB/A"
+ },
+ "publication_date": "2025-12-03",
+ "dispatch_date": "2025-12-01",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-005",
+  "name": "Stadt Elsingen",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Industriestraße 20",
+   "postal_code": "31683",
+   "city": "Elsingen",
+   "nuts": "DE92",
+   "country": "DEU"
+  },
+  "contact_point": "Zentrale Vergabestelle",
+  "contact_name": "Berthold Patberg",
+  "email": "b.patberg@elsingen.example",
+  "phone": "+49 2995 951466",
+  "url": "https://www.elsingen.example"
+ },
+ "procedure": {
+  "id": "ff31795d-5ccd-4cfa-9d4d-a3f416019d17",
+  "internal_id": "VgSt-2025-177",
+  "type": "oeff",
+  "type_label": "Öffentliche Ausschreibung",
+  "regime": "VOB/A",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Gebäudetechnik-Bauleistungen – KITA Elsingen – Los 6 – Vg-2025-13",
+  "description": "Erneuerung der gesamten Sanitärinstallation, inkl. 80 Waschbecken, Ausführungszeitraum 01.10.–31.12.2025.",
+  "nature": "works",
+  "main_cpv": {
+   "code": "45330000",
+   "label": "Klempner- und Installationsarbeiten"
+  },
+  "additional_cpv": [],
+  "estimated_value": {
+   "amount": 1130000,
+   "currency": "EUR"
+  },
+  "place_of_performance": {
+   "town": "Elsingen",
+   "postal_code": "31683",
+   "nuts": "DE92",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": {
+    "amount": 1130000,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 100
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Elsingen",
+    "postal_code": "31683",
+    "nuts": "DE92",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false
+  }
+ ],
+ "deadlines": {
+  "receipt_tenders": "2025-12-29T12:30",
+  "questions": "2025-12-19",
+  "tender_validity_days": 30
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/ff31795d-5ccd-4cfa-9d4d-a3f416019d17",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2025-006545",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

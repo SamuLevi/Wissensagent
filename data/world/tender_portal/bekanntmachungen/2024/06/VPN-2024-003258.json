@@ -1,0 +1,118 @@
+{
+ "notice_id": "VPN-2024-003258",
+ "notice_uuid": "d6f9d070-931f-4576-af63-fee115bc0001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "16",
+ "legal_basis": {
+  "code": "32014L0024",
+  "national": "VgV"
+ },
+ "publication_date": "2024-06-28",
+ "dispatch_date": "2024-06-25",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-047",
+  "name": "Stadt Grevstedt",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Robert-Bosch-Straße 14",
+   "postal_code": "27404",
+   "city": "Grevstedt",
+   "nuts": "DE93",
+   "country": "DEU"
+  },
+  "contact_point": "Zentrale Vergabestelle",
+  "contact_name": "Bekir Tröst",
+  "email": "bekir.troest@grevstedt.example",
+  "phone": "+49 7155 17869",
+  "url": "https://www.grevstedt.example"
+ },
+ "procedure": {
+  "id": "d6f9d070-931f-4576-af63-fee115bcf269",
+  "internal_id": "V 138/2024",
+  "type": "open",
+  "type_label": "Offenes Verfahren",
+  "regime": "VgV",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Los 5 – Gebäudereinigung Stadtgymnasium Grevstedt – Vg-2024-13",
+  "description": "Unterhaltsreinigung von Klassenräumen, Fluren und Laboren des Stadtgymnasiums Grevstedt für das Schuljahr 2024/2025, 6-mal wöchentlich, 2.600 m².",
+  "nature": "services",
+  "main_cpv": {
+   "code": "90911200",
+   "label": "Gebäudereinigung"
+  },
+  "additional_cpv": [
+   {
+    "code": "90911300",
+    "label": "Fensterreinigung"
+   }
+  ],
+  "estimated_value": {
+   "amount": 271000,
+   "currency": "EUR"
+  },
+  "place_of_performance": {
+   "town": "Grevstedt",
+   "postal_code": "27404",
+   "nuts": "DE93",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": {
+    "amount": 271000,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 100
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Grevstedt",
+    "postal_code": "27404",
+    "nuts": "DE93",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false
+  }
+ ],
+ "deadlines": {
+  "receipt_tenders": "2024-08-12T14:30",
+  "questions": "2024-08-02",
+  "tender_validity_days": 60
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/d6f9d070-931f-4576-af63-fee115bcf269",
+  "languages": [
+   "DEU"
+  ],
+  "form": "elektronisch über die Vergabeplattform"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2024-003258",
+  "restricted": false
+ },
+ "review": {
+  "body": "Vergabekammer Niedersachsen, Lüneburg"
+ }
+}

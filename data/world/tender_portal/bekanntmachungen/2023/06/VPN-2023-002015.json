@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2023-002015",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "E4",
+ "publication_date": "2023-06-07",
+ "language": "DEU",
+ "related_notice": "VPN-2023-000724",
+ "buyer": {
+  "org_id": "ORG-M-107",
+  "name": "Gemeinde Brethagen",
+  "email": "i.margraf@brethagen.example"
+ },
+ "procedure": {
+  "id": "8670bd80-f816-47ff-f9f5-7da892c89148",
+  "internal_id": "VgSt-2023-008",
+  "type": "oeff",
+  "type_label": "Öffentliche Ausschreibung"
+ },
+ "contract": {
+  "title": "Ausschreibung 2023-09/003 – Ausbau Gemeindestraße \"Industriepark\" Los C – Brethagen",
+  "main_cpv": {
+   "code": "45233120",
+   "label": "Straßenbauarbeiten"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2023-05-16",
+  "tenders_received": 10,
+  "winner": {
+   "org_id": "ORG-C_OPS-F-T066",
+   "name": "Fricke Straßenbau e.K.",
+   "city": "Brethagen",
+   "sme": true
+  },
+  "contract_value": {
+   "amount": 857000,
+   "currency": "EUR"
+  }
+ }
+}

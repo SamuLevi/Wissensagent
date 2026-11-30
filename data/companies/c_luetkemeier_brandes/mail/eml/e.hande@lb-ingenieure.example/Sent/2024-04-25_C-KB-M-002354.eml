@@ -1,0 +1,50 @@
+Message-ID: <8dc73beb6fecaf8b.c-kb-m-002354@lb-ingenieure.example>
+Date: Thu, 25 Apr 2024 12:48:00 +0200
+From: Erdal Hande <e.hande@lb-ingenieure.example>
+To: Jan-Philipp =?utf-8?q?Kr=C3=B6ger?= <j.kroeger@lb-ingenieure.example>
+Subject: AW: =?utf-8?q?W=C3=A4rmeplanung_=E2=80=93?= Angebot oder nicht?
+In-Reply-To: <281b3bf6c6a4cd6b.c-kb-m-002353@lb-ingenieure.example>
+References: <281b3bf6c6a4cd6b.c-kb-m-002353@lb-ingenieure.example>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Jan-Philipp,
+
+nach Durchsicht der aktuellen Kennzahlen zur W=C3=A4rmeplanung (Zuschlagsquot=
+e =3D 12 %) empfehle ich folgende Vorgehensweise:
+
+1. **Kosten-Nutzen-Analyse** gem=C3=A4=C3=9F DIN 1338 durchf=C3=BChren.
+2. **Risikoabsch=C3=A4tzung** f=C3=BCr das Projekt WP-2024-07 (Deadline 15.05=
+.2024) dokumentieren.
+3. Bei Ergebnis < 0,5 =E2=82=AC / kWh Angebot zur=C3=BCckziehen, sonst Angebo=
+t erstellen.
+
+Bitte pr=C3=BCfe die Punkte und gib mir R=C3=BCckmeldung, damit wir das weite=
+re Vorgehen im System aktualisieren k=C3=B6nnen.
+
+Beste Gr=C3=BC=C3=9Fe, Erdal
+
+-----Urspr=C3=BCngliche Nachricht-----
+Von: Leonie Schwertfeger <l.schwertfeger@lb-ingenieure.example>
+Gesendet: 22.04.2024 17:07
+
+> Hi Jan-Philipp,
+>=20
+> ich habe gerade das Ticket #2024-04-22-01 im System erstellt. K=C3=B6nntest=
+ du bitte pr=C3=BCfen, ob wir basierend auf der aktuellen **Zuschlagsquote** =
+f=C3=BCr die W=C3=A4rmeplanung ein Angebot erstellen sollen? Die letzten Zahl=
+en zeigen, dass die Quote leider recht gering ist.
+>=20
+> ```json
+> {
+>   "zuschlagsquote": 0.12,
+>   "projektnummer": "WP-2024-07",
+>   "deadline": "2024-05-15"
+> }
+> ```
+>=20
+> Bitte gib mir ein kurzes Update, ob wir das Angebot weiterverfolgen oder da=
+s Projekt intern abstufen sollen. Danke!
+>=20
+> LG, Leonie

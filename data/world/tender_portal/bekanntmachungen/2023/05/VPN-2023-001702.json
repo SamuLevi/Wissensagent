@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2023-001702",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "E4",
+ "publication_date": "2023-05-17",
+ "language": "DEU",
+ "related_notice": "VPN-2023-000294",
+ "buyer": {
+  "org_id": "ORG-U-044",
+  "name": "Gemeindewerke Hammstedt AöR",
+  "email": "kordula.scholz@gemeindewerke-hammstedt-aoer.example"
+ },
+ "procedure": {
+  "id": "7ce4eb05-72ba-489a-99f7-3f443e9fb1b8",
+  "internal_id": "V 258/2023",
+  "type": "sekt-neg",
+  "type_label": "Verhandlungsverfahren mit Teilnahmewettbewerb (Sektorenauftraggeber, unterhalb EU-Schwellenwert)"
+ },
+ "contract": {
+  "title": "Verbindungsleitung DN 300 zwischen Wasserwerk Hammstedt und Hochbehälter Auf dem Esch",
+  "main_cpv": {
+   "code": "71322000",
+   "label": "Planung von Ingenieurbauwerken (Tiefbau)"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2023-04-23",
+  "tenders_received": 9,
+  "winner": {
+   "org_id": "ORG-CC-02",
+   "name": "Aquaplan Nord Ingenieure GmbH",
+   "city": "Dernlage",
+   "sme": true
+  },
+  "contract_value": {
+   "amount": 167000,
+   "currency": "EUR"
+  }
+ }
+}

@@ -1,0 +1,34 @@
+Message-ID: <87e84698ce6461d9.c-mw-001225@lb-ingenieure.example>
+Date: Wed, 22 Nov 2023 18:57:00 +0100
+From: Matthias Tegeler <m.tegeler@lb-ingenieure.example>
+To: Mandy Heinz <m.heinz@lb-ingenieure.example>
+Subject: Absprache Urlaubsvertretung =?utf-8?b?4oCT?= IT-Support
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hi Mandy,
+
+ich habe gerade das Ticket-Dashboard gepr=C3=BCft und sehe, dass dein Urlaub =
+vom 18.12. bis 01.01.2024 ansteht. Damit wir keine Service-L=C3=BCcken bekomm=
+en, sollten wir die Vertretung klar definieren.
+
+```yaml
+vertretung:
+  name:   Oliver Winter
+  role:   IT-Administrator
+  periode:
+    start: 2023-12-18
+    ende:  2024-01-01
+  tasks:
+    - ticket-routing
+    - server-monitoring
+    - backup-checks
+```
+
+Bitte pr=C3=BCfe, ob das f=C3=BCr dich passt, und gib mir ein kurzes OK oder =
+=C3=84nderungswunsch. Ich lege dann das entsprechende Change-Ticket an.
+
+LG
+Matthias Tegeler
+Niederlassungsleiter Bielefeld

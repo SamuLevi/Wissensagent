@@ -1,0 +1,127 @@
+{
+ "notice_id": "VPN-2023-001933",
+ "notice_uuid": "df40d3b3-ef4f-469f-e7ac-5ec55d110001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "UVgO"
+ },
+ "publication_date": "2023-05-31",
+ "dispatch_date": "2023-05-29",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-005",
+  "name": "Stadt Elsingen",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Industriestraße 20",
+   "postal_code": "31683",
+   "city": "Elsingen",
+   "nuts": "DE92",
+   "country": "DEU"
+  },
+  "contact_point": "Zentrale Vergabestelle",
+  "contact_name": "Berthold Patberg",
+  "email": "b.patberg@elsingen.example",
+  "phone": "+49 2995 951466",
+  "url": "https://www.elsingen.example"
+ },
+ "procedure": {
+  "id": "df40d3b3-ef4f-469f-e7ac-5ec55d118952",
+  "internal_id": "VgSt-2023-129",
+  "type": "oeff",
+  "type_label": "Öffentliche Ausschreibung",
+  "regime": "UVgO",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Schulverwaltung – Los 5 – 2023/201 – Schulring",
+  "description": "Erweiterung der Schulverwaltungssoftware um Modul für Prüfungsverwaltung und Ergebnisexport. Lizenz für 400 Schüler, Laufzeit 5 Jahre.",
+  "nature": "services",
+  "main_cpv": {
+   "code": "48000000",
+   "label": "Softwarepaket und Informationssysteme"
+  },
+  "additional_cpv": [
+   {
+    "code": "72268000",
+    "label": "Software-Lieferung"
+   },
+   {
+    "code": "48311000",
+    "label": "Dokumentenverwaltungssoftware"
+   }
+  ],
+  "estimated_value": {
+   "amount": 154000,
+   "currency": "EUR"
+  },
+  "place_of_performance": {
+   "town": "Elsingen",
+   "postal_code": "31683",
+   "nuts": "DE92",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": {
+    "amount": 154000,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 50
+    },
+    {
+     "type": "quality",
+     "name": "Lieferzeit und Service",
+     "weight": 50
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Elsingen",
+    "postal_code": "31683",
+    "nuts": "DE92",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false
+  }
+ ],
+ "deadlines": {
+  "receipt_tenders": "2023-06-26T12:00",
+  "questions": "2023-06-16",
+  "tender_validity_days": 60
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/df40d3b3-ef4f-469f-e7ac-5ec55d118952",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2023-001933",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

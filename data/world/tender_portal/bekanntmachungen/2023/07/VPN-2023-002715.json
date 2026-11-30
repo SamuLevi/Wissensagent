@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2023-002715",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "E4",
+ "publication_date": "2023-07-21",
+ "language": "DEU",
+ "related_notice": "VPN-2023-000685",
+ "buyer": {
+  "org_id": "ORG-U-134",
+  "name": "Stadtwerke Kaltrode GmbH",
+  "email": "ruben.wagenknecht@stadtwerke-kaltrode.example"
+ },
+ "procedure": {
+  "id": "d8132c8a-6ea5-4c7c-d529-a6a454defcea",
+  "internal_id": "WV-2023-236",
+  "type": "oeff",
+  "type_label": "Öffentliche Ausschreibung"
+ },
+ "contract": {
+  "title": "Ausschreibung 2024-12 – Schneeräumung Bahnhof Kaltrode",
+  "main_cpv": {
+   "code": "34927100",
+   "label": "Streusalz"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2023-06-26",
+  "tenders_received": 4,
+  "winner": {
+   "org_id": "ORG-C_OPS-F-T062",
+   "name": "Gerdes Handel und Service GmbH & Co. KG",
+   "city": "Kaltrode",
+   "sme": true
+  },
+  "contract_value": {
+   "amount": 18800,
+   "currency": "EUR"
+  }
+ }
+}

@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2023-001332",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "29",
+ "publication_date": "2023-04-20",
+ "language": "DEU",
+ "related_notice": "VPN-2023-000141",
+ "buyer": {
+  "org_id": "ORG-M-003",
+  "name": "Stadt Wendelstedt",
+  "email": "erica.kambs@wendelstedt.example"
+ },
+ "procedure": {
+  "id": "27b54a08-a5f5-40a9-86a4-2f3b52d84e8d",
+  "internal_id": "Az. 60-013/2023",
+  "type": "neg-w-call",
+  "type_label": "Verhandlungsverfahren mit Teilnahmewettbewerb"
+ },
+ "contract": {
+  "title": "Elektro-Grundlagenermittlung – Sporthalle Wendelstedt – Los 1 – VN-2023-19",
+  "main_cpv": {
+   "code": "71321000",
+   "label": "Technische Planungsleistungen für maschinen- und elektrotechnische Gebäudeanlagen"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2023-04-03",
+  "tenders_received": 12,
+  "winner": {
+   "org_id": "ORG-C_OPS-F-T009",
+   "name": "Ebeling Haustechnikplanung e.K.",
+   "city": "Wendelstedt",
+   "sme": true
+  },
+  "contract_value": {
+   "amount": 456000,
+   "currency": "EUR"
+  }
+ }
+}

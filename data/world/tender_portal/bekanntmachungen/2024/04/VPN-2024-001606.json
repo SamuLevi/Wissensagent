@@ -1,0 +1,117 @@
+{
+ "notice_id": "VPN-2024-001606",
+ "notice_uuid": "426aee01-2e77-4385-9e78-4663b87e0001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "UVgO"
+ },
+ "publication_date": "2024-04-02",
+ "dispatch_date": "2024-03-30",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-U-148",
+  "name": "Stadtwerke Nieburg GmbH",
+  "legal_type": "pub-undert",
+  "activity": "env",
+  "address": {
+   "street": "Brunnenweg 3",
+   "postal_code": "48135",
+   "city": "Nieburg",
+   "nuts": "DEA3",
+   "country": "DEU"
+  },
+  "contact_point": "Einkauf",
+  "contact_name": "Justina Tlustek",
+  "email": "justina.tlustek@stadtwerke-nieburg.example",
+  "phone": "+49 7530 377194",
+  "url": "https://www.stadtwerke-nieburg.example"
+ },
+ "procedure": {
+  "id": "426aee01-2e77-4385-9e78-4663b87e6fe8",
+  "internal_id": "Az. 60-050/2024",
+  "type": "oeff",
+  "type_label": "Öffentliche Ausschreibung",
+  "regime": "UVgO",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Los 5 – Rechenzentrumsbetrieb – Backup-Lösungen Nieburg",
+  "description": "Implementierung und Betrieb einer automatisierten Backup-Strategie für alle städtischen Server mit 7-Tage-Retention.",
+  "nature": "services",
+  "main_cpv": {
+   "code": "72000000",
+   "label": "IT-Dienste"
+  },
+  "additional_cpv": [
+   {
+    "code": "72611000",
+    "label": "Technische Computerunterstützung"
+   }
+  ],
+  "estimated_value": null,
+  "place_of_performance": {
+   "town": "Nieburg",
+   "postal_code": "48135",
+   "nuts": "DEA3",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": null,
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 70
+    },
+    {
+     "type": "quality",
+     "name": "Lieferzeit und Service",
+     "weight": 30
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Nieburg",
+    "postal_code": "48135",
+    "nuts": "DEA3",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false
+  }
+ ],
+ "deadlines": {
+  "receipt_tenders": "2024-04-29T10:00",
+  "questions": "2024-04-19",
+  "tender_validity_days": 90
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/426aee01-2e77-4385-9e78-4663b87e6fe8",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2024-001606",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

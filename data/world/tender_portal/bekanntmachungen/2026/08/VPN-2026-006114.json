@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2026-006114",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "29",
+ "publication_date": "2026-08-28",
+ "language": "DEU",
+ "related_notice": "VPN-2026-003543",
+ "buyer": {
+  "org_id": "ORG-U-044",
+  "name": "Gemeindewerke Hammstedt AöR",
+  "email": "kordula.scholz@gemeindewerke-hammstedt-aoer.example"
+ },
+ "procedure": {
+  "id": "2324f87f-7b7c-4131-c716-be83b08893a5",
+  "internal_id": "V 166/2026",
+  "type": "neg-w-call",
+  "type_label": "Verhandlungsverfahren mit Teilnahmewettbewerb"
+ },
+ "contract": {
+  "title": "HOAI 2026 – Erweiterung Rathaus Hammstedt – Los D, VN 2026-08",
+  "main_cpv": {
+   "code": "71221000",
+   "label": "Dienstleistungen von Architekturbüros für Gebäude"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2026-08-06",
+  "tenders_received": 2,
+  "winner": {
+   "org_id": "ORG-C_OPS-F-T1358",
+   "name": "Janssen Architekten KG",
+   "city": "Hammstedt",
+   "sme": true
+  },
+  "contract_value": {
+   "amount": 240000,
+   "currency": "EUR"
+  }
+ }
+}

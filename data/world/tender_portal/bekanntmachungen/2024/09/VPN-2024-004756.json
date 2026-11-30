@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2024-004756",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "29",
+ "publication_date": "2024-09-26",
+ "language": "DEU",
+ "related_notice": "VPN-2024-002616",
+ "buyer": {
+  "org_id": "ORG-V-128",
+  "name": "Trink- und Abwasserverband Korshof",
+  "email": "joerg-peter.geisler@trink--und-abwasserverband-korshof.example"
+ },
+ "procedure": {
+  "id": "3d861269-389a-4f5d-d9b2-cfd341b20cba",
+  "internal_id": "WV-2024-108",
+  "type": "neg-w-call",
+  "type_label": "Verhandlungsverfahren mit Teilnahmewettbewerb"
+ },
+ "contract": {
+  "title": "Ertüchtigung Wasserwerk Korshof – Objektplanung und Technische Ausrüstung",
+  "main_cpv": {
+   "code": "71322000",
+   "label": "Planung von Ingenieurbauwerken (Tiefbau)"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2024-09-16",
+  "tenders_received": 6,
+  "winner": {
+   "org_id": "ORG-CC-02",
+   "name": "Aquaplan Nord Ingenieure GmbH",
+   "city": "Dernlage",
+   "sme": true
+  },
+  "contract_value": {
+   "amount": 350000,
+   "currency": "EUR"
+  }
+ }
+}

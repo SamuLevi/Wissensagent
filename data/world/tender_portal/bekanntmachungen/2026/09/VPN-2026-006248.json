@@ -1,0 +1,119 @@
+{
+ "notice_id": "VPN-2026-006248",
+ "notice_uuid": "c3b34e40-282b-4192-9c61-5b67cbc20001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "VOB/A"
+ },
+ "publication_date": "2026-09-02",
+ "dispatch_date": "2026-08-30",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-071",
+  "name": "Stadt Grevheide",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Robert-Bosch-Straße 111",
+   "postal_code": "06463",
+   "city": "Grevheide",
+   "nuts": "DEE0",
+   "country": "DEU"
+  },
+  "contact_point": "Zentrale Vergabestelle",
+  "contact_name": "Leszek Linke",
+  "email": "leszek.linke@grevheide.example",
+  "phone": "+49 7264 117880",
+  "url": "https://www.grevheide.example"
+ },
+ "procedure": {
+  "id": "c3b34e40-282b-4192-9c61-5b67cbc2d9da",
+  "internal_id": "ZV26249",
+  "type": "oeff",
+  "type_label": "Öffentliche Ausschreibung",
+  "regime": "VOB/A",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Heizungs- und Trinkwasser-Installation, Grundschule Grevheide – Vg-2026-19/Los 3",
+  "description": "Installation von Heizkörpern in 15 Klassenräumen, Trinkwasserverteilung über 1 300 m, Ausführungszeitraum Q1/Q2 2026.",
+  "nature": "works",
+  "main_cpv": {
+   "code": "45330000",
+   "label": "Klempner- und Installationsarbeiten"
+  },
+  "additional_cpv": [
+   {
+    "code": "45332000",
+    "label": "Wasser- und Abwasserinstallationsarbeiten"
+   }
+  ],
+  "estimated_value": {
+   "amount": 465000,
+   "currency": "EUR"
+  },
+  "place_of_performance": {
+   "town": "Grevheide",
+   "postal_code": "06463",
+   "nuts": "DEE0",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": {
+    "amount": 465000,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 100
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Grevheide",
+    "postal_code": "06463",
+    "nuts": "DEE0",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false
+  }
+ ],
+ "deadlines": {
+  "receipt_tenders": "2026-09-24T10:00",
+  "questions": "2026-09-18",
+  "tender_validity_days": 30
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/c3b34e40-282b-4192-9c61-5b67cbc2d9da",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2026-006248",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ },
+ "additional_information": "Es gelten die vergaberechtlichen Vorschriften in der Fassung des Vergabebeschleunigungsgesetzes (in Kraft seit 01.07.2026). Zur Eignung sind zunächst Eigenerklärungen vorzulegen; Nachweise werden nur von dem Bieter angefordert, der für den Zuschlag vorgesehen ist."
+}

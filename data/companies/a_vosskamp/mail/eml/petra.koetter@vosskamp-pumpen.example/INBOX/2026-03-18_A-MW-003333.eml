@@ -1,0 +1,67 @@
+Message-ID: <81e5f80d1b2a56db.a-mw-003333@vosskamp-pumpen.example>
+Date: Wed, 18 Mar 2026 12:43:00 +0100
+From: Vincenzo Gude <vincenzo.gude@vosskamp-pumpen.example>
+To: Petra =?utf-8?q?K=C3=B6tter?= <petra.koetter@vosskamp-pumpen.example>
+Subject: AW: Drucker/Scanner-Ausfall im Rechnungswesen
+In-Reply-To: <3c210614333885f9.a-mw-003332@vosskamp-pumpen.example>
+References: <3c210614333885f9.a-mw-003332@vosskamp-pumpen.example>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+**Betreff:** Re: Drucker/Scanner streikt
+**Von:** Vincenzo Gude <vincenzo.gude@vosskamp-pumpen.example>
+**An:** Petra K=C3=B6tter <petra.koetter@vosskamp-pumpen.example>
+
+```
+[2026-03-18 09:30:12] INFO: Switch Port 12 reset =E2=80=93 Link wieder aktiv
+[2026-03-18 09:31:05] INFO: Treiber aktualisiert auf v5.2.1
+[2026-03-18 09:32:20] INFO: Ersatz-LaserJet installiert, Testdruck OK
+[2026-03-18 09:33:10] INFO: Scanner neu gestartet, kein Fehlercode mehr
+```
+
+Ger=C3=A4te funktionieren jetzt wieder. Danke.
+
+---
+Vincenzo Gude
+Versandsachbearbeiter
+Vo=C3=9Fkamp Pumpenwerk GmbH & Co. KG
+Am Pumpenwerk 1
+33415 Verl
+Telefon: +49 5246 9230-326
+E-Mail: vincenzo.gude@vosskamp-pumpen.example
+
+-----Urspr=C3=BCngliche Nachricht-----
+Von: Petra K=C3=B6tter
+Gesendet: 18.03.2026
+Betreff: Drucker/Scanner-Ausfall im Rechnungswesen
+
+**Betreff:** Drucker/Scanner streikt
+**Von:** Petra K=C3=B6tter <petra.koetter@vosskamp-pumpen.example>
+**An:** Vincenzo Gude <vincenzo.gude@vosskamp-pumpen.example>
+
+```
+[2026-03-18 09:12:03] INFO: Ger=C3=A4t ID 3421 (HP LaserJet 4250) -> Status: =
+Offline
+[2026-03-18 09:12:05] WARN: Scanner Model X2000 (SN 987654) -> Fehlercode 0xC=
+3 (Papierstau)
+[2026-03-18 09:12:07] ERROR: Netzwerkverbindung zu 192.168.10.45 fehlgeschlag=
+en
+```
+
+Bitte pr=C3=BCfe:
+- Netzwerk-Switch Port 12 (VLAN 10) =E2=80=93 ggf. Reset
+- Treiber-Version: muss =E2=89=A5 v5.2.1 (siehe Anhang `driver_spec.pdf`)
+- Ersatzger=C3=A4t: HP LaserJet 4250 (Serien-Nr. 123456) im Lager unter `\Lag=
+er\Drucker`
+
+R=C3=BCckmeldung bis 12:00 Uhr erw=C3=BCnscht.
+
+---
+Petra K=C3=B6tter
+Leiterin Rechnungswesen
+Vo=C3=9Fkamp Pumpenwerk GmbH & Co. KG
+Am Pumpenwerk 1
+33415 Verl
+Telefon: +49 5246 9230-112
+E-Mail: petra.koetter@vosskamp-pumpen.example

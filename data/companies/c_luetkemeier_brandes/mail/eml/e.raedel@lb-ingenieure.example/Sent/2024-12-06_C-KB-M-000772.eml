@@ -1,0 +1,90 @@
+Message-ID: <7cba74e9626ba1f4.c-kb-m-000772@lb-ingenieure.example>
+Date: Fri, 06 Dec 2024 08:42:00 +0100
+From: Elizabeth =?utf-8?q?R=C3=A4del?= <e.raedel@lb-ingenieure.example>
+To: Marie-Therese Nette <marie-therese.nette@stadtwerke-hagkamp.example>
+Subject: AW: Vorabzug Vorplanung =?utf-8?b?4oCTIFByb2pla3QgTEItMjPigJEw?=
+ =?utf-8?q?20?=
+In-Reply-To: <ca3e03e6ec825df9.c-kb-m-000771@stadtwerke-hagkamp.example>
+References: <ca3e03e6ec825df9.c-kb-m-000771@stadtwerke-hagkamp.example>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hallo Marie-Therese,
+
+ich habe den Vorabzug erstellt und im Anhang als Markdown-Dokument beigef=C3=
+=BCgt. Die wichtigsten Abschnitte sind nach den von dir genannten Punkten str=
+ukturiert:
+
+```markdown
+# Vorabzug Vorplanung =E2=80=93 LB-23-020
+
+## 1. Hydraulik
+- Berechnung nach DIN 1988-100
+- Spitzenverbrauch: 3 200 m=C2=B3/h @ 150 %
+- Druckverlust: 0,45 bar (Simulation v1.2)
+
+## 2. Materialien
+- Rohrtyp: PE-100-R
+- Druckklasse: PN16
+- Wandst=C3=A4rke: 2 mm (min.)
+
+## 3. Standortdaten
+- Schacht-A: X=3D123456, Y=3D654321
+- Pumpen-B: X=3D123460, Y=3D654320
+- Mindestabstand: 2,5 m
+
+## 4. Umwelt / Genehmigung
+- Nitrat-Grenzwert: 0,5 mg/l
+- Hinweis: Umwelt-Log (log_env_2024.txt) angeh=C3=A4ngt
+
+## 5. Zeitplan
+- Entwurfspr=C3=BCfung: 15.01.2025
+- Genehmigung: 28.02.2025
+```
+
+Im Log-File `log_env_2024.txt` findest du die vollst=C3=A4ndigen Ergebnisse d=
+er Nitrat- und BSB-Analyse. Bitte pr=C3=BCfe die Druckverlust-Simulation und =
+gib Bescheid, falls Anpassungen n=C3=B6tig sind.
+
+Falls du weitere Details brauchst, lass es mich wissen.
+
+Viele Gr=C3=BC=C3=9Fe
+Elizabeth R=C3=A4del
+
+--=20
+Elizabeth R=C3=A4del
+Bauingenieurin
+L=C3=BCtkemeier + Brandes Ingenieurgesellschaft mbH
+Am Sparrenhang 4, 33602 Bielefeld
+Tel. +49 511 338620-30
+e.raedel@lb-ingenieure.example
+www.lb-ingenieure.example
+
+-----Urspr=C3=BCngliche Nachricht-----
+Von: Marie-Therese Nette <marie-therese.nette@stadtwerke-hagkamp.example>
+Gesendet: 05.12.2024 09:46
+
+> Sehr geehrte Frau R=C3=A4del,
+>=20
+> im Rahmen des Projekts LB-23-020 (Wasserwerk Ert=C3=BCchtigung Hagkamp) bit=
+te ich Sie um einen Vorabzug der Vorplanung. Bitte ber=C3=BCcksichtigen Sie d=
+abei die folgenden Punkte:
+>=20
+> 1. **Hydraulische Berechnungen** =E2=80=93 Nach DIN 1988-100, Auslegung auf=
+ 150 % des Spitzenverbrauchs (ca. 3 200 m=C2=B3/h).
+> 2. **Materialwahl** =E2=80=93 PE-100-Rohre, Druckklasse PN16, mindestens 2 =
+mm Wandst=C3=A4rke.
+> 3. **Schacht- und Pumpenstandorte** =E2=80=93 Koordinaten laut Lageplan V-0=
+1, Abstand zu bestehenden Leitungen mindestens 2,5 m.
+> 4. **Umwelt- und Genehmigungsauflagen** =E2=80=93 Nach =C2=A7 5 Wasserhaush=
+altsgesetz, Einhaltung von 0,5 mg/l BSB-Grenzwert f=C3=BCr Nitrat.
+> 5. **Zeitplan** =E2=80=93 Vorl=C3=A4ufige Meilensteine: Entwurfspr=C3=BCfun=
+g bis 15.01.2025, Genehmigungsunterlagen bis 28.02.2025.
+>=20
+> Bitte senden Sie mir den Vorabzug bis zum 20.12.2024 zu. Sollten Unklarheit=
+en bestehen, geben Sie mir bitte R=C3=BCckmeldung zu den einzelnen Punkten, i=
+nsbesondere zu den zul=C3=A4ssigen Druckverlusten im Hauptleitungsnetz.
+>=20
+> Mit freundlichen Gr=C3=BC=C3=9Fen
+> Marie-Therese Nette

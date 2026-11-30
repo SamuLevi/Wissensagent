@@ -1,0 +1,122 @@
+{
+ "notice_id": "VPN-2023-000843",
+ "notice_uuid": "9b917cf4-1e7f-4689-bc39-61dfca700001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "UVgO"
+ },
+ "publication_date": "2023-03-17",
+ "dispatch_date": "2023-03-14",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-060",
+  "name": "Gemeinde Zellstedt",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Rathausplatz 114",
+   "postal_code": "80324",
+   "city": "Zellstedt",
+   "nuts": "DE21",
+   "country": "DEU"
+  },
+  "contact_point": "Zentrale Vergabestelle",
+  "contact_name": "Götz Koch II",
+  "email": "goetz.koch-ii@zellstedt.example",
+  "phone": "+49 5386 289327",
+  "url": "https://www.zellstedt.example"
+ },
+ "procedure": {
+  "id": "9b917cf4-1e7f-4689-bc39-61dfca70a245",
+  "internal_id": "ZV23016",
+  "type": "verh-tw",
+  "type_label": "Verhandlungsvergabe mit Teilnahmewettbewerb",
+  "regime": "UVgO",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Los 5 – Altlastenuntersuchung – Altstadtmarkt Zellstedt (Vg.-Nr. 2023-11)",
+  "description": "Untersuchung historischer Bodenbelastungen, Probenahme und Laboranalyse. Lieferzeit 01.10.–31.10.2023.",
+  "nature": "services",
+  "main_cpv": {
+   "code": "71351000",
+   "label": "Geologische Dienstleistungen"
+  },
+  "additional_cpv": [],
+  "estimated_value": {
+   "amount": 96400,
+   "currency": "EUR"
+  },
+  "place_of_performance": {
+   "town": "Zellstedt",
+   "postal_code": "80324",
+   "nuts": "DE21",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": {
+    "amount": 96400,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 80
+    },
+    {
+     "type": "quality",
+     "name": "Qualität des Konzepts",
+     "weight": 20
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Zellstedt",
+    "postal_code": "80324",
+    "nuts": "DE21",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false,
+   "candidates": {
+    "min": 3,
+    "max": 4
+   }
+  }
+ ],
+ "deadlines": {
+  "receipt_requests": "2023-03-30T10:30",
+  "questions": "2023-03-23",
+  "tender_validity_days": 45
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/9b917cf4-1e7f-4689-bc39-61dfca70a245",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2023-000843",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

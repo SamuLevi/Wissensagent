@@ -1,0 +1,114 @@
+{
+ "notice_id": "VPN-2026-005312",
+ "notice_uuid": "f6e12fb9-8e6a-4e1e-8e3c-3c85128f0001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "VOB/A"
+ },
+ "publication_date": "2026-07-24",
+ "dispatch_date": "2026-07-23",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-134",
+  "name": "Stadt Kaltrode",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Carl-Benz-Straße 8",
+   "postal_code": "50171",
+   "city": "Kaltrode",
+   "nuts": "DEA2",
+   "country": "DEU"
+  },
+  "contact_point": "Zentrale Vergabestelle",
+  "contact_name": "Angela Kitzmann",
+  "email": "angela.kitzmann@kaltrode.example",
+  "phone": "+49 2639 180454",
+  "url": "https://www.kaltrode.example"
+ },
+ "procedure": {
+  "id": "f6e12fb9-8e6a-4e1e-8e3c-3c85128f8296",
+  "internal_id": "Az. 60-145/2026",
+  "type": "oeff",
+  "type_label": "Öffentliche Ausschreibung",
+  "regime": "VOB/A",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Vergabe 2026/11 – Los 5: Hausanschlüsse Regenwasser Kaltrode",
+  "description": "Anschluss von 60 Haushalten an das Regenwasserkanalsystem, Ausführung von Mai bis Juli 2026.",
+  "nature": "works",
+  "main_cpv": {
+   "code": "45232410",
+   "label": "Kanalisationsarbeiten"
+  },
+  "additional_cpv": [],
+  "estimated_value": {
+   "amount": 2470000,
+   "currency": "EUR"
+  },
+  "place_of_performance": {
+   "town": "Kaltrode",
+   "postal_code": "50171",
+   "nuts": "DEA2",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": {
+    "amount": 2470000,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 100
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Kaltrode",
+    "postal_code": "50171",
+    "nuts": "DEA2",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false
+  }
+ ],
+ "deadlines": {
+  "receipt_tenders": "2026-08-18T12:00",
+  "questions": "2026-08-12",
+  "tender_validity_days": 90
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/f6e12fb9-8e6a-4e1e-8e3c-3c85128f8296",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2026-005312",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ },
+ "additional_information": "Es gelten die vergaberechtlichen Vorschriften in der Fassung des Vergabebeschleunigungsgesetzes (in Kraft seit 01.07.2026). Zur Eignung sind zunächst Eigenerklärungen vorzulegen; Nachweise werden nur von dem Bieter angefordert, der für den Zuschlag vorgesehen ist."
+}

@@ -1,0 +1,123 @@
+{
+ "notice_id": "VPN-2025-001184",
+ "notice_uuid": "7b56d91a-e8c6-4c62-8e9d-a20521ea0001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "UVgO"
+ },
+ "publication_date": "2025-03-04",
+ "dispatch_date": "2025-03-02",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-U-002",
+  "name": "Stadtwerke Hollensiek GmbH",
+  "legal_type": "pub-undert",
+  "activity": "env",
+  "address": {
+   "street": "Im Gewerbepark 35",
+   "postal_code": "51578",
+   "city": "Hollensiek",
+   "nuts": "DEA2",
+   "country": "DEU"
+  },
+  "contact_point": "Einkauf",
+  "contact_name": "Pero Hethur",
+  "email": "p.hethur@stadtwerke-hollensiek.example",
+  "phone": "+49 5784 724661",
+  "url": "https://www.stadtwerke-hollensiek.example"
+ },
+ "procedure": {
+  "id": "7b56d91a-e8c6-4c62-8e9d-a20521ea856a",
+  "internal_id": "2025/175-V",
+  "type": "oeff",
+  "type_label": "Öffentliche Ausschreibung",
+  "regime": "UVgO",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Vergabeverfahren 2025-01 – Fahrdienste – Mobilitätsservice – Hollensiek",
+  "description": "Bereitstellung eines Mobilitätsservices für Schüler mit Behinderung, 200 Einsätze im Schuljahr 2025.",
+  "nature": "services",
+  "main_cpv": {
+   "code": "60130000",
+   "label": "Sonderpersonenbeförderung im Straßenverkehr"
+  },
+  "additional_cpv": [
+   {
+    "code": "60112000",
+    "label": "Öffentlicher Verkehr (Straße)"
+   }
+  ],
+  "estimated_value": {
+   "amount": 217000,
+   "currency": "EUR"
+  },
+  "place_of_performance": {
+   "town": "Hollensiek",
+   "postal_code": "51578",
+   "nuts": "DEA2",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": {
+    "amount": 217000,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 50
+    },
+    {
+     "type": "quality",
+     "name": "Nachhaltigkeit",
+     "weight": 50
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Hollensiek",
+    "postal_code": "51578",
+    "nuts": "DEA2",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false
+  }
+ ],
+ "deadlines": {
+  "receipt_tenders": "2025-03-17T12:00",
+  "questions": "2025-03-11",
+  "tender_validity_days": 90
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/7b56d91a-e8c6-4c62-8e9d-a20521ea856a",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2025-001184",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

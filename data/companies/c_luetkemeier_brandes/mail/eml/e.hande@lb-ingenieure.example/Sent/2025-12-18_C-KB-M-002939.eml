@@ -1,0 +1,35 @@
+Message-ID: <6e2e828ac0afb45e.c-kb-m-002939@lb-ingenieure.example>
+Date: Thu, 18 Dec 2025 19:34:00 +0100
+From: Erdal Hande <e.hande@lb-ingenieure.example>
+To: Oliver Winter <o.winter@lb-ingenieure.example>
+Subject: AW: Server Bielefeld =?utf-8?b?4oCTIFBlcmZvcm1hbmNl4oCRRWluYnLDvGNo?=
+ =?utf-8?q?e_beim_VPN=E2=80=91Tunnel?=
+In-Reply-To: <3d547df866702db6.c-kb-m-002938@lb-ingenieure.example>
+References: <3d547df866702db6.c-kb-m-002938@lb-ingenieure.example>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hallo Oliver,
+
+die Messungen auf der Prozessleitanlage (PLC-Modul S7-1500, Firmware 4.2) zei=
+gen ebenfalls erh=C3=B6hte Latenzzeiten: 340 ms durchschnittlich, 12 % Paketv=
+erlust =C3=BCber den gleichen VPN-Tunnel. Die QoS-Policy im Layer-3-Switch (J=
+uniper EX4300) ist derzeit auf 50 % Priorit=C3=A4t f=C3=BCr Produktionsdaten =
+eingestellt (DSCP EF =3D 46). Zus=C3=A4tzlich laufen seit dem 07.12.2025 drei=
+ Remote-Diagnose-Sessions (SSH, TCP-Port 22) von externen Dienstleistern, die=
+ jeweils 5 Mbps beanspruchen.
+
+Empfohlene Ma=C3=9Fnahmen:
+1. Tempor=C3=A4re Reduktion der Remote-Sessions auf 1 Session bis zur Ursache=
+nkl=C3=A4rung.
+2. Anpassung der QoS-Klasse f=C3=BCr den VPN-Traffic auf DSCP AF41 =3D 34, um=
+ Priorit=C3=A4t zu erh=C3=B6hen.
+3. Pr=C3=BCfung des Switch-Stack-Logs auf Buffer-Overflow-Events (vgl. JunOS =
+v19.4R3).
+Bitte best=C3=A4tige, ob du die QoS-=C3=84nderungen umsetzen kannst, oder ob =
+wir gemeinsam einen Wartungs-Zeitfenster-Plan (z. B. 22.12.2025, 02:00-04:00 =
+UTC) festlegen sollen.
+
+Viele Gr=C3=BC=C3=9Fe
+Erdal

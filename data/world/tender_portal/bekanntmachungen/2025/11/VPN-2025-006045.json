@@ -1,0 +1,122 @@
+{
+ "notice_id": "VPN-2025-006045",
+ "notice_uuid": "25ac418d-9ae5-4f58-a6df-ffb997540001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "VOB/A"
+ },
+ "publication_date": "2025-11-11",
+ "dispatch_date": "2025-11-10",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-093",
+  "name": "Gemeinde Falkstadt",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Hauptstraße 69",
+   "postal_code": "65582",
+   "city": "Falkstadt",
+   "nuts": "DE71",
+   "country": "DEU"
+  },
+  "contact_point": "Bauamt, Sachgebiet Tiefbau",
+  "contact_name": "Irina Bloch",
+  "email": "i.bloch@falkstadt.example",
+  "phone": "+49 9440 555798",
+  "url": "https://www.falkstadt.example"
+ },
+ "procedure": {
+  "id": "25ac418d-9ae5-4f58-a6df-ffb99754e178",
+  "internal_id": "ZV25221",
+  "type": "beschr-tw",
+  "type_label": "Beschränkte Ausschreibung mit Teilnahmewettbewerb",
+  "regime": "VOB/A",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Ausschreibung 2025-08 – Nahwärme-Netz, Los 2, Lindenweg – Falkstadt",
+  "description": "Verlegung von 2 km PE-Rohrleitungen und Anschluss an Bestandsnetz in Falkstadt. Ausführung voraussichtlich Q2 2025.",
+  "nature": "works",
+  "main_cpv": {
+   "code": "45232140",
+   "label": "Bauarbeiten für Fernheizungen"
+  },
+  "additional_cpv": [
+   {
+    "code": "45331100",
+    "label": "Installation von Zentralheizungen"
+   }
+  ],
+  "estimated_value": {
+   "amount": 4430000,
+   "currency": "EUR"
+  },
+  "place_of_performance": {
+   "town": "Falkstadt",
+   "postal_code": "65582",
+   "nuts": "DE71",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": {
+    "amount": 4430000,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 100
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Falkstadt",
+    "postal_code": "65582",
+    "nuts": "DE71",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false,
+   "candidates": {
+    "min": 3,
+    "max": 5
+   }
+  }
+ ],
+ "deadlines": {
+  "receipt_requests": "2025-11-28T10:00",
+  "questions": "2025-11-19",
+  "tender_validity_days": 30
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/25ac418d-9ae5-4f58-a6df-ffb99754e178",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2025-006045",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

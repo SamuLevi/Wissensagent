@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2024-003386",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "29",
+ "publication_date": "2024-07-09",
+ "language": "DEU",
+ "related_notice": "VPN-2024-001100",
+ "buyer": {
+  "org_id": "ORG-M-056",
+  "name": "Gemeinde Lemfurt",
+  "email": "raimund.hahn@lemfurt.example"
+ },
+ "procedure": {
+  "id": "f3e5de1f-9207-4ecd-8620-5b5567e61082",
+  "internal_id": "WV-2024-190",
+  "type": "neg-w-call",
+  "type_label": "Verhandlungsverfahren mit Teilnahmewettbewerb"
+ },
+ "contract": {
+  "title": "Ausschreibung 2024-019 – Neubau Feuerwehrhaus West, Los 5, Lemfurt",
+  "main_cpv": {
+   "code": "71221000",
+   "label": "Dienstleistungen von Architekturbüros für Gebäude"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2024-06-15",
+  "tenders_received": 3,
+  "winner": {
+   "org_id": "ORG-C_OPS-F-T442",
+   "name": "Lüdeke Architekten KG",
+   "city": "Lemfurt",
+   "sme": true
+  },
+  "contract_value": {
+   "amount": 274000,
+   "currency": "EUR"
+  }
+ }
+}

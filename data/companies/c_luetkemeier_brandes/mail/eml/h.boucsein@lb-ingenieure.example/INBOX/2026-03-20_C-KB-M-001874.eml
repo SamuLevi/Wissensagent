@@ -1,0 +1,76 @@
+Message-ID:
+ <b9aba27daaf8ffd7.c-kb-m-001874@abwasserzweckverband-brethagen.example>
+Date: Fri, 20 Mar 2026 15:54:00 +0100
+From: Metin Weihmann <m.weihmann@abwasserzweckverband-brethagen.example>
+To: Hanns Boucsein <h.boucsein@lb-ingenieure.example>
+Subject: AW: =?utf-8?q?Ausf=C3=BChrungsplanung_=E2=80=93?= Planfreigabe
+In-Reply-To: <f747647d1865e8be.c-kb-m-001873@lb-ingenieure.example>
+References: <f747647d1865e8be.c-kb-m-001873@lb-ingenieure.example>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hallo Hanns,
+
+die Unterlagen wurden gepr=C3=BCft. Ergebnis:
+
+1. **01_Grundlagenermittlung.pdf** =E2=80=93 Vollst=C3=A4ndig, Norm EN 1992-1=
+-1 korrekt referenziert.
+2. **02_Entwurfszeichnungen.dwg** =E2=80=93 Layer-Bezeichnungen stimmen, jedo=
+ch muss die Tiefe der Rohrtrasse auf **5,80 m** angepasst werden (aktuell 5,6=
+0 m).
+3. **03_Berechnungen.xlsx** =E2=80=93 Hydraulik-Berechnung korrekt, Q =3D 0,4=
+5 m=C2=B3/s entspricht Vorgabe, jedoch ist der Sicherheitsfaktor i=3D1,5 auf =
+**1,4** zu reduzieren gem=C3=A4=C3=9F VDI-2052.
+4. **04_Logfile.txt** =E2=80=93 Warnung in Zeile 42 ("Missing datum for pipe =
+slope") muss behoben werden.
+
+Bitte aktualisiere die Zeichnung und die Berechnung, behebe die Log-Warnung u=
+nd reiche die =C3=BCberarbeitete Version bis **23.03.2026** ein. Nach Freigab=
+e k=C3=B6nnen wir mit der Ausf=C3=BChrungsphase starten.
+
+Beste Gr=C3=BC=C3=9Fe,
+Metin
+
+Metin Weihmann
+Betriebsleiter/in
+Abwasserzweckverband Brethagen
+Dieselstra=C3=9Fe 139, 44285 Brethagen
+Tel. +49 4491 700207
+m.weihmann@abwasserzweckverband-brethagen.example
+
+-----Urspr=C3=BCngliche Nachricht-----
+Von: Hanns Boucsein <h.boucsein@lb-ingenieure.example>
+Gesendet: 20.03.2026 09:36
+
+> Hallo Metin,
+>=20
+> ich habe die aktuelle Ausf=C3=BChrungsplanung f=C3=BCr das Projekt **LB-25-=
+025** (Bau=C3=BCberwachung Kanalbau Brethagen) fertiggestellt und in unser Gi=
+t-Repo gepusht. Bitte pr=C3=BCfe die folgenden Dateien:
+>=20
+> ```bash
+> git checkout main
+> git pull origin main
+> ls -R docs/LB-25-025/
+> ```
+>=20
+> - **01_Grundlagenermittlung.pdf** =E2=80=93 Grundlagen, Referenznorm EN 199=
+2-1-1
+> - **02_Entwurfszeichnungen.dwg** =E2=80=93 CAD-Dateien, Layer "TRUNK" und "=
+MANHOLE"
+> - **03_Berechnungen.xlsx** =E2=80=93 Hydraulik, Q =3D 0,45 m=C2=B3/s, i =3D=
+ 1,5
+> - **04_Logfile.txt** =E2=80=93 Ausf=C3=BChrungs-Log vom 18.03.2026, siehe A=
+nhang
+>=20
+> Die Log-Datei enth=C3=A4lt den Build-Status und eventuelle Warnungen (siehe=
+ Zeile 42). Bitte gib mir bis **24.03.2026** ein kurzes Feedback, ob die Plan=
+unterlagen freigegeben werden k=C3=B6nnen oder noch Anpassungen n=C3=B6tig si=
+nd.
+>=20
+> Falls du =C3=84nderungen im Code-Block brauchst, sag Bescheid =E2=80=93 ich=
+ kann das sofort committen.
+>=20
+> Viele Gr=C3=BC=C3=9Fe,
+> Hanns

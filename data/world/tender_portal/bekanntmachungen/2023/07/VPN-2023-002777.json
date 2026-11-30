@@ -1,0 +1,29 @@
+{
+ "notice_id": "VPN-2023-002777",
+ "notice_type": "corr",
+ "form_type": "change",
+ "notice_subtype": "E3",
+ "publication_date": "2023-07-25",
+ "language": "DEU",
+ "changed_notice": "VPN-2023-002607",
+ "buyer": {
+  "org_id": "ORG-U-080",
+  "name": "Stadtwerke Hollfurt GmbH",
+  "email": "hajo.schleich@stadtwerke-hollfurt.example"
+ },
+ "procedure": {
+  "id": "7523ee04-c42c-4e50-b883-959e56297d52",
+  "internal_id": "ZV23227"
+ },
+ "contract": {
+  "title": "Fortschreibung des Generalentwässerungsplans Hollfurt"
+ },
+ "change_reason": "Änderung der Eignungskriterien (Referenzen)",
+ "changes": [
+  {
+   "section": "lots.selection_criteria",
+   "old": "mindestens 2 Referenz(en), letzte 5 Jahre",
+   "new": "mindestens 1 Referenz(en), letzte 5 Jahre"
+  }
+ ]
+}

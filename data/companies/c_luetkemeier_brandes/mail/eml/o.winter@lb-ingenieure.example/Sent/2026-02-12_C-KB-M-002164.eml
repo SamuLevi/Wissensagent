@@ -1,0 +1,31 @@
+Message-ID: <eb6f9b9bc8a383a5.c-kb-m-002164@lb-ingenieure.example>
+Date: Thu, 12 Feb 2026 16:15:00 +0100
+From: Oliver Winter <o.winter@lb-ingenieure.example>
+To: Janette Davids <j.davids@lb-ingenieure.example>
+Subject: AW: Docuvault Suche findet nichts
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hallo Janette,
+
+Nach Analyse der Suchlogik:
+- Volltextsuche beschr=C3=A4nkt sich auf migrierte Dokumente (Status: MIGRATE=
+D).=20
+- Dokumente mit Status OLD bleiben im Archiv H:\.
+
+Datenbank-Index:=20
+  =E2=80=A2 Index: DOC_TEXT, Speicherplatz: 2,3 GB
+  =E2=80=A2 Reindexierung erforderlich bei =C3=84nderungen > 5 %
+
+Empfehlung:=20
+1. Reindexieren Sie migrierte Dokumente (Befehl: reindex_migrated()).
+2. Pr=C3=BCfen Sie, ob Suchanfrage korrekt auf MIGRATED-Status beschr=C3=A4nk=
+t ist.
+3. Falls weitere alte Memos gesucht werden, nutzen Sie H:\ oder erweitern Sie=
+ die Query.
+
+Lass mich wissen, ob das hilft.
+
+Gr=C3=BC=C3=9Fe,
+Oliver

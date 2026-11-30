@@ -1,0 +1,28 @@
+Message-ID: <6d5d993883cf5a9c.c-kb-m-002928@lb-ingenieure.example>
+Date: Mon, 16 Dec 2024 20:36:00 +0100
+From: Jobst Kruschwitz <j.kruschwitz@lb-ingenieure.example>
+To: Oliver Winter <o.winter@lb-ingenieure.example>
+Subject: AW: Server Bielefeld langsam / VPN
+In-Reply-To: <662fbc026509fd5d.c-kb-m-002927@lb-ingenieure.example>
+References: <662fbc026509fd5d.c-kb-m-002927@lb-ingenieure.example>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hallo Oliver,
+
+danke f=C3=BCr die detaillierten Messwerte. Die Abweichungen von den SLA-Gren=
+zen (Response-Time =E2=89=A40,5 s, Durchsatz =E2=89=A5100 Mbit/s) sind kritis=
+ch. Bitte f=C3=BChre sofort Schritt 1 und 2 aus und dokumentiere die Ergebnis=
+se in einem kurzen Report (max. 2 Seiten, inkl. Diagramme). Zus=C3=A4tzlich p=
+r=C3=BCfe, ob die Firmware des Switches (Modell Cisco 2960X, Version 15.2(6)E=
+) aktuell ist =E2=80=93 ein Update k=C3=B6nnte die VLAN-Konfiguration stabili=
+sieren.
+
+Falls nach den Ma=C3=9Fnahmen die Latenz weiterhin >100 ms betr=C3=A4gt, plan=
+en wir einen Austausch des VPN-Appliances (Modell FortiGate 60F) nach R=C3=BC=
+cksprache mit dem Vendor. Setze mir bitte eine Deadline von 48 h f=C3=BCr die=
+ ersten beiden Punkte.
+
+Viele Gr=C3=BC=C3=9Fe
+Jobst

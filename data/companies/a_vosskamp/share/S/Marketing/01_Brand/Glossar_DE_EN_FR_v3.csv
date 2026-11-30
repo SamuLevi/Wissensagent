@@ -1,0 +1,51 @@
+id;de;en;fr;verboten_de;verboten_en;verboten_fr;hinweis
+G01;Voßkamp;Voßkamp;Voßkamp;Vosskamp|Voskamp|Voßcamp|Vosskamp Pumpen;Vosskamp|Voskamp;Vosskamp|Voskamp;Firmenname immer mit ß, auch in EN/FR. 'vosskamp' nur in Domain und E-Mail-Adressen.
+G02;VOSS-Control 3;VOSS-Control 3;VOSS-Control 3;VOSS Control|Voss-Control|Voss Control|VOSSControl|VossControl;VOSS Control|Voss-Control|Voss Control|VOSSControl;VOSS Control|Voss-Control|Voss Control|VOSSControl;Produktname in Versalien mit Bindestrich. 'VC3' nur in Artikelnummern, nicht im Fließtext.
+G03;Wartio Connect;Wartio Connect;Wartio Connect;Wartio-Connect|WartioConnect|Wartio connect;Wartio-Connect|WartioConnect|Wartio connect;Wartio-Connect|WartioConnect|Wartio connect;"Partnerprodukt der Wartio GmbH; immer zwei Wörter, beide groß."
+G04;Abwasser-Tauchmotorpumpe;submersible sewage pump;pompe submersible pour eaux usées;Tauchpumpe|Schmutzwasserpumpe|Fäkalienpumpe;sump pump|dirty water pump|sewage sump pump;pompe vide-cave;VT-K, VT-F, VT-S. 'Schmutzwasserpumpe' bezeichnet Geräte ohne Fäkalieneignung und ist falsch.
+G05;Kanalrad;channel impeller;roue monocanal;Schaufelrad;vane wheel;roue à aubes;VT-K
+G06;Freistromrad;vortex impeller;roue vortex;Wirbelrad;free-flow impeller;roue libre;VT-F
+G07;Schneidwerk;cutting system;dilacérateur;Häcksler|Mahlwerk|Zerhacker;grinder|macerator|chopper;broyeur;VT-S. Voßkamp schneidet, mahlt nicht. Stammdaten-Bezeichnung 'Schneidrad'/'grinder' ist veraltet.
+G08;Normpumpe nach EN 733;end-suction pump to EN 733;pompe normalisée selon EN 733;Standardpumpe;standard pump;pompe standard;VN
+G09;vertikale mehrstufige Hochdruckpumpe;vertical multistage pump;pompe multicellulaire verticale;;vertical multi-stage booster pump;pompe multi-étages;VM
+G10;Druckerhöhungsanlage;booster set;surpresseur;Hauswasserwerk|Druckerhöher;booster pump;suppresseur;VDA. 'suppresseur' ist ein häufiger Schreibfehler.
+G11;Abwasserpumpstation;packaged sewage pumping station;station de pompage préfabriquée;Hebeanlage|Pumpwerk;lift station;pompe de relevage;VPS. 'Hebeanlage' ist Gebäudeentwässerung nach EN 12050 und falsch für VPS. FR auch 'poste de relevage préfabriqué' zulässig.
+G12;Pumpensteuerung;pump controller;coffret de commande;Steuergerät|Schaltkasten;control box;boîtier électrique;VOSS-Control
+G13;Gleitringdichtung;mechanical seal;garniture mécanique;Wellendichtring;shaft seal ring|lip seal;joint à lèvre;Stammdaten FR 'Mechanical seal' ist unübersetzt und falsch.
+G14;Laufrad;impeller;roue;;rotor;turbine;
+G15;Förderstrom;flow rate;débit;Durchflussmenge;capacity;volume;Einheit m³/h (VDS: l/h).
+G16;Förderhöhe;head;hauteur manométrique;Druckhöhe;lift;hauteur de refoulement;Einheit m.
+G17;Nennweite DN;nominal size DN;diamètre nominal DN;;;;Schreibweise 'DN 80' mit Leerzeichen.
+G18;Motorleistung P2;rated power P2;puissance nominale P2;PS;HP|hp;CV;Nur kW.
+G19;freier Kugeldurchgang;free passage;passage libre;;;;Einheit mm.
+G20;Niveausonde;level sensor;sonde de niveau;Pegelsonde;level probe;;
+G21;Schwimmerschalter;float switch;interrupteur à flotteur;;;;
+G22;Membran-Dosierpumpe;diaphragm dosing pump;pompe doseuse à membrane;Membranpumpe;membrane pump;;VDS-M
+G23;Chlordioxid-Anlage;chlorine dioxide system;installation de dioxyde de chlore;;;;VDS-CD
+G24;Dosierstation;dosing station;station de dosage;;;;VDS-ST
+G25;Mess- und Regelgerät;measuring and control unit;régulateur de mesure;;controller box;;VDS-REG
+G26;Messzelle;measuring cell;cellule de mesure;;sensor cell;;
+G27;Inbetriebnahme;commissioning;mise en service;;;;
+G28;Wartungsvertrag;maintenance contract;contrat de maintenance;;;;
+G29;wartungsarm;low-maintenance;à faible entretien;wartungsfrei;maintenance-free;sans entretien|sans maintenance;Siehe Claims-Regel CR-01.
+G30;Edelstahl;stainless steel;acier inoxydable;Nirosta|V2A|V4A;inox;;Werkstoffnummer angeben (1.4301, 1.4404, 1.4408).
+G31;Grauguss EN-GJL-250;grey cast iron EN-GJL-250;fonte grise EN-GJL-250;GG25;cast iron GG25;fonte GG25;Alte Bezeichnung GG25 nicht verwenden.
+G32;Frequenzumrichter;frequency converter;variateur de fréquence;Frequenzwandler;inverter drive;onduleur;
+G33;Kupplungsfuß;duckfoot bend;pied d'assise;;coupling foot;;
+G34;Rückschlagklappe;non-return valve;clapet anti-retour;Rückschlagventil;check valve;;British English.
+G35;Absperrschieber;gate valve;vanne à opercule;;;;
+G36;Hebekette;lifting chain;chaîne de levage;;;;
+G37;Ersatzteil;spare part;pièce de rechange;;;;
+G38;Druckentwässerung;pressure sewer system;assainissement sous pression;;;;
+G39;Membranbehälter;diaphragm pressure vessel;réservoir à membrane;Ausdehnungsgefäß;expansion tank;vase d'expansion;VDA
+G40;Spaltring;wear ring;bague d'usure;;;;
+G41;Lagersatz;bearing kit;kit de roulements;;;;Stammdaten FR 'Bearing kit' ist unübersetzt.
+G42;Dichtungssatz;gasket kit;jeu de joints;;;;
+G43;Welle;shaft;arbre;;;;
+G44;Motorkabel;motor cable;câble moteur;;;;
+G45;Tauchmotor;submersible motor;moteur immergé;;;;
+G46;Steuerplatine;controller board;carte de commande;;;;
+G47;Bedienteil;display unit;afficheur;;;;
+G48;Trinkwasser;drinking water;eau potable;;;;Siehe Claims-Regel CR-04.
+G49;Drehzahl;speed;vitesse de rotation;;;;Einheit DE '1/min', EN 'rpm', FR 'tr/min'. Nicht 'U/min'.
+G50;Schaltspiele pro Stunde;starts per hour;démarrages par heure;;;;

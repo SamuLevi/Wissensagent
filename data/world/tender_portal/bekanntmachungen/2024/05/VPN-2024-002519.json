@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2024-002519",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "E4",
+ "publication_date": "2024-05-23",
+ "language": "DEU",
+ "related_notice": "VPN-2024-000406",
+ "buyer": {
+  "org_id": "ORG-M-104",
+  "name": "Gemeinde Lemholz",
+  "email": "malte.metz@lemholz.example"
+ },
+ "procedure": {
+  "id": "d54f3e66-8331-4ba0-b145-ba43a002fec8",
+  "internal_id": "ZV24116",
+  "type": "verh-tw",
+  "type_label": "Verhandlungsvergabe mit Teilnahmewettbewerb"
+ },
+ "contract": {
+  "title": "Kommunale Wärmeplanung für die Gemeinde Lemholz",
+  "main_cpv": {
+   "code": "71314000",
+   "label": "Energie und zugehörige Leistungen"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2024-04-29",
+  "tenders_received": 5,
+  "winner": {
+   "org_id": "ORG-CC-08",
+   "name": "Wärmewende Kommunal GmbH",
+   "city": "Dallfeld",
+   "sme": false
+  },
+  "contract_value": {
+   "amount": 62700,
+   "currency": "EUR"
+  }
+ }
+}

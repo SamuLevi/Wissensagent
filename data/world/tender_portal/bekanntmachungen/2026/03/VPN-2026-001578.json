@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2026-001578",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "E4",
+ "publication_date": "2026-03-06",
+ "language": "DEU",
+ "related_notice": "VPN-2025-006707",
+ "buyer": {
+  "org_id": "ORG-M-096",
+  "name": "Gemeinde Gersloh",
+  "email": "wally.scheel@gersloh.example"
+ },
+ "procedure": {
+  "id": "321edf8f-ccaf-40ce-a57c-21f24c5a43d9",
+  "internal_id": "2025/010-V",
+  "type": "oeff",
+  "type_label": "Öffentliche Ausschreibung"
+ },
+ "contract": {
+  "title": "Ausschreibung 2025-04/012 – Ausbau Gemeindestraße \"Lindenweg\" Los D",
+  "main_cpv": {
+   "code": "45233120",
+   "label": "Straßenbauarbeiten"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2026-02-17",
+  "tenders_received": 10,
+  "winner": {
+   "org_id": "ORG-C_OPS-F-T1146",
+   "name": "Hagedorn Straßenbau e.K.",
+   "city": "Gersloh",
+   "sme": true
+  },
+  "contract_value": {
+   "amount": 1600000,
+   "currency": "EUR"
+  }
+ }
+}

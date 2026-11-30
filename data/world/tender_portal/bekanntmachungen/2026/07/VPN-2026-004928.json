@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2026-004928",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "E4",
+ "publication_date": "2026-07-09",
+ "language": "DEU",
+ "related_notice": "VPN-2026-002524",
+ "buyer": {
+  "org_id": "ORG-U-032",
+  "name": "Stadtwerke Brunhorst GmbH",
+  "email": "jasmina.scheibe@stadtwerke-brunhorst.example"
+ },
+ "procedure": {
+  "id": "93c5335f-c1cd-4e99-ea07-fae99315c309",
+  "internal_id": "ZV26206",
+  "type": "oeff",
+  "type_label": "Öffentliche Ausschreibung"
+ },
+ "contract": {
+  "title": "Vg-2026/299 – Ökostrom für kommunale Abnahmestellen, Objekt Rathaus Brunhorst",
+  "main_cpv": {
+   "code": "09310000",
+   "label": "Elektrizität"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2026-06-29",
+  "tenders_received": 5,
+  "winner": {
+   "org_id": "ORG-C_OPS-F-T1296",
+   "name": "Brinkmann Handel und Service GmbH",
+   "city": "Brunhorst",
+   "sme": true
+  },
+  "contract_value": {
+   "amount": 137000,
+   "currency": "EUR"
+  }
+ }
+}

@@ -1,0 +1,32 @@
+Message-ID: <dabf9ecf7b8e8d66.c-mw-001456@lb-ingenieure.example>
+Date: Tue, 11 Nov 2025 07:56:00 +0100
+From: Sven Oltrogge <s.oltrogge@lb-ingenieure.example>
+To: Sami Scholl <s.scholl@lb-ingenieure.example>
+Subject: DMS nach Go-live =?utf-8?b?4oCT?= Dubletten & fehlende Ordner
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hi Sami,
+
+```markdown
+## Problem
+- Dubletten im DMS nach Go-live
+- Ordner `_Migration_Rest` fehlt
+- Nutzer speichern noch auf `G:`
+```
+
+```log
+2025-11-11 09:15:32 INFO  DMS_Checker: Scan gestartet
+2025-11-11 09:16:10 WARN  DMS_Checker: Dublette gefunden -> ID 4521
+2025-11-11 09:17:05 ERROR DMS_Checker: Ordner `_Migration_Rest` nicht vorhand=
+en
+```
+
+Bitte pr=C3=BCfe die Synchronisation und gib mir R=C3=BCckmeldung, ob wir ein=
+ Skript zum Bereinigen der Dubletten einsetzen k=C3=B6nnen.
+
+Beste Gr=C3=BC=C3=9Fe
+Sven Oltrogge
+Projektingenieur
+L=C3=BCtkemeier + Brandes Ingenieurgesellschaft mbH

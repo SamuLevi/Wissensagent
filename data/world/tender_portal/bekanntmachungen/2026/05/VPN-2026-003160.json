@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2026-003160",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "E4",
+ "publication_date": "2026-05-07",
+ "language": "DEU",
+ "related_notice": "VPN-2026-000973",
+ "buyer": {
+  "org_id": "ORG-V-128",
+  "name": "Trink- und Abwasserverband Korshof",
+  "email": "joerg-peter.geisler@trink--und-abwasserverband-korshof.example"
+ },
+ "procedure": {
+  "id": "553d7725-7721-47b4-cb8e-3599d61d78ab",
+  "internal_id": "WV-2026-234",
+  "type": "beschr-tw",
+  "type_label": "Beschränkte Ausschreibung mit Teilnahmewettbewerb"
+ },
+ "contract": {
+  "title": "Kanalsanierungskonzept Korshof auf Basis der TV-Inspektion",
+  "main_cpv": {
+   "code": "71800000",
+   "label": "Beratung im Bereich Wasserversorgung und Abfallentsorgung"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2026-04-25",
+  "tenders_received": 9,
+  "winner": {
+   "org_id": "ORG-CC-03",
+   "name": "IWS Ingenieure Wasser Siedlung GmbH",
+   "city": "Vellhagen",
+   "sme": true
+  },
+  "contract_value": {
+   "amount": 92700,
+   "currency": "EUR"
+  }
+ }
+}

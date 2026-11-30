@@ -1,0 +1,118 @@
+{
+ "notice_id": "VPN-2023-003721",
+ "notice_uuid": "5e2c4256-42d2-4c25-ba55-f4c3ad110001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "UVgO"
+ },
+ "publication_date": "2023-09-27",
+ "dispatch_date": "2023-09-24",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-U-146",
+  "name": "Gemeindewerke Tieheide AöR",
+  "legal_type": "pub-undert",
+  "activity": "env",
+  "address": {
+   "street": "Am Wasserwerk 32b",
+   "postal_code": "54597",
+   "city": "Tieheide",
+   "nuts": "DEB2",
+   "country": "DEU"
+  },
+  "contact_point": "Einkauf",
+  "contact_name": "Walther Mende",
+  "email": "walther.mende@gemeindewerke-tieheide-aoer.example",
+  "phone": "+49 8134 56336",
+  "url": "https://www.gemeindewerke-tieheide-aoer.example"
+ },
+ "procedure": {
+  "id": "5e2c4256-42d2-4c25-ba55-f4c3ad11be01",
+  "internal_id": "2023/091-V",
+  "type": "oeff",
+  "type_label": "Öffentliche Ausschreibung",
+  "regime": "UVgO",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Los 3 – Tragwerksplanung Brücke über Bahntrasse, 2023/232 – Tieheide",
+  "description": "Entwurf, Bemessung und Ausführungsplanung einer Fachwerkbrücke in Tieheide. Fertigstellung bis Ende 2023.",
+  "nature": "services",
+  "main_cpv": {
+   "code": "71327000",
+   "label": "Tragwerksplanung"
+  },
+  "additional_cpv": [],
+  "estimated_value": {
+   "amount": 21800,
+   "currency": "EUR"
+  },
+  "place_of_performance": {
+   "town": "Tieheide",
+   "postal_code": "54597",
+   "nuts": "DEB2",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": {
+    "amount": 21800,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 70
+    },
+    {
+     "type": "quality",
+     "name": "Lieferzeit und Service",
+     "weight": 30
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Tieheide",
+    "postal_code": "54597",
+    "nuts": "DEB2",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false
+  }
+ ],
+ "deadlines": {
+  "receipt_tenders": "2023-10-13T14:00",
+  "questions": "2023-10-06",
+  "tender_validity_days": 90
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/5e2c4256-42d2-4c25-ba55-f4c3ad11be01",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2023-003721",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

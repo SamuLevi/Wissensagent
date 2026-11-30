@@ -1,0 +1,54 @@
+Message-ID: <cf346aac5a1c50f4.c-kb-m-002625@lb-ingenieure.example>
+Date: Tue, 09 Jul 2024 20:02:00 +0200
+From: Gunter Fischer <g.fischer@lb-ingenieure.example>
+To: Matthias Tegeler <m.tegeler@lb-ingenieure.example>
+Subject: AW: Telemetrie im Betriebskonzept (Wartio Connect)
+In-Reply-To: <14b126bf7f7a95fb.c-kb-m-002624@lb-ingenieure.example>
+References: <6d51998f0c7fbdb3.c-kb-m-002623@lb-ingenieure.example>
+ <14b126bf7f7a95fb.c-kb-m-002624@lb-ingenieure.example>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Sehr geehrter Herr Tegeler,
+
+vielen Dank f=C3=BCr die schnelle R=C3=BCckmeldung und die =C3=BCbersichtlich=
+e Aufstellung. Die genannten Sensoren und das Intervall von 30 Sekunden entsp=
+rechen unseren Anforderungen. Bitte erg=C3=A4nzen Sie noch das Monitoring von=
+ Netzwerk-Throughput, da dies f=C3=BCr die SLA-Kontrolle wichtig ist.
+
+Die vorhandenen 2 TB Speicher sind ausreichend f=C3=BCr die geplante Testphas=
+e. Sobald die Netzwerk-Erweiterung implementiert ist, k=C3=B6nnen wir die fin=
+alen Parameter freigeben.
+
+Ich freue mich auf Ihre Best=C3=A4tigung.
+
+Mit freundlichen Gr=C3=BC=C3=9Fen
+Gunter Fischer
+
+-----Urspr=C3=BCngliche Nachricht-----
+Von: Matthias Tegeler <m.tegeler@lb-ingenieure.example>
+Gesendet: 09.07.2024 20:18
+
+> Hallo Gunter,
+>=20
+> hier ein kurzer =C3=9Cberblick zur Telemetrie-Einbindung:
+>=20
+> ```json
+> {
+>   "sensors": ["cpu", "memory", "disk_io"],
+>   "interval": "30s",
+> }
+> ```
+>=20
+> - **Log-Level**: INFO f=C3=BCr regul=C3=A4re Messwerte, WARN bei Schwellen=
+=C3=BCberschreitung.
+> - **Alarmierung**: Cloud-Push bei CPU > 85 % =C3=BCber 5 Minuten.
+> - **Storage**: Aktuell haben wir 2 TB freien Platz auf dem Monitoring-Serve=
+r, das reicht f=C3=BCr die ersten 6 Monate.
+>=20
+> Bitte gib mir Bescheid, ob die vorgeschlagenen Parameter passen oder Anpass=
+ungen n=C3=B6tig sind.
+>=20
+> Beste Gr=C3=BC=C3=9Fe
+> Matthias

@@ -1,0 +1,24 @@
+Message-ID: <a6ae89cd746a18e8.c-mw-001230@lb-ingenieure.example>
+Date: Fri, 19 Jan 2024 09:36:00 +0100
+From: Oliver Winter <o.winter@lb-ingenieure.example>
+To: Mandy Heinz <m.heinz@lb-ingenieure.example>
+Subject: Team Kommunale =?utf-8?q?W=C3=A4rmeplanung_=E2=80=93?= IT-Setup
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hallo Mandy,
+
+Bitte beachte f=C3=BCr das neue Team folgende Vorgaben:
+- Server: WIN-2022 Standard (ISO/IEC 27001 konform)
+- Netzwerk: VLAN 240, 10 Gbps Uplink
+- Storage: 4 TB RAID-10, NTFS, Backup t=C3=A4glich 02:00 UTC
+- Zugriffsrechte: read/write f=C3=BCr GIS-Team, read-only f=C3=BCr Management
+- Software: ArcGIS Pro 3.2, PostgreSQL 15, QGIS 3.34 LTR
+
+Die Server-VM ist bereits angelegt (VM-ID 1123). Bitte erstelle die ben=C3=B6=
+tigten Benutzerkonten.
+
+Beste Gr=C3=BC=C3=9Fe,
+Oliver Winter
+IT-Administrator

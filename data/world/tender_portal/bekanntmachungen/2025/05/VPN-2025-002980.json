@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2025-002980",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "E4",
+ "publication_date": "2025-05-30",
+ "language": "DEU",
+ "related_notice": "VPN-2025-001127",
+ "buyer": {
+  "org_id": "ORG-M-140",
+  "name": "Gemeinde Fellmünde",
+  "email": "diethelm.heinz@fellmuende.example"
+ },
+ "procedure": {
+  "id": "048c3eae-c4d7-49ae-c743-50a46948a9cc",
+  "internal_id": "2025/096-V",
+  "type": "beschr-tw",
+  "type_label": "Beschränkte Ausschreibung mit Teilnahmewettbewerb"
+ },
+ "contract": {
+  "title": "Ausschreibung 2025-140 – Büromöbel für das Finanzamt Fellmünde",
+  "main_cpv": {
+   "code": "39160000",
+   "label": "Schulmöbel"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2025-05-05",
+  "tenders_received": 1,
+  "winner": {
+   "org_id": "ORG-C_OPS-F-T423",
+   "name": "Uhde Handel und Service GmbH",
+   "city": "Brethof",
+   "sme": true
+  },
+  "contract_value": {
+   "amount": 42000,
+   "currency": "EUR"
+  }
+ }
+}

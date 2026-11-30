@@ -1,0 +1,111 @@
+{
+ "notice_id": "VPN-2024-003705",
+ "notice_uuid": "ba35b1a5-8c66-40cf-8f20-223facf20001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "UVgO"
+ },
+ "publication_date": "2024-07-25",
+ "dispatch_date": "2024-07-24",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-U-146",
+  "name": "Gemeindewerke Tieheide AöR",
+  "legal_type": "pub-undert",
+  "activity": "env",
+  "address": {
+   "street": "Am Wasserwerk 32b",
+   "postal_code": "54597",
+   "city": "Tieheide",
+   "nuts": "DEB2",
+   "country": "DEU"
+  },
+  "contact_point": "Einkauf",
+  "contact_name": "Walther Mende",
+  "email": "walther.mende@gemeindewerke-tieheide-aoer.example",
+  "phone": "+49 8134 56336",
+  "url": "https://www.gemeindewerke-tieheide-aoer.example"
+ },
+ "procedure": {
+  "id": "ba35b1a5-8c66-40cf-8f20-223facf2912e",
+  "internal_id": "2024/133-V",
+  "type": "verh-tw",
+  "type_label": "Verhandlungsvergabe mit Teilnahmewettbewerb",
+  "regime": "UVgO",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "HOAI-Leistung 530 – Verkehrsgutachten für Neubaugebiet Tieheide",
+  "description": "Durchführung eines Verkehrsgutachtens zur Ermittlung der Verkehrsentwicklung im geplanten Neubaugebiet, Bericht bis spätestens 30.09.2024.",
+  "nature": "services",
+  "main_cpv": {
+   "code": "71311200",
+   "label": "Beratung im Verkehrswesen"
+  },
+  "additional_cpv": [],
+  "estimated_value": null,
+  "place_of_performance": {
+   "town": "Tieheide",
+   "postal_code": "54597",
+   "nuts": "DEB2",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": null,
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 100
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Tieheide",
+    "postal_code": "54597",
+    "nuts": "DEB2",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false,
+   "candidates": {
+    "min": 3,
+    "max": 3
+   }
+  }
+ ],
+ "deadlines": {
+  "receipt_requests": "2024-08-14T10:00",
+  "questions": "2024-08-08",
+  "tender_validity_days": 45
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/ba35b1a5-8c66-40cf-8f20-223facf2912e",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2024-003705",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

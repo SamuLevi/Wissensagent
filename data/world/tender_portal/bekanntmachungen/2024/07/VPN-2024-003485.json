@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2024-003485",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "E4",
+ "publication_date": "2024-07-15",
+ "language": "DEU",
+ "related_notice": "VPN-2024-001559",
+ "buyer": {
+  "org_id": "ORG-M-010",
+  "name": "Stadt Querborn",
+  "email": "friedemann.siering@querborn.example"
+ },
+ "procedure": {
+  "id": "c8c7bee8-2630-4164-8bdb-5e9802c2f08b",
+  "internal_id": "ZV24211",
+  "type": "verh-tw",
+  "type_label": "Verhandlungsvergabe mit Teilnahmewettbewerb"
+ },
+ "contract": {
+  "title": "Trinkwasserversorgungskonzept und Resilienzbetrachtung Querborn",
+  "main_cpv": {
+   "code": "71800000",
+   "label": "Beratung im Bereich Wasserversorgung und Abfallentsorgung"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2024-07-05",
+  "tenders_received": 9,
+  "winner": {
+   "org_id": "ORG-C_OPS-IB-T028",
+   "name": "Ingenieurbüro Gerdes",
+   "city": "Querborn",
+   "sme": true
+  },
+  "contract_value": {
+   "amount": 63300,
+   "currency": "EUR"
+  }
+ }
+}

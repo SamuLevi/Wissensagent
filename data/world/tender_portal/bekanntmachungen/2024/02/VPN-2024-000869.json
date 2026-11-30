@@ -1,0 +1,117 @@
+{
+ "notice_id": "VPN-2024-000869",
+ "notice_uuid": "d15a2d77-8c82-41b2-d587-3366a2b40001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "UVgO"
+ },
+ "publication_date": "2024-02-21",
+ "dispatch_date": "2024-02-18",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-073",
+  "name": "Gemeinde Zellrode",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Borsigstraße 28b",
+   "postal_code": "57645",
+   "city": "Zellrode",
+   "nuts": "DEA5",
+   "country": "DEU"
+  },
+  "contact_point": "Zentrale Vergabestelle",
+  "contact_name": "Mijo Meyer",
+  "email": "m.meyer@zellrode.example",
+  "phone": "+49 4377 443417",
+  "url": "https://www.zellrode.example"
+ },
+ "procedure": {
+  "id": "d15a2d77-8c82-41b2-d587-3366a2b4c918",
+  "internal_id": "V 66/2024",
+  "type": "oeff",
+  "type_label": "Öffentliche Ausschreibung",
+  "regime": "UVgO",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Vergabe-Nr. 2024-17 – Bürobedarf – Klebeband, Scheren und Locher, Zellrode",
+  "description": "Einmalige Beschaffung von 500 m Klebeband, 200 Scheren und 100 Lochern, Lieferung innerhalb von 21 Tagen.",
+  "nature": "supplies",
+  "main_cpv": {
+   "code": "30192000",
+   "label": "Büroartikel"
+  },
+  "additional_cpv": [
+   {
+    "code": "30197630",
+    "label": "Druckpapier"
+   }
+  ],
+  "estimated_value": null,
+  "place_of_performance": {
+   "town": "Zellrode",
+   "postal_code": "57645",
+   "nuts": "DEA5",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": null,
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 70
+    },
+    {
+     "type": "quality",
+     "name": "Lieferzeit und Service",
+     "weight": 30
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Zellrode",
+    "postal_code": "57645",
+    "nuts": "DEA5",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false
+  }
+ ],
+ "deadlines": {
+  "receipt_tenders": "2024-03-04T12:00",
+  "questions": "2024-02-23",
+  "tender_validity_days": 45
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/d15a2d77-8c82-41b2-d587-3366a2b4c918",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2024-000869",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CreditNote xmlns="urn:oasis:names:specification:ubl:schema:xsd:CreditNote-2" xmlns:cac="urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2" xmlns:cbc="urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2">
+  <cbc:CustomizationID>urn:cen.eu:en16931:2017#compliant#urn:xeinkauf.de:kosit:xrechnung_3.0</cbc:CustomizationID>
+  <cbc:ProfileID>urn:fdc:peppol.eu:2017:poacc:billing:01:1.0</cbc:ProfileID>
+  <cbc:ID>202500106</cbc:ID>
+  <cbc:IssueDate>2025-02-12</cbc:IssueDate>
+  <cbc:CreditNoteTypeCode>381</cbc:CreditNoteTypeCode>
+  <cbc:DocumentCurrencyCode>EUR</cbc:DocumentCurrencyCode>
+  <cbc:BuyerReference>VOSSKAMP-KREDITOREN</cbc:BuyerReference>
+  <cac:AccountingSupplierParty><cac:Party>
+    <cbc:EndpointID schemeID="EM">buchhaltung@energieversorgung-giess-ek.example</cbc:EndpointID>
+    <cac:PartyName><cbc:Name>Energieversorgung Gieß e.K.</cbc:Name></cac:PartyName>
+    <cac:PostalAddress><cbc:StreetName>Zum Klärwerk 137a</cbc:StreetName><cbc:CityName>Ilmburg</cbc:CityName><cbc:PostalZone>94028</cbc:PostalZone><cac:Country><cbc:IdentificationCode>DE</cbc:IdentificationCode></cac:Country></cac:PostalAddress>
+    <cac:PartyTaxScheme><cbc:CompanyID>DE252922301</cbc:CompanyID><cac:TaxScheme><cbc:ID>VAT</cbc:ID></cac:TaxScheme></cac:PartyTaxScheme>
+    <cac:PartyLegalEntity><cbc:RegistrationName>Energieversorgung Gieß e.K.</cbc:RegistrationName></cac:PartyLegalEntity>
+    <cac:Contact><cbc:Name>Telse Krebs</cbc:Name><cbc:Telephone>+49 3807 71340</cbc:Telephone><cbc:ElectronicMail>buchhaltung@energieversorgung-giess-ek.example</cbc:ElectronicMail></cac:Contact>
+  </cac:Party></cac:AccountingSupplierParty>
+  <cac:AccountingCustomerParty><cac:Party>
+    <cbc:EndpointID schemeID="EM">rechnungseingang@vosskamp-pumpen.example</cbc:EndpointID>
+    <cac:PostalAddress><cbc:StreetName>Am Pumpenwerk 1</cbc:StreetName><cbc:CityName>Verl</cbc:CityName><cbc:PostalZone>33415</cbc:PostalZone><cac:Country><cbc:IdentificationCode>DE</cbc:IdentificationCode></cac:Country></cac:PostalAddress>
+    <cac:PartyTaxScheme><cbc:CompanyID>DE812407735</cbc:CompanyID><cac:TaxScheme><cbc:ID>VAT</cbc:ID></cac:TaxScheme></cac:PartyTaxScheme>
+    <cac:PartyLegalEntity><cbc:RegistrationName>Voßkamp Pumpenwerk GmbH &amp; Co. KG</cbc:RegistrationName></cac:PartyLegalEntity>
+  </cac:Party></cac:AccountingCustomerParty>
+  <cac:Delivery><cbc:ActualDeliveryDate>2025-02-12</cbc:ActualDeliveryDate></cac:Delivery>
+  <cac:TaxTotal><cbc:TaxAmount currencyID="EUR">-7411.10</cbc:TaxAmount>
+    <cac:TaxSubtotal><cbc:TaxableAmount currencyID="EUR">-39005.80</cbc:TaxableAmount><cbc:TaxAmount currencyID="EUR">-7411.10</cbc:TaxAmount><cac:TaxCategory><cbc:ID>S</cbc:ID><cbc:Percent>19.00</cbc:Percent><cac:TaxScheme><cbc:ID>VAT</cbc:ID></cac:TaxScheme></cac:TaxCategory></cac:TaxSubtotal>
+  </cac:TaxTotal>
+  <cac:LegalMonetaryTotal><cbc:LineExtensionAmount currencyID="EUR">-39005.80</cbc:LineExtensionAmount><cbc:TaxExclusiveAmount currencyID="EUR">-39005.80</cbc:TaxExclusiveAmount><cbc:TaxInclusiveAmount currencyID="EUR">-46416.90</cbc:TaxInclusiveAmount><cbc:PayableAmount currencyID="EUR">-46416.90</cbc:PayableAmount></cac:LegalMonetaryTotal>
+  <cac:CreditNoteLine><cbc:ID>1</cbc:ID><cbc:CreditedQuantity unitCode="LS">1</cbc:CreditedQuantity>
+    <cbc:LineExtensionAmount currencyID="EUR">39005.80</cbc:LineExtensionAmount>
+    <cac:Item><cbc:Name>Jahresverbrauchsabrechnung 2024, Saldo nach Abschlägen</cbc:Name><cac:ClassifiedTaxCategory><cbc:ID>S</cbc:ID><cbc:Percent>19.00</cbc:Percent><cac:TaxScheme><cbc:ID>VAT</cbc:ID></cac:TaxScheme></cac:ClassifiedTaxCategory></cac:Item>
+    <cac:Price><cbc:PriceAmount currencyID="EUR">39005.80</cbc:PriceAmount></cac:Price>
+  </cac:CreditNoteLine>
+</CreditNote>

@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2026-006730",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "29",
+ "publication_date": "2026-09-21",
+ "language": "DEU",
+ "related_notice": "VPN-2026-004492",
+ "buyer": {
+  "org_id": "ORG-M-036",
+  "name": "Gemeinde Varnholz",
+  "email": "otmar.foerster@varnholz.example"
+ },
+ "procedure": {
+  "id": "ce50453f-f6ea-4183-9958-753580c75809",
+  "internal_id": "ZV26222",
+  "type": "neg-w-call",
+  "type_label": "Verhandlungsverfahren mit Teilnahmewettbewerb"
+ },
+ "contract": {
+  "title": "Neubau Schlammbehandlung / Faulung Kläranlage Varnholz – Ingenieurleistungen",
+  "main_cpv": {
+   "code": "71322000",
+   "label": "Planung von Ingenieurbauwerken (Tiefbau)"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2026-08-29",
+  "tenders_received": 9,
+  "winner": {
+   "org_id": "ORG-CC-03",
+   "name": "IWS Ingenieure Wasser Siedlung GmbH",
+   "city": "Vellhagen",
+   "sme": true
+  },
+  "contract_value": {
+   "amount": 754000,
+   "currency": "EUR"
+  }
+ }
+}

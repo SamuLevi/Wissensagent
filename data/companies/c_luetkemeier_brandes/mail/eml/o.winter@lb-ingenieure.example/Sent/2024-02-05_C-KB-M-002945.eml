@@ -1,0 +1,28 @@
+Message-ID: <fb5b67bbdef97d5c.c-kb-m-002945@lb-ingenieure.example>
+Date: Mon, 05 Feb 2024 15:04:00 +0100
+From: Oliver Winter <o.winter@lb-ingenieure.example>
+To: Jobst Kruschwitz <j.kruschwitz@lb-ingenieure.example>
+Subject: Server Bielefeld langsam / VPN
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hallo Jobst,
+
+ich habe in den letzten 48 h die Netzwerkperformance des Bielefelder Standort=
+s analysiert. Die wichtigsten Ergebnisse:
+
+- Durchsatz: 12 Mbit/s (Soll: =E2=89=A5100 Mbit/s, gem=C3=A4=C3=9F LAN-Standa=
+rd IEC 61850-5)
+- Latenz: 250 ms durchschnittlich, Peaks bis 620 ms bei VPN-Tunnel
+- Paketverlust: 3,2 % =C3=BCber den IPSec-Tunnel (IP-Version 4, AES-256)
+- CPU-Auslastung der VPN-Appliance: 85 % (Grenzwert 80 % laut Hersteller-Spec)
+
+Die langsame Daten=C3=BCbertragung l=C3=A4sst sich eindeutig auf den =C3=BCbe=
+rlasteten VPN-Endpoint zur=C3=BCckf=C3=BChren. Zus=C3=A4tzlich zeigt das Moni=
+toring, dass die QoS-Klassen f=C3=BCr kritische Anwendungen nicht korrekt zug=
+ewiesen sind. Bitte pr=C3=BCfe, ob wir die Tunnel-Parameter (MTU, Rekey-Inter=
+val) anpassen k=C3=B6nnen und ob ein Firmware-Update f=C3=BCr die Appliance v=
+erf=C3=BCgbar ist.
+
+Viele Gr=C3=BC=C3=9Fe

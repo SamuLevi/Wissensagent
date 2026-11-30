@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2026-004094",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "E4",
+ "publication_date": "2026-06-08",
+ "language": "DEU",
+ "related_notice": "VPN-2026-001378",
+ "buyer": {
+  "org_id": "ORG-M-005",
+  "name": "Stadt Elsingen",
+  "email": "b.patberg@elsingen.example"
+ },
+ "procedure": {
+  "id": "45a7bbb0-775b-43fc-c5fd-e66b79e9b35a",
+  "internal_id": "VgSt-2026-141",
+  "type": "oeff",
+  "type_label": "Öffentliche Ausschreibung"
+ },
+ "contract": {
+  "title": "Vergabe 2026-190 – Estrich Sporthalle Elsingen – Unterlagsboden",
+  "main_cpv": {
+   "code": "45210000",
+   "label": "Bauleistungen im Hochbau"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2026-05-25",
+  "tenders_received": 6,
+  "winner": {
+   "org_id": "ORG-C_OPS-F-T1237",
+   "name": "Lüdeke Bau e.K.",
+   "city": "Elsingen",
+   "sme": true
+  },
+  "contract_value": {
+   "amount": 66200,
+   "currency": "EUR"
+  }
+ }
+}

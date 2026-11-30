@@ -1,0 +1,123 @@
+{
+ "notice_id": "VPN-2024-005291",
+ "notice_uuid": "70d8829f-63ee-43fa-b238-94f379280001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "16",
+ "legal_basis": {
+  "code": "32014L0024",
+  "national": "VgV"
+ },
+ "publication_date": "2024-10-24",
+ "dispatch_date": "2024-10-23",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-U-148",
+  "name": "Stadtwerke Nieburg GmbH",
+  "legal_type": "pub-undert",
+  "activity": "env",
+  "address": {
+   "street": "Brunnenweg 3",
+   "postal_code": "48135",
+   "city": "Nieburg",
+   "nuts": "DEA3",
+   "country": "DEU"
+  },
+  "contact_point": "Einkauf",
+  "contact_name": "Justina Tlustek",
+  "email": "justina.tlustek@stadtwerke-nieburg.example",
+  "phone": "+49 7530 377194",
+  "url": "https://www.stadtwerke-nieburg.example"
+ },
+ "procedure": {
+  "id": "70d8829f-63ee-43fa-b238-94f3792853b0",
+  "internal_id": "Az. 60-178/2024",
+  "type": "open",
+  "type_label": "Offenes Verfahren",
+  "regime": "VgV",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Mäharbeiten – Sportplatz Nieburg – Vergabe 2024-02 – Los 3",
+  "description": "Mäh- und Trimmarbeiten auf 2,5 ha Sportfeld, wöchentliche Ausführung während der Spielzeiten von März bis Oktober 2024.",
+  "nature": "services",
+  "main_cpv": {
+   "code": "77310000",
+   "label": "Pflanz- und Pflegearbeiten an Grünflächen"
+  },
+  "additional_cpv": [
+   {
+    "code": "77211500",
+    "label": "Baumpflege"
+   }
+  ],
+  "estimated_value": {
+   "amount": 459000,
+   "currency": "EUR"
+  },
+  "place_of_performance": {
+   "town": "Nieburg",
+   "postal_code": "48135",
+   "nuts": "DEA3",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": {
+    "amount": 459000,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 80
+    },
+    {
+     "type": "quality",
+     "name": "Lieferzeit und Service",
+     "weight": 20
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Nieburg",
+    "postal_code": "48135",
+    "nuts": "DEA3",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false
+  }
+ ],
+ "deadlines": {
+  "receipt_tenders": "2024-11-28T12:00",
+  "questions": "2024-11-22",
+  "tender_validity_days": 45
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/70d8829f-63ee-43fa-b238-94f3792853b0",
+  "languages": [
+   "DEU"
+  ],
+  "form": "elektronisch über die Vergabeplattform"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2024-005291",
+  "restricted": false
+ },
+ "review": {
+  "body": "Vergabekammer Westfalen, Münster"
+ }
+}

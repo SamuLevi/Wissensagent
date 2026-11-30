@@ -1,0 +1,122 @@
+{
+ "notice_id": "VPN-2023-002691",
+ "notice_uuid": "126248d7-5af9-40b8-b177-f67de9ef0001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "UVgO"
+ },
+ "publication_date": "2023-07-19",
+ "dispatch_date": "2023-07-17",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-029",
+  "name": "Gemeinde Borrode",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Brunnenweg 51a",
+   "postal_code": "57629",
+   "city": "Borrode",
+   "nuts": "DEA5",
+   "country": "DEU"
+  },
+  "contact_point": "Zentrale Vergabestelle",
+  "contact_name": "Hella Bender",
+  "email": "h.bender@borrode.example",
+  "phone": "+49 3705 322847",
+  "url": "https://www.borrode.example"
+ },
+ "procedure": {
+  "id": "126248d7-5af9-40b8-b177-f67de9ef1820",
+  "internal_id": "ZV23023",
+  "type": "oeff",
+  "type_label": "Öffentliche Ausschreibung",
+  "regime": "UVgO",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Dichtheitsprüfung 2024/008 – Verwaltungsgebäude Borrode – Los D",
+  "description": "Prüfung der Rohrdichtheit gemäß DIN 1999, 12 Prüfstellen, Ergebnislieferung bis 30.04.2023.",
+  "nature": "services",
+  "main_cpv": {
+   "code": "90491000",
+   "label": "Inspektion von Abwasserkanälen"
+  },
+  "additional_cpv": [
+   {
+    "code": "90470000",
+    "label": "Reinigung von Abwasserkanälen"
+   },
+   {
+    "code": "90480000",
+    "label": "Betrieb von Abwasseranlagen"
+   }
+  ],
+  "estimated_value": {
+   "amount": 30300,
+   "currency": "EUR"
+  },
+  "place_of_performance": {
+   "town": "Borrode",
+   "postal_code": "57629",
+   "nuts": "DEA5",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": {
+    "amount": 30300,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 100
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Borrode",
+    "postal_code": "57629",
+    "nuts": "DEA5",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false
+  }
+ ],
+ "deadlines": {
+  "receipt_tenders": "2023-08-09T14:30",
+  "questions": "2023-08-03",
+  "tender_validity_days": 90
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/126248d7-5af9-40b8-b177-f67de9ef1820",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2023-002691",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

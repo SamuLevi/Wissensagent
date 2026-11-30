@@ -1,0 +1,42 @@
+Message-ID: <a91ad834b7cb4994.b-m-sup-02273@ring-maschinenbau.example>
+Date: Fri, 10 Jul 2026 18:14:16 +0200
+From: "Dr. Nicolas Gutknecht" <nicolas.gutknecht@ring-maschinenbau.example>
+To: Wartio Support <support@wartio.example>
+Subject: API returns 401 despite valid token
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+To: support@wartio.example
+Subject: API returns 401 despite valid token
+
+Hi Wartio Support,
+
+We are encountering a consistent 401 Unauthorized response from the API, even=
+ though the authentication token is valid.
+
+- Instance URL / tenant: https://ring-mb.app.wartio.example
+- Version: Wartio 5.4.1
+- Number affected: 5 users
+
+Steps to reproduce:
+1. Log in to the Wartio web app with a valid user account.
+2. Retrieve an authentication token via the login endpoint.
+3. Use the token to call the /assets endpoint.
+4. Receive HTTP 401 response.
+5. Repeat with a different user =E2=80=93 same result.
+
+Expected: The API should return a 200 OK with the requested asset data.
+Actual: The API returns 401 Unauthorized every time.
+
+A screenshot is attached.
+
+Thanks for looking into this ASAP.
+
+Best regards,
+Dr. Nicolas Gutknecht
+Servicetechniker
+Ring Maschinenbau GmbH
+Phone: +49 4555 327334
+
+(Anhang: Screenshot - siehe Mail)

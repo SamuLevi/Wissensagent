@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2024-006110",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "29",
+ "publication_date": "2024-12-10",
+ "language": "DEU",
+ "related_notice": "VPN-2024-003352",
+ "buyer": {
+  "org_id": "ORG-U-002",
+  "name": "Stadtwerke Hollensiek GmbH",
+  "email": "p.hethur@stadtwerke-hollensiek.example"
+ },
+ "procedure": {
+  "id": "2ede4bd0-fd85-4a36-adb1-010d139884ca",
+  "internal_id": "2024/054-V",
+  "type": "neg-w-call",
+  "type_label": "Verhandlungsverfahren mit Teilnahmewettbewerb"
+ },
+ "contract": {
+  "title": "Auftrag 2024-05 – Gebäudereinigung Stadtbibliothek Hollensiek – Los I",
+  "main_cpv": {
+   "code": "90911200",
+   "label": "Gebäudereinigung"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2024-12-02",
+  "tenders_received": 12,
+  "winner": {
+   "org_id": "ORG-C_OPS-F-T582",
+   "name": "Uhde Gebäudeservice KG",
+   "city": "Hollensiek",
+   "sme": true
+  },
+  "contract_value": {
+   "amount": 1010000,
+   "currency": "EUR"
+  }
+ }
+}

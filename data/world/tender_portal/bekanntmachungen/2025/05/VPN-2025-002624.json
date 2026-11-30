@@ -1,0 +1,123 @@
+{
+ "notice_id": "VPN-2025-002624",
+ "notice_uuid": "90ab24a9-3775-42d1-f448-3c1e877e0001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "16",
+ "legal_basis": {
+  "code": "32014L0024",
+  "national": "VgV"
+ },
+ "publication_date": "2025-05-14",
+ "dispatch_date": "2025-05-11",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-047",
+  "name": "Stadt Grevstedt",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Robert-Bosch-Straße 14",
+   "postal_code": "27404",
+   "city": "Grevstedt",
+   "nuts": "DE93",
+   "country": "DEU"
+  },
+  "contact_point": "Zentrale Vergabestelle",
+  "contact_name": "Bekir Tröst",
+  "email": "bekir.troest@grevstedt.example",
+  "phone": "+49 7155 17869",
+  "url": "https://www.grevstedt.example"
+ },
+ "procedure": {
+  "id": "90ab24a9-3775-42d1-f448-3c1e877edf8b",
+  "internal_id": "V 177/2025",
+  "type": "open",
+  "type_label": "Offenes Verfahren",
+  "regime": "VgV",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Ausschreibung 2025-03/06 – Busverkehre – Schnellverbindung – Grevstedt Flughafen",
+  "description": "Betrieb einer Schnellbusverbindung zwischen Flughafen und Schulcampus, 4 Fahrten täglich, Vertragsdauer 2 Jahre.",
+  "nature": "services",
+  "main_cpv": {
+   "code": "60130000",
+   "label": "Sonderpersonenbeförderung im Straßenverkehr"
+  },
+  "additional_cpv": [
+   {
+    "code": "60112000",
+    "label": "Öffentlicher Verkehr (Straße)"
+   }
+  ],
+  "estimated_value": {
+   "amount": 265000,
+   "currency": "EUR"
+  },
+  "place_of_performance": {
+   "town": "Grevstedt",
+   "postal_code": "27404",
+   "nuts": "DE93",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": {
+    "amount": 265000,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 50
+    },
+    {
+     "type": "quality",
+     "name": "Nachhaltigkeit",
+     "weight": 50
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Grevstedt",
+    "postal_code": "27404",
+    "nuts": "DE93",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false
+  }
+ ],
+ "deadlines": {
+  "receipt_tenders": "2025-06-16T10:30",
+  "questions": "2025-06-06",
+  "tender_validity_days": 60
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/90ab24a9-3775-42d1-f448-3c1e877edf8b",
+  "languages": [
+   "DEU"
+  ],
+  "form": "elektronisch über die Vergabeplattform"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2025-002624",
+  "restricted": false
+ },
+ "review": {
+  "body": "Vergabekammer Niedersachsen, Lüneburg"
+ }
+}

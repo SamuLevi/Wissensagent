@@ -1,0 +1,107 @@
+{
+ "notice_id": "VPN-2026-003868",
+ "notice_uuid": "8bbdfbaf-d157-441b-a035-501e02d90001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "UVgO"
+ },
+ "publication_date": "2026-06-01",
+ "dispatch_date": "2026-05-30",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-056",
+  "name": "Gemeinde Lemfurt",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Industriestraße 63",
+   "postal_code": "83071",
+   "city": "Lemfurt",
+   "nuts": "DE21",
+   "country": "DEU"
+  },
+  "contact_point": "Bauamt, Sachgebiet Tiefbau",
+  "contact_name": "Raimund Hahn",
+  "email": "raimund.hahn@lemfurt.example",
+  "phone": "+49 6436 957380",
+  "url": "https://www.lemfurt.example"
+ },
+ "procedure": {
+  "id": "8bbdfbaf-d157-441b-a035-501e02d9a18b",
+  "internal_id": "WV-2026-227",
+  "type": "oeff",
+  "type_label": "Öffentliche Ausschreibung",
+  "regime": "UVgO",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Mäharbeiten – Promenaden Lemfurt – Los 2 – Ausschreibung 2026-06",
+  "description": "Regelmäßige Mäh- und Randpflege entlang der Hauptpromenade, 6-malige Ausführung pro Jahr, Schnittgut umweltgerecht zu entsorgen.",
+  "nature": "services",
+  "main_cpv": {
+   "code": "77310000",
+   "label": "Pflanz- und Pflegearbeiten an Grünflächen"
+  },
+  "additional_cpv": [],
+  "estimated_value": null,
+  "place_of_performance": {
+   "town": "Lemfurt",
+   "postal_code": "83071",
+   "nuts": "DE21",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": null,
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 100
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Lemfurt",
+    "postal_code": "83071",
+    "nuts": "DE21",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false
+  }
+ ],
+ "deadlines": {
+  "receipt_tenders": "2026-06-18T10:00",
+  "questions": "2026-06-09",
+  "tender_validity_days": 60
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/8bbdfbaf-d157-441b-a035-501e02d9a18b",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2026-003868",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

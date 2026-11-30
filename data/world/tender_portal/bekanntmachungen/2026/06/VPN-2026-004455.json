@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2026-004455",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "29",
+ "publication_date": "2026-06-22",
+ "language": "DEU",
+ "related_notice": "VPN-2026-002383",
+ "buyer": {
+  "org_id": "ORG-M-002",
+  "name": "Stadt Hollensiek",
+  "email": "christopher.patberg@hollensiek.example"
+ },
+ "procedure": {
+  "id": "da668c54-df4a-4851-dd04-c23a4fdeb47f",
+  "internal_id": "VgSt-2026-116",
+  "type": "neg-w-call",
+  "type_label": "Verhandlungsverfahren mit Teilnahmewettbewerb"
+ },
+ "contract": {
+  "title": "Hochbehälter Sanierung Hollensiek – Planungsleistungen",
+  "main_cpv": {
+   "code": "71322000",
+   "label": "Planung von Ingenieurbauwerken (Tiefbau)"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2026-05-29",
+  "tenders_received": 3,
+  "winner": {
+   "org_id": "ORG-C",
+   "name": "Lütkemeier + Brandes Ingenieurgesellschaft mbH",
+   "city": "Hannover",
+   "sme": true
+  },
+  "contract_value": {
+   "amount": 258900.0,
+   "currency": "EUR"
+  }
+ }
+}

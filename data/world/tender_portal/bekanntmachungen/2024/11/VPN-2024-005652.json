@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2024-005652",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "E4",
+ "publication_date": "2024-11-15",
+ "language": "DEU",
+ "related_notice": "VPN-2024-003429",
+ "buyer": {
+  "org_id": "ORG-M-025",
+  "name": "Stadt Hagingen",
+  "email": "slavko.tintzmann@hagingen.example"
+ },
+ "procedure": {
+  "id": "251a7949-506e-42fd-9323-50a7b5b9e9bb",
+  "internal_id": "ZV24202",
+  "type": "verh-tw",
+  "type_label": "Verhandlungsvergabe mit Teilnahmewettbewerb"
+ },
+ "contract": {
+  "title": "Regenrückhaltung Hauptstraße – Objektplanung LPH 1-9",
+  "main_cpv": {
+   "code": "71322000",
+   "label": "Planung von Ingenieurbauwerken (Tiefbau)"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2024-10-26",
+  "tenders_received": 2,
+  "winner": {
+   "org_id": "ORG-CC-05",
+   "name": "Ingenieurgesellschaft Nordwasser mbH",
+   "city": "Dörrode",
+   "sme": true
+  },
+  "contract_value": {
+   "amount": 165000,
+   "currency": "EUR"
+  }
+ }
+}

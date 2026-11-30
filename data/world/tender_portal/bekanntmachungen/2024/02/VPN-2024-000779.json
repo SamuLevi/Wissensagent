@@ -1,0 +1,107 @@
+{
+ "notice_id": "VPN-2024-000779",
+ "notice_uuid": "797dde90-f8da-4714-dc7f-f4fc4d0c0001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "VOB/A"
+ },
+ "publication_date": "2024-02-15",
+ "dispatch_date": "2024-02-13",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-U-018",
+  "name": "Gemeindewerke Marwald AöR",
+  "legal_type": "pub-undert",
+  "activity": "env",
+  "address": {
+   "street": "Siemensring 57",
+   "postal_code": "04095",
+   "city": "Marwald",
+   "nuts": "DED5",
+   "country": "DEU"
+  },
+  "contact_point": "Leitung Wasserversorgung",
+  "contact_name": "Regina Peukert",
+  "email": "r.peukert@gemeindewerke-marwald-aoer.example",
+  "phone": "+49 7348 98247",
+  "url": "https://www.gemeindewerke-marwald-aoer.example"
+ },
+ "procedure": {
+  "id": "797dde90-f8da-4714-dc7f-f4fc4d0ce5ce",
+  "internal_id": "VgSt-2024-110",
+  "type": "oeff",
+  "type_label": "Öffentliche Ausschreibung",
+  "regime": "VOB/A",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Los 4 – Mitverlegung Glasfaser – Krankenhaus Marwald – Vg-2024-18",
+  "description": "Integration in Bauphase des Neubaus, 900 m Kabel, Fertigstellung bis 30. November 2024.",
+  "nature": "works",
+  "main_cpv": {
+   "code": "45231600",
+   "label": "Bauarbeiten für Kommunikationsleitungen"
+  },
+  "additional_cpv": [],
+  "estimated_value": null,
+  "place_of_performance": {
+   "town": "Marwald",
+   "postal_code": "04095",
+   "nuts": "DED5",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": null,
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 100
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Marwald",
+    "postal_code": "04095",
+    "nuts": "DED5",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false
+  }
+ ],
+ "deadlines": {
+  "receipt_tenders": "2024-02-27T12:00",
+  "questions": "2024-02-19",
+  "tender_validity_days": 90
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/797dde90-f8da-4714-dc7f-f4fc4d0ce5ce",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2024-000779",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

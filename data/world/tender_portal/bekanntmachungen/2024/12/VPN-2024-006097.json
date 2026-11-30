@@ -1,0 +1,118 @@
+{
+ "notice_id": "VPN-2024-006097",
+ "notice_uuid": "98f7938e-ee7d-49dc-d24f-9c107b410001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "UVgO"
+ },
+ "publication_date": "2024-12-09",
+ "dispatch_date": "2024-12-06",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-U-120",
+  "name": "Gemeindewerke Oldenborn AöR",
+  "legal_type": "pub-undert",
+  "activity": "env",
+  "address": {
+   "street": "Lindenallee 11b",
+   "postal_code": "06925",
+   "city": "Oldenborn",
+   "nuts": "DEE0",
+   "country": "DEU"
+  },
+  "contact_point": "Leitung Wasserversorgung",
+  "contact_name": "Anne Karz",
+  "email": "a.karz@gemeindewerke-oldenborn-aoer.example",
+  "phone": "+49 3224 348940",
+  "url": "https://www.gemeindewerke-oldenborn-aoer.example"
+ },
+ "procedure": {
+  "id": "98f7938e-ee7d-49dc-d24f-9c107b41f769",
+  "internal_id": "VgSt-2024-045",
+  "type": "oeff",
+  "type_label": "Öffentliche Ausschreibung",
+  "regime": "UVgO",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Los 5 – Kampfmittelsondierung – Spielplatz am Fluss Oldenborn (Vg.-Nr. 2024-08)",
+  "description": "Flächensondierung nach VDI 6022, Dokumentation und Freigabe bis 05.2024.",
+  "nature": "services",
+  "main_cpv": {
+   "code": "71351000",
+   "label": "Geologische Dienstleistungen"
+  },
+  "additional_cpv": [],
+  "estimated_value": {
+   "amount": 220000,
+   "currency": "EUR"
+  },
+  "place_of_performance": {
+   "town": "Oldenborn",
+   "postal_code": "06925",
+   "nuts": "DEE0",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": {
+    "amount": 220000,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 50
+    },
+    {
+     "type": "quality",
+     "name": "Lieferzeit und Service",
+     "weight": 50
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Oldenborn",
+    "postal_code": "06925",
+    "nuts": "DEE0",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false
+  }
+ ],
+ "deadlines": {
+  "receipt_tenders": "2024-12-18T12:30",
+  "questions": "2024-12-06",
+  "tender_validity_days": 60
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/98f7938e-ee7d-49dc-d24f-9c107b41f769",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2024-006097",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2026-006313",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "29",
+ "publication_date": "2026-09-07",
+ "language": "DEU",
+ "related_notice": "VPN-2026-003109",
+ "buyer": {
+  "org_id": "ORG-M-073",
+  "name": "Gemeinde Zellrode",
+  "email": "m.meyer@zellrode.example"
+ },
+ "procedure": {
+  "id": "fd3ccc82-79aa-46c4-f945-93b5a3715cdd",
+  "internal_id": "V 214/2026",
+  "type": "neg-w-call",
+  "type_label": "Verhandlungsverfahren mit Teilnahmewettbewerb"
+ },
+ "contract": {
+  "title": "Kläranlage Zellrode – Anpassung an die Anforderungen der Kommunalabwasserrichtlinie, Planungsleistungen LPH 1-8",
+  "main_cpv": {
+   "code": "71322000",
+   "label": "Planung von Ingenieurbauwerken (Tiefbau)"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2026-08-18",
+  "tenders_received": 8,
+  "winner": {
+   "org_id": "ORG-CC-01",
+   "name": "Ingenieurbüro Harms & Wedekind GmbH",
+   "city": "Lütstedt",
+   "sme": true
+  },
+  "contract_value": {
+   "amount": 986000,
+   "currency": "EUR"
+  }
+ }
+}

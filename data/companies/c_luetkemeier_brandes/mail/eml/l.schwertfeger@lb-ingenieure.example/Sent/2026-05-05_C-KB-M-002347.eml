@@ -1,0 +1,67 @@
+Message-ID: <a886bc425d7d9a08.c-kb-m-002347@lb-ingenieure.example>
+Date: Tue, 05 May 2026 10:09:00 +0200
+From: Leonie Schwertfeger <l.schwertfeger@lb-ingenieure.example>
+To: Jan-Philipp =?utf-8?q?Kr=C3=B6ger?= <j.kroeger@lb-ingenieure.example>
+Subject: AW: =?utf-8?q?W=C3=A4rmeplanung_=E2=80=93?= Angebot oder nicht?
+In-Reply-To: <2db7ab30c12a8d28.c-kb-m-002346@lb-ingenieure.example>
+References: <36b95e29b460031a.c-kb-m-002344@lb-ingenieure.example>
+ <a5353a59d1ea2f55.c-kb-m-002345@lb-ingenieure.example>
+ <2db7ab30c12a8d28.c-kb-m-002346@lb-ingenieure.example>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hey Jan-Philipp,
+
+PDF empfangen und durchgesehen =E2=80=93 klasse strukturierte Vorschl=C3=A4ge=
+. Ich habe ein paar Erg=C3=A4nzungen, die wir im Brainstorming besprechen k=
+=C3=B6nnen:
+
+1. **Kostensch=C3=A4tzung** =E2=80=93 ein automatisiertes Tool (Python-Script=
+) k=C3=B6nnte die Sch=C3=A4tzungen in 2 Minuten liefern.
+2. **Stakeholder-Map** =E2=80=93 ein interaktives Dashboard via Power BI.
+3. **Risk-Matrix** =E2=80=93 eingebettet in das Angebot, um die Entscheidungs=
+tr=C3=A4ger zu =C3=BCberzeugen.
+
+Hier ein kurzer Code-Snippet f=C3=BCr das Python-Tool:
+
+```python
+import pandas as pd
+
+# Daten laden
+df =3D pd.read_csv('costs.csv')
+
+# Sch=C3=A4tzung
+estimated =3D df['base_cost'].sum() * 1.15
+print(f"Gesch=C3=A4tzte Kosten: {estimated:.2f} =E2=82=AC")
+```
+
+Lass uns das in der Sitzung pr=C3=BCfen.
+
+Bis dann!
+
+Viele Gr=C3=BC=C3=9Fe,
+Leonie
+
+-----Urspr=C3=BCngliche Nachricht-----
+Von: Jan-Philipp Kr=C3=B6ger <j.kroeger@lb-ingenieure.example>
+Gesendet: 05.05.2026 07:28
+
+> Hi Leonie,
+>=20
+> Danke f=C3=BCr die schnelle R=C3=BCckmeldung und die =C3=BCbersichtliche YA=
+ML-Snippets =E2=80=93 super klar! Ich habe mir das Dashboard angeschaut, die =
+Zahlen stimmen.=20
+>=20
+> Mein Vorschlag: Wir verschieben das Angebot f=C3=BCr K=C3=B6ln auf Q3 und n=
+utzen die Zeit, um das F=C3=B6rdermittel-Toolkit zu verfeinern. Damit haben w=
+ir mehr Chance, die Quote zu verbessern.
+>=20
+> Ich habe ein paar Ideen f=C3=BCr das Toolkit, die ich dir im Anhang (PDF) s=
+chicken werde. In der Zwischenzeit kannst du dir die Logdatei anschauen, fall=
+s du Anomalien siehst.
+>=20
+> Bis Mittwoch =E2=80=93 bring deine Vorschl=C3=A4ge mit.
+>=20
+> Liebe Gr=C3=BC=C3=9Fe,
+> Jan-Philipp

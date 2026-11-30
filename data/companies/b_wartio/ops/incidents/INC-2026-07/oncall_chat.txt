@@ -1,0 +1,49 @@
+08:30 Henni: Alarm dashboard shows spikes in “error count” but all metrics look normal. No DB errors, queue length fine.
+ 08:31 Kevin: Check the mail logs? All sends are 200 OK?
+ 08:32 Henni: I just pulled the worker logs. Every send_mail call ends with SMTPAuthenticationError: 535 Authentication failed.
+ 08:33 Kevin: So the SMTP server is rejecting us. Why?
+ 08:34 Henni: The credentials are stored in the secret manager. I can’t see any recent change.
+ 08:35 Elif: I just checked the secrets. SMTP_PASSWORD hasn’t been rotated.
+ 08:36 Henni: Huh. But we did have a provider rotation on the 7th.
+ 08:37 Kevin: Could it be the new provider IP blocked?
+ 08:38 Henni: IPs are whitelisted.
+ 08:39 Kevin: Maybe the 5.4.2 monitoring deploy broke the config?
+ 08:40 Henni: 5.4.2 was deployed on the 14th, not today.
+ 08:41 Kevin: Alright, maybe the tenant who triggered the alert has a noisy SMTP?
+ 08:42 Elif: Tenant A? That would only affect their alerts, not all.
+ 08:43 Henni: The alert system is global, all alarms fail.
+ 08:44 Kevin: Could the database be down?
+ 08:45 Henni: DB latency fine, health OK.
+ 08:46 Kevin: Log line?
+ 08:47 Henni: 2026-07-09T08:32:12Z worker-3 send_mail: SMTPAuthenticationError 535.
+ 08:48 Elif: 535 means wrong username/password.
+ 08:49 Henni: I checked the secret in prod. It still shows the old password from 2026-06-01.
+ 08:50 Kevin: So we forgot to rotate the secret after the provider change.
+ 08:51 Henni: That explains it. But why did the alarms still trigger?
+ 08:52 Elif: Because the alarm logic doesn’t depend on email, just creates a work order.
+ 08:53 Henni: Got it. Need to update secret and restart workers.
+ 08:54 Kevin: I’ll pull the new password from vault.
+ 08:55 Kevin: Updating secret now.
+ 08:56 Henni: After you push, we need to rollout a worker restart.
+ 08:57 Kevin: Done, secret updated.
+ 08:58 Kevin: Triggering rolling restart of worker pods.
+ 08:59 Henni: Mails should start flowing again.
+ 09:00 Henni: Checking a new send_mail: success.
+ 09:01 Henni: Alarms still not coming?
+ 09:02 Elif: The notification delivery monitor 5.4.2 is still in progress, but it doesn’t send alerts.
+ 09:03 Henni: Marketing newsletter blast on the 8th?
+ 09:04 Elif: Yes, but that used a different provider. Unrelated.
+ 09:05 Henni: Good.
+ 09:06 Kevin: Any new errors?
+ 09:07 Henni: No, workers are healthy.
+ 09:08 Henni: Just realized we missed the fact that the secret wasn’t rotated after provider change.
+ 09:09 Kevin: So the root cause was the secret not updated, not the 5.4.2 deploy.
+ 09:10 Henni: Exactly.
+ 09:11 Elif: We should add an alert for secret rotation lag.
+ 09:12 Mira (CTO): Quick check – is everything back to normal?
+ 09:13 Henni: Yes, alarms are sending, workers fine.
+ 09:14 Mira: Thanks team.
+ 09:15 Jonas (CEO): Did anyone resubmit the missed mails?
+ 09:16 Kevin: No auto‑retry, we’ll need a batch job.
+ 09:17 Henni: Will schedule a resend script for the past 2 hours.
+ 09:18 Henni: Incident closed.

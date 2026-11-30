@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2024-004496",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "E4",
+ "publication_date": "2024-09-13",
+ "language": "DEU",
+ "related_notice": "VPN-2024-002266",
+ "buyer": {
+  "org_id": "ORG-U-121",
+  "name": "Stadtwerke Dernborn GmbH",
+  "email": "marco.putz@stadtwerke-dernborn.example"
+ },
+ "procedure": {
+  "id": "b285e15b-a98a-48f5-8f50-2e69de60e959",
+  "internal_id": "ZV24030",
+  "type": "verh-tw",
+  "type_label": "Verhandlungsvergabe mit Teilnahmewettbewerb"
+ },
+ "contract": {
+  "title": "Finanzsoftware – Los C – 2024/089 – Marktstraße – Dernborn",
+  "main_cpv": {
+   "code": "48000000",
+   "label": "Softwarepaket und Informationssysteme"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2024-09-04",
+  "tenders_received": 8,
+  "winner": {
+   "org_id": "ORG-C_OPS-F-T507",
+   "name": "Hilmer Software KG",
+   "city": "Dernborn",
+   "sme": true
+  },
+  "contract_value": {
+   "amount": 126000,
+   "currency": "EUR"
+  }
+ }
+}

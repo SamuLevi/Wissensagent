@@ -1,0 +1,53 @@
+Message-ID: <308189788a0ca480.b-m-sup-00826@hettner-gebaeudetechnik.example>
+Date: Thu, 29 Feb 2024 10:21:51 +0100
+From: Arnfried =?utf-8?q?J=C3=A4ntsch?=
+ <arnfried.jaentsch@hettner-gebaeudetechnik.example>
+To: Wartio Support <support@wartio.example>
+Subject: Fehlermeldung: Leerer Bericht nach Zeitplan - Anlage 14
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Guten Tag Support-Team,
+
+ich melde mich bez=C3=BCglich einer anomalen Ausgabe des automatisierten Beri=
+chts f=C3=BCr die gewerblichen Anlagen in unserem Bestand.
+
+Seit dem diesj=C3=A4hrigen 29.02. um 06:00 Uhr wird der w=C3=B6chentliche Zus=
+tandsbericht zwar generiert und per E-Mail an die Verteilerliste versendet, e=
+nth=C3=A4lt jedoch keinerlei Daten. Die Tabelle ist leer, und es liegen keine=
+ Aggregate, keine Warnmeldungen und keine Wartungshistorie vor. Dies ist unpl=
+ausibel, da in dem Zeitraum aktiv im System gearbeitet wurde und Messwerte =
+=C3=BCbermittelt wurden.
+
+Im Einzelnen habe ich folgende Punkte beobachtet:
+
+1. Der Zeitplan ist aktiv und laut Systemprotokoll erfolgreich abgeschlossen.
+2. Die E-Mail-Anh=C3=A4nge (PDF) sind vorhanden, aber die Seitenanzahl reduzi=
+ert sich auf ein einzelnes Titelblatt ohne Inhaltstabelle.
+3. Bei manuellem Start desselben Berichts nach 10:00 Uhr am selben Tag sind d=
+ie Daten vollst=C3=A4ndig vorhanden. Dies deutet auf ein tempor=C3=A4res Prob=
+lem bei der automatisierten Ausf=C3=BChrung hin.
+4. Andere Berichte (z. B. der t=C3=A4gliche Fehlerbericht) arbeiten fehlerfre=
+i weiter.
+
+Zur Fehleranalyse w=C3=A4ren folgende R=C3=BCckfragen an Sie gerichtet:
+
+a) Wird der Bericht laut Ihrer Logs =C3=BCber einen Cache abgerufen, der bei =
+der automatisierten Ausf=C3=BChrung noch nicht bef=C3=BCllt war?
+b) Gibt es eine bekannte Wechselwirkung zwischen dem Mobilbetrieb der Technik=
+er und der Berichtserstellung am Wochenende?
+c) K=C3=B6nnen Sie die Ausf=C3=BChrung des spezifischen Jobs f=C3=BCr den 29.=
+02. um 06:00 Uhr r=C3=BCckverfolgen und einen Screenshot des internen Statusc=
+odes bereitstellen?
+
+Ich ben=C3=B6tige diese Informationen, da der zust=C3=A4ndige Vertriebsleiter=
+ den Bericht f=C3=BCr das Q1-Meeting am Freitag erwartet. K=C3=BCmmern Sie si=
+ch bitte dringend darum.
+
+Mit freundlichen Gr=C3=BC=C3=9Fen
+
+Arnfried J=C3=A4ntsch
+Wartio-Administrator
+Hettner Geb=C3=A4udetechnik KG
+Tel. +49 5775 510048

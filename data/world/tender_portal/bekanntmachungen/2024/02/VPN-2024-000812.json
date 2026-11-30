@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2024-000812",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "29",
+ "publication_date": "2024-02-19",
+ "language": "DEU",
+ "related_notice": "VPN-2023-004754",
+ "buyer": {
+  "org_id": "ORG-M-051",
+  "name": "Stadt Bretmünde",
+  "email": "o.haenel@bretmuende.example"
+ },
+ "procedure": {
+  "id": "bf87dd65-4565-489b-dd0f-a0fd99d5ffef",
+  "internal_id": "Az. 60-217/2023",
+  "type": "neg-w-call",
+  "type_label": "Verhandlungsverfahren mit Teilnahmewettbewerb"
+ },
+ "contract": {
+  "title": "Ausschreibung 2024-21 – Bestandsvermessung – Flughafen Bretmünde – Los 1",
+  "main_cpv": {
+   "code": "71355000",
+   "label": "Vermessungsarbeiten"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2024-01-25",
+  "tenders_received": 11,
+  "winner": {
+   "org_id": "ORG-C_OPS-F-T363",
+   "name": "Sievers Vermessung GmbH",
+   "city": "Bretmünde",
+   "sme": true
+  },
+  "contract_value": {
+   "amount": 177000,
+   "currency": "EUR"
+  }
+ }
+}

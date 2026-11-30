@@ -1,0 +1,56 @@
+Message-ID: <649ba12d622e18cb.b-m-sup-00936@zobel-chemie.example>
+Date: Sun, 26 May 2024 09:53:37 +0200
+From: Alexej Jungfer <alexej.jungfer@zobel-chemie.example>
+To: Wartio Support <support@wartio.example>
+Subject: Fehler: =?utf-8?q?F=C3=A4lligkeitsdatum?= verschiebt sich um einen
+ Tag nach Speichern
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Sehr geehrtes Wartio Support Team,
+
+1. Ich habe in unserem Tenant zobel-chemie.app.wartio.example (Wartio 4.2) ei=
+n Work Order erstellt, das urspr=C3=BCnglich bis zum 30.05.2024 f=C3=A4llig s=
+ein sollte.
+2. Nachdem ich das Formular gespeichert habe, erscheint das F=C3=A4lligkeitsd=
+atum als 01.06.2024.
+
+Dies betrifft aktuell 5 betroffene Benutzer bzw. Anlagen.
+
+Reproduktionsschritte:
+1. =C3=96ffnen Sie das Web-Interface unter https://zobel-chemie.app.wartio.ex=
+ample.
+2. Gehen Sie zu "Work Orders" und klicken Sie auf "Neu anlegen".
+3. F=C3=BCllen Sie die Felder aus, inklusive eines F=C3=A4lligkeitsdatums von=
+ 30.05.2024.
+4. Klicken Sie auf "Speichern".
+5. Beobachten Sie das angezeigte Datum.
+
+Erwartetes Ergebnis: Das Datum bleibt 30.05.2024.
+Tats=C3=A4chliches Ergebnis: Das Datum verschiebt sich auf 01.06.2024.
+
+Ausl=C3=B6ser vermute ich eine Rundungsfunktion im Backend.
+
+Hier ein kurzer Log-Auszug:
+```
+2024-05-27T08:12:55Z INFO  [workorder] Created WorkOrder ID=3D12345
+2024-05-27T08:12:56Z DEBUG [db] Inserted into work_orders (due_date=3D'2024-0=
+5-30')
+2024-05-27T08:12:57Z WARN  [datecalc] Due date adjusted to 2024-06-01 due to =
+timezone shift
+2024-05-27T08:12:58Z INFO  [ui] Displayed due_date=3D2024-06-01
+2024-05-27T08:12:59Z DEBUG [session] User 987 logged out
+```
+
+Bitte pr=C3=BCfen Sie, ob ein Bug in der Datumsberechnung vorliegt und ob es =
+ein Patch gibt.
+
+Vielen Dank f=C3=BCr Ihre Unterst=C3=BCtzung.
+
+Mit freundlichen Gr=C3=BC=C3=9Fen,
+
+Alexej Jungfer
+IT-Administrator
+Zobel Chemie GmbH
+Telefon: +49 2160 750744

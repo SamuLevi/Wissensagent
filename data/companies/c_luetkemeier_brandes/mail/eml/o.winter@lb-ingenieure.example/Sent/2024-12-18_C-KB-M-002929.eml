@@ -1,0 +1,26 @@
+Message-ID: <30e8bc18d71bac95.c-kb-m-002929@lb-ingenieure.example>
+Date: Wed, 18 Dec 2024 07:50:00 +0100
+From: Oliver Winter <o.winter@lb-ingenieure.example>
+To: Jobst Kruschwitz <j.kruschwitz@lb-ingenieure.example>
+Subject: AW: Server Bielefeld langsam / VPN
+In-Reply-To: <6d5d993883cf5a9c.c-kb-m-002928@lb-ingenieure.example>
+References: <662fbc026509fd5d.c-kb-m-002927@lb-ingenieure.example>
+ <6d5d993883cf5a9c.c-kb-m-002928@lb-ingenieure.example>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hallo Jobst,
+
+ich habe die Switch-Firmware auf Version 15.2(6)E1 aktualisiert und die VLAN-=
+Ports neu getaggt (Port 1-24, Tag 10). Der Neustart des FortiGate-Gateways wu=
+rde durchgef=C3=BChrt, die Crypt-Parameter wurden auf AES-256-CBC umgestellt.=
+ Anschlie=C3=9Fend habe ich einen iPerf3-Test =C3=BCber das interne Netz gest=
+artet: Durchsatz jetzt 92 Mbit/s, Latenz 78 ms, Paketverlust <0,1 %.
+
+Die Server-Antwortzeit liegt nach dem Patch bei 0,62 s =E2=80=93 noch leicht =
+=C3=BCber dem Ziel, aber deutlich besser. Ich erstelle den Report und schicke=
+ ihn bis morgen 10:00 Uhr.
+
+Beste Gr=C3=BC=C3=9Fe
+Oliver

@@ -1,0 +1,33 @@
+Message-ID: <8484656a699d5184.c-kb-m-002866@lb-ingenieure.example>
+Date: Tue, 21 Jul 2026 10:46:00 +0200
+From: Matthias Tegeler <m.tegeler@lb-ingenieure.example>
+To: Hanns Boucsein <h.boucsein@lb-ingenieure.example>
+Subject: =?utf-8?q?Standort=C3=BCbergreifende_Teamrunde_=E2=80=93?=
+ Terminfindung
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hi Hanns,
+
+wir planen die n=C3=A4chste standort=C3=BCbergreifende Teamrunde und m=C3=B6c=
+hten einen Termin finden, der f=C3=BCr Bielefeld und die anderen Standorte pa=
+sst. Ich habe ein kurzes Skript vorbereitet, das die Verf=C3=BCgbarkeiten aus=
+ Outlook ausliest und die Schnittmenge berechnet:
+
+```python
+import pandas as pd
+
+# Beispiel-Daten
+bielefeld =3D pd.Series(["2026-07-28", "2026-07-30", "2026-08-02"])
+other =3D pd.Series(["2026-07-28", "2026-07-31", "2026-08-02"])
+
+common =3D bielefeld[bielefeld.isin(other)]
+print("Gemeinsame Termine:", common.tolist())
+```
+
+L=C3=A4uft das bei dir? Wenn ja, schick mir bitte deine Outlook-Export-CSV, d=
+ann kann ich das Script mit den echten Daten f=C3=BCttern.
+
+LG
+Matthias

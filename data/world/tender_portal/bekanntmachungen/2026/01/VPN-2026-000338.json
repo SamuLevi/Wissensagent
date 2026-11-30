@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2026-000338",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "E4",
+ "publication_date": "2026-01-16",
+ "language": "DEU",
+ "related_notice": "VPN-2025-005487",
+ "buyer": {
+  "org_id": "ORG-U-120",
+  "name": "Gemeindewerke Oldenborn AöR",
+  "email": "a.karz@gemeindewerke-oldenborn-aoer.example"
+ },
+ "procedure": {
+  "id": "caba1295-6aee-46eb-bf7f-6fc5a354d7a4",
+  "internal_id": "VgSt-2025-043",
+  "type": "verh-tw",
+  "type_label": "Verhandlungsvergabe mit Teilnahmewettbewerb"
+ },
+ "contract": {
+  "title": "Mobilitätskonzept für Innenstadt Oldenborn – Los C (Vg-Nr. 2025-12)",
+  "main_cpv": {
+   "code": "71311200",
+   "label": "Beratung im Verkehrswesen"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2026-01-04",
+  "tenders_received": 6,
+  "winner": {
+   "org_id": "ORG-C_OPS-F-T1070",
+   "name": "Rehbein Verkehrsplanung KG",
+   "city": "Oldenborn",
+   "sme": true
+  },
+  "contract_value": {
+   "amount": 48200,
+   "currency": "EUR"
+  }
+ }
+}

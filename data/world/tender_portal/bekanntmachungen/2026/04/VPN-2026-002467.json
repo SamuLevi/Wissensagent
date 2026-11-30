@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2026-002467",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "29",
+ "publication_date": "2026-04-13",
+ "language": "DEU",
+ "related_notice": "VPN-2026-000269",
+ "buyer": {
+  "org_id": "ORG-M-140",
+  "name": "Gemeinde Fellmünde",
+  "email": "diethelm.heinz@fellmuende.example"
+ },
+ "procedure": {
+  "id": "b1ce12d3-2a72-485b-967a-5fa8ebc3b401",
+  "internal_id": "2026/128-V",
+  "type": "neg-w-call",
+  "type_label": "Verhandlungsverfahren mit Teilnahmewettbewerb"
+ },
+ "contract": {
+  "title": "HOAI-Tragwerksplanung – Los 2 – Brücke über die Bundesstraße B-12, Fellmünde",
+  "main_cpv": {
+   "code": "71327000",
+   "label": "Tragwerksplanung"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2026-03-31",
+  "tenders_received": 3,
+  "winner": {
+   "org_id": "ORG-C_OPS-F-T1169",
+   "name": "Rüter Tragwerksplanung GmbH",
+   "city": "Fellmünde",
+   "sme": true
+  },
+  "contract_value": {
+   "amount": 219000,
+   "currency": "EUR"
+  }
+ }
+}

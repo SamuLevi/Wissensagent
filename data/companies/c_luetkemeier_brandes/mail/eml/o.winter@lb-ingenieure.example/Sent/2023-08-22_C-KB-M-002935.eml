@@ -1,0 +1,40 @@
+Message-ID: <88c6a02fa5ecff6a.c-kb-m-002935@lb-ingenieure.example>
+Date: Tue, 22 Aug 2023 16:21:00 +0200
+From: Oliver Winter <o.winter@lb-ingenieure.example>
+To: Emmy Stumpf <e.stumpf@lb-ingenieure.example>
+Subject: AW: Server Bielefeld =?utf-8?q?=E2=80=93_Performance=E2=80=91Proble?=
+ =?utf-8?q?me_und_VPN=E2=80=91Verbindung?=
+In-Reply-To: <32e6327cd4432ab4.c-kb-m-002934@lb-ingenieure.example>
+References: <a91b7d934be7d8a2.c-kb-m-002933@lb-ingenieure.example>
+ <32e6327cd4432ab4.c-kb-m-002934@lb-ingenieure.example>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hallo Emmy,
+
+danke f=C3=BCr die Log-Ausz=C3=BCge. Die TLS-Timeouts und Retransmissions kor=
+relieren exakt mit dem CPU-Spike um 14:32 Uhr. Ich werde folgendes umsetzen:
+
+1. **Kernel-Patch** v5.15.22 sofort auf dem Server installieren (geplante Dow=
+ntime 10 min).
+2. **VPN-Rate-Limit** auf 80 Mbit/s setzen (aktuell 100 Mbit/s, um Puffer f=
+=C3=BCr Retransmissions zu schaffen).
+3. **Client-Quota** auf 5 gleichzeitige Verbindungen pro Bau-Site begrenzen.
+
+Bitte pr=C3=BCfe, ob du die Rate-Limit-Einstellung im VPN-Gateway (CLI-Befehl=
+ `set vpn throughput-limit 80`) =C3=BCbernehmen kannst und best=C3=A4tige die=
+ Client-Quota-Anpassung. Sobald die =C3=84nderungen aktiv sind, =C3=BCberwach=
+e ich die CPU- und Netzwerk-Kennzahlen f=C3=BCr die n=C3=A4chsten 2 Stunden.
+
+Beste Gr=C3=BC=C3=9Fe,
+Oliver
+
+--=20
+Oliver Winter
+IT-Administrator
+L=C3=BCtkemeier + Brandes Ingenieurgesellschaft mbH
+Am Leineufer 17, 30159 Hannover
+Tel. +49 511 338620-20
+o.winter@lb-ingenieure.example
+www.lb-ingenieure.example

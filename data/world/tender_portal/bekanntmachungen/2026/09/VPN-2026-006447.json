@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2026-006447",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "E4",
+ "publication_date": "2026-09-10",
+ "language": "DEU",
+ "related_notice": "VPN-2026-003231",
+ "buyer": {
+  "org_id": "ORG-U-108",
+  "name": "Stadtwerke Frieberg GmbH",
+  "email": "therese.hoelzenbecher@stadtwerke-frieberg.example"
+ },
+ "procedure": {
+  "id": "fdeb87f5-5f2c-40f9-a446-a6b57c820383",
+  "internal_id": "V 11/2026",
+  "type": "sekt-neg",
+  "type_label": "Verhandlungsverfahren mit Teilnahmewettbewerb (Sektorenauftraggeber, unterhalb EU-Schwellenwert)"
+ },
+ "contract": {
+  "title": "Neubau Transportleitung Trinkwasser Frieberg – Tielage",
+  "main_cpv": {
+   "code": "71322000",
+   "label": "Planung von Ingenieurbauwerken (Tiefbau)"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2026-08-31",
+  "tenders_received": 8,
+  "winner": {
+   "org_id": "ORG-C_OPS-IB-T064",
+   "name": "Ingenieurbüro Tebbe + Partner",
+   "city": "Frieberg",
+   "sme": true
+  },
+  "contract_value": {
+   "amount": 433000,
+   "currency": "EUR"
+  }
+ }
+}

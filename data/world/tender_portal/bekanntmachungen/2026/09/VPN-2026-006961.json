@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2026-006961",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "29",
+ "publication_date": "2026-09-28",
+ "language": "DEU",
+ "related_notice": "VPN-2026-004495",
+ "buyer": {
+  "org_id": "ORG-M-010",
+  "name": "Stadt Querborn",
+  "email": "friedemann.siering@querborn.example"
+ },
+ "procedure": {
+  "id": "e9a7b94f-386b-4d82-ad62-94f6323859f5",
+  "internal_id": "ZV26235",
+  "type": "neg-w-call",
+  "type_label": "Verhandlungsverfahren mit Teilnahmewettbewerb"
+ },
+ "contract": {
+  "title": "Aufbereitung Enthärtung Querborn – Planungsleistungen",
+  "main_cpv": {
+   "code": "71322000",
+   "label": "Planung von Ingenieurbauwerken (Tiefbau)"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2026-09-14",
+  "tenders_received": 4,
+  "winner": {
+   "org_id": "ORG-C",
+   "name": "Lütkemeier + Brandes Ingenieurgesellschaft mbH",
+   "city": "Hannover",
+   "sme": true
+  },
+  "contract_value": {
+   "amount": 328500.0,
+   "currency": "EUR"
+  }
+ }
+}

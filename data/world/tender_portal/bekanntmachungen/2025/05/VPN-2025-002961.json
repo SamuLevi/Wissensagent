@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2025-002961",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "29",
+ "publication_date": "2025-05-30",
+ "language": "DEU",
+ "related_notice": "VPN-2025-000168",
+ "buyer": {
+  "org_id": "ORG-M-108",
+  "name": "Stadt Frieberg",
+  "email": "ole.warmer@frieberg.example"
+ },
+ "procedure": {
+  "id": "808bb0dc-0d89-47ab-b091-1a9f444c4efa",
+  "internal_id": "VgSt-2025-202",
+  "type": "neg-w-call",
+  "type_label": "Verhandlungsverfahren mit Teilnahmewettbewerb"
+ },
+ "contract": {
+  "title": "Vergabe 2025/33 – Los 3 – Generalplaner für Kläranlage – Rosenweg Frieberg",
+  "main_cpv": {
+   "code": "71240000",
+   "label": "Architektur-, Ingenieur- und Planungsleistungen"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2025-05-18",
+  "tenders_received": 3,
+  "winner": {
+   "org_id": "ORG-CC-01",
+   "name": "Ingenieurbüro Harms & Wedekind GmbH",
+   "city": "Lütstedt",
+   "sme": true
+  },
+  "contract_value": {
+   "amount": 495000,
+   "currency": "EUR"
+  }
+ }
+}

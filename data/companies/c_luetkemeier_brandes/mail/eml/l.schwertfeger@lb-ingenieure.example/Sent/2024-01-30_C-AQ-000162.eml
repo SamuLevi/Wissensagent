@@ -1,0 +1,46 @@
+Message-ID: <5f61837438b02a25.c-aq-000162@lb-ingenieure.example>
+Date: Tue, 30 Jan 2024 13:29:00 +0100
+From: Leonie Schwertfeger <l.schwertfeger@lb-ingenieure.example>
+To: Claudia Meyerhoff <c.meyerhoff@lb-ingenieure.example>,
+ Thomas Heydrich <t.heydrich@lb-ingenieure.example>
+Subject: AW: AW: Ausschreibung Kaltwede: Kommunales Starkregenrisikomanagement
+ Kaltwede
+In-Reply-To: <a980881ce9bd95f5.c-aq-000161@lb-ingenieure.example>
+References: <af3dbc7f64fd3cdd.c-aq-000160@lb-ingenieure.example>
+ <a980881ce9bd95f5.c-aq-000161@lb-ingenieure.example>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hallo zusammen,
+
+nach Abw=C3=A4gung der aktuellen Projektlage und der vorhandenen Kapazit=C3=
+=A4ten habe ich die Entscheidung getroffen, **keine Teilnahme (No=E2=80=91Bid=
+)** an der Ausschreibung Kaltwede vorzunehmen.
+
+**Begr=C3=BCndung:**
+- Das Angebotsteam ist derzeit zu 72=E2=80=AF% ausgelastet mit mehreren paral=
+lel laufenden Angeboten. Eine zus=C3=A4tzliche Bearbeitung w=C3=BCrde das Ris=
+iko von Verz=C3=B6gerungen und Qualit=C3=A4tsverlust erh=C3=B6hen.
+
+```
+# Ressourcen=E2=80=91Check
+team_load =3D 0.72
+max_allowed =3D 0.80
+if team_load >=3D max_allowed:
+    decision =3D "No=E2=80=91Bid"
+else:
+    decision =3D "Bid"
+print(decision)
+```
+
+Bitte informiert die Fachabteilung und legt den Vorgang im internen System al=
+s *No=E2=80=91Bid* ab.
+
+Viele Gr=C3=BC=C3=9Fe
+
+Leonie Schwertfeger
+Gesch=C3=A4ftsf=C3=BChrerin (Abwasser)
+L=C3=BCtkemeier + Brandes Ingenieurgesellschaft mbH
+l.schwertfeger@lb-ingenieure.example
++49 123 4567892

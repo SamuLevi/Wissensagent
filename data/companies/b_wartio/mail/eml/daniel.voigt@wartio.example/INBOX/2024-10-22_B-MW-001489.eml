@@ -1,0 +1,30 @@
+Message-ID: <107629553b79c815.b-mw-001489@wartio.example>
+Date: Tue, 22 Oct 2024 09:06:00 +0200
+From: Sigrun Mentzel <sigrun.mentzel@wartio.example>
+To: Daniel Voigt <daniel.voigt@wartio.example>
+Subject: Football Betting Pool Setup
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hey Daniel,
+
+I've set up the internal betting pool for the upcoming match. Below is the Ma=
+rkdown config and the initial log snippet:
+
+```markdown
+# Football Betting Pool
+- Entry fee: 10 =E2=82=AC
+- Deadline: 2024-10-30 18:00 CET
+- Winner takes all
+```
+
+```log
+2024-10-22 09:12:01 INFO Pool created =E2=80=93 ID: FB2024
+2024-10-22 09:12:03 INFO Entry fee set to 10=E2=82=AC
+```
+
+Let me know if any tweaks are needed.
+
+Best,
+Sigrun

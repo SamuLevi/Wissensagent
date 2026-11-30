@@ -1,0 +1,60 @@
+Message-ID: <1eae113e20320920.c-kb-m-002847@lb-ingenieure.example>
+Date: Tue, 10 Jan 2023 11:12:00 +0100
+From: Hanns Boucsein <h.boucsein@lb-ingenieure.example>
+To: Matthias Tegeler <m.tegeler@lb-ingenieure.example>
+Subject: AW: =?utf-8?q?Standort=C3=BCbergreifende?= Teamrunde
+In-Reply-To: <7e74de061077d45d.c-kb-m-002846@lb-ingenieure.example>
+References: <7e74de061077d45d.c-kb-m-002846@lb-ingenieure.example>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hi Matthias,
+
+Die Pipeline sieht gut aus. Ich habe die folgenden Anpassungen vorgenommen, u=
+m die Build-Logs in Echtzeit zu streamen:
+
+```bash
+# Stream logs
+az pipelines run --id 12345 --follow
+```=20
+
+Log-Ausgabe:
+```
+2023-01-03 10:15:01 INFO: Build gestartet
+2023-01-03 10:15:05 INFO: Tests gestartet
+2023-01-03 10:15:12 WARN: Test X fehlgeschlagen
+```=20
+
+Das sollte den Teammitgliedern helfen, die Fortschritte zu sehen. Lass mich w=
+issen, ob das f=C3=BCr dich passt.
+
+Gr=C3=BC=C3=9Fe,
+Hanns
+
+-----Urspr=C3=BCngliche Nachricht-----
+Von: Matthias Tegeler <m.tegeler@lb-ingenieure.example>
+Gesendet: 03.01.2023 19:02
+
+> Hi Hanns,
+>=20
+> Wir wollen eine standort=C3=BCbergreifende Teamrunde starten, um die intern=
+en Prozesse zu synchronisieren. Ich schlage vor, dass wir die Runde in den n=
+=C3=A4chsten zwei Wochen in der Azure DevOps Pipeline integrieren, damit wir =
+gleichzeitig den Build-Status verfolgen k=C3=B6nnen.
+>=20
+> ```yaml
+> pipeline:
+>   name: Teamrunde-Setup
+>   stages:
+>     - stage: Vorbereitung
+>       jobs:
+>         - job: Checkliste
+>           steps:
+>             - script: echo "Teamrunde vorbereitet"
+> ```=20
+>=20
+> Bitte pr=C3=BCfe die Konfiguration und gib mir bis Freitag Feedback.
+>=20
+> Viele Gr=C3=BC=C3=9Fe,
+> Matthias

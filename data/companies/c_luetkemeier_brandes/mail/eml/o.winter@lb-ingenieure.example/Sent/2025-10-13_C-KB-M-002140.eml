@@ -1,0 +1,64 @@
+Message-ID: <35c629d695e35742.c-kb-m-002140@lb-ingenieure.example>
+Date: Mon, 13 Oct 2025 09:25:00 +0200
+From: Oliver Winter <o.winter@lb-ingenieure.example>
+To: Klaus-Werner Hornig <k.hornig@lb-ingenieure.example>
+Subject: AW: DMS-Migration: Ordner fehlen nach Umzug
+In-Reply-To: <d1e378244b010740.c-kb-m-002139@lb-ingenieure.example>
+References: <d1e378244b010740.c-kb-m-002139@lb-ingenieure.example>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hallo Klaus,
+
+1. Der Ordner "Projekte_Auftrag_2025" wurde am 17.09.2025 in _Migration_Rest =
+migriert. Im Dateisystem ist er unter G:\_Migration_Rest\Projekte_Auftrag_202=
+5 sichtbar.
+2. Der Schreibschutz des Laufwerks G wurde am 20.09.2025 aktiviert. Somit k=
+=C3=B6nnen keine weiteren Dateien dort angelegt werden.
+3. Die fehlenden Ordnerliste:
+   - G:\_Migration_Rest\Projekte_Auftrag_2025\Unterprojekt1
+   - G:\_Migration_Rest\Projekte_Auftrag_2025\Unterprojekt2
+
+4. Ich habe die Zugriffsrechte f=C3=BCr diese Ordner angepasst (Read/Write) u=
+nd einen Audit-Trail erzeugt.
+5. Im Anhang findest du das Log mit allen =C3=84nderungen.
+
+Bitte pr=C3=BCfe, ob die Ordner jetzt im DocuVault sichtbar sind. Solltest du=
+ weitere Fragen haben, melde dich.
+
+Viele Gr=C3=BC=C3=9Fe
+Oliver
+
+--=20
+Oliver Winter
+IT-Administrator
+L=C3=BCtkemeier + Brandes Ingenieurgesellschaft mbH
+Am Leineufer 17, 30159 Hannover
+Tel. +49 511 338620-20
+o.winter@lb-ingenieure.example
+www.lb-ingenieure.example
+
+-----Urspr=C3=BCngliche Nachricht-----
+Von: Klaus-Werner Hornig <k.hornig@lb-ingenieure.example>
+Gesendet: 13.10.2025 09:50
+
+> Hallo Oliver,
+>=20
+> nach dem Go-Live von DocuVault am 15.09.2025 ist mir aufgefallen, dass mehr=
+ere Projektordner nicht in der vorgesehenen Struktur abgebildet sind. Die feh=
+lenden Ordner sollten im Verzeichnis _Migration_Rest liegen, sind jedoch nich=
+t vorhanden.
+>=20
+> 1. Pr=C3=BCfe bitte, ob die Migration des Ordners "Projekte_Auftrag_2025" i=
+n _Migration_Rest korrekt abgeschlossen wurde.
+> 2. =C3=9Cberpr=C3=BCfe, ob die Zugriffsrechte auf das Laufwerk G noch nicht=
+ schreibgesch=C3=BCtzt sind.
+> 3. Erstelle ein Log mit den fehlenden Pfaden und sende mir dieses per E-Mai=
+l.
+>=20
+> Ich ben=C3=B6tige die Ergebnisse bis sp=C3=A4testens Freitag, 18.10.2025, u=
+m die Qualit=C3=A4tskontrolle abschlie=C3=9Fen zu k=C3=B6nnen.
+>=20
+> Viele Gr=C3=BC=C3=9Fe
+> Klaus-Werner

@@ -1,0 +1,127 @@
+{
+ "notice_id": "VPN-2024-005031",
+ "notice_uuid": "11f48c3f-840c-48d8-cef3-bbf99a6a0001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "UVgO"
+ },
+ "publication_date": "2024-10-10",
+ "dispatch_date": "2024-10-08",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-043",
+  "name": "Gemeinde Ilmingen",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Am Bauhof 82",
+   "postal_code": "52391",
+   "city": "Ilmingen",
+   "nuts": "DEA2",
+   "country": "DEU"
+  },
+  "contact_point": "Bauamt, Sachgebiet Tiefbau",
+  "contact_name": "Kenneth Hornig",
+  "email": "kenneth.hornig@ilmingen.example",
+  "phone": "+49 7373 413511",
+  "url": "https://www.ilmingen.example"
+ },
+ "procedure": {
+  "id": "11f48c3f-840c-48d8-cef3-bbf99a6a472a",
+  "internal_id": "ZV24141",
+  "type": "verh-tw",
+  "type_label": "Verhandlungsvergabe mit Teilnahmewettbewerb",
+  "regime": "UVgO",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Vergabestelle 2024-13 – Bestandsvermessung – Industriegebiet Ilmingen – Los 1",
+  "description": "Erfassung von Flurstücken und Infrastruktur, 9 km², Ausführung 06–08.2024.",
+  "nature": "services",
+  "main_cpv": {
+   "code": "71355000",
+   "label": "Vermessungsarbeiten"
+  },
+  "additional_cpv": [
+   {
+    "code": "71354000",
+    "label": "Kartierungsdienste"
+   }
+  ],
+  "estimated_value": {
+   "amount": 123000,
+   "currency": "EUR"
+  },
+  "place_of_performance": {
+   "town": "Ilmingen",
+   "postal_code": "52391",
+   "nuts": "DEA2",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": {
+    "amount": 123000,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 70
+    },
+    {
+     "type": "quality",
+     "name": "Nachhaltigkeit",
+     "weight": 30
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Ilmingen",
+    "postal_code": "52391",
+    "nuts": "DEA2",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false,
+   "candidates": {
+    "min": 3,
+    "max": 3
+   }
+  }
+ ],
+ "deadlines": {
+  "receipt_requests": "2024-10-25T10:00",
+  "questions": "2024-10-18",
+  "tender_validity_days": 30
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/11f48c3f-840c-48d8-cef3-bbf99a6a472a",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2024-005031",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

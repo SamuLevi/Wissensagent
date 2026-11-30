@@ -1,0 +1,29 @@
+Message-ID: <667402748049651d.c-kb-m-002742@lb-ingenieure.example>
+Date: Wed, 15 Jul 2026 18:17:00 +0200
+From: Matthias Tegeler <m.tegeler@lb-ingenieure.example>
+To: Carolina =?utf-8?q?H=C3=A4nel?= <c.haenel@lb-ingenieure.example>
+Subject: AW: =?utf-8?q?Unterst=C3=BCtzung?= CAD gesucht in Bielefeld
+In-Reply-To: <d0ce54d9489680b9.c-kb-m-002741@lb-ingenieure.example>
+References: <ab826e967d27c97d.c-kb-m-002740@lb-ingenieure.example>
+ <d0ce54d9489680b9.c-kb-m-002741@lb-ingenieure.example>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Super, Carolina,
+
+danke f=C3=BCr die schnelle R=C3=BCckmeldung. Dann blocken wir die **10 Stund=
+en** im Projektplan und setzen den Start auf **Montag, 20.07.2026**. Bitte ac=
+hte darauf, dass nach den =C3=84nderungen die Versionierung im PLM-System kor=
+rekt gesetzt wird =E2=80=93 wir brauchen die neuen Revisionen f=C3=BCr die Do=
+kumentation.
+
+Falls du beim Export von **Assembly_B.asm** auf Probleme st=C3=B6=C3=9Ft, hie=
+r ein Beispiel-Befehl f=C3=BCr den Batch-Export, den du in der Kommandozeile =
+nutzen kannst:
+```
+cadexport -i Assembly_B.asm -o Assembly_B_v4.step -format STEP
+```
+Lass mich wissen, wenn du weitere Unterst=C3=BCtzung brauchst.
+
+Viele Gr=C3=BC=C3=9Fe

@@ -1,0 +1,46 @@
+Message-ID: <4e236773bf88f750.b-m-sup-00429@briemer-aufzugsservice.example>
+Date: Thu, 09 Mar 2023 16:23:08 +0100
+From: "Dr. Grete Rosenow" <g.rosenow@briemer-aufzugsservice.example>
+To: Wartio Support <support@wartio.example>
+Subject: API v2 Pagination Issue - Duplicate Page Returned
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hello Wartio Support,
+
+We=E2=80=99re encountering a critical issue with the API v2 pagination featur=
+e on our tenant (briemer-aufzug). The same page of data is returned twice whe=
+n paginating through the asset list.
+
+**Steps to Reproduce**
+1. Authenticate to the API using OAuth token for tenant briemer-aufzug.
+2. Send a GET request to /api/v2/assets?limit=3D10&page=3D1.
+3. Record the returned asset IDs.
+4. Send a GET request to /api/v2/assets?limit=3D10&page=3D2.
+5. Compare asset IDs from page 1 and page 2.
+6. Observe that the asset IDs are identical =E2=80=93 page 2 is a duplicate o=
+f page 1.
+
+**Expected Result**
+Page 2 should contain the next 10 unique assets following those returned on p=
+age 1.
+
+**Actual Result**
+Page 2 returns the same 10 assets as page 1, causing duplicate data in our li=
+stings.
+
+**Details**
+- Instance URL / tenant: briemer-aufzug
+- Wartio version: 3.0.2
+- Number affected: 5 assets that are duplicated in the response
+
+We need an ASAP fix as this is impacting our maintenance scheduling.
+
+Thank you for your prompt attention.
+
+Regards,
+Dr. Grete Rosenow
+Leitung Service
+Briemer Aufzugsservice GmbH
+Phone: +49 3562 10248

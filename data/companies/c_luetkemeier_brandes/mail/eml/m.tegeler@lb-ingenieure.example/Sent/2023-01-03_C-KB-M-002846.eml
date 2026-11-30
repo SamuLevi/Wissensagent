@@ -1,0 +1,31 @@
+Message-ID: <7e74de061077d45d.c-kb-m-002846@lb-ingenieure.example>
+Date: Tue, 03 Jan 2023 19:02:00 +0100
+From: Matthias Tegeler <m.tegeler@lb-ingenieure.example>
+To: Hanns Boucsein <h.boucsein@lb-ingenieure.example>
+Subject: AW: =?utf-8?q?Standort=C3=BCbergreifende?= Teamrunde
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hi Hanns,
+
+Wir wollen eine standort=C3=BCbergreifende Teamrunde starten, um die internen=
+ Prozesse zu synchronisieren. Ich schlage vor, dass wir die Runde in den n=C3=
+=A4chsten zwei Wochen in der Azure DevOps Pipeline integrieren, damit wir gle=
+ichzeitig den Build-Status verfolgen k=C3=B6nnen.
+
+```yaml
+pipeline:
+  name: Teamrunde-Setup
+  stages:
+    - stage: Vorbereitung
+      jobs:
+        - job: Checkliste
+          steps:
+            - script: echo "Teamrunde vorbereitet"
+```=20
+
+Bitte pr=C3=BCfe die Konfiguration und gib mir bis Freitag Feedback.
+
+Viele Gr=C3=BC=C3=9Fe,
+Matthias

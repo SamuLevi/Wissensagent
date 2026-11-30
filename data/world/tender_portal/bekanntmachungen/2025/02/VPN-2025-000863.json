@@ -1,0 +1,123 @@
+{
+ "notice_id": "VPN-2025-000863",
+ "notice_uuid": "d67091e7-ab46-4b36-9972-517645d70001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "UVgO"
+ },
+ "publication_date": "2025-02-17",
+ "dispatch_date": "2025-02-15",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-078",
+  "name": "Stadt Schwarzdorf",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Kirchstraße 118",
+   "postal_code": "64385",
+   "city": "Schwarzdorf",
+   "nuts": "DE71",
+   "country": "DEU"
+  },
+  "contact_point": "Zentrale Vergabestelle",
+  "contact_name": "Michaela van der Dussen",
+  "email": "michaela.van-der-dussen@schwarzdorf.example",
+  "phone": "+49 9937 666375",
+  "url": "https://www.schwarzdorf.example"
+ },
+ "procedure": {
+  "id": "d67091e7-ab46-4b36-9972-517645d792a4",
+  "internal_id": "Az. 60-252/2025",
+  "type": "oeff",
+  "type_label": "Öffentliche Ausschreibung",
+  "regime": "UVgO",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Auftrag 2025-067 – PSA für Brandschutzteam, Objekt Westtor Schwarzdorf",
+  "description": "Bereitstellung von 200 kompletten Schutzausrüstungen, Lieferungen gestaffelt nach Bedarf.",
+  "nature": "supplies",
+  "main_cpv": {
+   "code": "18100000",
+   "label": "Berufskleidung"
+  },
+  "additional_cpv": [
+   {
+    "code": "35113400",
+    "label": "Schutzkleidung"
+   }
+  ],
+  "estimated_value": {
+   "amount": 21000,
+   "currency": "EUR"
+  },
+  "place_of_performance": {
+   "town": "Schwarzdorf",
+   "postal_code": "64385",
+   "nuts": "DE71",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": {
+    "amount": 21000,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 60
+    },
+    {
+     "type": "quality",
+     "name": "Nachhaltigkeit",
+     "weight": 40
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Schwarzdorf",
+    "postal_code": "64385",
+    "nuts": "DE71",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false
+  }
+ ],
+ "deadlines": {
+  "receipt_tenders": "2025-03-10T14:00",
+  "questions": "2025-02-28",
+  "tender_validity_days": 90
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/d67091e7-ab46-4b36-9972-517645d792a4",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2025-000863",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

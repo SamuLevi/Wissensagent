@@ -1,0 +1,142 @@
+{
+ "notice_id": "VPN-2024-005845",
+ "notice_uuid": "f485740f-2426-4019-d162-e45677550001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "VOB/A"
+ },
+ "publication_date": "2024-11-25",
+ "dispatch_date": "2024-11-23",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-141",
+  "name": "Gemeinde Tierode",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Siemensring 14",
+   "postal_code": "46397",
+   "city": "Tierode",
+   "nuts": "DEA3",
+   "country": "DEU"
+  },
+  "contact_point": "Zentrale Vergabestelle",
+  "contact_name": "Selim Gutknecht",
+  "email": "selim.gutknecht@tierode.example",
+  "phone": "+49 6163 564187",
+  "url": "https://www.tierode.example"
+ },
+ "procedure": {
+  "id": "f485740f-2426-4019-d162-e456775569a6",
+  "internal_id": "Az. 60-045/2024",
+  "type": "oeff",
+  "type_label": "Öffentliche Ausschreibung",
+  "regime": "VOB/A",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "2024/037 – Erneuerung Versorgungsleitung Gas, Feldweg Tierode (Los 3)",
+  "description": "Erneuerung von 950 m Gasversorgungsleitung, inkl. Schachtbau und Dichtigkeitsprüfung, Ausführung voraussichtlich von April bis Juli 2024.",
+  "nature": "works",
+  "main_cpv": {
+   "code": "45231300",
+   "label": "Bauarbeiten für Wasser- und Abwasserrohrleitungen"
+  },
+  "additional_cpv": [],
+  "estimated_value": {
+   "amount": 476000,
+   "currency": "EUR"
+  },
+  "place_of_performance": {
+   "town": "Tierode",
+   "postal_code": "46397",
+   "nuts": "DEA3",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Los 1",
+   "estimated_value": {
+    "amount": 385000,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 100
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Tierode",
+    "postal_code": "46397",
+    "nuts": "DEA3",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false
+  },
+  {
+   "lot_id": "LOT-0002",
+   "title": "Los 2",
+   "estimated_value": {
+    "amount": 91300,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 100
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Tierode",
+    "postal_code": "46397",
+    "nuts": "DEA3",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false
+  }
+ ],
+ "deadlines": {
+  "receipt_tenders": "2024-12-13T10:00",
+  "questions": "2024-12-05",
+  "tender_validity_days": 45
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/f485740f-2426-4019-d162-e456775569a6",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2024-005845",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

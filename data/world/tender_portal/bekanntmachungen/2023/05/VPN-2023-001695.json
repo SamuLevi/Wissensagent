@@ -1,0 +1,127 @@
+{
+ "notice_id": "VPN-2023-001695",
+ "notice_uuid": "34b81bee-77d3-4be0-e2d5-47d452990001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "UVgO"
+ },
+ "publication_date": "2023-05-16",
+ "dispatch_date": "2023-05-14",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-045",
+  "name": "Gemeinde Quersen",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Werkstraße 94",
+   "postal_code": "19243",
+   "city": "Quersen",
+   "nuts": "DE40",
+   "country": "DEU"
+  },
+  "contact_point": "Bauamt, Sachgebiet Tiefbau",
+  "contact_name": "Francesca Schuster",
+  "email": "f.schuster@quersen.example",
+  "phone": "+49 5242 747642",
+  "url": "https://www.quersen.example"
+ },
+ "procedure": {
+  "id": "34b81bee-77d3-4be0-e2d5-47d45299260e",
+  "internal_id": "VgSt-2023-229",
+  "type": "interesse",
+  "type_label": "Verhandlungsvergabe – Aufforderung zur Interessenbekundung",
+  "regime": "UVgO",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "HOAI-Leistungsphase 3 – Fachplanung TGA – Gymnasium Quersen, Vergabe 2023-12",
+  "description": "Entwurf und Berechnung von Heizungs- und Sanitärinstallationen für das geplante Gymnasium, Leistungszeitraum von März bis September 2023.",
+  "nature": "services",
+  "main_cpv": {
+   "code": "71321000",
+   "label": "Technische Planungsleistungen für maschinen- und elektrotechnische Gebäudeanlagen"
+  },
+  "additional_cpv": [
+   {
+    "code": "71321200",
+    "label": "Planung von Heizungsanlagen"
+   }
+  ],
+  "estimated_value": {
+   "amount": 104000,
+   "currency": "EUR"
+  },
+  "place_of_performance": {
+   "town": "Quersen",
+   "postal_code": "19243",
+   "nuts": "DE40",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": {
+    "amount": 104000,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 80
+    },
+    {
+     "type": "quality",
+     "name": "Lieferzeit und Service",
+     "weight": 20
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Quersen",
+    "postal_code": "19243",
+    "nuts": "DE40",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false,
+   "candidates": {
+    "min": 3,
+    "max": 5
+   }
+  }
+ ],
+ "deadlines": {
+  "receipt_requests": "2023-06-08T14:00",
+  "questions": "2023-06-02",
+  "tender_validity_days": 30
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/34b81bee-77d3-4be0-e2d5-47d45299260e",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2023-001695",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2023-004304",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "29",
+ "publication_date": "2023-11-06",
+ "language": "DEU",
+ "related_notice": "VPN-2023-003103",
+ "buyer": {
+  "org_id": "ORG-U-058",
+  "name": "Stadtwerke Tannbrück GmbH",
+  "email": "s.niemeier@stadtwerke-tannbrueck.example"
+ },
+ "procedure": {
+  "id": "8704cb36-4cde-4efb-ecc7-add7cb8d94cc",
+  "internal_id": "Az. 60-165/2023",
+  "type": "neg-w-call",
+  "type_label": "Verhandlungsverfahren mit Teilnahmewettbewerb"
+ },
+ "contract": {
+  "title": "HOAI-Tragwerksplanung Nr. 03/2024 – Brückenbau „Silberweg“ – Los A – Tannbrück",
+  "main_cpv": {
+   "code": "71327000",
+   "label": "Tragwerksplanung"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2023-10-26",
+  "tenders_received": 1,
+  "winner": {
+   "org_id": "ORG-C_OPS-F-T243",
+   "name": "Lüdeke Tragwerksplanung KG",
+   "city": "Tannbrück",
+   "sme": true
+  },
+  "contract_value": {
+   "amount": 278000,
+   "currency": "EUR"
+  }
+ }
+}

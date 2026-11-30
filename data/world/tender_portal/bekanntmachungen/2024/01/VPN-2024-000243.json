@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2024-000243",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "E4",
+ "publication_date": "2024-01-12",
+ "language": "DEU",
+ "related_notice": "VPN-2023-004066",
+ "buyer": {
+  "org_id": "ORG-M-119",
+  "name": "Stadt Wendfurt",
+  "email": "leander.vollbrecht@wendfurt.example"
+ },
+ "procedure": {
+  "id": "370edf08-12c5-49a9-e9de-c63c86830a33",
+  "internal_id": "VgSt-2023-166",
+  "type": "verh-tw",
+  "type_label": "Verhandlungsvergabe mit Teilnahmewettbewerb"
+ },
+ "contract": {
+  "title": "Trinkwasserversorgungskonzept und Resilienzbetrachtung Wendfurt",
+  "main_cpv": {
+   "code": "71800000",
+   "label": "Beratung im Bereich Wasserversorgung und Abfallentsorgung"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2023-12-24",
+  "tenders_received": 7,
+  "winner": {
+   "org_id": "ORG-C_OPS-IB-T001",
+   "name": "Ingenieurbüro Janssen + Partner",
+   "city": "Lohmingen",
+   "sme": true
+  },
+  "contract_value": {
+   "amount": 64500,
+   "currency": "EUR"
+  }
+ }
+}

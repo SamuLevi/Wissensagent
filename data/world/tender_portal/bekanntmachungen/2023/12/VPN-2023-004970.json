@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2023-004970",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "E4",
+ "publication_date": "2023-12-19",
+ "language": "DEU",
+ "related_notice": "VPN-2023-003097",
+ "buyer": {
+  "org_id": "ORG-M-097",
+  "name": "Gemeinde Hagborn",
+  "email": "heinrich.schacht@hagborn.example"
+ },
+ "procedure": {
+  "id": "7b40bf42-5ae0-406b-8e87-dab2d1766af0",
+  "internal_id": "Az. 60-096/2023",
+  "type": "oeff",
+  "type_label": "Öffentliche Ausschreibung"
+ },
+ "contract": {
+  "title": "Kanalreinigung 2024/021 – Hauptwasserwerk Hagborn – Los P",
+  "main_cpv": {
+   "code": "90491000",
+   "label": "Inspektion von Abwasserkanälen"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2023-12-07",
+  "tenders_received": 6,
+  "winner": {
+   "org_id": "ORG-C_OPS-F-T241",
+   "name": "Stuckenberg Kanalservice AG",
+   "city": "Hagborn",
+   "sme": true
+  },
+  "contract_value": {
+   "amount": 77400,
+   "currency": "EUR"
+  }
+ }
+}

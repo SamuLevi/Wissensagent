@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2026-006539",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "29",
+ "publication_date": "2026-09-14",
+ "language": "DEU",
+ "related_notice": "VPN-2026-003203",
+ "buyer": {
+  "org_id": "ORG-M-097",
+  "name": "Gemeinde Hagborn",
+  "email": "heinrich.schacht@hagborn.example"
+ },
+ "procedure": {
+  "id": "1ab6d1be-d3cf-4f01-bdb5-cf8f05905b19",
+  "internal_id": "Az. 60-122/2026",
+  "type": "neg-w-call",
+  "type_label": "Verhandlungsverfahren mit Teilnahmewettbewerb"
+ },
+ "contract": {
+  "title": "Los 4: Generalplaner für Neubau Kläranlage, Bauabschnitt I, Hagborn",
+  "main_cpv": {
+   "code": "71240000",
+   "label": "Architektur-, Ingenieur- und Planungsleistungen"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2026-09-01",
+  "tenders_received": 9,
+  "winner": {
+   "org_id": "ORG-CC-02",
+   "name": "Aquaplan Nord Ingenieure GmbH",
+   "city": "Dernlage",
+   "sme": true
+  },
+  "contract_value": {
+   "amount": 344000,
+   "currency": "EUR"
+  }
+ }
+}

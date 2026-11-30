@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2023-002536",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "29",
+ "publication_date": "2023-07-10",
+ "language": "DEU",
+ "related_notice": "VPN-2023-000604",
+ "buyer": {
+  "org_id": "ORG-M-082",
+  "name": "Gemeinde Elsrode",
+  "email": "ernest.neureuther@elsrode.example"
+ },
+ "procedure": {
+  "id": "9ef1eecd-ebbc-4f33-b87b-662c7a6e5611",
+  "internal_id": "V 130/2023",
+  "type": "neg-w-call",
+  "type_label": "Verhandlungsverfahren mit Teilnahmewettbewerb"
+ },
+ "contract": {
+  "title": "Mobilitätskonzept „Bike-Friendly“ Elsrode Los 2",
+  "main_cpv": {
+   "code": "71311200",
+   "label": "Beratung im Verkehrswesen"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2023-06-26",
+  "tenders_received": 10,
+  "winner": {
+   "org_id": "ORG-C_OPS-F-T055",
+   "name": "Rehbein Verkehrsplanung GmbH & Co. KG",
+   "city": "Elsrode",
+   "sme": true
+  },
+  "contract_value": {
+   "amount": 480000,
+   "currency": "EUR"
+  }
+ }
+}

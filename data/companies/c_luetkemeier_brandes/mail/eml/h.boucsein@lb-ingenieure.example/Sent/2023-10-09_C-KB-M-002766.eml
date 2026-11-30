@@ -1,0 +1,37 @@
+Message-ID: <8076a42b65fba693.c-kb-m-002766@lb-ingenieure.example>
+Date: Mon, 09 Oct 2023 10:00:00 +0200
+From: Hanns Boucsein <h.boucsein@lb-ingenieure.example>
+To: Xenia Weihmann <x.weihmann@lb-ingenieure.example>
+Subject: AW: Magdeburg: =?utf-8?q?Bau=C3=BCberwachung?= Vertretung
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hi Xenia,
+
+hier ein kurzer Patch f=C3=BCr das Dashboard, damit die fehlenden Eintr=C3=A4=
+ge sofort sichtbar werden:
+
+```json
+{
+  "Stahltr=C3=A4gerFreigabe": "2023-10-07",
+  "Sicherheitsunterweisung": "2023-10-05",
+  "BetonCLieferung": {
+    "geplant": "2023-10-10",
+    "status": "ausstehend"
+  }
+}
+```
+
+1. Neuer Liefertermin f=C3=BCr Beton C: 10.10.2023, 08:00 Uhr =E2=80=93 ich h=
+abe die Logistik bereits informiert.
+2. Die Stahltr=C3=A4ger-Freigabe ist jetzt im Tool eingetragen (siehe JSON-Sn=
+ippet).
+3. Das Protokoll der Sicherheitsunterweisung habe ich gerade hochgeladen (Lin=
+k im Anhang des Tickets).
+
+Damit sollte das System wieder vollst=C3=A4ndig sein. Falls noch etwas fehlt,=
+ einfach melden.
+
+Beste Gr=C3=BC=C3=9Fe,
+Hanns

@@ -1,0 +1,26 @@
+Message-ID: <1206faf95d284a88.c-kb-m-002528@lb-ingenieure.example>
+Date: Thu, 19 Oct 2023 14:27:00 +0200
+From: Vladimir Gehringer <v.gehringer@lb-ingenieure.example>
+To: =?utf-8?q?J=C3=B6rg-Peter?= Wirth <j.wirth@lb-ingenieure.example>
+Subject: AW: Projektbesprechung Abteilung
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hi J=C3=B6rg-Peter,
+
+w=C3=A4hrend der gestrigen Besprechung ist mir aufgefallen, dass wir die aktu=
+elle Release-Version 3.2.1 noch nicht final getestet haben. Hier ein kurzer L=
+og-Auszug:
+
+```
+2023-10-18 14:23:07 INFO  [TestSuite] Start TestCase-Alpha
+2023-10-18 14:23:09 ERROR [TestSuite] Timeout bei Verbindung zu DB
+2023-10-18 14:23:12 INFO  [TestSuite] TestCase-Beta erfolgreich
+```
+
+Ich schlage vor, die Tests bis morgen fr=C3=BCh abzuschlie=C3=9Fen und dann d=
+ie Release-Notes zu finalisieren.
+
+Viele Gr=C3=BC=C3=9Fe,
+Vladimir

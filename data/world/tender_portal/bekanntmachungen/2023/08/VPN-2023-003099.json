@@ -1,0 +1,117 @@
+{
+ "notice_id": "VPN-2023-003099",
+ "notice_uuid": "245f337d-1b4b-456d-e564-90ee29e00001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "16",
+ "legal_basis": {
+  "code": "32014L0024",
+  "national": "VgV"
+ },
+ "publication_date": "2023-08-17",
+ "dispatch_date": "2023-08-14",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-U-021",
+  "name": "Stadtwerke Lütfeld GmbH",
+  "legal_type": "pub-undert",
+  "activity": "env",
+  "address": {
+   "street": "Carl-Benz-Straße 62",
+   "postal_code": "22949",
+   "city": "Lütfeld",
+   "nuts": "DEF0",
+   "country": "DEU"
+  },
+  "contact_point": "Einkauf",
+  "contact_name": "Alfred Ebert",
+  "email": "alfred.ebert@stadtwerke-luetfeld.example",
+  "phone": "+49 9785 760585",
+  "url": "https://www.stadtwerke-luetfeld.example"
+ },
+ "procedure": {
+  "id": "245f337d-1b4b-456d-e564-90ee29e0153c",
+  "internal_id": "66.1-2023-0194",
+  "type": "open",
+  "type_label": "Offenes Verfahren",
+  "regime": "VgV",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Sicherheitsdienst – Flughafen Terminal 2, Los 6, VN 2023-16 – Lütfeld",
+  "description": "Bereitstellung von Sicherheitskräften für den Terminal 2 in Lütfeld, 24/7-Betrieb, Mindestlaufzeit 2 Jahre.",
+  "nature": "services",
+  "main_cpv": {
+   "code": "79710000",
+   "label": "Dienstleistungen von Sicherheitsdiensten"
+  },
+  "additional_cpv": [
+   {
+    "code": "79714000",
+    "label": "Überwachungsdienste"
+   }
+  ],
+  "estimated_value": null,
+  "place_of_performance": {
+   "town": "Lütfeld",
+   "postal_code": "22949",
+   "nuts": "DEF0",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": null,
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 50
+    },
+    {
+     "type": "quality",
+     "name": "Qualifikation des eingesetzten Personals",
+     "weight": 50
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Lütfeld",
+    "postal_code": "22949",
+    "nuts": "DEF0",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false
+  }
+ ],
+ "deadlines": {
+  "receipt_tenders": "2023-10-02T14:00",
+  "questions": "2023-09-22",
+  "tender_validity_days": 90
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/245f337d-1b4b-456d-e564-90ee29e0153c",
+  "languages": [
+   "DEU"
+  ],
+  "form": "elektronisch über die Vergabeplattform"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2023-003099",
+  "restricted": false
+ },
+ "review": {
+  "body": "Vergabekammer Schleswig-Holstein, Kiel"
+ }
+}

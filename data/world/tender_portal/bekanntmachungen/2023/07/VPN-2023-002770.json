@@ -1,0 +1,118 @@
+{
+ "notice_id": "VPN-2023-002770",
+ "notice_uuid": "095a7b7a-0e68-46e8-ac4b-ac81576f0001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "UVgO"
+ },
+ "publication_date": "2023-07-24",
+ "dispatch_date": "2023-07-22",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-013",
+  "name": "Gemeinde Schwarzkamp",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Dieselstraße 119a",
+   "postal_code": "49659",
+   "city": "Schwarzkamp",
+   "nuts": "DE94",
+   "country": "DEU"
+  },
+  "contact_point": "Bauamt, Sachgebiet Tiefbau",
+  "contact_name": "Henny Wulf",
+  "email": "henny.wulf@schwarzkamp.example",
+  "phone": "+49 4172 195161",
+  "url": "https://www.schwarzkamp.example"
+ },
+ "procedure": {
+  "id": "095a7b7a-0e68-46e8-ac4b-ac81576f994c",
+  "internal_id": "2023/149-V",
+  "type": "oeff",
+  "type_label": "Öffentliche Ausschreibung",
+  "regime": "UVgO",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Sinkkastenreinigung – Los C – Schwarzkamp – 2023",
+  "description": "Reinigung von 22 Sinkkästen in Schulgebäuden, zweimal jährlich, Abschlussevaluation nach DIN-EN 14683.",
+  "nature": "services",
+  "main_cpv": {
+   "code": "90491000",
+   "label": "Inspektion von Abwasserkanälen"
+  },
+  "additional_cpv": [],
+  "estimated_value": {
+   "amount": 38800,
+   "currency": "EUR"
+  },
+  "place_of_performance": {
+   "town": "Schwarzkamp",
+   "postal_code": "49659",
+   "nuts": "DE94",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": {
+    "amount": 38800,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 50
+    },
+    {
+     "type": "quality",
+     "name": "Qualität des Konzepts",
+     "weight": 50
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Schwarzkamp",
+    "postal_code": "49659",
+    "nuts": "DE94",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false
+  }
+ ],
+ "deadlines": {
+  "receipt_tenders": "2023-08-22T14:00",
+  "questions": "2023-08-14",
+  "tender_validity_days": 60
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/095a7b7a-0e68-46e8-ac4b-ac81576f994c",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2023-002770",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

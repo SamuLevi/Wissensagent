@@ -1,0 +1,32 @@
+Message-ID: <9b07d7d1e55332d9.c-kb-m-002910@lb-ingenieure.example>
+Date: Mon, 07 Sep 2026 15:41:00 +0200
+From: Hanns Boucsein <h.boucsein@lb-ingenieure.example>
+To: Carolina =?utf-8?q?H=C3=A4nel?= <c.haenel@lb-ingenieure.example>
+Subject: Magdeburg: Akquise Sachsen-Anhalt
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hi Carolina,
+
+ich habe gerade das neue Akquise-Dashboard f=C3=BCr Sachsen-Anhalt aufgesetzt=
+ (siehe Log unten). Die Grunddaten f=C3=BCr Magdeburg sind bereits importiert=
+, jetzt fehlt noch die Filter-Logik f=C3=BCr die Projekt-Priorisierung.
+
+```json
+{
+  "region": "Sachsen-Anhalt",
+  "city": "Magdeburg",
+  "status": "pending",
+  "leadScore": null
+}
+```
+
+K=C3=B6nntest du bitte pr=C3=BCfen, ob die Verfahrens-Parameter (z. B. Bodenb=
+eschaffenheit, Genehmigungs-Workflow) korrekt eingetragen sind? Sobald du das=
+ best=C3=A4tigt hast, kann ich die automatisierte Anfrage an das Bau-Controll=
+ing schicken.
+
+Danke und bis sp=C3=A4ter!
+
+Hanns

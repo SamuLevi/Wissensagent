@@ -1,0 +1,29 @@
+{
+ "notice_id": "VPN-2026-003383",
+ "notice_type": "corr",
+ "form_type": "change",
+ "notice_subtype": "E3",
+ "publication_date": "2026-05-15",
+ "language": "DEU",
+ "changed_notice": "VPN-2026-002773",
+ "buyer": {
+  "org_id": "ORG-U-048",
+  "name": "Stadtwerke Elsstedt GmbH",
+  "email": "jaroslaw.rohleder@stadtwerke-elsstedt.example"
+ },
+ "procedure": {
+  "id": "069a6a03-0b2a-4179-90c2-4a7c11428848",
+  "internal_id": "ZV26102"
+ },
+ "contract": {
+  "title": "Planung Überleitung Abwasser Ortsteil Am Bahnhof zur Kläranlage Elsstedt"
+ },
+ "change_reason": "Änderung des geschätzten Auftragswerts",
+ "changes": [
+  {
+   "section": "contract.estimated_value",
+   "old": 92500,
+   "new": 109000
+  }
+ ]
+}

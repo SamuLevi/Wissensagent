@@ -1,0 +1,118 @@
+{
+ "notice_id": "VPN-2026-006488",
+ "notice_uuid": "6634357a-5eda-4407-f486-73a40dcd0001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "VOB/A"
+ },
+ "publication_date": "2026-09-10",
+ "dispatch_date": "2026-09-08",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-030",
+  "name": "Stadt Ahnrode",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Hauptstraße 120",
+   "postal_code": "90429",
+   "city": "Ahnrode",
+   "nuts": "DE25",
+   "country": "DEU"
+  },
+  "contact_point": "Bauamt, Sachgebiet Tiefbau",
+  "contact_name": "Hardy Etzler",
+  "email": "h.etzler@ahnrode.example",
+  "phone": "+49 6505 627326",
+  "url": "https://www.ahnrode.example"
+ },
+ "procedure": {
+  "id": "6634357a-5eda-4407-f486-73a40dcdc6d1",
+  "internal_id": "WV-2026-134",
+  "type": "beschr-tw",
+  "type_label": "Beschränkte Ausschreibung mit Teilnahmewettbewerb",
+  "regime": "VOB/A",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Los 3 – Kreisverkehr \"Marktplatz\" Bauvorhaben 2026-03/027 – Ahnrode",
+  "description": "Errichtung eines neuen Kreisverkehrs inklusive Mittelinsel, Fahrbahnausbaus und Entwässerungsleitungen, ca. 1,2 ha Fläche, Fertigstellung bis 15. November 2026.",
+  "nature": "works",
+  "main_cpv": {
+   "code": "45233120",
+   "label": "Straßenbauarbeiten"
+  },
+  "additional_cpv": [],
+  "estimated_value": {
+   "amount": 3250000,
+   "currency": "EUR"
+  },
+  "place_of_performance": {
+   "town": "Ahnrode",
+   "postal_code": "90429",
+   "nuts": "DE25",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": {
+    "amount": 3250000,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 100
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Ahnrode",
+    "postal_code": "90429",
+    "nuts": "DE25",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false,
+   "candidates": {
+    "min": 3,
+    "max": 3
+   }
+  }
+ ],
+ "deadlines": {
+  "receipt_requests": "2026-10-01T12:00",
+  "questions": "2026-09-22",
+  "tender_validity_days": 30
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/6634357a-5eda-4407-f486-73a40dcdc6d1",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2026-006488",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ },
+ "additional_information": "Es gelten die vergaberechtlichen Vorschriften in der Fassung des Vergabebeschleunigungsgesetzes (in Kraft seit 01.07.2026). Zur Eignung sind zunächst Eigenerklärungen vorzulegen; Nachweise werden nur von dem Bieter angefordert, der für den Zuschlag vorgesehen ist."
+}

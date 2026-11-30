@@ -1,0 +1,51 @@
+Message-ID: <1db8670969b1632f.c-kb-m-002779@lb-ingenieure.example>
+Date: Fri, 05 Dec 2025 17:55:00 +0100
+From: Hanns Boucsein <h.boucsein@lb-ingenieure.example>
+To: Oliver Winter <o.winter@lb-ingenieure.example>
+Subject: AW: Magdeburg: =?utf-8?q?Bau=C3=BCberwachung?= Vertretung
+In-Reply-To: <466164283ff44f4c.c-kb-m-002778@lb-ingenieure.example>
+References: <2a589e5857cad19d.c-kb-m-002777@lb-ingenieure.example>
+ <466164283ff44f4c.c-kb-m-002778@lb-ingenieure.example>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hi Oliver,
+
+danke f=C3=BCr die detaillierte Auflistung. Ich habe den betroffenen Port ber=
+eits auf Switch-01 gesperrt und die VLAN-Zuweisung neu gesetzt. Hier der aktu=
+elle Log-Eintrag:
+
+```log
+2025-12-04 09:02:13 INFO Switch-01: Port 3 deaktiviert
+2025-12-04 09:02:45 INFO Switch-01: VLAN 10 neu zugewiesen
+2025-12-04 09:03:10 INFO Switch-01: Port 3 aktiviert, Flaps 0/min
+```
+
+Bitte pr=C3=BCfe das Ergebnis und best=C3=A4tige, ob die Normen jetzt erf=C3=
+=BCllt sind, damit ich die Vertretung final freigeben kann.
+
+Viele Gr=C3=BC=C3=9Fe,
+Hanns
+
+-----Urspr=C3=BCngliche Nachricht-----
+Von: Oliver Winter <o.winter@lb-ingenieure.example>
+Gesendet: 05.12.2025 15:46
+
+> Hallo Hanns,
+>=20
+> zur Vertretung der Bau=C3=BCberwachung pr=C3=BCfe ich die Netzwerkkomponent=
+en nach den Vorgaben:
+>=20
+> 1. VLAN-Konfiguration gem=C3=A4=C3=9F DIN EN 61850 =E2=80=93 OK
+> 2. Port-Status: Port 3 von Switch-01 hat 12 Flaps/Minute, Grenzwert laut No=
+rm 5 Flaps/Minute =E2=86=92 Handlungsbedarf
+> 3. Firmware-Stand: Switch-02 bereits auf v2.3.1, kompatibel mit Projekt-Sta=
+ndard
+>=20
+> Empfehlung: Port 3 isolieren und neu konfigurieren, anschlie=C3=9Fend Log-F=
+ile erneut pr=C3=BCfen. Ich kann die Vertretung =C3=BCbernehmen, sobald das P=
+roblem behoben ist.
+>=20
+> Gru=C3=9F,
+> Oliver

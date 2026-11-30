@@ -1,0 +1,32 @@
+Message-ID: <f447b0bf2d5cbe37.c-kb-m-002764@lb-ingenieure.example>
+Date: Wed, 20 Dec 2023 19:06:00 +0100
+From: Hanns Boucsein <h.boucsein@lb-ingenieure.example>
+To: Eberhard Davids <e.davids@lb-ingenieure.example>
+Subject: Magdeburg: =?utf-8?q?Bau=C3=BCberwachung?= Vertretung
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hey Eberhard,
+
+ich habe gerade das aktuelle Monitoring-Log f=C3=BCr die Bau=C3=BCberwachung =
+in Magdeburg ausgecheckt. Hier ein kurzer Auszug:
+
+```
+2023-12-20 08:15:32 INFO  - Baustelle Magdeburg - Sensor "Bauabschnitt A" akt=
+iv
+2023-12-20 09:02:11 WARN  - Temperatur =C3=BCber 30=C2=B0C, m=C3=B6gliche Hit=
+zebelastung
+2023-12-20 10:45:00 INFO  - Vertretungsplan aktualisiert, Fachleiter M=C3=BCl=
+ler eingetragen
+2023-12-20 11:30:45 ERROR - Kommunikationsausfall bei Kamera 3, Neustart erfo=
+rderlich
+```
+
+Bitte pr=C3=BCfe, ob die Vertretungszeiten im System korrekt =C3=BCbernommen =
+wurden und gib mir Bescheid, falls ich noch weitere =C3=84nderungen einpflege=
+n soll. Ich habe den entsprechenden Eintrag bereits im Ticket **#MAG-2023-12*=
+* kommentiert.
+
+LG,
+Hanns

@@ -1,0 +1,50 @@
+Message-ID: <f78a14cc49b273cf.c-kb-m-002250@lb-ingenieure.example>
+Date: Wed, 28 Feb 2024 15:01:00 +0100
+From: Monja Segebahn <m.segebahn@lb-ingenieure.example>
+To: Carolina =?utf-8?q?H=C3=A4nel?= <c.haenel@lb-ingenieure.example>
+Subject: AW: Urlaubsvertretung =?utf-8?q?w=C3=A4hrend?= meiner Abwesenheit
+In-Reply-To: <5b8b965f6b8864d3.c-kb-m-002249@lb-ingenieure.example>
+References: <4f5cf60156c2846b.c-kb-m-002247@lb-ingenieure.example>
+ <e533d9aa21b502ab.c-kb-m-002248@lb-ingenieure.example>
+ <5b8b965f6b8864d3.c-kb-m-002249@lb-ingenieure.example>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hallo Carolina,
+
+danke f=C3=BCr den Link und den Code-Block =E2=80=93 das macht die Einarbeitu=
+ng viel leichter. Ich habe das Dashboard bereits ge=C3=B6ffnet und die Alerts=
+ getestet; alles l=C3=A4uft wie erwartet. Ich werde die Log-Dateien t=C3=A4gl=
+ich pr=C3=BCfen und dir am Ende der Woche ein kurzes Update schicken.
+
+Die Ostsee klingt traumhaft! Ich war letztes Jahr dort mit meiner Familie und=
+ wir haben jeden Tag am Strand gebaut. Viel Spa=C3=9F beim Radeln und erhol d=
+ich gut.
+
+Falls ich noch etwas brauche, melde ich mich, sonst bis nach deinem Urlaub.
+
+Herzliche Gr=C3=BC=C3=9Fe
+
+-----Urspr=C3=BCngliche Nachricht-----
+Von: Carolina H=C3=A4nel <c.haenel@lb-ingenieure.example>
+Gesendet: 27.02.2024 11:20
+
+> Hi Monja,
+>=20
+> super, dass du einspringst =E2=80=93 das nimmt mir echt den Stress! Ich hab=
+e das Dashboard bereits in Grafana angelegt; du findest den Link im Docuvault=
+-Eintrag **Process_X1_Monitoring**. Dort sind die Grafiken und ein kurzer Cod=
+e-Block, der die Alert-Schwellen definiert:
+> ```yaml
+> alert:
+>   name: temp_high
+>   condition: temperature > 80
+> ```
+> Falls du w=C3=A4hrend meiner Abwesenheit noch Fragen zum GIS-Layer hast, me=
+lde dich einfach per Chat. Und ja, ich plane, ein paar Tage an der Ostsee zu =
+verbringen, vielleicht ein bisschen Radfahren und frische Luft.
+>=20
+> Danke nochmals und bis bald!
+>=20
+> Liebe Gr=C3=BC=C3=9Fe

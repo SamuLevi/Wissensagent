@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2026-003426",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "29",
+ "publication_date": "2026-05-18",
+ "language": "DEU",
+ "related_notice": "VPN-2025-006655",
+ "buyer": {
+  "org_id": "ORG-U-109",
+  "name": "Gemeindewerke Kettkamp AöR",
+  "email": "irmtraud.soeding@gemeindewerke-kettkamp-aoer.example"
+ },
+ "procedure": {
+  "id": "15ff710c-d716-4662-8654-6dd868886e68",
+  "internal_id": "WV-2025-194",
+  "type": "neg-w-call",
+  "type_label": "Verhandlungsverfahren mit Teilnahmewettbewerb"
+ },
+ "contract": {
+  "title": "Ausschreibung 2025/006 – Los 6: Projektmanagement Neubau Kläranlage Kettkamp – Bahnhofplatz",
+  "main_cpv": {
+   "code": "71541000",
+   "label": "Bauprojektmanagement"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2026-05-02",
+  "tenders_received": 5,
+  "winner": {
+   "org_id": "ORG-CC-05",
+   "name": "Ingenieurgesellschaft Nordwasser mbH",
+   "city": "Dörrode",
+   "sme": true
+  },
+  "contract_value": {
+   "amount": 264000,
+   "currency": "EUR"
+  }
+ }
+}

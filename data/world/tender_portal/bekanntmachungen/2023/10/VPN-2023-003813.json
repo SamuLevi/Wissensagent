@@ -1,0 +1,116 @@
+{
+ "notice_id": "VPN-2023-003813",
+ "notice_uuid": "c0fe946c-eedd-4104-e962-c32306b10001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "VOB/A"
+ },
+ "publication_date": "2023-10-05",
+ "dispatch_date": "2023-10-02",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-072",
+  "name": "Gemeinde Birksen",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Am Wasserwerk 79",
+   "postal_code": "95183",
+   "city": "Birksen",
+   "nuts": "DE24",
+   "country": "DEU"
+  },
+  "contact_point": "Zentrale Vergabestelle",
+  "contact_name": "Eckehard Rörricht",
+  "email": "e.roerricht@birksen.example",
+  "phone": "+49 5834 53039",
+  "url": "https://www.birksen.example"
+ },
+ "procedure": {
+  "id": "c0fe946c-eedd-4104-e962-c32306b188be",
+  "internal_id": "Az. 60-259/2023",
+  "type": "oeff",
+  "type_label": "Öffentliche Ausschreibung",
+  "regime": "VOB/A",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Los 6 – Bushaltestelle \"Hauptbahnhof\" Neubau 2024-01/040 – Birksen",
+  "description": "Neubau einer barrierefreien Bushaltestelle mit Echtzeit-Anzeigetafel, Sitzbank und Beleuchtung, Ausführungszeitraum 01.01.–30. April 2024.",
+  "nature": "works",
+  "main_cpv": {
+   "code": "45233120",
+   "label": "Straßenbauarbeiten"
+  },
+  "additional_cpv": [
+   {
+    "code": "45233161",
+    "label": "Bau von Gehwegen"
+   },
+   {
+    "code": "45233140",
+    "label": "Straßenarbeiten"
+   }
+  ],
+  "estimated_value": null,
+  "place_of_performance": {
+   "town": "Birksen",
+   "postal_code": "95183",
+   "nuts": "DE24",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": null,
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 100
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Birksen",
+    "postal_code": "95183",
+    "nuts": "DE24",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false
+  }
+ ],
+ "deadlines": {
+  "receipt_tenders": "2023-10-12T12:00",
+  "questions": "2023-10-04",
+  "tender_validity_days": 30
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/c0fe946c-eedd-4104-e962-c32306b188be",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2023-003813",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

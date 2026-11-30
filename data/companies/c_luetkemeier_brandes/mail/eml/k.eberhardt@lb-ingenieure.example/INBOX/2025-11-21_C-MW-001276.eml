@@ -1,0 +1,29 @@
+Message-ID: <5d26e9161762d456.c-mw-001276@lb-ingenieure.example>
+Date: Fri, 21 Nov 2025 11:11:00 +0100
+From: Matthias Tegeler <m.tegeler@lb-ingenieure.example>
+To: Konstantin Eberhardt <k.eberhardt@lb-ingenieure.example>
+Subject: Freigabe Urlaubsantrag
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+MIME-Version: 1.0
+
+Hi Konstantin,
+
+kannst du bitte den Urlaubsantrag für den 03.12.–10.12.2025 freigeben? 
+
+```
+GET /hr/leave_requests/12345
+Authorization: Bearer <token>
+```
+
+Log output (debug):
+```
+2025-10-01 09:15:32 INFO Request received
+2025-10-01 09:15:33 DEBUG User ID: 9876
+2025-10-01 09:15:34 INFO Validation passed
+```
+
+Danke!
+
+Grüße
+Matthias

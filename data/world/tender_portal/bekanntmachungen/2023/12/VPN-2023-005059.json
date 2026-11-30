@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2023-005059",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "29",
+ "publication_date": "2023-12-27",
+ "language": "DEU",
+ "related_notice": "VPN-2023-003942",
+ "buyer": {
+  "org_id": "ORG-M-089",
+  "name": "Stadt Grevstadt",
+  "email": "christel.binner@grevstadt.example"
+ },
+ "procedure": {
+  "id": "4cbfbcb9-e1dd-4225-c6ed-952675ce8555",
+  "internal_id": "VgSt-2023-180",
+  "type": "neg-w-call",
+  "type_label": "Verhandlungsverfahren mit Teilnahmewettbewerb"
+ },
+ "contract": {
+  "title": "Kläranlage Grevstadt – Anpassung an die Anforderungen der Kommunalabwasserrichtlinie, Planungsleistungen LPH 1-9",
+  "main_cpv": {
+   "code": "71322000",
+   "label": "Planung von Ingenieurbauwerken (Tiefbau)"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2023-12-17",
+  "tenders_received": 8,
+  "winner": {
+   "org_id": "ORG-C_OPS-IB-T018",
+   "name": "Ingenieurbüro Gerdes + Partner",
+   "city": "Grevstadt",
+   "sme": true
+  },
+  "contract_value": {
+   "amount": 742000,
+   "currency": "EUR"
+  }
+ }
+}

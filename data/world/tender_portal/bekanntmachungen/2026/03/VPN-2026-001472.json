@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2026-001472",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "29",
+ "publication_date": "2026-03-03",
+ "language": "DEU",
+ "related_notice": "VPN-2025-005923",
+ "buyer": {
+  "org_id": "ORG-U-094",
+  "name": "Stadtwerke Holllage GmbH",
+  "email": "gotthard.hentschel@stadtwerke-holllage.example"
+ },
+ "procedure": {
+  "id": "553687a0-f76b-4488-8c74-6a9a51d10152",
+  "internal_id": "WV-2025-67",
+  "type": "neg-w-call",
+  "type_label": "Verhandlungsverfahren mit Teilnahmewettbewerb"
+ },
+ "contract": {
+  "title": "Los 3 – Sandfanggut-Entsorgung Holllage – 2025/24",
+  "main_cpv": {
+   "code": "90513000",
+   "label": "Behandlung und Beseitigung von ungefährlichen Abfällen"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2026-02-08",
+  "tenders_received": 8,
+  "winner": {
+   "org_id": "ORG-C_OPS-F-T1093",
+   "name": "Oltmann Entsorgung GmbH",
+   "city": "Holllage",
+   "sme": true
+  },
+  "contract_value": {
+   "amount": 884000,
+   "currency": "EUR"
+  }
+ }
+}

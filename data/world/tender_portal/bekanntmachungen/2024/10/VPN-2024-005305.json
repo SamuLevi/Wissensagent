@@ -1,0 +1,134 @@
+{
+ "notice_id": "VPN-2024-005305",
+ "notice_uuid": "03bc727e-4ec3-4960-9d5c-5ea008150001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "UVgO"
+ },
+ "publication_date": "2024-10-25",
+ "dispatch_date": "2024-10-23",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-U-011",
+  "name": "Gemeindewerke Lindstadt AöR",
+  "legal_type": "pub-undert",
+  "activity": "env",
+  "address": {
+   "street": "Feldweg 76",
+   "postal_code": "01332",
+   "city": "Lindstadt",
+   "nuts": "DED2",
+   "country": "DEU"
+  },
+  "contact_point": "Einkauf",
+  "contact_name": "Bertha Lange",
+  "email": "bertha.lange@gemeindewerke-lindstadt-aoer.example",
+  "phone": "+49 7346 62244",
+  "url": "https://www.gemeindewerke-lindstadt-aoer.example"
+ },
+ "procedure": {
+  "id": "03bc727e-4ec3-4960-9d5c-5ea008156c21",
+  "internal_id": "V 172/2024",
+  "type": "verh-tw",
+  "type_label": "Verhandlungsvergabe mit Teilnahmewettbewerb",
+  "regime": "UVgO",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Klärgas-BHKW-Planung – Los 6 – Lindstadt – Vg-2024-16",
+  "description": "Erstellung eines detaillierten BHKW-Plans mit Anlagenlayout, Emissionsbilanz und Wirtschaftlichkeitsrechnung für das Jahr 2024.",
+  "nature": "services",
+  "main_cpv": {
+   "code": "71314300",
+   "label": "Energieeffizienzberatung"
+  },
+  "additional_cpv": [],
+  "estimated_value": null,
+  "place_of_performance": {
+   "town": "Lindstadt",
+   "postal_code": "01332",
+   "nuts": "DED2",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": null,
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Honorar",
+     "weight": 60
+    },
+    {
+     "type": "quality",
+     "name": "Qualifikation und Erfahrung des Projektteams",
+     "weight": 10
+    },
+    {
+     "type": "quality",
+     "name": "Konzept zur Termin- und Kostensicherheit",
+     "weight": 5
+    },
+    {
+     "type": "quality",
+     "name": "Qualifikation und Erfahrung des Projektleiters",
+     "weight": 25
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eintragung in das Berufs- oder Handelsregister bzw. Nachweis der Berufszulassung; Eigenerklärung zu Ausschlussgründen nach §§ 123, 124 GWB."
+    },
+    {
+     "type": "tp-abil",
+     "description": "Technische Leistungsfähigkeit: mindestens 2 vergleichbare Referenz(en) „Planungen auf Kläranlagen“, deren Leistungen innerhalb der letzten 5 Jahre vor Ablauf der Bewerbungsfrist abgeschlossen wurden (Referenzblatt mit Ansprechpartner des Auftraggebers)."
+    },
+    {
+     "type": "tp-abil",
+     "description": "Projektleitung mit mindestens 20 Jahren Berufserfahrung im Bereich der Siedlungswasserwirtschaft (Abwasser) (Lebenslauf)."
+    }
+   ],
+   "place_of_performance": {
+    "town": "Lindstadt",
+    "postal_code": "01332",
+    "nuts": "DED2",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false,
+   "candidates": {
+    "min": 3,
+    "max": 3
+   }
+  }
+ ],
+ "deadlines": {
+  "receipt_requests": "2024-11-18T10:00",
+  "questions": "2024-11-08",
+  "tender_validity_days": 60
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/03bc727e-4ec3-4960-9d5c-5ea008156c21",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2024-005305",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

@@ -1,0 +1,35 @@
+Message-ID: <9e1810177c8dcfa8.c-kb-m-002294@lb-ingenieure.example>
+Date: Fri, 24 Apr 2026 15:01:00 +0200
+From: Matthias Tegeler <m.tegeler@lb-ingenieure.example>
+To: Leonie Schwertfeger <l.schwertfeger@lb-ingenieure.example>
+Subject: Personalengpass bei Abwasserprojekten
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hi Leonie,
+
+wir haben aktuell einen **Personalengpass** in Bielefeld, weil mehrere gro=C3=
+=9Fe Kl=C3=A4ranlagenprojekte parallel laufen. Die Ressourcenzuweisung ist mo=
+mentan wie folgt:
+
+```
+Projekt A: 3 Techniker (geplant 5)
+Projekt B: 2 Ingenieure (geplant 4)
+Projekt C: 1 Projektleiter (geplant 2)
+```
+
+Das System-Log zeigt, dass die Auslastung bei 87 % liegt:
+
+```
+2026-04-24 08:12:33 INFO  ResourceManager - Load: 87%
+2026-04-24 08:12:33 WARN  Staffing - Shortage detected for Project A
+```
+
+K=C3=B6nntest du pr=C3=BCfen, ob wir intern Kapazit=C3=A4ten umschichten oder=
+ kurzfristig externes Fachpersonal anheuern k=C3=B6nnen? Ich habe bereits ein=
+ paar Kandidaten aus dem Pool angefragt, aber eine Freigabe von deiner Seite =
+br=C3=A4uchte ich.
+
+Danke und viele Gr=C3=BC=C3=9Fe,
+Matthias

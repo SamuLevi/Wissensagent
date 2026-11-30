@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2023-002956",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "E4",
+ "publication_date": "2023-08-07",
+ "language": "DEU",
+ "related_notice": "VPN-2023-000973",
+ "buyer": {
+  "org_id": "ORG-M-033",
+  "name": "Stadt Marsen",
+  "email": "hans-wilhelm.rohleder@marsen.example"
+ },
+ "procedure": {
+  "id": "d8890a2c-3bb3-4982-97a0-d29b0e4bbd4d",
+  "internal_id": "V 189/2023",
+  "type": "oeff",
+  "type_label": "Öffentliche Ausschreibung"
+ },
+ "contract": {
+  "title": "Los 2 – Modernisierung Schaltanlagen im Pumpwerk Marsen (Vergabe 2023-02)",
+  "main_cpv": {
+   "code": "45252100",
+   "label": "Bau von Abwasserbehandlungsanlagen"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2023-07-21",
+  "tenders_received": 3,
+  "winner": {
+   "org_id": "ORG-K-238",
+   "name": "Striebitz Anlagenbau GmbH",
+   "city": "Sonningen",
+   "sme": true
+  },
+  "contract_value": {
+   "amount": 1100000,
+   "currency": "EUR"
+  }
+ }
+}

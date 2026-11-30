@@ -1,0 +1,18 @@
+Message-ID: <f30a07244a978cf9.b-mw-001478@wartio.example>
+Date: Wed, 10 Jul 2024 09:18:00 +0200
+From: Kevin Lorenz <kevin.lorenz@wartio.example>
+To: Arjun Patel <arjun.patel@wartio.example>
+Subject: Incident INC-2024-06: duplicate work orders from alarm rules (sev 3)
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hi Arjun,
+
+I have spotted a sev-3 incident (INC-2024-06) where the alarm rules are creat=
+ing duplicate work orders. The root cause seems to be a race condition in the=
+ order-generation service. Could you please look into the SRE side and see if=
+ we need to adjust the throttling or add idempotency?
+
+Thanks,
+Kevin

@@ -1,0 +1,39 @@
+06:15 Bianka: 6:15 – Dashboard shows mem high, mqtt_lag spiking. No alerts yet.
+ 06:16 Marta: 6:16 – MQTT lag from tenant X? Looks normal.
+ 06:17 Bianka: 6:17 – Check logs: 2026-04-02T06:14:58Z memory 1.3GB, OOM soon.
+ 06:18 Bianka: 6:18 – No new deploy this week, Grafana dashboard change last Monday.
+ 06:19 Arjun: 6:19 – Could be DB connection leak?
+ 06:20 Marta: 6:20 – DB latency normal.
+ 06:21 Bianka: 6:21 – OOM in connect-ingest process.
+ 06:22 Bianka: 6:22 – connect-ingest pid 3421 OOMKilled.
+ 06:23 Arjun: 6:23 – Deploy 2026-03-28? That was the QoS1 redelivery update.
+ 06:24 Bianka: 6:24 – That was 5 days ago, would have logged.
+ 06:25 Bianka: 6:25 – Maybe the new dedupe set grew huge?
+ 06:26 Marta: 6:26 – No idea.
+ 06:27 Arjun: 6:27 – Could be a noisy tenant sending tons of packets.
+ 06:28 Bianka: 6:28 – Tenant Y had a spike earlier today, but only 2% of traffic.
+ 06:29 Bianka: 6:29 – Roll back to 2026-03-24 image?
+ 06:30 Bianka: 6:30 – Not sure if that will help.
+ 06:31 Arjun: 6:31 – I can roll back the container if we need.
+ 06:32 Marta: 6:32 – Is the database the culprit?
+ 06:33 Bianka: 6:33 – DB metrics look fine.
+ 06:34 Bianka: 6:34 – Post this log snippet: 2026-04-02T06:14:55Z connect-ingest[3421]: [WARN] dedupe set size 12.5M entries.
+ 06:35 Bianka: 6:35 – 12.5M entries? That’s huge.
+ 06:36 Arjun: 6:36 – That’s likely the root.
+ 06:37 Marta: 6:37 – No size bound was added in the QoS1 patch.
+ 06:38 Bianka: 6:38 – So memory keeps climbing until OOM, every 18-30h.
+ 06:39 Marta: 6:39 – Exactly.
+ 06:40 Bianka: 6:40 – We need to cap the dedupe window.
+ 06:41 Arjun: 6:41 – I’ll patch the service: add LRU cap.
+ 06:42 Arjun: 6:42 – Deploying now.
+ 06:43 Bianka: 6:43 – Rollback now?
+ 06:44 Arjun: 6:44 – No, patch should fix.
+ 06:45 Bianka: 6:45 – Logging memory after patch: mem 0.9GB.
+ 06:46 Bianka: 6:46 – mqtt_lag down to normal.
+ 06:47 Marta: 6:47 – Good.
+ 06:48 Arjun: 6:48 – Patch applied.
+ 06:49 Bianka: 6:49 – Monitoring for 1h, no further OOM.
+ 06:50 Arjun: 6:50 – Incident closed.
+ 06:51 Mira: 6:51 – Great job, team.
+ 06:52 Marta: 6:52 – Danke!
+ 06:53 Bianka: 6:53 – Will write a post-mortem soon.

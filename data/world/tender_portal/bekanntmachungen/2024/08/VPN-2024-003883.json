@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2024-003883",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "E4",
+ "publication_date": "2024-08-06",
+ "language": "DEU",
+ "related_notice": "VPN-2024-001791",
+ "buyer": {
+  "org_id": "ORG-M-010",
+  "name": "Stadt Querborn",
+  "email": "friedemann.siering@querborn.example"
+ },
+ "procedure": {
+  "id": "0d266a9e-531b-4a9e-98d8-0ea2960cc811",
+  "internal_id": "ZV24059",
+  "type": "verh-tw",
+  "type_label": "Verhandlungsvergabe mit Teilnahmewettbewerb"
+ },
+ "contract": {
+  "title": "Ertüchtigung Hochbehälter und Druckerhöhung Querborn",
+  "main_cpv": {
+   "code": "71322000",
+   "label": "Planung von Ingenieurbauwerken (Tiefbau)"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2024-07-19",
+  "tenders_received": 7,
+  "winner": {
+   "org_id": "ORG-CC-02",
+   "name": "Aquaplan Nord Ingenieure GmbH",
+   "city": "Dernlage",
+   "sme": true
+  },
+  "contract_value": {
+   "amount": 51300,
+   "currency": "EUR"
+  }
+ }
+}

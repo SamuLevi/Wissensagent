@@ -1,0 +1,49 @@
+Message-ID: <8cc24195074f7dd9.c-aq-000124@lb-ingenieure.example>
+Date: Wed, 04 Oct 2023 13:34:00 +0200
+From: Matthias Tegeler <m.tegeler@lb-ingenieure.example>
+To: Claudia Meyerhoff <c.meyerhoff@lb-ingenieure.example>,
+ Leonie Schwertfeger <l.schwertfeger@lb-ingenieure.example>
+Subject: AW: Ausschreibung Langborn: Machbarkeitsstudie Spurenstoffelimination
+ (4. Reinigungsstuf
+In-Reply-To: <aeed74ecd36e7a24.c-aq-000123@lb-ingenieure.example>
+References: <aeed74ecd36e7a24.c-aq-000123@lb-ingenieure.example>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hi Team,
+
+ich habe die Daten gepr=C3=BCft:
+
+```json
+{
+  "Fachliche Passung": "ja",
+  "Umsatz": "erf=C3=BCllt",
+  "Versicherung": "erf=C3=BCllt",
+  "Referenzen": "erf=C3=BCllt",
+  "Personal": "erf=C3=BCllt",
+  "Zertifikate/Ortsn=C3=A4he": "=E2=80=93",
+  "Frist": "21 Arbeitstage",
+  "Entfernung": "38 km ab Hannover",
+  "Auslastung": "90 % (Prognose AW)",
+  "Preisgewicht": "35 %",
+  "Bestandskunde": "ja",
+  "Wert": "276.000 =E2=82=AC"
+}
+```
+
+Logs:
+```
+2026-09-25 10:12:33 INFO: Pr=C3=BCfung Fachliche Passung abgeschlossen.
+2026-09-25 10:12:35 INFO: Umsatzdaten im Rahmen.
+2026-09-25 10:12:37 WARN: Zertifikate/Ortsn=C3=A4he nicht dokumentiert.
+2026-09-25 10:12:40 INFO: Frist 21 Arbeitstage =E2=80=93 OK.
+2026-09-25 10:12:42 INFO: Entfernung 38 km =E2=80=93 OK.
+```
+
+Alles erf=C3=BCllt, au=C3=9Fer dem fehlenden Zertifikat, das wir jedoch bei B=
+edarf beschaffen k=C3=B6nnen. Technisch und regional passen.
+
+
+LG,
+Matthias

@@ -1,0 +1,67 @@
+Message-ID: <597a2a95750df7fb.c-kb-m-002893@lb-ingenieure.example>
+Date: Fri, 26 Sep 2025 13:35:00 +0200
+From: Oliver Winter <o.winter@lb-ingenieure.example>
+To: Matthias Tegeler <m.tegeler@lb-ingenieure.example>
+Subject: AW: Bielefeld: =?utf-8?q?Vo=C3=9Fkamp-Besuch?= in Verl
+In-Reply-To: <61d2e5726a1f0037.c-kb-m-002892@lb-ingenieure.example>
+References: <61d2e5726a1f0037.c-kb-m-002892@lb-ingenieure.example>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hi Matthias,
+
+danke f=C3=BCr die Infos. Hier meine technischen Anmerkungen zum Besuch:
+
+- **Netzwerkverbindung:**
+  - Latency < 35 ms (OK gem=C3=A4=C3=9F IEC 61850-5)
+  - PacketLoss =E2=89=A4 0,05 % (unterhalb der Schwelle von 0,1 %)
+- **VPN-Tunnel:**
+  - Verschl=C3=BCsselung: AES-256-GCM, IKEv2
+  - Zertifikatsvalidit=C3=A4t: bis 2027-12-31 (RFC 5280 konform)
+- **Hardware-Checkliste f=C3=BCr Vor-Ort-Test:**
+  1. Switches: Cisco Catalyst 9300, Firmware 17.9.2
+  2. Router: Juniper MX960, OS 21.4R3
+  3. Firewalls: Palo-Alto PA-5220, PAN-OS 10.2.5
+
+Bitte best=C3=A4tige, dass die genannten Ger=C3=A4te am Vor-Ort-Standort vorh=
+anden sind, damit wir den Testplan finalisieren k=C3=B6nnen. Wenn du noch wei=
+tere Parameter brauchst, gib mir Bescheid.
+
+Gru=C3=9F
+
+-----Urspr=C3=BCngliche Nachricht-----
+Von: Matthias Tegeler <m.tegeler@lb-ingenieure.example>
+Gesendet: 24.09.2025 16:01
+
+> Hey Oliver,
+>=20
+> ich habe gerade die Planung f=C3=BCr den Vo=C3=9Fkamp-Besuch in Verl finali=
+siert. Anbei ein kurzer =C3=9Cberblick im Markdown-Format, damit du das direk=
+t in unser Ticket-System =C3=BCbernehmen kannst:
+>=20
+> ```markdown
+> # Vo=C3=9Fkamp-Besuch =E2=80=93 Verl
+> - **Datum:** 05.10.2025
+> - **Ort:** Vo=C3=9Fkamp-Werk, Verl
+> - **Teilnehmer:**
+>   - Matthias Tegeler (NL Bielefeld)
+>   - Oliver Winter (IT-Admin)
+> - **Agenda:**
+>   1. Begr=C3=BC=C3=9Fung & Einf=C3=BChrung
+>   2. Rundgang durch die Produktionslinien
+>   3. Technische Diskussion zu Netzwerk- und Sicherheitsarchitektur
+>   4. Abschluss-Q&A
+> ```
+>=20
+> Zus=C3=A4tzlich ein kurzer Log-Auszug aus unserem Netzwerk-Monitoring, der =
+zeigt, dass die Verbindung zum Verl-Standort seit letzter Woche stabil ist:
+>=20
+> ```
+> 2025-09-20 12:34:56 INFO  VPN_Tunnel[Verl] =E2=80=93 Status: UP, Latency: 3=
+2ms, PacketLoss: 0.02%
+> 2025-09-21 08:15:12 INFO  VPN_Tunnel[Verl] =E2=80=93 Status: UP, Latency: 3=
+0ms, PacketLoss: 0.01%
+> 2025-09-22 14:47:03 INFO  VPN_Tunnel[Verl] =E2=80=93 Status: UP, Latency: 3=
+1ms, PacketLoss: 0.00%
+> ```

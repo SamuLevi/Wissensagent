@@ -1,0 +1,36 @@
+Message-ID: <7fecf393ceee9e34.c-kb-m-002033@lb-ingenieure.example>
+Date: Mon, 27 Apr 2026 15:50:00 +0200
+From: Matthias Tegeler <m.tegeler@lb-ingenieure.example>
+To: Ulrike Brandes <u.brandes@lb-ingenieure.example>
+Subject: =?utf-8?q?P=E2=80=91Recycling_Kooperation_=E2=80=93_Kl=C3=A4rschlam?=
+ =?utf-8?q?mstrategie?= des Kunden
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hallo Ulrike,
+
+ich habe gerade das Projekt-Dashboard durchgesehen und bin auf die Kl=C3=A4rs=
+chlammstrategie von **Kunde XYZ** gesto=C3=9Fen. K=C3=B6nntest du mir bitte k=
+urz best=C3=A4tigen, wie wir dort aktuell vorgehen?
+
+```json
+{
+  "Kunde": "XYZ",
+  "Schlammbehandlung": "Kompostierung",
+  "Phosphor": "nicht r=C3=BCckgewonnen"
+}
+```
+
+Im Log-File sehe ich folgende Eintr=C3=A4ge, die auf m=C3=B6gliche Engp=C3=A4=
+sse hindeuten:
+```
+2026-04-25 10:12:03 WARN: Schlammvolumen > 1500 t/Monat
+2026-04-25 10:15:47 INFO: Keine Phosphorrecycling-Optionen definiert
+```
+
+K=C3=B6nntest du mir ein kurzes Update geben, ob wir hier bereits ein Konzept=
+ haben oder ob wir noch weitere Optionen pr=C3=BCfen sollen? Danke!
+
+Viele Gr=C3=BC=C3=9Fe
+Matthias

@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2025-002466",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "E4",
+ "publication_date": "2025-05-06",
+ "language": "DEU",
+ "related_notice": "VPN-2025-000915",
+ "buyer": {
+  "org_id": "ORG-M-007",
+  "name": "Stadt Brunstadt",
+  "email": "ferdi.patberg@brunstadt.example"
+ },
+ "procedure": {
+  "id": "fe6dc843-aeab-4b00-81f1-5aa5967e42eb",
+  "internal_id": "66.1-2025-0225",
+  "type": "verh-tw",
+  "type_label": "Verhandlungsvergabe mit Teilnahmewettbewerb"
+ },
+ "contract": {
+  "title": "Kommunale Wärmeplanung Brunstadt",
+  "main_cpv": {
+   "code": "71314000",
+   "label": "Energie und zugehörige Leistungen"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2025-04-19",
+  "tenders_received": 8,
+  "winner": {
+   "org_id": "ORG-C",
+   "name": "Lütkemeier + Brandes Ingenieurgesellschaft mbH",
+   "city": "Hannover",
+   "sme": true
+  },
+  "contract_value": {
+   "amount": 139200.0,
+   "currency": "EUR"
+  }
+ }
+}

@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2026-006055",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "E4",
+ "publication_date": "2026-08-26",
+ "language": "DEU",
+ "related_notice": "VPN-2026-002508",
+ "buyer": {
+  "org_id": "ORG-U-105",
+  "name": "Stadtwerke Tiesen GmbH",
+  "email": "nico.wieloch@stadtwerke-tiesen.example"
+ },
+ "procedure": {
+  "id": "aad4eda0-3c99-45b8-e13e-ff1aac93f2ca",
+  "internal_id": "V 148/2026",
+  "type": "oeff",
+  "type_label": "Öffentliche Ausschreibung"
+ },
+ "contract": {
+  "title": "Kita Tiesen – Trockenbauarbeiten, Vg. 2026/027, Los A",
+  "main_cpv": {
+   "code": "45210000",
+   "label": "Bauleistungen im Hochbau"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2026-08-08",
+  "tenders_received": 3,
+  "winner": {
+   "org_id": "ORG-C_OPS-F-T1295",
+   "name": "Pieper Bau GmbH & Co. KG",
+   "city": "Tiesen",
+   "sme": true
+  },
+  "contract_value": {
+   "amount": 421000,
+   "currency": "EUR"
+  }
+ }
+}

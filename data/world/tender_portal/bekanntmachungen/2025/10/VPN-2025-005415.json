@@ -1,0 +1,113 @@
+{
+ "notice_id": "VPN-2025-005415",
+ "notice_uuid": "378f5c83-22ff-4e94-d7ab-a9d87a720001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "VOB/A"
+ },
+ "publication_date": "2025-10-07",
+ "dispatch_date": "2025-10-06",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-019",
+  "name": "Stadt Ostmünde",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Hauptstraße 73",
+   "postal_code": "25333",
+   "city": "Ostmünde",
+   "nuts": "DEF0",
+   "country": "DEU"
+  },
+  "contact_point": "Bauamt, Sachgebiet Tiefbau",
+  "contact_name": "Klaus-Günter Beyer",
+  "email": "klaus-guenter.beyer@ostmuende.example",
+  "phone": "+49 6702 717442",
+  "url": "https://www.ostmuende.example"
+ },
+ "procedure": {
+  "id": "378f5c83-22ff-4e94-d7ab-a9d87a72bb2e",
+  "internal_id": "VgSt-2025-258",
+  "type": "oeff",
+  "type_label": "Öffentliche Ausschreibung",
+  "regime": "VOB/A",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Schlauchlinervorhaben Nord Ostmünde – Los 2 (2025-07)",
+  "description": "Verlegung von 1 km Schlauchlinern unter Hauptverkehrsflächen, Fertigstellung bis 31. Dez. 2025.",
+  "nature": "works",
+  "main_cpv": {
+   "code": "45232410",
+   "label": "Kanalisationsarbeiten"
+  },
+  "additional_cpv": [],
+  "estimated_value": {
+   "amount": 230000,
+   "currency": "EUR"
+  },
+  "place_of_performance": {
+   "town": "Ostmünde",
+   "postal_code": "25333",
+   "nuts": "DEF0",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": {
+    "amount": 230000,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 100
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Ostmünde",
+    "postal_code": "25333",
+    "nuts": "DEF0",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false
+  }
+ ],
+ "deadlines": {
+  "receipt_tenders": "2025-11-04T11:00",
+  "questions": "2025-10-24",
+  "tender_validity_days": 60
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/378f5c83-22ff-4e94-d7ab-a9d87a72bb2e",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2025-005415",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

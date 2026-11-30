@@ -1,0 +1,65 @@
+Message-ID: <e65fcddd0b2ceb6b.c-kb-m-002853@lb-ingenieure.example>
+Date: Wed, 11 Sep 2024 11:03:00 +0200
+From: Hanns Boucsein <h.boucsein@lb-ingenieure.example>
+To: Matthias Tegeler <m.tegeler@lb-ingenieure.example>
+Subject: AW: =?utf-8?q?Standort=C3=BCbergreifende?= Teamrunde
+In-Reply-To: <51413db501ff4399.c-kb-m-002852@lb-ingenieure.example>
+References: <51413db501ff4399.c-kb-m-002852@lb-ingenieure.example>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hi Matthias,
+
+danke f=C3=BCr das initiale Markdown-Doc. Ich habe die Agenda gepr=C3=BCft un=
+d ein paar Erg=C3=A4nzungen vorgenommen, die ich hier als Code-Block angeh=C3=
+=A4ngt habe:
+
+```markdown
+- **Risiko-Review** (5 min) =E2=80=93 aktuelle Baustellen & offene Punkte
+- **Kunden-Feedback** (5 min) =E2=80=93 Kurzbericht aus den letzten Projektme=
+etings
+```
+
+Zus=C3=A4tzlich f=C3=BCge ich noch ein Log-Snippet aus unserem Build-Server b=
+ei, das die letzten Deploy-Ergebnisse zeigt:
+
+```
+[2024-09-10 14:32:07] INFO  Deployment erfolgreich f=C3=BCr Service XYZ
+[2024-09-10 14:33:12] WARN  Latenz =C3=BCber 200 ms bei Service ABC
+```
+
+Lass mich wissen, ob das so in Ordnung ist. Ich kann die finalen Unterlagen b=
+is **Mittwoch, 18.09.2024** fertigstellen.
+
+Viele Gr=C3=BC=C3=9Fe,
+Hanns
+
+-----Urspr=C3=BCngliche Nachricht-----
+Von: Matthias Tegeler <m.tegeler@lb-ingenieure.example>
+Gesendet: 11.09.2024 11:23
+
+> Hey Hanns,
+>=20
+> wie besprochen wollen wir die standort=C3=BCbergreifende Teamrunde f=C3=BCr=
+ n=C3=A4chste Woche vorbereiten. Ich habe bereits ein erstes Konzept in einem=
+ Markdown-Dokument zusammengestellt:
+>=20
+> ```markdown
+> # Agenda
+> - Begr=C3=BC=C3=9Fung & kurze Updates (5 min)
+> - Projektstatus Bielefeld (10 min)
+> - Projektstatus Hamburg (10 min)
+> - Diskussion: Ressourcen-Sharing
+> - N=C3=A4chste Schritte & To-Do-Liste
+> ```
+>=20
+> Bitte schau dir das an und gib mir bis **Dienstag, 17.09.2024** R=C3=BCckme=
+ldung, ob die Punkte passen oder erg=C3=A4nzt werden sollen. Falls du technis=
+che Details (z. B. Log-Ausz=C3=BCge aus dem CI-System) einbinden willst, f=C3=
+=BCge sie einfach als Code-Block ein =E2=80=93 das erleichtert das sp=C3=A4te=
+re Einpflegen in unser Wiki.
+>=20
+> Danke und bis bald!
+>=20
+> Matthias

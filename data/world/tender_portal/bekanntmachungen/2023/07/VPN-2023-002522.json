@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2023-002522",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "29",
+ "publication_date": "2023-07-07",
+ "language": "DEU",
+ "related_notice": "VPN-2023-001340",
+ "buyer": {
+  "org_id": "ORG-M-002",
+  "name": "Stadt Hollensiek",
+  "email": "christopher.patberg@hollensiek.example"
+ },
+ "procedure": {
+  "id": "91cba065-148d-4057-b2e0-0c372400bc0b",
+  "internal_id": "VgSt-2023-117",
+  "type": "neg-w-call",
+  "type_label": "Verhandlungsverfahren mit Teilnahmewettbewerb"
+ },
+ "contract": {
+  "title": "Vorplanung Spurenstoffelimination und Filtration KA Hollensiek",
+  "main_cpv": {
+   "code": "71241000",
+   "label": "Durchführbarkeitsstudie, Beratung, Analyse"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2023-06-21",
+  "tenders_received": 7,
+  "winner": {
+   "org_id": "ORG-CC-05",
+   "name": "Ingenieurgesellschaft Nordwasser mbH",
+   "city": "Dörrode",
+   "sme": true
+  },
+  "contract_value": {
+   "amount": 380000,
+   "currency": "EUR"
+  }
+ }
+}

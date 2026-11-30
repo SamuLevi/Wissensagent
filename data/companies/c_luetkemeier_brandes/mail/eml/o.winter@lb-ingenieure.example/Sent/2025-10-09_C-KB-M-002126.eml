@@ -1,0 +1,52 @@
+Message-ID: <3b760ae7210e731d.c-kb-m-002126@lb-ingenieure.example>
+Date: Thu, 09 Oct 2025 13:51:00 +0200
+From: Oliver Winter <o.winter@lb-ingenieure.example>
+To: Mandy Heinz <m.heinz@lb-ingenieure.example>
+Cc: Jobst Kruschwitz <j.kruschwitz@lb-ingenieure.example>
+Subject: AW: DMS-Migration: Fehlende Ordner nach Go-live
+In-Reply-To: <444967996b2990c5.c-kb-m-002125@lb-ingenieure.example>
+References: <063cac683481a1d4.c-kb-m-002123@lb-ingenieure.example>
+ <173d355206d1fa9e.c-kb-m-002124@lb-ingenieure.example>
+ <444967996b2990c5.c-kb-m-002125@lb-ingenieure.example>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Mandy,
+
+danke f=C3=BCr die schnelle R=C3=BCckmeldung und das Update zur Urlaubsstory =
+=E2=80=93 klingt nach Erholung! Ich habe das Backup-Snapshot vom 14.09.2025 b=
+ereits gepr=C3=BCft; die Datenmenge betr=C3=A4gt 12,4 GB und ist intakt.
+
+Folgende Schritte sind jetzt n=C3=B6tig:
+1. Schreibschutz f=C3=BCr G: aktivieren (nach DIN EN 50135);
+2. Ordner aus _Migration_Rest zur=C3=BCck in die Originalstruktur verschieben;
+3. Berechtigungen nach ISO-27001 anpassen.
+
+Bitte koordiniere die Schreibschutz-=C3=84nderung mit Jobst, damit wir die Mi=
+gration bis 31.10.2025 abschlie=C3=9Fen k=C3=B6nnen. Ich setze Jobst in cc, d=
+amit er den Zeitplan im Blick hat.
+
+Viele Gr=C3=BC=C3=9Fe
+Oliver
+
+-----Urspr=C3=BCngliche Nachricht-----
+Von: Jobst Kruschwitz <j.kruschwitz@lb-ingenieure.example>
+Gesendet: 01.10.2025 16:43
+
+> Oliver, Mandy,
+>=20
+> nach R=C3=BCcksprache mit dem Projektteam habe ich folgende Punkte festgeha=
+lten:
+> - Der Schreibschutz f=C3=BCr Laufwerk G: muss gem=C3=A4=C3=9F DIN EN 50135 =
+bis 2025-12-31 implementiert werden;
+> - Alle Ordner, die sich aktuell in _Migration_Rest befinden, sind nach ISO-=
+27001 als =E2=80=9Ein transit=E2=80=9C zu klassifizieren;
+> - F=C3=BCr die Wiederherstellung der Projektordner ben=C3=B6tigen wir ein B=
+ackup-Snapshot vom 14.09.2025 (letzter konsistenter Stand).
+>=20
+> Bitte stellt sicher, dass das Backup bereitsteht und die Zugriffsrechte gem=
+=C3=A4=C3=9F Vorgabe angepasst werden. Sobald das erledigt ist, kann ich die =
+Migration final abschlie=C3=9Fen.
+>=20
+> Jobst

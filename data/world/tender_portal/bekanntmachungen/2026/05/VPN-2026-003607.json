@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2026-003607",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "E4",
+ "publication_date": "2026-05-22",
+ "language": "DEU",
+ "related_notice": "VPN-2026-001787",
+ "buyer": {
+  "org_id": "ORG-M-082",
+  "name": "Gemeinde Elsrode",
+  "email": "ernest.neureuther@elsrode.example"
+ },
+ "procedure": {
+  "id": "6ded3171-7052-45af-bdb1-335f107b39b6",
+  "internal_id": "V 251/2026",
+  "type": "verh-tw",
+  "type_label": "Verhandlungsvergabe mit Teilnahmewettbewerb"
+ },
+ "contract": {
+  "title": "Vg. 2026-03 – Server-Hardware für Rechenzentrum, Objektzentrum Elsrode",
+  "main_cpv": {
+   "code": "30213000",
+   "label": "Personalcomputer"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2026-04-30",
+  "tenders_received": 11,
+  "winner": {
+   "org_id": "ORG-C_OPS-F-T1067",
+   "name": "Kuhlmann IT-Systemhaus GmbH",
+   "city": "Gershof",
+   "sme": true
+  },
+  "contract_value": {
+   "amount": 25200,
+   "currency": "EUR"
+  }
+ }
+}

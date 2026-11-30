@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2023-001106",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "E4",
+ "publication_date": "2023-04-11",
+ "language": "DEU",
+ "related_notice": "VPN-2023-000084",
+ "buyer": {
+  "org_id": "ORG-M-015",
+  "name": "Gemeinde Lohmingen",
+  "email": "huelya.zorbach@lohmingen.example"
+ },
+ "procedure": {
+  "id": "184bbb72-cd83-4d1c-c80b-086f4aef2d44",
+  "internal_id": "66.1-2023-0216",
+  "type": "verh-tw",
+  "type_label": "Verhandlungsvergabe mit Teilnahmewettbewerb"
+ },
+ "contract": {
+  "title": "Starkregengefahrenkarten und Handlungskonzept Lohmingen",
+  "main_cpv": {
+   "code": "71800000",
+   "label": "Beratung im Bereich Wasserversorgung und Abfallentsorgung"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2023-03-23",
+  "tenders_received": 6,
+  "winner": {
+   "org_id": "ORG-C_OPS-IB-T001",
+   "name": "Ingenieurbüro Janssen + Partner",
+   "city": "Lohmingen",
+   "sme": true
+  },
+  "contract_value": {
+   "amount": 89100,
+   "currency": "EUR"
+  }
+ }
+}

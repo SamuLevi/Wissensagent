@@ -1,0 +1,107 @@
+{
+ "notice_id": "VPN-2023-001015",
+ "notice_uuid": "b4a0bcfe-1eba-4676-f05b-ad6c33fe0001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "VOB/A"
+ },
+ "publication_date": "2023-03-31",
+ "dispatch_date": "2023-03-29",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-064",
+  "name": "Stadt Grevborn",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Werkstraße 86",
+   "postal_code": "39221",
+   "city": "Grevborn",
+   "nuts": "DEE0",
+   "country": "DEU"
+  },
+  "contact_point": "Zentrale Vergabestelle",
+  "contact_name": "Ayten Mude",
+  "email": "ayten.mude@grevborn.example",
+  "phone": "+49 2921 108126",
+  "url": "https://www.grevborn.example"
+ },
+ "procedure": {
+  "id": "b4a0bcfe-1eba-4676-f05b-ad6c33fefc76",
+  "internal_id": "VgSt-2023-229",
+  "type": "oeff",
+  "type_label": "Öffentliche Ausschreibung",
+  "regime": "VOB/A",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Vergabenummer 2023-045 – Fensteraustausch Rathaus Grevborn – Gesamtprojekt",
+  "description": "Erneuerung aller Fenster des Rathauses Grevborn nach Vorgaben der DIN 4108, Liefer- und Montagemenge 150 Stück, Ausführung bis 31.12.2023.",
+  "nature": "works",
+  "main_cpv": {
+   "code": "45210000",
+   "label": "Bauleistungen im Hochbau"
+  },
+  "additional_cpv": [],
+  "estimated_value": null,
+  "place_of_performance": {
+   "town": "Grevborn",
+   "postal_code": "39221",
+   "nuts": "DEE0",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": null,
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 100
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Grevborn",
+    "postal_code": "39221",
+    "nuts": "DEE0",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false
+  }
+ ],
+ "deadlines": {
+  "receipt_tenders": "2023-04-19T11:30",
+  "questions": "2023-04-06",
+  "tender_validity_days": 60
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/b4a0bcfe-1eba-4676-f05b-ad6c33fefc76",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2023-001015",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

@@ -1,0 +1,131 @@
+{
+ "notice_id": "VPN-2025-006297",
+ "notice_uuid": "2ef65a56-8f64-4fe2-ecb0-1df12a3d0001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "UVgO"
+ },
+ "publication_date": "2025-11-20",
+ "dispatch_date": "2025-11-19",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-V-081",
+  "name": "Wasserverband Fahrstadt",
+  "legal_type": "pub-undert",
+  "activity": "env",
+  "address": {
+   "street": "Im Gewerbepark 50",
+   "postal_code": "65925",
+   "city": "Fahrstadt",
+   "nuts": "DE71",
+   "country": "DEU"
+  },
+  "contact_point": "Betriebsleiter/in",
+  "contact_name": "Meike Davids",
+  "email": "meike.davids@wasserverband-fahrstadt.example",
+  "phone": "+49 7674 409665",
+  "url": "https://www.wasserverband-fahrstadt.example"
+ },
+ "procedure": {
+  "id": "2ef65a56-8f64-4fe2-ecb0-1df12a3d5846",
+  "internal_id": "VgSt-2025-007",
+  "type": "beschr-tw",
+  "type_label": "Beschränkte Ausschreibung mit Teilnahmewettbewerb",
+  "regime": "UVgO",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "TV-Inspektion – Los G – Fahrstadt – 2025",
+  "description": "Durchführung von TV-Inspektionen an 120 m Rohrnetz, Bildauswertung und Befundmeldung innerhalb von 10 Kalendertagen.",
+  "nature": "services",
+  "main_cpv": {
+   "code": "90491000",
+   "label": "Inspektion von Abwasserkanälen"
+  },
+  "additional_cpv": [
+   {
+    "code": "90480000",
+    "label": "Betrieb von Abwasseranlagen"
+   },
+   {
+    "code": "90470000",
+    "label": "Reinigung von Abwasserkanälen"
+   }
+  ],
+  "estimated_value": {
+   "amount": 32300,
+   "currency": "EUR"
+  },
+  "place_of_performance": {
+   "town": "Fahrstadt",
+   "postal_code": "65925",
+   "nuts": "DE71",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": {
+    "amount": 32300,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 60
+    },
+    {
+     "type": "quality",
+     "name": "Lieferzeit und Service",
+     "weight": 40
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Fahrstadt",
+    "postal_code": "65925",
+    "nuts": "DE71",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false,
+   "candidates": {
+    "min": 3,
+    "max": 3
+   }
+  }
+ ],
+ "deadlines": {
+  "receipt_requests": "2025-12-15T10:00",
+  "questions": "2025-12-05",
+  "tender_validity_days": 60
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/2ef65a56-8f64-4fe2-ecb0-1df12a3d5846",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2025-006297",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

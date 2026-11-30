@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2026-004317",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "29",
+ "publication_date": "2026-06-16",
+ "language": "DEU",
+ "related_notice": "VPN-2026-002023",
+ "buyer": {
+  "org_id": "ORG-U-115",
+  "name": "Stadtwerke Gershof GmbH",
+  "email": "miroslawa.drubin@stadtwerke-gershof.example"
+ },
+ "procedure": {
+  "id": "40d5c8c5-08be-4688-cdba-7825c6a4a723",
+  "internal_id": "2026/182-V",
+  "type": "neg-w-call",
+  "type_label": "Verhandlungsverfahren mit Teilnahmewettbewerb"
+ },
+ "contract": {
+  "title": "Ausschreibung 2026-016 – Rathaus-Erweiterung, Los VI, Marktplatz, Gershof",
+  "main_cpv": {
+   "code": "71221000",
+   "label": "Dienstleistungen von Architekturbüros für Gebäude"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2026-06-07",
+  "tenders_received": 10,
+  "winner": {
+   "org_id": "ORG-C_OPS-F-T1266",
+   "name": "Brinkmann Architekten GmbH & Co. KG",
+   "city": "Gershof",
+   "sme": true
+  },
+  "contract_value": {
+   "amount": 391000,
+   "currency": "EUR"
+  }
+ }
+}

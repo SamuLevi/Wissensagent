@@ -1,0 +1,126 @@
+{
+ "notice_id": "VPN-2026-002335",
+ "notice_uuid": "018927a5-7840-4b65-f363-5c011c670001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "VOB/A"
+ },
+ "publication_date": "2026-04-07",
+ "dispatch_date": "2026-04-04",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-045",
+  "name": "Gemeinde Quersen",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Werkstraße 94",
+   "postal_code": "19243",
+   "city": "Quersen",
+   "nuts": "DE40",
+   "country": "DEU"
+  },
+  "contact_point": "Bauamt, Sachgebiet Tiefbau",
+  "contact_name": "Francesca Schuster",
+  "email": "f.schuster@quersen.example",
+  "phone": "+49 5242 747642",
+  "url": "https://www.quersen.example"
+ },
+ "procedure": {
+  "id": "018927a5-7840-4b65-f363-5c011c67845e",
+  "internal_id": "VgSt-2026-193",
+  "type": "beschr-tw",
+  "type_label": "Beschränkte Ausschreibung mit Teilnahmewettbewerb",
+  "regime": "VOB/A",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Los 4 – Fliesenarbeiten Badbereich Pflegeheim Quersen – Barrierefrei",
+  "description": "Verlegung barrierefreier Fliesen in 8 Sanitärbereichen, Gesamtfläche 720 m², Fertigstellung bis 31.12.2026.",
+  "nature": "works",
+  "main_cpv": {
+   "code": "45210000",
+   "label": "Bauleistungen im Hochbau"
+  },
+  "additional_cpv": [
+   {
+    "code": "45421000",
+    "label": "Bautischlerarbeiten"
+   },
+   {
+    "code": "45261000",
+    "label": "Dachdeckerarbeiten"
+   }
+  ],
+  "estimated_value": {
+   "amount": 1550000,
+   "currency": "EUR"
+  },
+  "place_of_performance": {
+   "town": "Quersen",
+   "postal_code": "19243",
+   "nuts": "DE40",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": {
+    "amount": 1550000,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 100
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Quersen",
+    "postal_code": "19243",
+    "nuts": "DE40",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false,
+   "candidates": {
+    "min": 3,
+    "max": 3
+   }
+  }
+ ],
+ "deadlines": {
+  "receipt_requests": "2026-04-24T10:30",
+  "questions": "2026-04-14",
+  "tender_validity_days": 90
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/018927a5-7840-4b65-f363-5c011c67845e",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2026-002335",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

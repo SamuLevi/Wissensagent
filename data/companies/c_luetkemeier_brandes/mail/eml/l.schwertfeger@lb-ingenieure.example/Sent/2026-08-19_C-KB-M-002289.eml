@@ -1,0 +1,35 @@
+Message-ID: <76c98b054cbdde71.c-kb-m-002289@lb-ingenieure.example>
+Date: Wed, 19 Aug 2026 07:05:00 +0200
+From: Leonie Schwertfeger <l.schwertfeger@lb-ingenieure.example>
+To: Matthias Tegeler <m.tegeler@lb-ingenieure.example>
+Subject: AW: Personalengpass bei den aktuellen =?utf-8?q?Kl=C3=A4ranlagenpro?=
+ =?utf-8?q?jekten?=
+In-Reply-To: <20b5572ff53687a5.c-kb-m-002288@lb-ingenieure.example>
+References: <20b5572ff53687a5.c-kb-m-002288@lb-ingenieure.example>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hallo Matthias,
+
+danke f=C3=BCr die =C3=9Cbersicht. Ich habe bereits ein paar interne Profile =
+gefiltert und ein kurzes Skript erstellt, das die Verf=C3=BCgbarkeit der jewe=
+iligen Fachbereiche pr=C3=BCft:
+
+```python
+import pandas as pd
+df =3D pd.read_excel('personal_pool.xlsx')
+available =3D df[(df['Skill'].isin(['Planung','Hydraulik','Bau=C3=BCberwachun=
+g','QM'])) & (df['Status']=3D=3D'frei')]
+print(available)
+```
+
+Ergebnis: 2 Personen mit Planung/Hydraulik-Kompetenz, 1 mit Bau=C3=BCberwachu=
+ng und 1 mit QM-Erfahrung sind ab sofort verf=C3=BCgbar. Ich schlage vor, das=
+s wir diese intern einsetzen und parallel noch 2 externe Fachkr=C3=A4fte =C3=
+=BCber unser Netzwerk anfragen.
+
+Bitte gib mir Bescheid, welche Kandidaten du priorisieren m=C3=B6chtest.
+
+Viele Gr=C3=BC=C3=9Fe,
+Leonie

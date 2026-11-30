@@ -1,0 +1,27 @@
+Message-ID: <255b17965d813c2d.c-mw-001222@lb-ingenieure.example>
+Date: Tue, 10 Jan 2023 13:22:00 +0100
+From: Sven Oltrogge <s.oltrogge@lb-ingenieure.example>
+To: Fredy Trapp <f.trapp@lb-ingenieure.example>
+Subject: =?utf-8?q?Inflationsausgleichspr=C3=A4mie_1=2E000_=E2=82=AC?=
+ (steuerfrei)
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+# Inflationsausgleichspr=C3=A4mie
+
+```python
+pr=C3=A4mie =3D {
+    "Februar2023": 1000,
+    "Dezember2023": 1000
+}
+
+for monat, betrag in pr=C3=A4mie.items():
+    print(f"{monat}: =E2=82=AC{betrag} (steuerfrei)")
+```
+
+Die Pr=C3=A4mien werden im Februargehalt sowie im Dezember 2023 ausgezahlt. B=
+itte pr=C3=BCfe die Buchungsdaten.
+
+Mit freundlichen Gr=C3=BC=C3=9Fen,
+Sven

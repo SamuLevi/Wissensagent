@@ -1,0 +1,118 @@
+{
+ "notice_id": "VPN-2023-003951",
+ "notice_uuid": "4333af9d-1b7d-4e6c-df96-f4f6afbb0001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "UVgO"
+ },
+ "publication_date": "2023-10-13",
+ "dispatch_date": "2023-10-10",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-135",
+  "name": "Stadt Wesholz",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Hafenstraße 109b",
+   "postal_code": "79669",
+   "city": "Wesholz",
+   "nuts": "DE13",
+   "country": "DEU"
+  },
+  "contact_point": "Zentrale Vergabestelle",
+  "contact_name": "Tim Heintze",
+  "email": "tim.heintze@wesholz.example",
+  "phone": "+49 9502 708614",
+  "url": "https://www.wesholz.example"
+ },
+ "procedure": {
+  "id": "4333af9d-1b7d-4e6c-df96-f4f6afbb26e6",
+  "internal_id": "Az. 60-123/2023",
+  "type": "oeff",
+  "type_label": "Öffentliche Ausschreibung",
+  "regime": "UVgO",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Vergabe 2023/032 – Toner, Los 1 – Gesundheitsamt – Wesholz",
+  "description": "Bereitstellung von Tonerkartuschen für alle Netzwerkdrucker des Gesundheitsamts in Wesholz im Zeitraum 2023.",
+  "nature": "supplies",
+  "main_cpv": {
+   "code": "30192000",
+   "label": "Büroartikel"
+  },
+  "additional_cpv": [],
+  "estimated_value": {
+   "amount": 115000,
+   "currency": "EUR"
+  },
+  "place_of_performance": {
+   "town": "Wesholz",
+   "postal_code": "79669",
+   "nuts": "DE13",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": {
+    "amount": 115000,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 50
+    },
+    {
+     "type": "quality",
+     "name": "Lieferzeit und Service",
+     "weight": 50
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Wesholz",
+    "postal_code": "79669",
+    "nuts": "DE13",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false
+  }
+ ],
+ "deadlines": {
+  "receipt_tenders": "2023-11-01T12:00",
+  "questions": "2023-10-23",
+  "tender_validity_days": 45
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/4333af9d-1b7d-4e6c-df96-f4f6afbb26e6",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2023-003951",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

@@ -1,0 +1,122 @@
+{
+ "notice_id": "VPN-2024-004234",
+ "notice_uuid": "bcec03a4-4a02-4230-95f7-08490af50001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "UVgO"
+ },
+ "publication_date": "2024-08-29",
+ "dispatch_date": "2024-08-28",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-071",
+  "name": "Stadt Grevheide",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Robert-Bosch-Straße 111",
+   "postal_code": "06463",
+   "city": "Grevheide",
+   "nuts": "DEE0",
+   "country": "DEU"
+  },
+  "contact_point": "Zentrale Vergabestelle",
+  "contact_name": "Leszek Linke",
+  "email": "leszek.linke@grevheide.example",
+  "phone": "+49 7264 117880",
+  "url": "https://www.grevheide.example"
+ },
+ "procedure": {
+  "id": "bcec03a4-4a02-4230-95f7-08490af5d387",
+  "internal_id": "ZV24124",
+  "type": "beschr-tw",
+  "type_label": "Beschränkte Ausschreibung mit Teilnahmewettbewerb",
+  "regime": "UVgO",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Baumkontrolle – Gewerbegebiet Grevheide – Los 6 – 2024/11",
+  "description": "Inspektion von 78 Straßenbäumen, Dokumentation von Befalls- und Schadenslage, Meldung an das Bauamt, Ausführung bis 30.06.2024.",
+  "nature": "services",
+  "main_cpv": {
+   "code": "77310000",
+   "label": "Pflanz- und Pflegearbeiten an Grünflächen"
+  },
+  "additional_cpv": [
+   {
+    "code": "77211500",
+    "label": "Baumpflege"
+   }
+  ],
+  "estimated_value": {
+   "amount": 82300,
+   "currency": "EUR"
+  },
+  "place_of_performance": {
+   "town": "Grevheide",
+   "postal_code": "06463",
+   "nuts": "DEE0",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": {
+    "amount": 82300,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 100
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Grevheide",
+    "postal_code": "06463",
+    "nuts": "DEE0",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false,
+   "candidates": {
+    "min": 3,
+    "max": 5
+   }
+  }
+ ],
+ "deadlines": {
+  "receipt_requests": "2024-09-23T12:00",
+  "questions": "2024-09-13",
+  "tender_validity_days": 45
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/bcec03a4-4a02-4230-95f7-08490af5d387",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2024-004234",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

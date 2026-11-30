@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2025-003061",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "E4",
+ "publication_date": "2025-06-03",
+ "language": "DEU",
+ "related_notice": "VPN-2025-000379",
+ "buyer": {
+  "org_id": "ORG-M-128",
+  "name": "Stadt Korshof",
+  "email": "c.pohl@korshof.example"
+ },
+ "procedure": {
+  "id": "5348ceb9-d3e7-4a46-e5a6-e89f8c37ef4c",
+  "internal_id": "WV-2025-97",
+  "type": "verh-tw",
+  "type_label": "Verhandlungsvergabe mit Teilnahmewettbewerb"
+ },
+ "contract": {
+  "title": "Vergabenr. 2025-04 – Bauabsteckung – Neubauprojekt Korshof – Los 4",
+  "main_cpv": {
+   "code": "71355000",
+   "label": "Vermessungsarbeiten"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2025-05-20",
+  "tenders_received": 5,
+  "winner": {
+   "org_id": "ORG-C_OPS-F-T778",
+   "name": "Thies Vermessung AG",
+   "city": "Korshof",
+   "sme": true
+  },
+  "contract_value": {
+   "amount": 23900,
+   "currency": "EUR"
+  }
+ }
+}

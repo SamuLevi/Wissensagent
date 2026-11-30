@@ -1,0 +1,38 @@
+Message-ID: <67f9f743fc88df7b.c-kb-m-002941@lb-ingenieure.example>
+Date: Mon, 29 Jun 2026 08:46:00 +0200
+From: Oliver Winter <o.winter@lb-ingenieure.example>
+To: Matthias Tegeler <m.tegeler@lb-ingenieure.example>
+Subject: Server Bielefeld =?utf-8?b?4oCTIFBlcmZvcm1hbmNl4oCRRW5ncMOkc3Nl?= und
+ =?utf-8?q?VPN=E2=80=91Stabilit=C3=A4t?=
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hallo Matthias,
+
+ich habe die aktuellen Metriken des Bielefelder Servers ausgewertet (Stand 29=
+.06.2026):
+
+- CPU-Auslastung: 92 % (Durchschnitt =3D 85 % =C3=BCber 24 h)
+- RAM-Utilisation: 78 % (Peak 94 % bei Batch-Jobs)
+- Netzwerk-Throughput: 850 Mbit/s (Link-Kapazit=C3=A4t 1 Gbit/s)
+- VPN-Latenz: 180 ms (Soll < 100 ms, RFC 8949)
+
+Die erh=C3=B6hte Latenz korreliert mit den Spitzenzeiten der VPN-Clients (08:=
+00-10:00, 16:00-18:00). Ich vermute, dass das aktuelle QoS-Profil nicht ausre=
+ichend priorisiert. Vorschlag: 1. Anpassung der DSCP-Markierung auf EF f=C3=
+=BCr VPN-Traffic; 2. Einf=C3=BChrung eines zus=C3=A4tzlichen Load-Balancers f=
+=C3=BCr die VPN-Gateways; 3. Pr=C3=BCfung der Firmware-Version (derzeit 2.3.1=
+, neueste 2.4.0 verf=C3=BCgbar). Bitte um R=C3=BCckmeldung, ob du die =C3=84n=
+derungen im Change-Management einplanen kannst.
+
+Beste Gr=C3=BC=C3=9Fe,
+
+--=20
+Oliver Winter
+IT-Administrator
+L=C3=BCtkemeier + Brandes Ingenieurgesellschaft mbH
+Am Leineufer 17, 30159 Hannover
+Tel. +49 511 338620-20
+o.winter@lb-ingenieure.example
+www.lb-ingenieure.example

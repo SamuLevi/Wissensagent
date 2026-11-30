@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2024-004837",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "29",
+ "publication_date": "2024-10-01",
+ "language": "DEU",
+ "related_notice": "VPN-2024-003411",
+ "buyer": {
+  "org_id": "ORG-U-071",
+  "name": "Stadtwerke Grevheide GmbH",
+  "email": "veronika.klingelhoefer@stadtwerke-grevheide.example"
+ },
+ "procedure": {
+  "id": "a5c34baa-b33e-43a4-a997-e00e9321022f",
+  "internal_id": "66.1-2024-0003",
+  "type": "neg-w-call",
+  "type_label": "Verhandlungsverfahren mit Teilnahmewettbewerb"
+ },
+ "contract": {
+  "title": "Los 2 – Pumpenersatzteile, Vergabe-Nr. 2024/0123, Bahnhofstraße – Grevheide",
+  "main_cpv": {
+   "code": "42122000",
+   "label": "Pumpen"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2024-09-13",
+  "tenders_received": 12,
+  "winner": {
+   "org_id": "ORG-C_OPS-F-T585",
+   "name": "Wessels Handel und Service GmbH",
+   "city": "Grevheide",
+   "sme": true
+  },
+  "contract_value": {
+   "amount": 361000,
+   "currency": "EUR"
+  }
+ }
+}

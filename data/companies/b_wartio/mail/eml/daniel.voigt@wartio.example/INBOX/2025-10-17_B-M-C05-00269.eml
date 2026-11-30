@@ -1,0 +1,24 @@
+Message-ID: <7a10d8d7eec24c33.b-m-c05-00269@vosskamp-pumpen.example>
+Date: Fri, 17 Oct 2025 17:14:20 +0200
+From: Isabella Zimmer <isabella.zimmer@vosskamp-pumpen.example>
+To: Daniel Voigt <daniel.voigt@wartio.example>
+Subject: Kontakt =?utf-8?q?f=C3=BCr_Ackermann_Rohrleitungsbau_=E2=80=93?=
+ Wartio-Anfrage
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hallo Daniel,
+
+Ackermann Rohrleitungsbau (150 Mitarbeitende, 24 Techniker, 92 betreute Anlag=
+en) verwendet aktuell die Techniq-Field-Software. Wir pr=C3=BCfen, ob Wartio =
+Connect unsere Service- und Dokumentationsprozesse vereinfachen kann.
+
+Bitte kontaktieren Sie Tom M=C3=BCller, Projektleiter, unter t.mueller@ackerm=
+ann-rohrleitungsbau.example oder +49 9360 181872.
+
+```
+GET /api/v1/status HTTP/1.1
+Host: api.wartio.example
+Authorization: Bearer <token>
+```

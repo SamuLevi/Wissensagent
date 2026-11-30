@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2023-002220",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "E4",
+ "publication_date": "2023-06-19",
+ "language": "DEU",
+ "related_notice": "VPN-2023-001371",
+ "buyer": {
+  "org_id": "ORG-M-070",
+  "name": "Stadt Riepstadt",
+  "email": "n.tlustek@riepstadt.example"
+ },
+ "procedure": {
+  "id": "db03e523-025b-40d7-c043-1d0927e3b845",
+  "internal_id": "WV-2023-186",
+  "type": "oeff",
+  "type_label": "Öffentliche Ausschreibung"
+ },
+ "contract": {
+  "title": "Sanitär-Komplettsanierung KITA Riepstadt – Vg-2023-21/Los 1",
+  "main_cpv": {
+   "code": "45330000",
+   "label": "Klempner- und Installationsarbeiten"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2023-05-31",
+  "tenders_received": 9,
+  "winner": {
+   "org_id": "ORG-K-040",
+   "name": "Mülichen Haustechnik AG",
+   "city": "Lemingen",
+   "sme": true
+  },
+  "contract_value": {
+   "amount": 724000,
+   "currency": "EUR"
+  }
+ }
+}

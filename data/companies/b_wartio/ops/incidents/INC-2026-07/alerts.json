@@ -1,0 +1,17 @@
+{
+ "alerts": [
+  {
+   "labels": {
+    "alertname": "NotificationDeliveryFailing",
+    "severity": "page",
+    "namespace": "wartio-prod"
+   },
+   "annotations": {
+    "summary": "NotificationDeliveryFailing firing during INC-2026-07"
+   },
+   "state": "firing",
+   "activeAt": "2026-07-09T08:25:00.000Z",
+   "resolvedAt": "2026-07-09T15:10:00.000Z"
+  }
+ ]
+}

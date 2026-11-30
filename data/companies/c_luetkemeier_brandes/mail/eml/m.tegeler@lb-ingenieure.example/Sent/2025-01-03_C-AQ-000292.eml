@@ -1,0 +1,39 @@
+Message-ID: <c23ac85592315f22.c-aq-000292@lb-ingenieure.example>
+Date: Fri, 03 Jan 2025 08:08:00 +0100
+From: Matthias Tegeler <m.tegeler@lb-ingenieure.example>
+To: Mandy Heinz <m.heinz@lb-ingenieure.example>
+Subject: AW: Ausschreibung Querborn: Hydraulische Kanalnetzberechnung und
+ =?utf-8?q?Generalentw=C3=A4sserungspla?=
+In-Reply-To: <d38d5ed61e45349c.c-aq-000291@lb-ingenieure.example>
+References: <d38d5ed61e45349c.c-aq-000291@lb-ingenieure.example>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hi Mandy,
+
+kurz zum Status: Die Kaffeemaschine im 3. OG denkt noch daran, die Welt zu re=
+tten (Error Code: `ESPRESSO_FAIL`), aber sonst ist alles ruhig.
+
+Zur **VPN-2024-006451 (Querborn)**:
+
+```yaml
+Status: Analysis_Completed
+Constraint_Checks:
+  - Fachliche_Passung: true (Hydraulik/Kanal ist unser Core)
+  - Regional: 127 km ab MDG -> Akzeptabel (logistisch tight, aber ok)
+  - Auslastung: 130% (Prognose AW) -> Kritisch?
+```
+
+Ich habe gerade pullt und geschaut: Die Auslastung bei Abwasser liegt bei 130=
+%. Das ist tight. Aber da die *Fachliche Passung* stimmt und wir dort *Bestan=
+dskunde* sind, w=C3=A4re der Overhead f=C3=BCr Akquise/Verhandlung minimal. D=
+er reiche `Preisgewicht: 60%` bedeutet, wir m=C3=BCssen sauber kalkulieren, a=
+ber die Referenz-Score ist bei uns ja `fulfilled`.
+
+Mein `git push` ins Team-Projekt w=C3=A4re: **Go for it**, aber wir m=C3=BCss=
+en schauen, wer freigestellt wird. Kein `Personal`-Requirement im Dokument, a=
+lso ist es reine Ressourcen-Frage.
+
+LG
+Matthias

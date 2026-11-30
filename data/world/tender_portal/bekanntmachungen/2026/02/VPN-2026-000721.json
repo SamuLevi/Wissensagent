@@ -1,0 +1,120 @@
+{
+ "notice_id": "VPN-2026-000721",
+ "notice_uuid": "e86ac797-ca4f-468b-80aa-02d0b9f40001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "VOB/A"
+ },
+ "publication_date": "2026-02-04",
+ "dispatch_date": "2026-02-03",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-153",
+  "name": "Gemeinde Kaltborn",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Am Bauhof 44",
+   "postal_code": "08547",
+   "city": "Kaltborn",
+   "nuts": "DED4",
+   "country": "DEU"
+  },
+  "contact_point": "Bauamt, Sachgebiet Tiefbau",
+  "contact_name": "Gerta Junken",
+  "email": "g.junken@kaltborn.example",
+  "phone": "+49 6523 687969",
+  "url": "https://www.kaltborn.example"
+ },
+ "procedure": {
+  "id": "e86ac797-ca4f-468b-80aa-02d0b9f47508",
+  "internal_id": "Az. 60-058/2026",
+  "type": "beschr-tw",
+  "type_label": "Beschränkte Ausschreibung mit Teilnahmewettbewerb",
+  "regime": "VOB/A",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Los 1 – Schmutzwasserleitungen KITA Kaltborn – Vg-2026-16",
+  "description": "Verlegung neuer Schmutzwasserleitungen im Bestandsgebäude, 1,5 km, Ausführung 01.06.–31.08.2026.",
+  "nature": "works",
+  "main_cpv": {
+   "code": "45330000",
+   "label": "Klempner- und Installationsarbeiten"
+  },
+  "additional_cpv": [
+   {
+    "code": "45331000",
+    "label": "Installation von Heizungs-, Lüftungs- und Klimaanlagen"
+   },
+   {
+    "code": "45332000",
+    "label": "Wasser- und Abwasserinstallationsarbeiten"
+   }
+  ],
+  "estimated_value": null,
+  "place_of_performance": {
+   "town": "Kaltborn",
+   "postal_code": "08547",
+   "nuts": "DED4",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": null,
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 100
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Kaltborn",
+    "postal_code": "08547",
+    "nuts": "DED4",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false,
+   "candidates": {
+    "min": 3,
+    "max": 5
+   }
+  }
+ ],
+ "deadlines": {
+  "receipt_requests": "2026-02-23T14:30",
+  "questions": "2026-02-13",
+  "tender_validity_days": 45
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/e86ac797-ca4f-468b-80aa-02d0b9f47508",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2026-000721",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

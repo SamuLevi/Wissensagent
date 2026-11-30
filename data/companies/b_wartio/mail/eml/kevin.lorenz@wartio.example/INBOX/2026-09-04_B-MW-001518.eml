@@ -1,0 +1,44 @@
+Message-ID: <8af42e50d818a96f.b-mw-001518@wartio.example>
+Date: Fri, 04 Sep 2026 17:00:00 +0200
+From: Nayil Seven <nayil.seven@wartio.example>
+To: Kevin Lorenz <kevin.lorenz@wartio.example>
+Subject: Re: Release 5.5: CRA Preparation
+In-Reply-To: <6c2c8d3ab35f33d0.b-mw-001517@wartio.example>
+References: <6c2c8d3ab35f33d0.b-mw-001517@wartio.example>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+MIME-Version: 1.0
+
+Hey Kevin,
+
+```markdown
+- SBOM export: ✅ completed
+- Signed firmware (WG-200): ✅ generated
+- Gateway firmware 2.4: pushed to `release/5.5`
+- Mobile app 4.3: build #342 attached
+```
+Logs:
+```
+[2026-09-04 10:12:33] SBOM exported successfully
+[2026-09-04 10:15:07] Firmware signed, checksum: abc123
+```
+Let me know if anything else is needed.
+
+-- Nayil
+
+-----Original message-----
+Von: Kevin Lorenz
+Gesendet: 04.09.2026
+Betreff: Release 5.5: CRA Preparation
+
+Hey Nayil,
+
+ich muss kurz das CRA für Release 5.5 vorbereiten:
+- SBOM export für alle Komponenten
+- signed firmware images für WG-200 bereitstellen
+- gateway firmware version 2.4
+- mobile app version 4.3
+Bitte gib mir Bescheid, wann du das erledigen kannst. Danke.
+
+Gruß,
+Kevin

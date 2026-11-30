@@ -1,0 +1,123 @@
+{
+ "notice_id": "VPN-2024-002432",
+ "notice_uuid": "19bf711d-9246-44b1-bdc6-9947150e0001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "UVgO"
+ },
+ "publication_date": "2024-05-16",
+ "dispatch_date": "2024-05-13",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-U-144",
+  "name": "Stadtwerke Ahnbach GmbH",
+  "legal_type": "pub-undert",
+  "activity": "env",
+  "address": {
+   "street": "Kirchstraße 6",
+   "postal_code": "91355",
+   "city": "Ahnbach",
+   "nuts": "DE25",
+   "country": "DEU"
+  },
+  "contact_point": "Leitung Wasserversorgung",
+  "contact_name": "Franjo Misicher",
+  "email": "franjo.misicher@stadtwerke-ahnbach.example",
+  "phone": "+49 4698 381642",
+  "url": "https://www.stadtwerke-ahnbach.example"
+ },
+ "procedure": {
+  "id": "19bf711d-9246-44b1-bdc6-9947150e0ad4",
+  "internal_id": "ZV24096",
+  "type": "oeff",
+  "type_label": "Öffentliche Ausschreibung",
+  "regime": "UVgO",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Vg.-Nr. 2024/01 – Rechtsberatung zum Bauplanungsrecht, Los 1, Hauptstraße – Ahnbach",
+  "description": "Erstellung einer rechtlichen Bewertung für das Bauplanungsprojekt in Ahnbach. Umfang: 3 Fachberichte, Lieferfrist bis 30.06.2024.",
+  "nature": "services",
+  "main_cpv": {
+   "code": "79100000",
+   "label": "Rechtsberatung"
+  },
+  "additional_cpv": [
+   {
+    "code": "79411000",
+    "label": "Allgemeine Managementberatung"
+   }
+  ],
+  "estimated_value": {
+   "amount": 101000,
+   "currency": "EUR"
+  },
+  "place_of_performance": {
+   "town": "Ahnbach",
+   "postal_code": "91355",
+   "nuts": "DE25",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": {
+    "amount": 101000,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 50
+    },
+    {
+     "type": "quality",
+     "name": "Qualifikation des eingesetzten Personals",
+     "weight": 50
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Ahnbach",
+    "postal_code": "91355",
+    "nuts": "DE25",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false
+  }
+ ],
+ "deadlines": {
+  "receipt_tenders": "2024-05-28T12:00",
+  "questions": "2024-05-17",
+  "tender_validity_days": 45
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/19bf711d-9246-44b1-bdc6-9947150e0ad4",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2024-002432",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

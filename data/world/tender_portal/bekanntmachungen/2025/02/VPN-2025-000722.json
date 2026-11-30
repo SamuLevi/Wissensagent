@@ -1,0 +1,111 @@
+{
+ "notice_id": "VPN-2025-000722",
+ "notice_uuid": "b19cd7e2-bc0b-4fd4-c86d-acf4c6d30001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "VOB/A"
+ },
+ "publication_date": "2025-02-11",
+ "dispatch_date": "2025-02-10",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-U-146",
+  "name": "Gemeindewerke Tieheide AöR",
+  "legal_type": "pub-undert",
+  "activity": "env",
+  "address": {
+   "street": "Am Wasserwerk 32b",
+   "postal_code": "54597",
+   "city": "Tieheide",
+   "nuts": "DEB2",
+   "country": "DEU"
+  },
+  "contact_point": "Einkauf",
+  "contact_name": "Walther Mende",
+  "email": "walther.mende@gemeindewerke-tieheide-aoer.example",
+  "phone": "+49 8134 56336",
+  "url": "https://www.gemeindewerke-tieheide-aoer.example"
+ },
+ "procedure": {
+  "id": "b19cd7e2-bc0b-4fd4-c86d-acf4c6d336f5",
+  "internal_id": "2025/109-V",
+  "type": "beschr-tw",
+  "type_label": "Beschränkte Ausschreibung mit Teilnahmewettbewerb",
+  "regime": "VOB/A",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Rathaus Tieheide – Fensteraustausch, Vergabe-Nr. 2025/014, Los 2",
+  "description": "Erneuerung von 48 Fenstern (U-Wert 0,8 W/m²K) im historischen Rathaus, Liefer- und Montagezeitraum 4 Monate.",
+  "nature": "works",
+  "main_cpv": {
+   "code": "45210000",
+   "label": "Bauleistungen im Hochbau"
+  },
+  "additional_cpv": [],
+  "estimated_value": null,
+  "place_of_performance": {
+   "town": "Tieheide",
+   "postal_code": "54597",
+   "nuts": "DEB2",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": null,
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 100
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Tieheide",
+    "postal_code": "54597",
+    "nuts": "DEB2",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false,
+   "candidates": {
+    "min": 3,
+    "max": 5
+   }
+  }
+ ],
+ "deadlines": {
+  "receipt_requests": "2025-03-05T10:30",
+  "questions": "2025-02-27",
+  "tender_validity_days": 60
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/b19cd7e2-bc0b-4fd4-c86d-acf4c6d336f5",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2025-000722",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

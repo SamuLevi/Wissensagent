@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2024-000331",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "29",
+ "publication_date": "2024-01-19",
+ "language": "DEU",
+ "related_notice": "VPN-2023-003466",
+ "buyer": {
+  "org_id": "ORG-M-002",
+  "name": "Stadt Hollensiek",
+  "email": "christopher.patberg@hollensiek.example"
+ },
+ "procedure": {
+  "id": "60ed6800-8bd1-4cf1-9785-043f0db73e65",
+  "internal_id": "VgSt-2023-045",
+  "type": "neg-w-call",
+  "type_label": "Verhandlungsverfahren mit Teilnahmewettbewerb"
+ },
+ "contract": {
+  "title": "Wärmeplanung Hollensiek (Konvoiverfahren mit Nachbarkommunen)",
+  "main_cpv": {
+   "code": "71314000",
+   "label": "Energie und zugehörige Leistungen"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2024-01-08",
+  "tenders_received": 3,
+  "winner": {
+   "org_id": "ORG-C_OPS-IB-T016",
+   "name": "Ingenieurbüro Sievers + Partner",
+   "city": "Hollensiek",
+   "sme": true
+  },
+  "contract_value": {
+   "amount": 161000,
+   "currency": "EUR"
+  }
+ }
+}

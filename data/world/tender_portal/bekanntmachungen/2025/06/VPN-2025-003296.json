@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2025-003296",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "29",
+ "publication_date": "2025-06-18",
+ "language": "DEU",
+ "related_notice": "VPN-2025-001267",
+ "buyer": {
+  "org_id": "ORG-M-057",
+  "name": "Stadt Zelllage",
+  "email": "a.huhn@zelllage.example"
+ },
+ "procedure": {
+  "id": "acf7591e-a6fa-4c69-8699-83f0b3e304e6",
+  "internal_id": "66.1-2025-0054",
+  "type": "neg-w-call",
+  "type_label": "Verhandlungsverfahren mit Teilnahmewettbewerb"
+ },
+ "contract": {
+  "title": "Objektplanung Ingenieurbauwerke und Technische Ausrüstung – Ausbau Kläranlage Zelllage",
+  "main_cpv": {
+   "code": "71322000",
+   "label": "Planung von Ingenieurbauwerken (Tiefbau)"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2025-06-06",
+  "tenders_received": 3,
+  "winner": {
+   "org_id": "ORG-CC-01",
+   "name": "Ingenieurbüro Harms & Wedekind GmbH",
+   "city": "Lütstedt",
+   "sme": true
+  },
+  "contract_value": {
+   "amount": 411000,
+   "currency": "EUR"
+  }
+ }
+}

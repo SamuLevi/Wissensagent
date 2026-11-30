@@ -1,0 +1,38 @@
+Message-ID: <3847fc8da86217de.c-kb-m-002159@lb-ingenieure.example>
+Date: Wed, 19 Aug 2026 18:55:00 +0200
+From: Oliver Winter <o.winter@lb-ingenieure.example>
+To: Nikola Pruschke <n.pruschke@lb-ingenieure.example>
+Cc: Florian Rosenow <f.rosenow@lb-ingenieure.example>
+Subject: AW: Docuvault Suche findet nichts
+In-Reply-To: <ad88f348434dd138.c-kb-m-002158@lb-ingenieure.example>
+References: <ad88f348434dd138.c-kb-m-002158@lb-ingenieure.example>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Nikola,
+
+nach R=C3=BCcksprache mit dem System-Logfile habe ich die folgenden Fakten er=
+mittelt:
+- Volltextsuche ist ausschlie=C3=9Flich f=C3=BCr migrierte Dokumente aktivier=
+t (vgl. Docuvault-Spec =C2=A73.2). Nicht-migrierte Dateien werden nicht indiz=
+iert.
+- Der aktuelle Index-Status zeigt 98 % Vollst=C3=A4ndigkeit f=C3=BCr den Zeit=
+raum 01.01.2025-31.07.2026; die restlichen 2 % betreffen noch alte Memos, die=
+ auf Laufwerk H: verbleiben.
+- Die Suchparameter sind standardm=C3=A4=C3=9Fig auf "Dokumententyp =3D PDF" =
+und "Archivstatus =3D aktiv" gesetzt.
+
+Empfehlung: Migriere die noch offenen Memos von H: in das Docuvault-System od=
+er erg=C3=A4nze das Such-Frontend um einen Pfad-Alias f=C3=BCr H:, falls ein =
+direkter Zugriff n=C3=B6tig ist.
+
+Kurzfassung:
+1. Nur migrierte Dokumente werden indiziert.
+2. Alte Memos liegen weiterhin auf H: und werden nicht gefunden.
+3. Anpassung des Indexes bzw. Migration erforderlich.
+
+Bitte pr=C3=BCfe, ob du die Migration kurzfristig umsetzen kannst.
+
+Gru=C3=9F
+Oliver Winter

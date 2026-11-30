@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2025-003670",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "E4",
+ "publication_date": "2025-07-04",
+ "language": "DEU",
+ "related_notice": "VPN-2025-000894",
+ "buyer": {
+  "org_id": "ORG-U-103",
+  "name": "Stadtwerke Uttrode GmbH",
+  "email": "h.hering@stadtwerke-uttrode.example"
+ },
+ "procedure": {
+  "id": "e7ca488f-b3bf-4162-ffee-1a4c46a395df",
+  "internal_id": "ZV25170",
+  "type": "oeff",
+  "type_label": "Öffentliche Ausschreibung"
+ },
+ "contract": {
+  "title": "Vergabe 2025-01/02 Heizungs- und Lüftungsinstallation Schule am Uttrode",
+  "main_cpv": {
+   "code": "45330000",
+   "label": "Klempner- und Installationsarbeiten"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2025-06-21",
+  "tenders_received": 11,
+  "winner": {
+   "org_id": "ORG-K-092",
+   "name": "Putz Tiefbau GmbH & Co. KG",
+   "city": "Querwald",
+   "sme": true
+  },
+  "contract_value": {
+   "amount": 1630000,
+   "currency": "EUR"
+  }
+ }
+}

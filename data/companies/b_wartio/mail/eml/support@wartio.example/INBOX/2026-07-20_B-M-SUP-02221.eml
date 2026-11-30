@@ -1,0 +1,41 @@
+Message-ID: <a7b3dfa63eacbcde.b-m-sup-02221@junken-gebaeudetechnik.example>
+Date: Mon, 20 Jul 2026 14:29:56 +0200
+From: Liesa Hecker <liesa.hecker@junken-gebaeudetechnik.example>
+To: Wartio Support <support@wartio.example>
+Subject: App-Crash beim =?utf-8?q?=C3=96ffnen_eines_bestimmten_Assets_?=
+ =?utf-8?q?=E2=80=93_dringende_Unterst=C3=BCtzung_ben=C3=B6tigt?=
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Sehr geehrtes Wartio Support-Team,
+
+ich melde ein akutes Problem mit der Wartio App (Version App 4.2.0) auf dem G=
+er=C3=A4t Cobalt C9 Pro mit Android 15. Beim Versuch, das Asset "HVAC-Anlage =
+3" zu =C3=B6ffnen, st=C3=BCrzt die App sofort ab. Folgende Details liegen vor:
+
+1. URL/Tenant: junken-gt.app.wartio.example
+2. Betroffene Nutzer/Assets: 2 (Nutzer A und Nutzer B) erleben den Crash.
+3. Ger=C3=A4t & OS: Cobalt C9 Pro, Android 15
+4. Schritte zur Reproduktion:
+   1. =C3=96ffnen Sie die Wartio Mobile App und loggen Sie sich mit Ihrem Acc=
+ount ein.
+   2. Navigieren Sie zum Men=C3=BC "Assets".
+   3. Suchen Sie das Asset mit der Kennung "HVAC-Anlage 3".
+   4. Tippen Sie auf das Asset, um die Detailansicht zu =C3=B6ffnen.
+   5. Die App schlie=C3=9Ft sich sofort ohne Fehlermeldung.
+5. Erwartetes Verhalten: Die Detailansicht des Assets wird angezeigt und alle=
+ zugeh=C3=B6rigen Telemetriedaten (Wartio Connect) sind einsehbar.
+6. Tats=C3=A4chliches Verhalten: Die App crasht, der Vorgang wird abgebrochen.
+7. Diagnostic Code: DL-XMLE8O
+
+Bitte pr=C3=BCfen Sie das Problem und teilen Sie uns mit, ob ein Work-Around =
+existiert oder ein Fix in K=C3=BCrze geplant ist.
+
+Vielen Dank im Voraus f=C3=BCr Ihre Unterst=C3=BCtzung.
+
+Mit freundlichen Gr=C3=BC=C3=9Fen,
+Liesa Hecker
+Wartio-Administratorin
+Junken Geb=C3=A4udetechnik e.K.
+phone +49 8092 614243

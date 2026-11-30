@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2026-005821",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "E4",
+ "publication_date": "2026-08-14",
+ "language": "DEU",
+ "related_notice": "VPN-2026-004672",
+ "buyer": {
+  "org_id": "ORG-U-148",
+  "name": "Stadtwerke Nieburg GmbH",
+  "email": "justina.tlustek@stadtwerke-nieburg.example"
+ },
+ "procedure": {
+  "id": "647569fd-6b73-4643-a389-5a6ff7252237",
+  "internal_id": "Az. 60-181/2026",
+  "type": "verh-tw",
+  "type_label": "Verhandlungsvergabe mit Teilnahmewettbewerb"
+ },
+ "contract": {
+  "title": "Schachtinspektion – Projekt Nieburg – Los E – 2026/24",
+  "main_cpv": {
+   "code": "90491000",
+   "label": "Inspektion von Abwasserkanälen"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2026-07-20",
+  "tenders_received": 7,
+  "winner": {
+   "org_id": "ORG-C_OPS-F-T1385",
+   "name": "Lüdeke Kanalservice GmbH",
+   "city": "Nieburg",
+   "sme": true
+  },
+  "contract_value": {
+   "amount": 77300,
+   "currency": "EUR"
+  }
+ }
+}

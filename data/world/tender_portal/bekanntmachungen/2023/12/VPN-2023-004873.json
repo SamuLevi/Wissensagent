@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2023-004873",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "30",
+ "publication_date": "2023-12-12",
+ "language": "DEU",
+ "related_notice": "VPN-2023-003022",
+ "buyer": {
+  "org_id": "ORG-U-021",
+  "name": "Stadtwerke Lütfeld GmbH",
+  "email": "alfred.ebert@stadtwerke-luetfeld.example"
+ },
+ "procedure": {
+  "id": "21ef345a-d78f-45ae-8a92-8a62ef8518a9",
+  "internal_id": "66.2-2023-0088",
+  "type": "neg-w-call",
+  "type_label": "Verhandlungsverfahren mit Teilnahmewettbewerb"
+ },
+ "contract": {
+  "title": "Ertüchtigung Wasserwerk Lütfeld – Objektplanung und Technische Ausrüstung",
+  "main_cpv": {
+   "code": "71322000",
+   "label": "Planung von Ingenieurbauwerken (Tiefbau)"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2023-11-22",
+  "tenders_received": 8,
+  "winner": {
+   "org_id": "ORG-CC-09",
+   "name": "Siedlungswasser Consult Ost GmbH",
+   "city": "Hagheide",
+   "sme": false
+  },
+  "contract_value": {
+   "amount": 493000,
+   "currency": "EUR"
+  }
+ }
+}

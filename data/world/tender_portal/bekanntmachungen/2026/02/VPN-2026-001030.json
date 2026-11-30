@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2026-001030",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "E4",
+ "publication_date": "2026-02-16",
+ "language": "DEU",
+ "related_notice": "VPN-2025-006646",
+ "buyer": {
+  "org_id": "ORG-M-104",
+  "name": "Gemeinde Lemholz",
+  "email": "malte.metz@lemholz.example"
+ },
+ "procedure": {
+  "id": "757c41ab-7ea5-44f8-a66a-9acec84ac7a2",
+  "internal_id": "ZV25011",
+  "type": "beschr-tw",
+  "type_label": "Beschränkte Ausschreibung mit Teilnahmewettbewerb"
+ },
+ "contract": {
+  "title": "Trinkwasserinstallation KITA Lemholz – Auftragswert 2025-05",
+  "main_cpv": {
+   "code": "45330000",
+   "label": "Klempner- und Installationsarbeiten"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2026-01-26",
+  "tenders_received": 10,
+  "winner": {
+   "org_id": "ORG-K-101",
+   "name": "Pechel Rohrleitungsbau GmbH",
+   "city": "Vellhof",
+   "sme": true
+  },
+  "contract_value": {
+   "amount": 51200,
+   "currency": "EUR"
+  }
+ }
+}

@@ -1,0 +1,123 @@
+{
+ "notice_id": "VPN-2026-002993",
+ "notice_uuid": "803851aa-0d32-495f-ffaf-9d0ab9850001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "16",
+ "legal_basis": {
+  "code": "32014L0024",
+  "national": "VgV"
+ },
+ "publication_date": "2026-04-30",
+ "dispatch_date": "2026-04-28",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-V-055",
+  "name": "Abwasserzweckverband Gunthausen",
+  "legal_type": "pub-undert",
+  "activity": "env",
+  "address": {
+   "street": "Schulstraße 2a",
+   "postal_code": "65174",
+   "city": "Gunthausen",
+   "nuts": "DE71",
+   "country": "DEU"
+  },
+  "contact_point": "Betriebsleiter/in",
+  "contact_name": "Lieschen Knappe",
+  "email": "lieschen.knappe@abwasserzweckverband-gunthausen.example",
+  "phone": "+49 2714 374640",
+  "url": "https://www.abwasserzweckverband-gunthausen.example"
+ },
+ "procedure": {
+  "id": "803851aa-0d32-495f-ffaf-9d0ab9853cf7",
+  "internal_id": "66.1-2026-0147",
+  "type": "open",
+  "type_label": "Offenes Verfahren",
+  "regime": "VgV",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Los 3: Sandfanggut-Entsorgung, Vergabe 2026-03, Bahnhofstraße Gunthausen",
+  "description": "Abtransport von ca. 200 t Sandfanggut aus Bauprojekten, Durchführung vom 15.04. bis 15.10. 2026.",
+  "nature": "services",
+  "main_cpv": {
+   "code": "90513000",
+   "label": "Behandlung und Beseitigung von ungefährlichen Abfällen"
+  },
+  "additional_cpv": [
+   {
+    "code": "90513600",
+    "label": "Schlammbeseitigung"
+   }
+  ],
+  "estimated_value": {
+   "amount": 339000,
+   "currency": "EUR"
+  },
+  "place_of_performance": {
+   "town": "Gunthausen",
+   "postal_code": "65174",
+   "nuts": "DE71",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": {
+    "amount": 339000,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 60
+    },
+    {
+     "type": "quality",
+     "name": "Qualität des Konzepts",
+     "weight": 40
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Gunthausen",
+    "postal_code": "65174",
+    "nuts": "DE71",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false
+  }
+ ],
+ "deadlines": {
+  "receipt_tenders": "2026-06-15T14:00",
+  "questions": "2026-06-05",
+  "tender_validity_days": 30
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/803851aa-0d32-495f-ffaf-9d0ab9853cf7",
+  "languages": [
+   "DEU"
+  ],
+  "form": "elektronisch über die Vergabeplattform"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2026-002993",
+  "restricted": false
+ },
+ "review": {
+  "body": "Vergabekammer des Landes Hessen, Darmstadt"
+ }
+}

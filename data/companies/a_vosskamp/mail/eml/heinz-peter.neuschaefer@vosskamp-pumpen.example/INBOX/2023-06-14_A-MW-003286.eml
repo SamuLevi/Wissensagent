@@ -1,0 +1,30 @@
+Message-ID: <5def177061e93ced.a-mw-003286@vosskamp-pumpen.example>
+Date: Wed, 14 Jun 2023 10:58:00 +0200
+From: Guido Textor <guido.textor@vosskamp-pumpen.example>
+To: Heinz-Peter =?utf-8?q?Neusch=C3=A4fer?=
+ <heinz-peter.neuschaefer@vosskamp-pumpen.example>
+Subject: Logistik-Fenster =?utf-8?q?f=C3=BCr_Jubil=C3=A4umsfest?= (70 Jahre)
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hallo Heinz-Peter,
+
+f=C3=BCr das Jubil=C3=A4umsfest (Festakt Fr, Offener Sa So) ben=C3=B6tige ich=
+ folgende Logistik-Ressourcen:
+
+- **Zeitfenster:** 14.06. ab 14:00
+- **Menge:** 2x Rollcontainer (Frischwaren), 4x Palettenstellpl=C3=A4tze (Ver=
+zehr)
+- **Zielzone:** Lagerausgang Sektor 4
+
+Bitte sorge f=C3=BCr eine priorisierte Quittierung im WMS-System:
+
+```yaml
+task_id: VOSS_JUB2023
+status: PENDING
+priority: HIGH
+```
+
+Grtz
+Guido

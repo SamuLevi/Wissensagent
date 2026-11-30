@@ -1,0 +1,123 @@
+{
+ "notice_id": "VPN-2026-001667",
+ "notice_uuid": "11cca7ca-c659-4aea-f098-13e1086f0001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "16",
+ "legal_basis": {
+  "code": "32014L0024",
+  "national": "VgV"
+ },
+ "publication_date": "2026-03-10",
+ "dispatch_date": "2026-03-09",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-U-106",
+  "name": "Stadtwerke Nieingen GmbH",
+  "legal_type": "pub-undert",
+  "activity": "env",
+  "address": {
+   "street": "Gewerbering 78b",
+   "postal_code": "06537",
+   "city": "Nieingen",
+   "nuts": "DEE0",
+   "country": "DEU"
+  },
+  "contact_point": "Einkauf",
+  "contact_name": "Sönke Karge",
+  "email": "soenke.karge@stadtwerke-nieingen.example",
+  "phone": "+49 7506 952519",
+  "url": "https://www.stadtwerke-nieingen.example"
+ },
+ "procedure": {
+  "id": "11cca7ca-c659-4aea-f098-13e1086f8d72",
+  "internal_id": "2026/197-V",
+  "type": "open",
+  "type_label": "Offenes Verfahren",
+  "regime": "VgV",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Los 5 – Betreuung von Flüchtlingsunterkunft am Bahnhof Nieingen – 2026-12",
+  "description": "Bereitstellung von Betreuungs- und Integrationsleistungen, 7 Stunden täglich, für 100 Personen, Laufzeit 01.06.2026 bis 31.12.2026.",
+  "nature": "services",
+  "main_cpv": {
+   "code": "85312000",
+   "label": "Sozialfürsorgeleistungen"
+  },
+  "additional_cpv": [
+   {
+    "code": "80400000",
+    "label": "Erwachsenenbildung"
+   }
+  ],
+  "estimated_value": {
+   "amount": 975000,
+   "currency": "EUR"
+  },
+  "place_of_performance": {
+   "town": "Nieingen",
+   "postal_code": "06537",
+   "nuts": "DEE0",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": {
+    "amount": 975000,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 80
+    },
+    {
+     "type": "quality",
+     "name": "Nachhaltigkeit",
+     "weight": 20
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Nieingen",
+    "postal_code": "06537",
+    "nuts": "DEE0",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false
+  }
+ ],
+ "deadlines": {
+  "receipt_tenders": "2026-04-27T11:00",
+  "questions": "2026-04-17",
+  "tender_validity_days": 30
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/11cca7ca-c659-4aea-f098-13e1086f8d72",
+  "languages": [
+   "DEU"
+  ],
+  "form": "elektronisch über die Vergabeplattform"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2026-001667",
+  "restricted": false
+ },
+ "review": {
+  "body": "Vergabekammer des Landes Sachsen-Anhalt, Halle (Saale)"
+ }
+}

@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2026-001474",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "29",
+ "publication_date": "2026-03-03",
+ "language": "DEU",
+ "related_notice": "VPN-2025-005971",
+ "buyer": {
+  "org_id": "ORG-M-099",
+  "name": "Stadt Eschburg",
+  "email": "marisa.neuschaefer@eschburg.example"
+ },
+ "procedure": {
+  "id": "ae13da77-de9b-48f3-a54f-27b4fc9b0bb9",
+  "internal_id": "66.4-2025-0004",
+  "type": "neg-w-call",
+  "type_label": "Verhandlungsverfahren mit Teilnahmewettbewerb"
+ },
+ "contract": {
+  "title": "HOAI-Tragwerksplanung Nr. 17/2025 – Los A – Brücke über die Bahntrasse, Eschburg",
+  "main_cpv": {
+   "code": "71327000",
+   "label": "Tragwerksplanung"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2026-02-12",
+  "tenders_received": 10,
+  "winner": {
+   "org_id": "ORG-C_OPS-F-T1095",
+   "name": "Brandt Tragwerksplanung GmbH",
+   "city": "Eschburg",
+   "sme": true
+  },
+  "contract_value": {
+   "amount": 361000,
+   "currency": "EUR"
+  }
+ }
+}

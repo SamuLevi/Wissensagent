@@ -1,0 +1,40 @@
+Message-ID: <195e44ce83aef502.c-kb-m-002540@lb-ingenieure.example>
+Date: Tue, 10 Jun 2025 09:32:00 +0200
+From: Theo Wernecke <t.wernecke@lb-ingenieure.example>
+To: Christian Nohlmans <c.nohlmans@lb-ingenieure.example>
+Subject: AW: Projektbesprechung Abteilung
+In-Reply-To: <a7212148b840288b.c-kb-m-002539@lb-ingenieure.example>
+References: <a7212148b840288b.c-kb-m-002539@lb-ingenieure.example>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hallo Christian,
+
+vielen Dank f=C3=BCr die schnelle Aktualisierung des Boards und das Log-Snipp=
+et. Ich habe die Punkte wie folgt nummeriert, damit wir in der n=C3=A4chsten =
+Besprechung strukturiert vorgehen k=C3=B6nnen:
+
+1. **Anforderungsspezifikation** =E2=80=93 bereits gepr=C3=BCft, offene Punkt=
+e sind im Anhang vermerkt.
+2. **Datenbank-Schema** =E2=80=93 ich habe ein erstes ER-Diagramm erstellt (s=
+iehe Datei DB_Schema_v1.pdf). Bitte pr=C3=BCfe die Tabellen-Definitionen und =
+gib mir R=C3=BCckmeldung, ob die Prim=C3=A4r- und Fremdschl=C3=BCssel den Vor=
+gaben entsprechen.
+3. **API-Schnittstelle** =E2=80=93 f=C3=BCr die Endpunkte schlage ich RESTful=
+-Design vor. Ich werde dazu ein Swagger-File anlegen.
+4. **Testumgebung** =E2=80=93 ben=C3=B6tigt noch die korrekten Berechtigungen=
+. Ich habe die Benutzerrechte f=C3=BCr `ci_user` im Repository gepr=C3=BCft u=
+nd sehe, dass das `deploy`-Role fehlt. Bitte f=C3=BCge diese Rolle hinzu und =
+best=C3=A4tige mir die =C3=84nderung.
+
+Zus=C3=A4tzlich habe ich folgende R=C3=BCckfragen:
+- Gibt es bereits ein festes Release-Datum, das wir im Zeitplan ber=C3=BCcksi=
+chtigen m=C3=BCssen?
+- Welche Monitoring-Tools sollen wir f=C3=BCr die Produktionsumgebung einsetz=
+en?
+
+Ich freue mich auf deine R=C3=BCckmeldung.
+
+Beste Gr=C3=BC=C3=9Fe
+Theo

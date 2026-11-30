@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2025-006752",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "29",
+ "publication_date": "2025-12-16",
+ "language": "DEU",
+ "related_notice": "VPN-2025-004591",
+ "buyer": {
+  "org_id": "ORG-U-121",
+  "name": "Stadtwerke Dernborn GmbH",
+  "email": "marco.putz@stadtwerke-dernborn.example"
+ },
+ "procedure": {
+  "id": "a01d7f79-1360-495d-8eae-e8578caafe16",
+  "internal_id": "ZV25256",
+  "type": "neg-w-call",
+  "type_label": "Verhandlungsverfahren mit Teilnahmewettbewerb"
+ },
+ "contract": {
+  "title": "Vergabe 2025-19 – Notebooks für IT-Schulungen, Los 6, Schulpark Dernborn",
+  "main_cpv": {
+   "code": "30213000",
+   "label": "Personalcomputer"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2025-11-21",
+  "tenders_received": 1,
+  "winner": {
+   "org_id": "ORG-C_OPS-F-T1023",
+   "name": "Thies IT-Systemhaus KG",
+   "city": "Dernborn",
+   "sme": true
+  },
+  "contract_value": {
+   "amount": 852000,
+   "currency": "EUR"
+  }
+ }
+}

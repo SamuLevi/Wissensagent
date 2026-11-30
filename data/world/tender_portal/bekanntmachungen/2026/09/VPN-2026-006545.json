@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2026-006545",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "29",
+ "publication_date": "2026-09-14",
+ "language": "DEU",
+ "related_notice": "VPN-2026-003795",
+ "buyer": {
+  "org_id": "ORG-M-127",
+  "name": "Stadt Lüthagen",
+  "email": "abbas.harloff@luethagen.example"
+ },
+ "procedure": {
+  "id": "c60e7b66-3891-4b9e-b65f-8d1ae7d79077",
+  "internal_id": "VgSt-2026-200",
+  "type": "neg-w-call",
+  "type_label": "Verhandlungsverfahren mit Teilnahmewettbewerb"
+ },
+ "contract": {
+  "title": "Ausschreibung 2026-016 – Rathaus-Erweiterung, Los VI, Marktplatz, Lüthagen",
+  "main_cpv": {
+   "code": "71221000",
+   "label": "Dienstleistungen von Architekturbüros für Gebäude"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2026-08-27",
+  "tenders_received": 11,
+  "winner": {
+   "org_id": "ORG-C_OPS-F-T1370",
+   "name": "Rehbein Architekten GmbH",
+   "city": "Lüthagen",
+   "sme": true
+  },
+  "contract_value": {
+   "amount": 844000,
+   "currency": "EUR"
+  }
+ }
+}

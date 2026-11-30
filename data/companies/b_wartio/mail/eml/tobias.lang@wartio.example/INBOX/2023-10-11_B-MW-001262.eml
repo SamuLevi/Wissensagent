@@ -1,0 +1,35 @@
+Message-ID: <2f10450e17ccac69.b-mw-001262@wartio.example>
+Date: Wed, 11 Oct 2023 14:16:00 +0200
+From: Dennis Wong <dennis.wong@wartio.example>
+To: Tobias Lang <tobias.lang@wartio.example>
+Subject: Re: Release 3.6 =?utf-8?b?4oCT?= Spare Parts Module
+In-Reply-To: <181e62ac128a56a9.b-mw-001261@wartio.example>
+References: <181e62ac128a56a9.b-mw-001261@wartio.example>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+MIME-Version: 1.0
+
+Got it, Tobias. I’ll:
+- run the CI pipeline (see https://git.example.example/commit/abcd1234)
+- fix the failing test (Issue #456)
+- push the docs update (PR #789)
+Will ping you when merged.
+
+-----Original message-----
+Von: Tobias Lang
+Gesendet: 11.10.2023
+Betreff: Release 3.6 – Spare Parts Module
+
+Hey Dennis,
+
+We’re gearing up for the 3.6 release. Please review the spare parts module:
+- Verify API contract against spec v2.1
+- Run integration tests on staging
+- Update the Swagger docs
+- Merge the hotfix branch when ready
+
+Let me know if anything blocks you asap.
+
+Thanks,
+Tobias Lang
+Engineering Manager

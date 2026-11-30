@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2024-005448",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "29",
+ "publication_date": "2024-11-04",
+ "language": "DEU",
+ "related_notice": "VPN-2024-003545",
+ "buyer": {
+  "org_id": "ORG-M-104",
+  "name": "Gemeinde Lemholz",
+  "email": "malte.metz@lemholz.example"
+ },
+ "procedure": {
+  "id": "a4f18679-e5a4-415b-e68b-8deb115df586",
+  "internal_id": "ZV24172",
+  "type": "neg-w-call",
+  "type_label": "Verhandlungsverfahren mit Teilnahmewettbewerb"
+ },
+ "contract": {
+  "title": "Ausschreibung 2024-007 – Feuerwehrhaus Neubau, Los 3, Ringstraße, Lemholz",
+  "main_cpv": {
+   "code": "71221000",
+   "label": "Dienstleistungen von Architekturbüros für Gebäude"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2024-10-17",
+  "tenders_received": 6,
+  "winner": {
+   "org_id": "ORG-C_OPS-F-T596",
+   "name": "Wittkopp Architekten KG",
+   "city": "Lemholz",
+   "sme": true
+  },
+  "contract_value": {
+   "amount": 261000,
+   "currency": "EUR"
+  }
+ }
+}

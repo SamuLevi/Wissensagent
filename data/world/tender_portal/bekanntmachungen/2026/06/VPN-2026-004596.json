@@ -1,0 +1,107 @@
+{
+ "notice_id": "VPN-2026-004596",
+ "notice_uuid": "0d560d95-802c-4f06-9e49-ac6093e10001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "VOB/A"
+ },
+ "publication_date": "2026-06-25",
+ "dispatch_date": "2026-06-24",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-V-140",
+  "name": "Wasserverband Fellmünde",
+  "legal_type": "pub-undert",
+  "activity": "water",
+  "address": {
+   "street": "Otto-Hahn-Straße 74",
+   "postal_code": "38667",
+   "city": "Fellmünde",
+   "nuts": "DE91",
+   "country": "DEU"
+  },
+  "contact_point": "Betriebsleiter/in",
+  "contact_name": "Gesa Flantz",
+  "email": "gesa.flantz@wasserverband-fellmuende.example",
+  "phone": "+49 6734 826550",
+  "url": "https://www.wasserverband-fellmuende.example"
+ },
+ "procedure": {
+  "id": "0d560d95-802c-4f06-9e49-ac6093e1b303",
+  "internal_id": "ZV26085",
+  "type": "oeff",
+  "type_label": "Öffentliche Ausschreibung",
+  "regime": "VOB/A",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "VG-2026-078 – Hausanschlüsse Neubaugebiet Süd Fellmünde – Los 2",
+  "description": "Installation von 45 Hausanschlüssen für Trinkwasser und Gas in den Neubauabschnitten Süd, Ausführungszeitraum 15.05.–15.09.2026, inkl. Prüfungen.",
+  "nature": "works",
+  "main_cpv": {
+   "code": "45231300",
+   "label": "Bauarbeiten für Wasser- und Abwasserrohrleitungen"
+  },
+  "additional_cpv": [],
+  "estimated_value": null,
+  "place_of_performance": {
+   "town": "Fellmünde",
+   "postal_code": "38667",
+   "nuts": "DE91",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": null,
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 100
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Fellmünde",
+    "postal_code": "38667",
+    "nuts": "DE91",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false
+  }
+ ],
+ "deadlines": {
+  "receipt_tenders": "2026-07-08T12:00",
+  "questions": "2026-07-01",
+  "tender_validity_days": 45
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/0d560d95-802c-4f06-9e49-ac6093e1b303",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2026-004596",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

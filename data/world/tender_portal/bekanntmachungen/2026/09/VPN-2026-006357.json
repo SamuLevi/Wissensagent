@@ -1,0 +1,123 @@
+{
+ "notice_id": "VPN-2026-006357",
+ "notice_uuid": "8ada35d1-da66-4a6e-8503-0f6f4ac20001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "VOB/A"
+ },
+ "publication_date": "2026-09-07",
+ "dispatch_date": "2026-09-05",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-126",
+  "name": "Stadt Lemrode",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Bahnhofstraße 91",
+   "postal_code": "36035",
+   "city": "Lemrode",
+   "nuts": "DE73",
+   "country": "DEU"
+  },
+  "contact_point": "Bauamt, Sachgebiet Tiefbau",
+  "contact_name": "Kornelia Sager",
+  "email": "kornelia.sager@lemrode.example",
+  "phone": "+49 4080 613346",
+  "url": "https://www.lemrode.example"
+ },
+ "procedure": {
+  "id": "8ada35d1-da66-4a6e-8503-0f6f4ac286b3",
+  "internal_id": "66.2-2026-0086",
+  "type": "oeff",
+  "type_label": "Öffentliche Ausschreibung",
+  "regime": "VOB/A",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Vergabe 2026-146 – Fliesenarbeiten Bibliothek Lemrode – Lesesaal",
+  "description": "Verlegung von Großformatfliesen im Lesesaal der Bibliothek Lemrode, Fläche 480 m², Fertigstellung bis 30.09.2026.",
+  "nature": "works",
+  "main_cpv": {
+   "code": "45210000",
+   "label": "Bauleistungen im Hochbau"
+  },
+  "additional_cpv": [
+   {
+    "code": "45261000",
+    "label": "Dachdeckerarbeiten"
+   },
+   {
+    "code": "45442100",
+    "label": "Anstricharbeiten"
+   }
+  ],
+  "estimated_value": {
+   "amount": 44800,
+   "currency": "EUR"
+  },
+  "place_of_performance": {
+   "town": "Lemrode",
+   "postal_code": "36035",
+   "nuts": "DE73",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": {
+    "amount": 44800,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 100
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Lemrode",
+    "postal_code": "36035",
+    "nuts": "DE73",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false
+  }
+ ],
+ "deadlines": {
+  "receipt_tenders": "2026-10-05T11:00",
+  "questions": "2026-09-25",
+  "tender_validity_days": 30
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/8ada35d1-da66-4a6e-8503-0f6f4ac286b3",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2026-006357",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ },
+ "additional_information": "Es gelten die vergaberechtlichen Vorschriften in der Fassung des Vergabebeschleunigungsgesetzes (in Kraft seit 01.07.2026). Zur Eignung sind zunächst Eigenerklärungen vorzulegen; Nachweise werden nur von dem Bieter angefordert, der für den Zuschlag vorgesehen ist."
+}

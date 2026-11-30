@@ -1,0 +1,123 @@
+{
+ "notice_id": "VPN-2025-004359",
+ "notice_uuid": "5bf1deda-44a3-4997-e99e-ea7d25ab0001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "UVgO"
+ },
+ "publication_date": "2025-08-11",
+ "dispatch_date": "2025-08-08",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-126",
+  "name": "Stadt Lemrode",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Bahnhofstraße 91",
+   "postal_code": "36035",
+   "city": "Lemrode",
+   "nuts": "DE73",
+   "country": "DEU"
+  },
+  "contact_point": "Bauamt, Sachgebiet Tiefbau",
+  "contact_name": "Kornelia Sager",
+  "email": "kornelia.sager@lemrode.example",
+  "phone": "+49 4080 613346",
+  "url": "https://www.lemrode.example"
+ },
+ "procedure": {
+  "id": "5bf1deda-44a3-4997-e99e-ea7d25ab9f37",
+  "internal_id": "66.2-2025-0235",
+  "type": "oeff",
+  "type_label": "Öffentliche Ausschreibung",
+  "regime": "UVgO",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Bekanntmachung 2025-019 – Kommunale Haftpflicht – Bauprojekt Lemrode – Los 6",
+  "description": "Haftpflichtversicherung für das Bauprojekt Lemrode, Deckung bis 15 Mio. €, Vertragsdauer 18 Monate, Beginn 2025.",
+  "nature": "services",
+  "main_cpv": {
+   "code": "66510000",
+   "label": "Versicherungsdienstleistungen"
+  },
+  "additional_cpv": [
+   {
+    "code": "66516000",
+    "label": "Haftpflichtversicherungen"
+   }
+  ],
+  "estimated_value": {
+   "amount": 47400,
+   "currency": "EUR"
+  },
+  "place_of_performance": {
+   "town": "Lemrode",
+   "postal_code": "36035",
+   "nuts": "DE73",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": {
+    "amount": 47400,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 80
+    },
+    {
+     "type": "quality",
+     "name": "Lieferzeit und Service",
+     "weight": 20
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Lemrode",
+    "postal_code": "36035",
+    "nuts": "DE73",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false
+  }
+ ],
+ "deadlines": {
+  "receipt_tenders": "2025-08-25T14:00",
+  "questions": "2025-08-18",
+  "tender_validity_days": 30
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/5bf1deda-44a3-4997-e99e-ea7d25ab9f37",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2025-004359",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

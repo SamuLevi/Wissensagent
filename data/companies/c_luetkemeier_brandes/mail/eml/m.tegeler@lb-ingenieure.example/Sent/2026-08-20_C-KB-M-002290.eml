@@ -1,0 +1,55 @@
+Message-ID: <e7174695a1c1b081.c-kb-m-002290@lb-ingenieure.example>
+Date: Thu, 20 Aug 2026 16:22:00 +0200
+From: Matthias Tegeler <m.tegeler@lb-ingenieure.example>
+To: Leonie Schwertfeger <l.schwertfeger@lb-ingenieure.example>
+Subject: AW: Personalengpass bei den aktuellen =?utf-8?q?Kl=C3=A4ranlagenpro?=
+ =?utf-8?q?jekten?=
+In-Reply-To: <76c98b054cbdde71.c-kb-m-002289@lb-ingenieure.example>
+References: <20b5572ff53687a5.c-kb-m-002288@lb-ingenieure.example>
+ <76c98b054cbdde71.c-kb-m-002289@lb-ingenieure.example>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Leonie,
+
+perfekt, das Skript spart uns viel Aufwand. Setze bitte die beiden Planung/Hy=
+draulik-Mitarbeiter sofort in Projekt A ein und die Person mit Bau=C3=BCberwa=
+chung in Projekt B. F=C3=BCr Projekt C brauchen wir die QM-Ressource bis sp=
+=C3=A4testens 05.09.2026.
+
+Ich k=C3=BCmmere mich um die externen Anfragen (2 Fachkr=C3=A4fte f=C3=BCr Pr=
+ojekt C) und melde mich, sobald ich R=C3=BCckmeldungen habe.
+
+Danke f=C3=BCr den schnellen Support!
+
+Gru=C3=9F,
+Matthias
+
+-----Urspr=C3=BCngliche Nachricht-----
+Von: Leonie Schwertfeger <l.schwertfeger@lb-ingenieure.example>
+Gesendet: 19.08.2026 07:05
+
+> Hallo Matthias,
+>=20
+> danke f=C3=BCr die =C3=9Cbersicht. Ich habe bereits ein paar interne Profil=
+e gefiltert und ein kurzes Skript erstellt, das die Verf=C3=BCgbarkeit der je=
+weiligen Fachbereiche pr=C3=BCft:
+>=20
+> ```python
+> import pandas as pd
+> df =3D pd.read_excel('personal_pool.xlsx')
+> available =3D df[(df['Skill'].isin(['Planung','Hydraulik','Bau=C3=BCberwach=
+ung','QM'])) & (df['Status']=3D=3D'frei')]
+> print(available)
+> ```
+>=20
+> Ergebnis: 2 Personen mit Planung/Hydraulik-Kompetenz, 1 mit Bau=C3=BCberwac=
+hung und 1 mit QM-Erfahrung sind ab sofort verf=C3=BCgbar. Ich schlage vor, d=
+ass wir diese intern einsetzen und parallel noch 2 externe Fachkr=C3=A4fte =
+=C3=BCber unser Netzwerk anfragen.
+>=20
+> Bitte gib mir Bescheid, welche Kandidaten du priorisieren m=C3=B6chtest.
+>=20
+> Viele Gr=C3=BC=C3=9Fe,
+> Leonie

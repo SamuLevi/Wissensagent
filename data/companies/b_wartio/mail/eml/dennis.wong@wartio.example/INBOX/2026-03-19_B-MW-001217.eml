@@ -1,0 +1,19 @@
+Message-ID: <3047cc2e06c0f598.b-mw-001217@wartio.example>
+Date: Thu, 19 Mar 2026 09:39:00 +0100
+From: Michael Costa <michael.costa@wartio.example>
+To: Dennis Wong <dennis.wong@wartio.example>
+Subject: Lost & Found Issue
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+
+Hi Dennis,
+
+Issue: Device ID 42XYZ missing in inventory.
+```log
+2026-03-19 14:32:07 WARN  inventory.service: Device 42XYZ not found
+```
+Please check the last sync.
+
+Thanks,
+Michael

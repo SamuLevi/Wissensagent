@@ -1,0 +1,72 @@
+Message-ID: <e0212daf5303c07b.c-kb-m-002831@lb-ingenieure.example>
+Date: Wed, 13 May 2026 18:46:00 +0200
+From: Mathias Hermann <m.hermann@lb-ingenieure.example>
+To: Matthias Tegeler <m.tegeler@lb-ingenieure.example>
+Subject: AW: Bielefeld: =?utf-8?q?Projekt=C3=BCbergabe?=
+In-Reply-To: <09c1bbb8483b1992.c-kb-m-002830@lb-ingenieure.example>
+References: <09c1bbb8483b1992.c-kb-m-002830@lb-ingenieure.example>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hallo Matthias,
+
+die =C3=BCbermittelten Dokumente habe ich gepr=C3=BCft:
+
+1. **Design-Docs** =E2=80=93 entspricht den Vorgaben gem=C3=A4=C3=9F EN-ISO-9=
+001, Kapitel 7.2.
+2. **Test-Logs** =E2=80=93 Fehler-IDs 101 bis 105 sind alle als *resolved* ma=
+rkiert; keine kritischen Abweichungen.
+3. **Deploy-Script** =E2=80=93 Syntax korrekt, Berechtigungen (`chmod +x`) si=
+nd gesetzt, und das Stop-/Start-Verfahren entspricht der Betriebsanweisung B-=
+B-01.
+
+Empfehlung: Cut-Over-Termin am 20.05.2026 um 09:00 Uhr, da das System bis dah=
+in vollst=C3=A4ndig validiert ist.
+
+Bitte best=C3=A4tige den Termin.
+
+Beste Gr=C3=BC=C3=9Fe,
+Mathias
+
+--=20
+Mathias Hermann
+Verfahrenstechniker
+L=C3=BCtkemeier + Brandes Ingenieurgesellschaft mbH
+Am Leineufer 17, 30159 Hannover
+Tel. +49 511 338620-49
+m.hermann@lb-ingenieure.example
+www.lb-ingenieure.example
+
+-----Urspr=C3=BCngliche Nachricht-----
+Von: Matthias Tegeler <m.tegeler@lb-ingenieure.example>
+Gesendet: 12.05.2026 16:11
+
+> Hey Mathias,
+>=20
+> die finalen Artefakte f=C3=BCr die Projekt=C3=BCbergabe sind jetzt im Share=
+Point-Ordner **/Bielefeld/Projekt=C3=9Cbergabe** abgelegt. Hier ein kurzer =
+=C3=9Cberblick:
+>=20
+> - **Design-Docs** (`design_v1.2.pdf`) =E2=80=93 letzte =C3=84nderungen am 1=
+0.05.2026
+> - **Test-Logs** (`testlog_20260509.txt`) =E2=80=93 komplette Ausgabe des Sy=
+stem-Tests, inkl. Fehler-IDs
+> - **Deploy-Script** (`deploy.sh`)
+>=20
+> ```bash
+> #!/bin/bash
+> # Deploy Script f=C3=BCr Bielefeld-Anlage
+> set -e
+> ssh user@bielefeld "sudo systemctl stop anlage"
+> scp ./build/* user@bielefeld:/opt/anlage/
+> ssh user@bielefeld "sudo systemctl start anlage"
+> echo "Deployment completed at $(date)"
+> ```
+>=20
+> Bitte pr=C3=BCfe die **Test-Logs** auf die IDs 101-105 und best=C3=A4tige, =
+dass die **Norm EN-ISO-9001**-Konformit=C3=A4t erf=C3=BCllt ist. Sobald du OK=
+ gibst, k=C3=B6nnen wir den Cut-Over-Termin am 20.05.2026 festlegen.
+>=20
+> LG,
+> Matthias

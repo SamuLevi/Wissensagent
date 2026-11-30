@@ -1,0 +1,120 @@
+{
+ "notice_id": "VPN-2025-006132",
+ "notice_uuid": "8c42da9f-ef5d-44a3-abb3-b2c843b30001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "VOB/A"
+ },
+ "publication_date": "2025-11-14",
+ "dispatch_date": "2025-11-11",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-053",
+  "name": "Stadt Zellwede",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Siemensring 109",
+   "postal_code": "01844",
+   "city": "Zellwede",
+   "nuts": "DED2",
+   "country": "DEU"
+  },
+  "contact_point": "Zentrale Vergabestelle",
+  "contact_name": "Hans-Helmut Gute",
+  "email": "h.gute@zellwede.example",
+  "phone": "+49 5888 223139",
+  "url": "https://www.zellwede.example"
+ },
+ "procedure": {
+  "id": "8c42da9f-ef5d-44a3-abb3-b2c843b32f0c",
+  "internal_id": "Az. 60-105/2025",
+  "type": "beschr-tw",
+  "type_label": "Beschränkte Ausschreibung mit Teilnahmewettbewerb",
+  "regime": "VOB/A",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Rathaus Zellwede – Fensteraustausch, Vergabe-Nr. 2025/014, Los 2",
+  "description": "Erneuerung von 48 Fenstern (U-Wert 0,8 W/m²K) im historischen Rathaus, Liefer- und Montagezeitraum 4 Monate.",
+  "nature": "works",
+  "main_cpv": {
+   "code": "45210000",
+   "label": "Bauleistungen im Hochbau"
+  },
+  "additional_cpv": [
+   {
+    "code": "45442100",
+    "label": "Anstricharbeiten"
+   },
+   {
+    "code": "45261000",
+    "label": "Dachdeckerarbeiten"
+   }
+  ],
+  "estimated_value": null,
+  "place_of_performance": {
+   "town": "Zellwede",
+   "postal_code": "01844",
+   "nuts": "DED2",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": null,
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 100
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Zellwede",
+    "postal_code": "01844",
+    "nuts": "DED2",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false,
+   "candidates": {
+    "min": 3,
+    "max": 3
+   }
+  }
+ ],
+ "deadlines": {
+  "receipt_requests": "2025-12-08T12:30",
+  "questions": "2025-12-01",
+  "tender_validity_days": 90
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/8c42da9f-ef5d-44a3-abb3-b2c843b32f0c",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2025-006132",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

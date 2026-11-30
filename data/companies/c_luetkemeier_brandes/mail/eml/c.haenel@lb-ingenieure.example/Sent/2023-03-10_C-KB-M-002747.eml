@@ -1,0 +1,31 @@
+Message-ID: <d40890d51d776b46.c-kb-m-002747@lb-ingenieure.example>
+Date: Fri, 10 Mar 2023 19:57:00 +0100
+From: Carolina =?utf-8?q?H=C3=A4nel?= <c.haenel@lb-ingenieure.example>
+To: Matthias Tegeler <m.tegeler@lb-ingenieure.example>
+Subject: AW: Bielefeld: =?utf-8?q?Unterst=C3=BCtzung?= CAD gesucht
+In-Reply-To: <71d1356e2da43426.c-kb-m-002746@lb-ingenieure.example>
+References: <71d1356e2da43426.c-kb-m-002746@lb-ingenieure.example>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hi Matthias,
+
+danke f=C3=BCr die Info. Ich habe mir das Log-Snippet angesehen und die nicht=
+-manifold Kanten lassen sich mit einem kleinen Python-Tool automatisch berein=
+igen. Ich lege gleich ein Repository an und pushe ein erstes Skript dort hin.=
+ Hier ein kurzer Auszug aus dem Code-Block, den ich verwenden m=C3=B6chte:
+
+```python
+import cadquery as cq
+
+def clean_model(model):
+    return model.fix().removeNonManifoldEdges()
+```
+
+Ich kann bis Ende der Woche das Skript fertigstellen und das Modell erneut ex=
+portieren. Falls du noch weitere Details zum aktuellen Stand brauchst, lass e=
+s mich wissen.
+
+Beste Gr=C3=BC=C3=9Fe
+Carolina

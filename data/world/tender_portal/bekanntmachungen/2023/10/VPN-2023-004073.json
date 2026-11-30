@@ -1,0 +1,120 @@
+{
+ "notice_id": "VPN-2023-004073",
+ "notice_uuid": "28eb7e14-ef0c-407f-f0b9-bcf23ad40001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "UVgO"
+ },
+ "publication_date": "2023-10-20",
+ "dispatch_date": "2023-10-17",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-144",
+  "name": "Stadt Ahnbach",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Uferstraße 69",
+   "postal_code": "91355",
+   "city": "Ahnbach",
+   "nuts": "DE25",
+   "country": "DEU"
+  },
+  "contact_point": "Zentrale Vergabestelle",
+  "contact_name": "Meinhard Thies",
+  "email": "meinhard.thies@ahnbach.example",
+  "phone": "+49 5080 537054",
+  "url": "https://www.ahnbach.example"
+ },
+ "procedure": {
+  "id": "28eb7e14-ef0c-407f-f0b9-bcf23ad42077",
+  "internal_id": "66.1-2023-0195",
+  "type": "verh-tw",
+  "type_label": "Verhandlungsvergabe mit Teilnahmewettbewerb",
+  "regime": "UVgO",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Vg. 2023-05 – Drucker für Verwaltungsgebäude, Standort Ahnbach",
+  "description": "Beschaffung von 25 Multifunktionsdruckern (Laser, Duplex), Wartungsvertrag für 3 Jahre ab Lieferdatum.",
+  "nature": "supplies",
+  "main_cpv": {
+   "code": "30213000",
+   "label": "Personalcomputer"
+  },
+  "additional_cpv": [
+   {
+    "code": "32420000",
+    "label": "Netzwerkausrüstung"
+   },
+   {
+    "code": "30213200",
+    "label": "Tablet-Computer"
+   }
+  ],
+  "estimated_value": null,
+  "place_of_performance": {
+   "town": "Ahnbach",
+   "postal_code": "91355",
+   "nuts": "DE25",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": null,
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 100
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Ahnbach",
+    "postal_code": "91355",
+    "nuts": "DE25",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false,
+   "candidates": {
+    "min": 3,
+    "max": 6
+   }
+  }
+ ],
+ "deadlines": {
+  "receipt_requests": "2023-11-13T14:00",
+  "questions": "2023-11-03",
+  "tender_validity_days": 90
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/28eb7e14-ef0c-407f-f0b9-bcf23ad42077",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2023-004073",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

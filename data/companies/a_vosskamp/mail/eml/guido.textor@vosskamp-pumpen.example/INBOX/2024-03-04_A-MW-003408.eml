@@ -1,0 +1,49 @@
+Message-ID: <2e6503f0ef1442b7.a-mw-003408@vosskamp-pumpen.example>
+Date: Mon, 04 Mar 2024 10:35:00 +0100
+From: Alexej Henck <alexej.henck@vosskamp-pumpen.example>
+To: Guido Textor <guido.textor@vosskamp-pumpen.example>
+Subject: AW: =?utf-8?q?Schl=C3=BCssel?= Poolfahrzeug
+In-Reply-To: <cbc8a5a705443536.a-mw-003407@vosskamp-pumpen.example>
+References: <cbc8a5a705443536.a-mw-003407@vosskamp-pumpen.example>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+MIME-Version: 1.0
+
+Alexej:
+
+- Schlüssel 2024-03-04-01: 
+- Fahrzeug: Pool
+- Zugriffsrechte: 2-Faktor-Authentifizierung aktiviert (NIST SP 800-63B)
+- Gültigkeitsdauer: 30 Tage ab Ausgabe
+
+Bitte die Dokumentation in QMS einpflegen.
+
+Danke.
+
+-----Ursprüngliche Nachricht-----
+Von: Guido Textor
+Gesendet: 04.03.2024
+Betreff: Schlüssel Poolfahrzeug
+
+Hi Alexej,
+
+Hier der aktuelle Status zum Schlüssel des Poolfahrzeugs:
+
+```
+KeyID: 2024-03-04-01
+Owner: Guido
+Location: Garage B
+```
+
+Falls du noch weitere Berechtigungen brauchst, melde dich.
+
+---
+Logs:
+```
+2024-03-04 09:15:23 - KeyRequest: User=Alexej, Vehicle=Pool
+2024-03-04 09:15:45 - KeyGranted: KeyID=2024-03-04-01
+```
+
+Gruß,
+Guido
+

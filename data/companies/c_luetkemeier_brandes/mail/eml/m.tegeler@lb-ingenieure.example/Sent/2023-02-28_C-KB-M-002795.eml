@@ -1,0 +1,39 @@
+Message-ID: <5f653beedfce2d3b.c-kb-m-002795@lb-ingenieure.example>
+Date: Tue, 28 Feb 2023 13:14:00 +0100
+From: Matthias Tegeler <m.tegeler@lb-ingenieure.example>
+To: Ulrike Brandes <u.brandes@lb-ingenieure.example>
+Subject: =?utf-8?q?Projekt=C3=BCbergabe_Bielefeld_=E2=80=93_n=C3=A4chste?=
+ Schritte
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hi Ulrike,
+
+wie besprochen, hier ein kurzer =C3=9Cberblick =C3=BCber den aktuellen Stand =
+der Projekt=C3=BCbergabe in Bielefeld:
+
+```json
+{
+  "status": "ready",
+  "open_issues": [],
+  "handover_date": "2023-03-05"
+}
+```
+
+- Die letzten CAD-Modelle sind im gemeinsamen Repo unter `/projects/bielefeld=
+/v2` abgelegt.
+- Die Datenbank-Migration (v12 =E2=86=92 v13) wurde erfolgreich getestet, Log=
+-Auszug siehe unten:
+
+```
+2023-02-27 14:32:10 INFO  Migration started
+2023-02-27 14:33:05 INFO  Table 'sensor_data' altered
+2023-02-27 14:34:12 INFO  Migration completed without errors
+```
+
+Bitte gib mir ein kurzes Feedback, ob wir den Termin am 05.03.2023 festhalten=
+ k=C3=B6nnen.
+
+LG,
+Matthias

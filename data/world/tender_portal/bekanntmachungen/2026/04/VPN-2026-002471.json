@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2026-002471",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "E4",
+ "publication_date": "2026-04-13",
+ "language": "DEU",
+ "related_notice": "VPN-2026-000691",
+ "buyer": {
+  "org_id": "ORG-M-003",
+  "name": "Stadt Wendelstedt",
+  "email": "erica.kambs@wendelstedt.example"
+ },
+ "procedure": {
+  "id": "6ccf20a0-d2df-45dc-8acc-a04350c2605f",
+  "internal_id": "Az. 60-141/2026",
+  "type": "verh-tw",
+  "type_label": "Verhandlungsvergabe mit Teilnahmewettbewerb"
+ },
+ "contract": {
+  "title": "Pumpwerk Eichenallee – Ersatzneubau, Ingenieurleistungen",
+  "main_cpv": {
+   "code": "71322000",
+   "label": "Planung von Ingenieurbauwerken (Tiefbau)"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2026-03-25",
+  "tenders_received": 3,
+  "winner": {
+   "org_id": "ORG-CC-04",
+   "name": "Kessel + Rohlfing Beratende Ingenieure PartGmbB",
+   "city": "Wesfeld",
+   "sme": false
+  },
+  "contract_value": {
+   "amount": 29000,
+   "currency": "EUR"
+  }
+ }
+}

@@ -1,0 +1,53 @@
+Message-ID: <85f12e5765bee8eb.c-kb-m-002718@lb-ingenieure.example>
+Date: Mon, 26 Jan 2026 08:40:00 +0100
+From: Matthias Tegeler <m.tegeler@lb-ingenieure.example>
+To: Sven Oltrogge <s.oltrogge@lb-ingenieure.example>
+Subject: AW: Bielefeld: =?utf-8?q?Unterst=C3=BCtzung?= CAD gesucht
+In-Reply-To: <7a9e442616481fc1.c-kb-m-002717@lb-ingenieure.example>
+References: <067ff8700768f4ad.c-kb-m-002716@lb-ingenieure.example>
+ <7a9e442616481fc1.c-kb-m-002717@lb-ingenieure.example>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hey Sven,
+
+perfekt, das klingt nach einer guten L=C3=B6sung. Bitte erstelle die Offerte =
+f=C3=BCr die drei CAD-Engineers (2 Wochen) inkl. IFC-Export-Support und sende=
+ sie mir bis Freitag, 24.01.2026, zu. Wir werden das intern pr=C3=BCfen und d=
+ann die Freigabe erteilen.
+
+Zur Dokumentation f=C3=BCge bitte den geplanten Aufwand im Log-Format hinzu:
+```
+[2026-01-22 10:00] CAD_SUPPORT: 3 Engineers, 80h total, IFC Export
+```
+Danke f=C3=BCr die schnelle R=C3=BCckmeldung!
+
+Viele Gr=C3=BC=C3=9Fe,
+Matthias
+
+-----Urspr=C3=BCngliche Nachricht-----
+Von: Sven Oltrogge <s.oltrogge@lb-ingenieure.example>
+Gesendet: 21.01.2026 11:46
+
+> Hi Matthias,
+>=20
+> ich habe gerade in unserem Ressourcen-Dashboard nachgeschaut =E2=80=93 wir =
+haben tats=C3=A4chlich drei CAD-Spezialisten, die im gew=C3=BCnschten Zeitrau=
+m frei sind. Die beiden Kollegen sind mit **Plant 3D** und **Revit MEP** vert=
+raut, der dritte hat Erfahrung im IFC-Export.
+>=20
+> Hier ein kurzer Code-Snippet, das die Verf=C3=BCgbarkeit pr=C3=BCft:
+> ```python
+> import pandas as pd
+> df =3D pd.read_excel('resource_pool.xlsx')
+> available =3D df[(df['Skill'].str.contains('CAD')) & (df['Free_From'] <=3D =
+'2026-02-01')]
+> print(available)
+> ```
+> Ich kann die beiden sofort einplanen und den dritten als Backup bereithalte=
+n. Lass mich wissen, ob das f=C3=BCr dich passt, dann erstelle ich die Offert=
+e.
+>=20
+> Beste Gr=C3=BC=C3=9Fe,
+> Sven

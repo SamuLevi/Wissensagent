@@ -1,0 +1,63 @@
+Message-ID: <a8a2b16622a01753.b-mw-000548@wartio.example>
+Date: Mon, 09 Oct 2023 13:10:00 +0200
+From: Arjun Patel <arjun.patel@wartio.example>
+To: Team <team@wartio.example>
+Subject: DeviceHub Enrollment for All Laptops  
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+DeviceHub Enrollment for All Laptops =20
+Date: 2023-10-09 =20
+Author: Arjun Patel =E2=80=93 Platform / SRE Lead =20
+
+---
+
+Overview =20
+All company laptops must be enrolled in DeviceHub to enforce security standar=
+ds across the fleet. Enrollment activates disk encryption and mandatory scree=
+n-lock policies, ensuring compliance with our data-protection guidelines.
+
+What Happens on Enrollment =20
+
+| Feature | Description |
+|---------|-------------|
+| Disk Encryption | Full-disk encryption is enabled automatically. Data is un=
+readable without the user=E2=80=99s credentials. |
+| Screen Lock | A screen-lock timer is set (5 min idle) and requires the corp=
+orate password to unlock. |
+| Policy Enforcement | DeviceHub pushes the latest compliance policies and re=
+ports status to the central dashboard. |
+
+Deadline =20
+All laptops must be enrolled by 31 October 2023. Devices not enrolled after t=
+his date will be flagged and may lose network access.
+
+Enrollment Steps (On-Site Employees) =20
+
+1. Open the DeviceHub client (pre-installed on all corporate laptops). =20
+2. Sign in with your corporate credentials. =20
+3. Follow the on-screen prompts to complete the enrollment wizard. =20
+4. Restart the machine when prompted. =20
+
+Remote Colleagues =E2=80=93 Guided Enrollment =20
+
+A step-by-step guide is available in the Handbook under *Device Management =
+=E2=86=92 DeviceHub Enrollment*. =20
+The guide includes:
+
+* Download link for the DeviceHub client (if missing). =20
+* Instructions to run the enrollment script via SSH. =20
+* Troubleshooting tips and a contact point for the Platform team. =20
+
+Please follow the guide and complete enrollment before the deadline. =20
+
+Support =20
+
+If you encounter any issues, open a ticket in Dealbook CRM (Category: IT =E2=
+=86=92 Device Management) or reach out directly to the Platform/SRE channel o=
+n Parley. =20
+
+---
+
+*Thank you for helping keep Wartio=E2=80=99s devices secure.*

@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2026-001976",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "29",
+ "publication_date": "2026-03-23",
+ "language": "DEU",
+ "related_notice": "VPN-2025-006399",
+ "buyer": {
+  "org_id": "ORG-M-005",
+  "name": "Stadt Elsingen",
+  "email": "b.patberg@elsingen.example"
+ },
+ "procedure": {
+  "id": "61d99b96-10bd-4c51-9b79-abc8d2729aa6",
+  "internal_id": "VgSt-2025-174",
+  "type": "neg-w-call",
+  "type_label": "Verhandlungsverfahren mit Teilnahmewettbewerb"
+ },
+ "contract": {
+  "title": "Los D 2025-014 – Sanierung Grundschule Nord, Elsingen",
+  "main_cpv": {
+   "code": "71221000",
+   "label": "Dienstleistungen von Architekturbüros für Gebäude"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2026-03-09",
+  "tenders_received": 8,
+  "winner": {
+   "org_id": "ORG-C_OPS-F-T1123",
+   "name": "Rehbein Architekten AG",
+   "city": "Elsingen",
+   "sme": true
+  },
+  "contract_value": {
+   "amount": 951000,
+   "currency": "EUR"
+  }
+ }
+}

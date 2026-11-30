@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2024-000234",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "29",
+ "publication_date": "2024-01-12",
+ "language": "DEU",
+ "related_notice": "VPN-2023-003568",
+ "buyer": {
+  "org_id": "ORG-M-003",
+  "name": "Stadt Wendelstedt",
+  "email": "erica.kambs@wendelstedt.example"
+ },
+ "procedure": {
+  "id": "b28502bf-3bc5-47b3-aff2-deb7017dc7ae",
+  "internal_id": "Az. 60-074/2023",
+  "type": "open",
+  "type_label": "Offenes Verfahren"
+ },
+ "contract": {
+  "title": "Schulverpflegung – Los F – Gymnasium Wendelstedt – Vergabenummer 2023-15",
+  "main_cpv": {
+   "code": "55524000",
+   "label": "Verpflegung von Schulen"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2023-12-20",
+  "tenders_received": 6,
+  "winner": {
+   "org_id": "ORG-C_OPS-F-T270",
+   "name": "Rehbein Catering AG",
+   "city": "Wendelstedt",
+   "sme": true
+  },
+  "contract_value": {
+   "amount": 549000,
+   "currency": "EUR"
+  }
+ }
+}

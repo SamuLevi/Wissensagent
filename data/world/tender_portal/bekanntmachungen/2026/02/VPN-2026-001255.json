@@ -1,0 +1,29 @@
+{
+ "notice_id": "VPN-2026-001255",
+ "notice_type": "corr",
+ "form_type": "change",
+ "notice_subtype": "E3",
+ "publication_date": "2026-02-23",
+ "language": "DEU",
+ "changed_notice": "VPN-2026-001102",
+ "buyer": {
+  "org_id": "ORG-M-074",
+  "name": "Stadt Oldensen",
+  "email": "cilli.eimer@oldensen.example"
+ },
+ "procedure": {
+  "id": "58b29cfc-df70-4659-f312-676d0bdd6b3c",
+  "internal_id": "V 125/2026"
+ },
+ "contract": {
+  "title": "Starkregengefahrenkarten und Handlungskonzept Oldensen"
+ },
+ "change_reason": "Änderung der Eignungskriterien (Referenzen)",
+ "changes": [
+  {
+   "section": "lots.selection_criteria",
+   "old": "mindestens 3 Referenz(en), letzte 6 Jahre",
+   "new": "mindestens 2 Referenz(en), letzte 8 Jahre"
+  }
+ ]
+}

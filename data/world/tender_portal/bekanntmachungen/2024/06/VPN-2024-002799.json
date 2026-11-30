@@ -1,0 +1,122 @@
+{
+ "notice_id": "VPN-2024-002799",
+ "notice_uuid": "962d2b7c-5ebf-4467-a2df-5e2e97ed0001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "VOB/A"
+ },
+ "publication_date": "2024-06-04",
+ "dispatch_date": "2024-06-01",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-V-054",
+  "name": "Abwasserzweckverband Eckmühlen",
+  "legal_type": "pub-undert",
+  "activity": "env",
+  "address": {
+   "street": "Uferstraße 78",
+   "postal_code": "03249",
+   "city": "Eckmühlen",
+   "nuts": "DE40",
+   "country": "DEU"
+  },
+  "contact_point": "Betriebsleiter/in",
+  "contact_name": "Clarissa Rohleder",
+  "email": "clarissa.rohleder@abwasserzweckverband-eckmuehlen.example",
+  "phone": "+49 5055 353592",
+  "url": "https://www.abwasserzweckverband-eckmuehlen.example"
+ },
+ "procedure": {
+  "id": "962d2b7c-5ebf-4467-a2df-5e2e97eded27",
+  "internal_id": "V 158/2024",
+  "type": "beschr-tw",
+  "type_label": "Beschränkte Ausschreibung mit Teilnahmewettbewerb",
+  "regime": "VOB/A",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Los 2 – Pumpenwerk Neubau, Vergabenr. 2024-12, Eckmühlen",
+  "description": "Montage von Pumpen und zugehöriger Steuerungstechnik für das neue Pumpwerk. Gesamtvolumen 150 kW, Fertigstellung Q3 2024.",
+  "nature": "works",
+  "main_cpv": {
+   "code": "45252100",
+   "label": "Bau von Abwasserbehandlungsanlagen"
+  },
+  "additional_cpv": [
+   {
+    "code": "45317000",
+    "label": "Sonstige elektrische Installationsarbeiten"
+   }
+  ],
+  "estimated_value": {
+   "amount": 1990000,
+   "currency": "EUR"
+  },
+  "place_of_performance": {
+   "town": "Eckmühlen",
+   "postal_code": "03249",
+   "nuts": "DE40",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": {
+    "amount": 1990000,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 100
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Eckmühlen",
+    "postal_code": "03249",
+    "nuts": "DE40",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false,
+   "candidates": {
+    "min": 3,
+    "max": 3
+   }
+  }
+ ],
+ "deadlines": {
+  "receipt_requests": "2024-06-17T14:00",
+  "questions": "2024-06-07",
+  "tender_validity_days": 45
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/962d2b7c-5ebf-4467-a2df-5e2e97eded27",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2024-002799",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

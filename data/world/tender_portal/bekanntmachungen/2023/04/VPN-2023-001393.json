@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2023-001393",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "29",
+ "publication_date": "2023-04-25",
+ "language": "DEU",
+ "related_notice": "VPN-2023-000304",
+ "buyer": {
+  "org_id": "ORG-M-003",
+  "name": "Stadt Wendelstedt",
+  "email": "erica.kambs@wendelstedt.example"
+ },
+ "procedure": {
+  "id": "4badf5aa-8a1a-45b8-aad6-7b03498cea55",
+  "internal_id": "Az. 60-136/2023",
+  "type": "neg-w-call",
+  "type_label": "Verhandlungsverfahren mit Teilnahmewettbewerb"
+ },
+ "contract": {
+  "title": "Ausschreibung Nr. 2024-008 – LED-Umrüstung Industriegebiet Wendelstedt",
+  "main_cpv": {
+   "code": "34928500",
+   "label": "Straßenbeleuchtungsausrüstung"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2023-04-06",
+  "tenders_received": 9,
+  "winner": {
+   "org_id": "ORG-C_OPS-F-T023",
+   "name": "Albers Handel und Service KG",
+   "city": "Wendelstedt",
+   "sme": true
+  },
+  "contract_value": {
+   "amount": 388000,
+   "currency": "EUR"
+  }
+ }
+}

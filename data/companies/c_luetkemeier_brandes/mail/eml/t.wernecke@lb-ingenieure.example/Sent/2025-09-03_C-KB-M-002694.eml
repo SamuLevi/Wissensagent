@@ -1,0 +1,59 @@
+Message-ID: <9e25f620c27a6a7a.c-kb-m-002694@lb-ingenieure.example>
+Date: Wed, 03 Sep 2025 17:24:00 +0200
+From: Theo Wernecke <t.wernecke@lb-ingenieure.example>
+To: Birgit Sander <b.sander@lb-ingenieure.example>
+Subject: AW: Wendelstedt: offene Rechnungen
+In-Reply-To: <cc225abff6e8e282.c-kb-m-002693@lb-ingenieure.example>
+References: <2ada04161b5a7cce.c-kb-m-002691@lb-ingenieure.example>
+ <003e12565647307d.c-kb-m-002692@lb-ingenieure.example>
+ <cc225abff6e8e282.c-kb-m-002693@lb-ingenieure.example>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hallo Birgit,
+
+danke f=C3=BCr die schnellen R=C3=BCckmeldungen und die angeh=C3=A4ngten Doku=
+mente =E2=80=93 alles ist vollst=C3=A4ndig. Das Finanzierungs-Snippet sieht g=
+ut aus, ich werde es im n=C3=A4chsten Projekt-Review vorstellen und die L+B-L=
+eitung um Freigabe bitten.
+
+Bitte erstelle das JIRA-Ticket `FIN-2025-WEN` und f=C3=BCge die PDFs als Anh=
+=C3=A4nge hinzu. Sobald das Ticket genehmigt ist, informiere mich bitte, dami=
+t wir die internen Buchungsprozesse starten k=C3=B6nnen.
+
+Falls noch offene Fragen auftauchen, melde dich gern.
+
+Beste Gr=C3=BC=C3=9Fe
+
+-----Urspr=C3=BCngliche Nachricht-----
+Von: Birgit Sander <b.sander@lb-ingenieure.example>
+Gesendet: 03.09.2025 16:04
+
+> Hallo Theo,
+>=20
+> zu deinen Fragen:
+>=20
+> 1. **2025-00123** =E2=80=93 die Leistung wurde am 10.08.2025 komplett abges=
+chlossen, das Abnahme-Protokoll liegt im Dateisystem unter `\Wendelstedt\Abna=
+hmen\2025_00123.pdf`.
+> 2. **2025-00124** =E2=80=93 das Teil-Abnahme-Protokoll ist bereits am 05.09=
+.2025 von der Stadt signiert, ich f=C3=BCge es gleich als Anhang bei.
+> 3. **2025-00125** =E2=80=93 das ist tats=C3=A4chlich eine Teilzahlung f=C3=
+=BCr das Quartal Q3/2025, Referenzvertrag **WEN-2025-Q3**.
+> 4. **Finanzierungsplan** =E2=80=93 ich habe bereits ein kurzes Konzept in e=
+inem Code-Snippet erstellt, das wir intern in JIRA als Ticket `FIN-2025-WEN` =
+anlegen k=C3=B6nnen:
+>=20
+> ```json
+> {
+>   "project": "Wendelstedt",
+>   "paymentDelay": 65,
+>   "interimFunding": true,
+>   "notes": "=C3=9Cberbr=C3=BCckungsdarlehen bis Zahlungseingang"
+> }
+> ```
+> Lass mich wissen, ob das f=C3=BCr dich passt, dann setze ich das Ticket liv=
+e.
+>=20
+> Viele Gr=C3=BC=C3=9Fe

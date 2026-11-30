@@ -1,0 +1,45 @@
+Message-ID: <6ddf0ff0aecc4db8.c-kb-m-002835@lb-ingenieure.example>
+Date: Thu, 28 Nov 2024 12:50:00 +0100
+From: Matthias Tegeler <m.tegeler@lb-ingenieure.example>
+To: Hanns Boucsein <h.boucsein@lb-ingenieure.example>
+Subject: AW: =?utf-8?q?Standort=C3=BCbergreifende?= Teamrunde
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hallo Hanns,
+
+wie geht's? Ich hoffe, dein Baustellen-Logbook ist noch nicht komplett in den=
+ Sand gefallen.=20
+
+Wir haben die Idee, eine standort=C3=BCbergreifende Teamrunde zu organisieren=
+, um die internen Prozesse zu optimieren. Hier ein erster Vorschlag:
+
+```markdown
+**Datum:** 15.12.2024
+**Ort:** Videokonferenz (Zoom)
+**Agenda:**
+1. =C3=9Cberblick =C3=BCber aktuelle Projekte
+2. Austausch von Best Practices
+3. Kick-off f=C3=BCr gemeinsames Tool-Deployment
+```
+
+F=C3=BCr die Vorbereitung habe ich bereits ein kleines Skript geschrieben, um=
+ die aktuellen Statusberichte aus unseren jeweiligen Projekten zu sammeln:
+
+```python
+import json, os
+
+projects =3D ['Bielefeld', 'Hannover']
+status =3D {}
+for p in projects:
+    with open(f'/data/{p}/status.json') as f:
+        status[p] =3D json.load(f)
+print(json.dumps(status, indent=3D2))
+```
+
+Bitte pr=C3=BCfe, ob die Pfade stimmen, und gib mir bis zum 5.12. eine R=C3=
+=BCckmeldung, ob du das Meeting einrichten kannst.=20
+
+Viele Gr=C3=BC=C3=9Fe
+Matthias

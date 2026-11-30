@@ -1,0 +1,121 @@
+{
+ "notice_id": "VPN-2025-006336",
+ "notice_uuid": "ce5db936-b9e5-479d-cd1d-ef0cbd080001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "UVgO"
+ },
+ "publication_date": "2025-11-21",
+ "dispatch_date": "2025-11-19",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-019",
+  "name": "Stadt Ostmünde",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Hauptstraße 73",
+   "postal_code": "25333",
+   "city": "Ostmünde",
+   "nuts": "DEF0",
+   "country": "DEU"
+  },
+  "contact_point": "Bauamt, Sachgebiet Tiefbau",
+  "contact_name": "Klaus-Günter Beyer",
+  "email": "klaus-guenter.beyer@ostmuende.example",
+  "phone": "+49 6702 717442",
+  "url": "https://www.ostmuende.example"
+ },
+ "procedure": {
+  "id": "ce5db936-b9e5-479d-cd1d-ef0cbd087d13",
+  "internal_id": "VgSt-2025-234",
+  "type": "oeff",
+  "type_label": "Öffentliche Ausschreibung",
+  "regime": "UVgO",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Los 2 – Serverhardware für Rechenzentrum Ostmünde – Auftragsnummer 2025-02",
+  "description": "Bereitstellung von 12 Rack-Servern inkl. Installation und Grundwartung für die Dauer von fünf Jahren.",
+  "nature": "supplies",
+  "main_cpv": {
+   "code": "30213000",
+   "label": "Personalcomputer"
+  },
+  "additional_cpv": [
+   {
+    "code": "32420000",
+    "label": "Netzwerkausrüstung"
+   },
+   {
+    "code": "30213200",
+    "label": "Tablet-Computer"
+   }
+  ],
+  "estimated_value": null,
+  "place_of_performance": {
+   "town": "Ostmünde",
+   "postal_code": "25333",
+   "nuts": "DEF0",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": null,
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 50
+    },
+    {
+     "type": "quality",
+     "name": "Nachhaltigkeit",
+     "weight": 50
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Ostmünde",
+    "postal_code": "25333",
+    "nuts": "DEF0",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false
+  }
+ ],
+ "deadlines": {
+  "receipt_tenders": "2025-12-11T10:30",
+  "questions": "2025-12-04",
+  "tender_validity_days": 30
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/ce5db936-b9e5-479d-cd1d-ef0cbd087d13",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2025-006336",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

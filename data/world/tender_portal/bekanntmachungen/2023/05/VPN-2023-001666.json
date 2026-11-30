@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2023-001666",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "29",
+ "publication_date": "2023-05-15",
+ "language": "DEU",
+ "related_notice": "VPN-2023-000621",
+ "buyer": {
+  "org_id": "ORG-M-131",
+  "name": "Gemeinde Lütingen",
+  "email": "a.lachmann@luetingen.example"
+ },
+ "procedure": {
+  "id": "74aaf691-9534-4380-f644-5dfbb647b46f",
+  "internal_id": "WV-2023-103",
+  "type": "neg-w-call",
+  "type_label": "Verhandlungsverfahren mit Teilnahmewettbewerb"
+ },
+ "contract": {
+  "title": "Umgestaltung Ortsdurchfahrt – Projekt „Marktplatz“ 2023",
+  "main_cpv": {
+   "code": "71311200",
+   "label": "Beratung im Verkehrswesen"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2023-04-23",
+  "tenders_received": 10,
+  "winner": {
+   "org_id": "ORG-C_OPS-F-T056",
+   "name": "Wolters Verkehrsplanung KG",
+   "city": "Lütingen",
+   "sme": true
+  },
+  "contract_value": {
+   "amount": 377000,
+   "currency": "EUR"
+  }
+ }
+}

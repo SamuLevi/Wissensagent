@@ -1,0 +1,72 @@
+Message-ID: <d74d3cfde1fb1b5f.a-mw-003224@vosskamp-pumpen.example>
+Date: Tue, 13 Jan 2026 11:39:00 +0100
+From: Georg =?utf-8?q?H=C3=B6vel?= <georg.hoevel@vosskamp-pumpen.example>
+To: Kurt Conradi <kurt.conradi@vosskamp-pumpen.example>
+Subject: AW: Diskussion zu zugesagten Lieferterminen und =?utf-8?q?Eilauftr?=
+ =?utf-8?q?=C3=A4gen?=
+In-Reply-To: <fdbc168f4e7d8c71.a-mw-003222@vosskamp-pumpen.example>
+References: <fdbc168f4e7d8c71.a-mw-003222@vosskamp-pumpen.example>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hallo Kurt,
+
+vielen Dank f=C3=BCr die ausf=C3=BChrliche Aufbereitung =E2=80=93 das erinner=
+t mich an das letzte Mal, als wir wegen einer =C3=A4hnlichen Engpass-Situatio=
+n im M=C3=A4rz einen zus=C3=A4tzlichen Schichtplan einf=C3=BChren mussten. Da=
+s war zwar stressig, aber das Team hat super zusammengearbeitet. Wie geht es =
+dir und deiner Familie? Ich hoffe, ihr hattet einen erholsamen Kurzurlaub im =
+Winter. Zur Sache: Ich denke, Option 2 (Schicht 3) ist machbar, wenn wir die =
+Personal-Kosten im Budget ber=C3=BCcksichtigen. Au=C3=9Ferdem sollten wir dem=
+ Kunden sofort ein Update geben, damit die Reklamationsquote nicht steigt.
+
+Viele Gr=C3=BC=C3=9Fe
+Georg
+
+-----Urspr=C3=BCngliche Nachricht-----
+Von: Kurt Conradi
+Gesendet: 13.01.2026
+Betreff: Diskussion zu zugesagten Lieferterminen und Eilauftr=C3=A4gen
+
+**Ticket-ID:** 2026-00123
+**Erstellt von:** Kurt Conradi (Arbeitsvorbereitung)
+**Ziel:** Kl=C3=A4rung der Diskrepanz zwischen Vertriebsversprechen und Produ=
+ktionskapazit=C3=A4t
+
+---
+
+```markdown
+# Hintergrund
+- Vertrieb hat dem Kunden einen Liefertermin am **20.01.2026** zugesagt (Auft=
+rag #4521).
+- Produktion meldet jedoch nur Kapazit=C3=A4t f=C3=BCr **Eilauftrag** bis **1=
+5.01.2026**.
+- Risiko: Lieferverzug =E2=86=92 Reklamationsquote =E2=86=91
+```
+
+---
+
+```
+Log-Auszug (MES-System, 13.01.2026 08:12):
+[INFO] Produktionsplan f=C3=BCr Linie A aktualisiert.
+[WARN] Engpass bei Schraubverbindung M5=C3=9720, Lieferzeit 3 Tage.
+[ERROR] Fehlende Rohware f=C3=BCr Eilauftrag #E-789.
+```
+
+---
+
+**Vorschl=C3=A4ge:**
+1. **Priorisierung**: Eilauftrag vor regul=C3=A4rem Kundenauftrag setzen.
+2. **Ressourcen-Boost**: Schicht 3 aktivieren (02-03 Uhr), Personal-Kosten ka=
+lkulieren.
+3. **Kommunikation**: Vertrieb informiert Kunden =C3=BCber m=C3=B6gliche Anpa=
+ssung.
+
+Bitte um R=C3=BCckmeldung, welche Option umgesetzt werden soll.
+
+---
+
+*Mit freundlichen Gr=C3=BC=C3=9Fen*
+Kurt Conradi
+Arbeitsvorbereiter

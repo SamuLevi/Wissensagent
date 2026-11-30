@@ -1,0 +1,36 @@
+Message-ID: <cd71a5cd06f028d0.c-aq-000260@lb-ingenieure.example>
+Date: Mon, 14 Oct 2024 08:53:00 +0200
+From: Matthias Tegeler <m.tegeler@lb-ingenieure.example>
+To: Claudia Meyerhoff <c.meyerhoff@lb-ingenieure.example>
+Subject: AW: Ausschreibung Elsingen: Aufstellung eines
+ Abwasserbeseitigungskonzepts Elsingen
+In-Reply-To: <3275105aaefdbaa8.c-aq-000259@lb-ingenieure.example>
+References: <3275105aaefdbaa8.c-aq-000259@lb-ingenieure.example>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+MIME-Version: 1.0
+
+```markdown
+Subject: Re: VPN‑2024‑005051 – Fachliche Einschätzung
+
+Hi Claudia,
+
+Hier die schnelle Analyse:
+
+```yaml
+Auslastung: 120% -> Ressourcenknappheit
+Preisgewicht: 70% -> Preisvergabe dominiert
+Fachliche Passung: ja
+``` 
+
+**Logs**
+```
+2024-10-20 10:15:23 - check_resources: 120% utilization
+2024-10-20 10:17:08 - price_analysis: 70% weight
+``` 
+
+Empfehlung: No-Bid, da Auslastung 120%.
+
+Grüße,
+Matthias
+```

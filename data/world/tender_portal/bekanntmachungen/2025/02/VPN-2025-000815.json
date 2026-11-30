@@ -1,0 +1,123 @@
+{
+ "notice_id": "VPN-2025-000815",
+ "notice_uuid": "9d3d7c87-6457-4384-9327-03e6aef40001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "16",
+ "legal_basis": {
+  "code": "32014L0024",
+  "national": "VgV"
+ },
+ "publication_date": "2025-02-14",
+ "dispatch_date": "2025-02-11",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-016",
+  "name": "Stadt Hagkamp",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Werkstraße 130a",
+   "postal_code": "39326",
+   "city": "Hagkamp",
+   "nuts": "DEE0",
+   "country": "DEU"
+  },
+  "contact_point": "Zentrale Vergabestelle",
+  "contact_name": "Edwin Pruschke",
+  "email": "edwin.pruschke@hagkamp.example",
+  "phone": "+49 2800 489188",
+  "url": "https://www.hagkamp.example"
+ },
+ "procedure": {
+  "id": "9d3d7c87-6457-4384-9327-03e6aef4194e",
+  "internal_id": "WV-2025-97",
+  "type": "open",
+  "type_label": "Offenes Verfahren",
+  "regime": "VgV",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Los 6 – Glasreinigung Rathaus Hagkamp – Vg 2025-11",
+  "description": "Glas- und Spiegelreinigung aller Fenster und Glastüren des Rathauses Hagkamp, ca. 500 m², halbjährlich im Jahr 2025.",
+  "nature": "services",
+  "main_cpv": {
+   "code": "90911200",
+   "label": "Gebäudereinigung"
+  },
+  "additional_cpv": [
+   {
+    "code": "90911300",
+    "label": "Fensterreinigung"
+   }
+  ],
+  "estimated_value": {
+   "amount": 1340000,
+   "currency": "EUR"
+  },
+  "place_of_performance": {
+   "town": "Hagkamp",
+   "postal_code": "39326",
+   "nuts": "DEE0",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": {
+    "amount": 1340000,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 80
+    },
+    {
+     "type": "quality",
+     "name": "Nachhaltigkeit",
+     "weight": 20
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Hagkamp",
+    "postal_code": "39326",
+    "nuts": "DEE0",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false
+  }
+ ],
+ "deadlines": {
+  "receipt_tenders": "2025-03-24T10:00",
+  "questions": "2025-03-17",
+  "tender_validity_days": 60
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/9d3d7c87-6457-4384-9327-03e6aef4194e",
+  "languages": [
+   "DEU"
+  ],
+  "form": "elektronisch über die Vergabeplattform"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2025-000815",
+  "restricted": false
+ },
+ "review": {
+  "body": "Vergabekammer des Landes Sachsen-Anhalt, Halle (Saale)"
+ }
+}

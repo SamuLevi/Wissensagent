@@ -1,0 +1,31 @@
+Message-ID: <ed02075d9fc5b22a.c-kb-m-002620@lb-ingenieure.example>
+Date: Wed, 05 Mar 2025 16:55:00 +0100
+From: =?utf-8?q?J=C3=B6rg-Peter?= Wirth <j.wirth@lb-ingenieure.example>
+To: Matthias Tegeler <m.tegeler@lb-ingenieure.example>
+Cc: Tobias Rehkopf <t.rehkopf@lb-ingenieure.example>
+Subject: AW: Telemetrie im Betriebskonzept (Wartio Connect)
+In-Reply-To: <6431cc7a4bb5a32f.c-kb-m-002619@lb-ingenieure.example>
+References: <a9f61ec722f078d2.c-kb-m-002617@lb-ingenieure.example>
+ <bfa459ac22444e07.c-kb-m-002618@lb-ingenieure.example>
+ <6431cc7a4bb5a32f.c-kb-m-002619@lb-ingenieure.example>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hi Matthias,
+
+PR ist gepr=C3=BCft =E2=80=93 Code sieht gut aus. Ein kleiner Hinweis: das `t=
+imestamp`-Feld sollte im ISO-8601-Format mit Millisekunden (`2025-02-27T09:03=
+:12.456Z`) =C3=BCbermittelt werden, sonst gibt es bei der Cloud-Alarm-Logik l=
+eichte Drift.
+
+```diff
+- "timestamp": "2025-02-27T09:03:12Z"
++ "timestamp": "2025-02-27T09:03:12.456Z"
+```
+
+Bitte anpassen und erneut pushen. Danach k=C3=B6nnen wir den Release-Branch `=
+release/1.4.0-telemetry` taggen.
+
+LG,
+J=C3=B6rg-Peter

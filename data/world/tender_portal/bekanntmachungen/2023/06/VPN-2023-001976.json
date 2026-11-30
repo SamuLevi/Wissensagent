@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2023-001976",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "E4",
+ "publication_date": "2023-06-05",
+ "language": "DEU",
+ "related_notice": "VPN-2023-000162",
+ "buyer": {
+  "org_id": "ORG-M-029",
+  "name": "Gemeinde Borrode",
+  "email": "h.bender@borrode.example"
+ },
+ "procedure": {
+  "id": "398b119f-1547-4dcb-e8fe-0f9dce12dfa7",
+  "internal_id": "ZV23148",
+  "type": "oeff",
+  "type_label": "Öffentliche Ausschreibung"
+ },
+ "contract": {
+  "title": "Ausschreibung 2023/0890 – Rahmenvertrag Pumpeninstandsetzung, Hauptplatz",
+  "main_cpv": {
+   "code": "42122000",
+   "label": "Pumpen"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2023-05-15",
+  "tenders_received": 6,
+  "winner": {
+   "org_id": "ORG-C_OPS-F-T014",
+   "name": "Tebbe Handel und Service GmbH & Co. KG",
+   "city": "Borrode",
+   "sme": true
+  },
+  "contract_value": {
+   "amount": 40400,
+   "currency": "EUR"
+  }
+ }
+}

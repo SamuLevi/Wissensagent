@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2025-005104",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "E4",
+ "publication_date": "2025-09-22",
+ "language": "DEU",
+ "related_notice": "VPN-2025-003927",
+ "buyer": {
+  "org_id": "ORG-M-005",
+  "name": "Stadt Elsingen",
+  "email": "b.patberg@elsingen.example"
+ },
+ "procedure": {
+  "id": "dc98ea94-4725-4cc3-9df6-162293bac052",
+  "internal_id": "VgSt-2025-075",
+  "type": "verh-tw",
+  "type_label": "Verhandlungsvergabe mit Teilnahmewettbewerb"
+ },
+ "contract": {
+  "title": "Sinkkastenreinigung – Los F – Elsingen – 2025",
+  "main_cpv": {
+   "code": "90491000",
+   "label": "Inspektion von Abwasserkanälen"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2025-09-11",
+  "tenders_received": 5,
+  "winner": {
+   "org_id": "ORG-C_OPS-F-T979",
+   "name": "Nolte Kanalservice GmbH & Co. KG",
+   "city": "Elsingen",
+   "sme": true
+  },
+  "contract_value": {
+   "amount": 38400,
+   "currency": "EUR"
+  }
+ }
+}

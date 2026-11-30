@@ -1,0 +1,30 @@
+Message-ID: <921bc282bac739c5.c-kb-m-002912@lb-ingenieure.example>
+Date: Mon, 14 Sep 2026 16:48:00 +0200
+From: Hanns Boucsein <h.boucsein@lb-ingenieure.example>
+To: Carolina =?utf-8?q?H=C3=A4nel?= <c.haenel@lb-ingenieure.example>
+Subject: AW: Magdeburg: Akquise Sachsen-Anhalt
+In-Reply-To: <0744e609f916c583.c-kb-m-002911@lb-ingenieure.example>
+References: <9b07d7d1e55332d9.c-kb-m-002910@lb-ingenieure.example>
+ <0744e609f916c583.c-kb-m-002911@lb-ingenieure.example>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hallo Carolina,
+
+Super, danke f=C3=BCr das Update! Der Lead-Score von 78 ist jetzt im System s=
+ichtbar und die Genehmigungs-Stufe ist korrekt gesetzt. Ich pushe gerade den =
+finalen Report in das zentrale Repository (commit `a1b2c3d`), damit das Contr=
+olling sofort Zugriff hat.
+
+```bash
+git add reports/magdeburg_acquisition.md
+git commit -m "Add final Magdeburg acquisition report"
+git push origin main
+```
+
+Damit ist die Akquise-Phase f=C3=BCr Magdeburg abgeschlossen. Wir k=C3=B6nnen=
+ jetzt mit der Detail-planung starten.
+
+Beste Gr=C3=BC=C3=9Fe,
+Hanns

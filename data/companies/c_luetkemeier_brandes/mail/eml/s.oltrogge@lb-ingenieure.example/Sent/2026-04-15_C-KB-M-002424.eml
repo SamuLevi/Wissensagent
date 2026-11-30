@@ -1,0 +1,34 @@
+Message-ID: <fcac637314af83f7.c-kb-m-002424@lb-ingenieure.example>
+Date: Wed, 15 Apr 2026 10:48:00 +0200
+From: Sven Oltrogge <s.oltrogge@lb-ingenieure.example>
+To: Viola Ruppert <v.ruppert@lb-ingenieure.example>
+Subject: Willkommen im Projektteam
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hey Viola,
+
+ich habe gerade das neue Team-Member im System angelegt und wollte dir kurz d=
+ie wichtigsten Parameter schicken:
+
+- **Name**: Sven Oltrogge
+- **Rolle**: Projektingenieur (IT-Fokus)
+- **Startdatum**: 15.04.2026
+- **Zugriffsrechte**: GitLab (read/write), Aufgabenliste (Projekt-Admin), Doc=
+uvault (Edit)
+- **Arbeitsplatz**: Desk-12, 2-Monitore (27" 4K, 24" FullHD), Docking-Station=
+ (Dell WD19TB)
+- **Netzwerk**: VLAN 12 (Engineering), VPN-Zugang aktiv (IPSec-Tunnel, AES-25=
+6)
+
+Die Ger=C3=A4te wurden bereits nach DIN EN 60335-2-30 gepr=C3=BCft und entspr=
+echen den internen Standards. Ich habe die entsprechenden Log-Dateien aus dem=
+ Deployment-Script angeh=C3=A4ngt, falls du nachschauen willst:
+
+```bash
+# Deployment Log
+2026-04-15 08:15:32 INFO  Deploying workstation for Sven Oltrogge
+2026-04-15 08:15:35 INFO  VLAN assignment successful (12)
+2026-04-15 08:15:38 INFO  VPN tunnel established (AES-256)
+2026-04-15 08:15:40 INFO  All checks passed (DIN EN 60335-2-30)

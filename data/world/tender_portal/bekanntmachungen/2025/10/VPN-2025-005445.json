@@ -1,0 +1,118 @@
+{
+ "notice_id": "VPN-2025-005445",
+ "notice_uuid": "3466ce87-4dda-4e3b-a6da-dd0956520001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "VOB/A"
+ },
+ "publication_date": "2025-10-08",
+ "dispatch_date": "2025-10-07",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-090",
+  "name": "Gemeinde Radkamp",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Hauptstraße 60a",
+   "postal_code": "84107",
+   "city": "Radkamp",
+   "nuts": "DE22",
+   "country": "DEU"
+  },
+  "contact_point": "Zentrale Vergabestelle",
+  "contact_name": "Waldemar Finke",
+  "email": "w.finke@radkamp.example",
+  "phone": "+49 5139 926577",
+  "url": "https://www.radkamp.example"
+ },
+ "procedure": {
+  "id": "3466ce87-4dda-4e3b-a6da-dd09565295eb",
+  "internal_id": "WV-2025-33",
+  "type": "oeff",
+  "type_label": "Öffentliche Ausschreibung",
+  "regime": "VOB/A",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Vergabe 2025-17 – Nahwärmenetz Ausbau – West Radkamp – Los 2",
+  "description": "Erweiterung um 1,5 km Rohrnetz, Anschluss von Gewerbeobjekten, Bauzeit 6 Monate.",
+  "nature": "works",
+  "main_cpv": {
+   "code": "45232140",
+   "label": "Bauarbeiten für Fernheizungen"
+  },
+  "additional_cpv": [
+   {
+    "code": "45331100",
+    "label": "Installation von Zentralheizungen"
+   }
+  ],
+  "estimated_value": {
+   "amount": 444000,
+   "currency": "EUR"
+  },
+  "place_of_performance": {
+   "town": "Radkamp",
+   "postal_code": "84107",
+   "nuts": "DE22",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": {
+    "amount": 444000,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 100
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Radkamp",
+    "postal_code": "84107",
+    "nuts": "DE22",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false
+  }
+ ],
+ "deadlines": {
+  "receipt_tenders": "2025-10-23T12:30",
+  "questions": "2025-10-16",
+  "tender_validity_days": 30
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/3466ce87-4dda-4e3b-a6da-dd09565295eb",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2025-005445",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

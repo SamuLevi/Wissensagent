@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2024-002290",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "E4",
+ "publication_date": "2024-05-10",
+ "language": "DEU",
+ "related_notice": "VPN-2024-000863",
+ "buyer": {
+  "org_id": "ORG-M-033",
+  "name": "Stadt Marsen",
+  "email": "hans-wilhelm.rohleder@marsen.example"
+ },
+ "procedure": {
+  "id": "c4a463c3-f0c0-4c44-d97b-31b217e82359",
+  "internal_id": "V 202/2024",
+  "type": "verh-tw",
+  "type_label": "Verhandlungsvergabe mit Teilnahmewettbewerb"
+ },
+ "contract": {
+  "title": "Verkehrsgutachten für neue Einkaufszone Marsen (Vg-Nr. 2024-03)",
+  "main_cpv": {
+   "code": "71311200",
+   "label": "Beratung im Verkehrswesen"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2024-04-29",
+  "tenders_received": 2,
+  "winner": {
+   "org_id": "ORG-C_OPS-F-T430",
+   "name": "Kröger Verkehrsplanung e.K.",
+   "city": "Marsen",
+   "sme": true
+  },
+  "contract_value": {
+   "amount": 206000,
+   "currency": "EUR"
+  }
+ }
+}

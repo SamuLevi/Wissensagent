@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2023-004945",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "29",
+ "publication_date": "2023-12-18",
+ "language": "DEU",
+ "related_notice": "VPN-2023-002932",
+ "buyer": {
+  "org_id": "ORG-M-134",
+  "name": "Stadt Kaltrode",
+  "email": "angela.kitzmann@kaltrode.example"
+ },
+ "procedure": {
+  "id": "57c08cbd-af22-4036-e600-86e6a23929df",
+  "internal_id": "Az. 60-074/2023",
+  "type": "neg-w-call",
+  "type_label": "Verhandlungsverfahren mit Teilnahmewettbewerb"
+ },
+ "contract": {
+  "title": "Vergabe 2023-07 – Unterhaltsreinigung Gemeindezentrum Kaltrode – Los B",
+  "main_cpv": {
+   "code": "90911200",
+   "label": "Gebäudereinigung"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2023-12-07",
+  "tenders_received": 5,
+  "winner": {
+   "org_id": "ORG-C_OPS-F-T231",
+   "name": "Rüter Gebäudeservice KG",
+   "city": "Kaltrode",
+   "sme": true
+  },
+  "contract_value": {
+   "amount": 623000,
+   "currency": "EUR"
+  }
+ }
+}

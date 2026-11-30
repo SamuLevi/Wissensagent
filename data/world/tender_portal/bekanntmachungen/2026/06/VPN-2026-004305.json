@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2026-004305",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "30",
+ "publication_date": "2026-06-16",
+ "language": "DEU",
+ "related_notice": "VPN-2026-000552",
+ "buyer": {
+  "org_id": "ORG-U-067",
+  "name": "Gemeindewerke Ahnstadt AöR",
+  "email": "stefan.gumprich@gemeindewerke-ahnstadt-aoer.example"
+ },
+ "procedure": {
+  "id": "5feff1c7-eed2-478a-e581-f21d64337927",
+  "internal_id": "ZV26242",
+  "type": "neg-w-call",
+  "type_label": "Verhandlungsverfahren mit Teilnahmewettbewerb"
+ },
+ "contract": {
+  "title": "Wasserwerk Ahnstadt: Erneuerung Aufbereitung und Pumpentechnik",
+  "main_cpv": {
+   "code": "71322000",
+   "label": "Planung von Ingenieurbauwerken (Tiefbau)"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2026-05-22",
+  "tenders_received": 3,
+  "winner": {
+   "org_id": "ORG-CC-09",
+   "name": "Siedlungswasser Consult Ost GmbH",
+   "city": "Hagheide",
+   "sme": false
+  },
+  "contract_value": {
+   "amount": 317000,
+   "currency": "EUR"
+  }
+ }
+}

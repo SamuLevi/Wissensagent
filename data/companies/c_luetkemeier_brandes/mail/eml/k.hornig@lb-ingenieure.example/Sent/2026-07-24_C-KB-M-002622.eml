@@ -1,0 +1,69 @@
+Message-ID: <ea0c80e3a5eabc93.c-kb-m-002622@lb-ingenieure.example>
+Date: Fri, 24 Jul 2026 08:03:00 +0200
+From: Klaus-Werner Hornig <k.hornig@lb-ingenieure.example>
+To: Matthias Tegeler <m.tegeler@lb-ingenieure.example>
+Subject: AW: Telemetrie im Betriebskonzept (Wartio Connect)
+In-Reply-To: <2f6f08cabe0c261d.c-kb-m-002621@lb-ingenieure.example>
+References: <2f6f08cabe0c261d.c-kb-m-002621@lb-ingenieure.example>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hallo Matthias,
+
+vielen Dank f=C3=BCr die Zusammenfassung. Ich habe die BG-AW-01-Dokumente dur=
+chgesehen und einige Punkte zur Kl=C3=A4rung:
+
+1. **Datenvolumen** =E2=80=93 Bei 1 s-Aufl=C3=B6sung k=C3=B6nnte die Cloud-AP=
+I in den ersten 30 Tagen bis zu 2 GB/RTU erzeugen. Passt das in unsere Kapazi=
+t=C3=A4tsplanung?
+2. **Grenzwerte** =E2=80=93 Wir sollten definieren, welche Parameter alarmier=
+t werden. Vorschlag:=20
+   - Temperatur > 70 =C2=B0C
+   - Druck > 2 bar
+3. **Sicherheits-Layer** =E2=80=93 TLS-Verschl=C3=BCsselung ist Pflicht. Bitt=
+e pr=C3=BCfe, ob das aktuelle Zertifikats-Setup kompatibel ist.
+4. **Backup-Log** =E2=80=93 Ein lokaler Snapshot nach 24 h w=C3=A4re sinnvoll=
+ f=C3=BCr Compliance.
+
+Zur=C3=BCckfrage: Gibt es bereits ein Test-RTU, das wir f=C3=BCr die Pilot-Ph=
+ase einsetzen k=C3=B6nnen? Und hast du eine Vorstellung, wer im Team das Date=
+n-Governance-Review =C3=BCbernehmen wird?
+
+Ich freue mich auf dein Feedback.
+
+Beste Gr=C3=BC=C3=9Fe,
+Klaus
+
+-----Urspr=C3=BCngliche Nachricht-----
+Von: Matthias Tegeler <m.tegeler@lb-ingenieure.example>
+Gesendet: 17.07.2026 13:48
+
+> Hallo Klaus,
+>=20
+> im Rahmen unseres Betriebskonzepts f=C3=BCr Wartio Connect habe ich die Emp=
+fehlung von BG-AW-01 gepr=C3=BCft: Telemetrie mit Cloud-Alarmierung.
+>=20
+> **Kurzer =C3=9Cberblick**
+> - Datenquelle: RTU-Schnittstelle
+> - Aufl=C3=B6sung: 1 s
+>=20
+> ```json
+> {
+>   "rtu_id": "RTU_42",
+>   "timestamp": "2026-07-17T12:34:56Z",
+>   "temperature": 68.3,
+>   "status": "OK"
+> }
+> ```
+>=20
+> **Vorteile**
+> - Echtzeit-Monitoring
+> - Automatisierte Alarm-E-Mails bei Grenzwerten
+> - Historische Analyse via Grafana
+>=20
+> K=C3=B6nntest du bitte die Schnittstellen-Dokumentation pr=C3=BCfen und mir=
+ bis zum 24.07 R=C3=BCckmeldung geben? Wir planen die Roll-out-Phase f=C3=BCr=
+ Ende August.
+>=20
+> Viele Gr=C3=BC=C3=9Fe,

@@ -1,0 +1,127 @@
+{
+ "notice_id": "VPN-2026-000534",
+ "notice_uuid": "faece2b9-6aac-4bef-c762-29725ceb0001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "UVgO"
+ },
+ "publication_date": "2026-01-27",
+ "dispatch_date": "2026-01-24",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-027",
+  "name": "Stadt Immborn",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Am Wasserwerk 130",
+   "postal_code": "66802",
+   "city": "Immborn",
+   "nuts": "DEB3",
+   "country": "DEU"
+  },
+  "contact_point": "Bauamt, Sachgebiet Tiefbau",
+  "contact_name": "Juan Ruppert",
+  "email": "j.ruppert@immborn.example",
+  "phone": "+49 2166 162413",
+  "url": "https://www.immborn.example"
+ },
+ "procedure": {
+  "id": "faece2b9-6aac-4bef-c762-29725ceb4c83",
+  "internal_id": "WV-2026-111",
+  "type": "beschr-tw",
+  "type_label": "Beschränkte Ausschreibung mit Teilnahmewettbewerb",
+  "regime": "UVgO",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "TV-Inspektion – Los D – Immborn – 2026",
+  "description": "Video-gestützte Zustandsprüfung von Abwasserleitungen, 300 m Gesamtlänge, Erstellung von GIS-fähigen Daten.",
+  "nature": "services",
+  "main_cpv": {
+   "code": "90491000",
+   "label": "Inspektion von Abwasserkanälen"
+  },
+  "additional_cpv": [
+   {
+    "code": "90480000",
+    "label": "Betrieb von Abwasseranlagen"
+   }
+  ],
+  "estimated_value": {
+   "amount": 105000,
+   "currency": "EUR"
+  },
+  "place_of_performance": {
+   "town": "Immborn",
+   "postal_code": "66802",
+   "nuts": "DEB3",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": {
+    "amount": 105000,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 50
+    },
+    {
+     "type": "quality",
+     "name": "Lieferzeit und Service",
+     "weight": 50
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Immborn",
+    "postal_code": "66802",
+    "nuts": "DEB3",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false,
+   "candidates": {
+    "min": 3,
+    "max": 4
+   }
+  }
+ ],
+ "deadlines": {
+  "receipt_requests": "2026-02-16T10:00",
+  "questions": "2026-02-06",
+  "tender_validity_days": 60
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/faece2b9-6aac-4bef-c762-29725ceb4c83",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2026-000534",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

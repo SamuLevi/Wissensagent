@@ -1,0 +1,33 @@
+Message-ID: <fee14d1fcf2f1270.c-kb-m-002737@lb-ingenieure.example>
+Date: Mon, 17 Apr 2023 14:14:00 +0200
+From: Matthias Tegeler <m.tegeler@lb-ingenieure.example>
+To: Nick Krein <n.krein@lb-ingenieure.example>
+Subject: AW: Bielefeld: =?utf-8?q?Unterst=C3=BCtzung?= CAD gesucht
+In-Reply-To: <3028e47f562a4032.c-kb-m-002736@lb-ingenieure.example>
+References: <8f633aac2243d401.c-kb-m-002735@lb-ingenieure.example>
+ <3028e47f562a4032.c-kb-m-002736@lb-ingenieure.example>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hi Nick,
+
+perfekt, das passt. Ich erstelle sofort ein internes Ticket (ID #CAD-BIE-2023=
+-04) und f=C3=BCge die Zeitpl=C3=A4ne sowie die GIS-Layer in unser Docuvault-=
+Board ein.=20
+
+Bitte nutze f=C3=BCr den Code-Push das Repository **gitlab.lundbeck/bielefeld=
+-cad** und setze den Branch **feature/initial-setup**. Ich habe bereits einen=
+ CI-Job konfiguriert, der nach jedem Commit das Modell auf **render.lundbeck.=
+de** ver=C3=B6ffentlicht.
+
+```bash
+git checkout -b feature/initial-setup
+git push origin feature/initial-setup
+```
+
+Lass mich wissen, falls du Zugriff auf das Repo brauchst. Wir halten das w=C3=
+=B6chentliche Meeting am Mittwoch, 10 Uhr CET.
+
+Danke und bis bald,
+Matthias

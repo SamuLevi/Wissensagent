@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2026-005736",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "E4",
+ "publication_date": "2026-08-12",
+ "language": "DEU",
+ "related_notice": "VPN-2026-002833",
+ "buyer": {
+  "org_id": "ORG-M-104",
+  "name": "Gemeinde Lemholz",
+  "email": "malte.metz@lemholz.example"
+ },
+ "procedure": {
+  "id": "f0927583-357f-4d01-9cbf-a2bf489a6bab",
+  "internal_id": "ZV26258",
+  "type": "verh-tw",
+  "type_label": "Verhandlungsvergabe mit Teilnahmewettbewerb"
+ },
+ "contract": {
+  "title": "Auftrag 2026/058 – Kfz-Flotte Sonderfahrzeuge Lemholz – Los D",
+  "main_cpv": {
+   "code": "66510000",
+   "label": "Versicherungsdienstleistungen"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2026-07-24",
+  "tenders_received": 9,
+  "winner": {
+   "org_id": "ORG-C_OPS-F-T1310",
+   "name": "Pieper Handel und Service KG",
+   "city": "Lemholz",
+   "sme": true
+  },
+  "contract_value": {
+   "amount": 25400,
+   "currency": "EUR"
+  }
+ }
+}

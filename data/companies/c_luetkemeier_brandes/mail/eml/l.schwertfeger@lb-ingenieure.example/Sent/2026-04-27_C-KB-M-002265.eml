@@ -1,0 +1,35 @@
+Message-ID: <90a5f22cf6c2e86a.c-kb-m-002265@lb-ingenieure.example>
+Date: Mon, 27 Apr 2026 10:37:00 +0200
+From: Leonie Schwertfeger <l.schwertfeger@lb-ingenieure.example>
+To: Niko Hering <n.hering@lb-ingenieure.example>
+Subject: AW: Urlaubsvertretung im April
+In-Reply-To: <b4a9ece561fc9a77.c-kb-m-002264@lb-ingenieure.example>
+References: <620c2b7ba64fc7eb.c-kb-m-002263@lb-ingenieure.example>
+ <b4a9ece561fc9a77.c-kb-m-002264@lb-ingenieure.example>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hey Niko,
+
+super, dass du das so schnell =C3=BCbernehmen kannst =E2=80=93 das erleichter=
+t mir die Planung enorm. Ich habe gerade den SharePoint-Link zu den Projekt-D=
+okumenten aktualisiert, dort findest du jetzt auch die neuesten Pr=C3=BCfberi=
+chte (PDFs) und die **README.md** mit allen wichtigen Hinweisen zur Datenbank=
+-Schnittstelle.
+
+Falls du beim Kunden-Call am 20.04. Fragen zu den neuen Sensor-Kalibrierungen=
+ bekommst, kannst du das folgende Snippet einf=C3=BCgen:
+```
+// Calibration routine
+if (sensor.value > THRESHOLD) {
+    calibrate();
+}
+```
+Das hat beim letzten Update gut funktioniert.
+
+Ich melde mich noch, sobald ich den finalen Urlaubs-Plan habe =E2=80=93 dann =
+wei=C3=9Ft du exakt, wann ich wieder erreichbar bin.
+
+Viele Gr=C3=BC=C3=9Fe
+Leonie

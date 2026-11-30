@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2025-005184",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "E4",
+ "publication_date": "2025-09-25",
+ "language": "DEU",
+ "related_notice": "VPN-2025-002534",
+ "buyer": {
+  "org_id": "ORG-V-093",
+  "name": "Wasserverband Falkstadt",
+  "email": "walfried.mans@wasserverband-falkstadt.example"
+ },
+ "procedure": {
+  "id": "c6c19e29-13f4-46a9-d712-66234ef1dd29",
+  "internal_id": "V 76/2025",
+  "type": "sekt-neg",
+  "type_label": "Verhandlungsverfahren mit Teilnahmewettbewerb (Sektorenauftraggeber, unterhalb EU-Schwellenwert)"
+ },
+ "contract": {
+  "title": "Wasserwerk Falkstadt: Erneuerung Aufbereitung und Pumpentechnik",
+  "main_cpv": {
+   "code": "71322000",
+   "label": "Planung von Ingenieurbauwerken (Tiefbau)"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2025-09-16",
+  "tenders_received": 7,
+  "winner": {
+   "org_id": "ORG-C_OPS-IB-T046",
+   "name": "Ingenieurbüro Uhde & Voigt",
+   "city": "Falkstadt",
+   "sme": true
+  },
+  "contract_value": {
+   "amount": 133000,
+   "currency": "EUR"
+  }
+ }
+}

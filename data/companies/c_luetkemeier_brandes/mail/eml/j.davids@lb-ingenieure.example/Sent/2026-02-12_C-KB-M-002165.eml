@@ -1,0 +1,46 @@
+Message-ID: <2496fc97a027b6d8.c-kb-m-002165@lb-ingenieure.example>
+Date: Thu, 12 Feb 2026 18:42:00 +0100
+From: Janette Davids <j.davids@lb-ingenieure.example>
+To: Oliver Winter <o.winter@lb-ingenieure.example>
+Subject: AW: Docuvault Suche findet nichts
+In-Reply-To: <eb6f9b9bc8a383a5.c-kb-m-002164@lb-ingenieure.example>
+References: <eb6f9b9bc8a383a5.c-kb-m-002164@lb-ingenieure.example>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hey Oliver,
+
+die Reindexierung habe ich gemacht, aber immer noch nichts.=20
+Die Suche filtert nur migrierte Dateien, aber ich hab alte Memos auch im H:\.
+Vielleicht muss ich den Filter anpassen?=20
+
+Gru=C3=9F, Janette
+Gesendet von meinem iPhone
+
+-----Urspr=C3=BCngliche Nachricht-----
+Von: Oliver Winter <o.winter@lb-ingenieure.example>
+Gesendet: 12.02.2026 16:15
+
+> Hallo Janette,
+>=20
+> Nach Analyse der Suchlogik:
+> - Volltextsuche beschr=C3=A4nkt sich auf migrierte Dokumente (Status: MIGRA=
+TED).=20
+> - Dokumente mit Status OLD bleiben im Archiv H:\.
+>=20
+> Datenbank-Index:=20
+>   =E2=80=A2 Index: DOC_TEXT, Speicherplatz: 2,3 GB
+>   =E2=80=A2 Reindexierung erforderlich bei =C3=84nderungen > 5 %
+>=20
+> Empfehlung:=20
+> 1. Reindexieren Sie migrierte Dokumente (Befehl: reindex_migrated()).
+> 2. Pr=C3=BCfen Sie, ob Suchanfrage korrekt auf MIGRATED-Status beschr=C3=A4=
+nkt ist.
+> 3. Falls weitere alte Memos gesucht werden, nutzen Sie H:\ oder erweitern S=
+ie die Query.
+>=20
+> Lass mich wissen, ob das hilft.
+>=20
+> Gr=C3=BC=C3=9Fe,
+> Oliver

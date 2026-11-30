@@ -1,0 +1,123 @@
+{
+ "notice_id": "VPN-2026-000884",
+ "notice_uuid": "d764fc68-9170-4933-bf00-ac35a6640001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "16",
+ "legal_basis": {
+  "code": "32014L0024",
+  "national": "VgV"
+ },
+ "publication_date": "2026-02-10",
+ "dispatch_date": "2026-02-09",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-091",
+  "name": "Stadt Zellburg",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Schulstraße 140",
+   "postal_code": "85071",
+   "city": "Zellburg",
+   "nuts": "DE21",
+   "country": "DEU"
+  },
+  "contact_point": "Bauamt, Sachgebiet Tiefbau",
+  "contact_name": "Thilo Loos",
+  "email": "thilo.loos@zellburg.example",
+  "phone": "+49 6530 538841",
+  "url": "https://www.zellburg.example"
+ },
+ "procedure": {
+  "id": "d764fc68-9170-4933-bf00-ac35a6649279",
+  "internal_id": "66.2-2026-0210",
+  "type": "open",
+  "type_label": "Offenes Verfahren",
+  "regime": "VgV",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "V-2026-015 – Webseitenrelaunch der öffentlichen Bibliothek Zellburg – Los H",
+  "description": "Neukonzeption, barrierefreie Umsetzung nach WCAG 2.1 und Anbindung an Bibliothekskatalog, Go-Live bis 31. 2026.",
+  "nature": "services",
+  "main_cpv": {
+   "code": "72000000",
+   "label": "IT-Dienste"
+  },
+  "additional_cpv": [
+   {
+    "code": "72611000",
+    "label": "Technische Computerunterstützung"
+   }
+  ],
+  "estimated_value": {
+   "amount": 842000,
+   "currency": "EUR"
+  },
+  "place_of_performance": {
+   "town": "Zellburg",
+   "postal_code": "85071",
+   "nuts": "DE21",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": {
+    "amount": 842000,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 60
+    },
+    {
+     "type": "quality",
+     "name": "Qualität des Konzepts",
+     "weight": 40
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Zellburg",
+    "postal_code": "85071",
+    "nuts": "DE21",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false
+  }
+ ],
+ "deadlines": {
+  "receipt_tenders": "2026-03-16T12:00",
+  "questions": "2026-03-06",
+  "tender_validity_days": 90
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/d764fc68-9170-4933-bf00-ac35a6649279",
+  "languages": [
+   "DEU"
+  ],
+  "form": "elektronisch über die Vergabeplattform"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2026-000884",
+  "restricted": false
+ },
+ "review": {
+  "body": "Vergabekammer Südbayern, München"
+ }
+}

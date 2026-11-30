@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2026-003898",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "E4",
+ "publication_date": "2026-06-02",
+ "language": "DEU",
+ "related_notice": "VPN-2026-000451",
+ "buyer": {
+  "org_id": "ORG-U-021",
+  "name": "Stadtwerke Lütfeld GmbH",
+  "email": "alfred.ebert@stadtwerke-luetfeld.example"
+ },
+ "procedure": {
+  "id": "715629fa-3506-4101-86c9-2f5ff630af09",
+  "internal_id": "66.2-2026-0056",
+  "type": "oeff",
+  "type_label": "Öffentliche Ausschreibung"
+ },
+ "contract": {
+  "title": "Vergabe 2026-08/022 – Deckensanierung \"Allee\" Los 1",
+  "main_cpv": {
+   "code": "45233120",
+   "label": "Straßenbauarbeiten"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2026-05-19",
+  "tenders_received": 3,
+  "winner": {
+   "org_id": "ORG-C_OPS-F-T1182",
+   "name": "Dreyer Straßenbau e.K.",
+   "city": "Lütfeld",
+   "sme": true
+  },
+  "contract_value": {
+   "amount": 407000,
+   "currency": "EUR"
+  }
+ }
+}

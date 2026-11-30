@@ -1,0 +1,27 @@
+Message-ID: <46ff99debce83d23.b-mw-001376@wartio.example>
+Date: Fri, 01 Sep 2023 09:46:00 +0200
+From: =?utf-8?q?D=C3=A9bora?= Soares <debora.soares@wartio.example>
+To: Dennis Wong <dennis.wong@wartio.example>
+Subject: Support load: many incomplete reports
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hi Dennis,
+
+We've been seeing a surge of incomplete tickets from the support@ inbox. Most=
+ of them lack the required fields (user ID, error code, steps to reproduce). =
+I'm currently doing a manual triage and feeding them into the tracker, but it=
+'s eating up a lot of time.
+
+Could you take a look at the latest batch and maybe add a quick validation sc=
+ript? A small snippet like:
+```python
+if not all([user_id, error_code, steps]):
+    raise ValueError('Missing required fields')
+```
+would help filter out the noise. Also, attaching the recent logs (see attache=
+d) should give us more context.
+
+Thanks,
+D=C3=A9bora

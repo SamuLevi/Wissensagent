@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2026-005992",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "E4",
+ "publication_date": "2026-08-24",
+ "language": "DEU",
+ "related_notice": "VPN-2026-004345",
+ "buyer": {
+  "org_id": "ORG-U-044",
+  "name": "Gemeindewerke Hammstedt AöR",
+  "email": "kordula.scholz@gemeindewerke-hammstedt-aoer.example"
+ },
+ "procedure": {
+  "id": "bf5cea9f-1c86-4d12-d597-195d4cb86695",
+  "internal_id": "V 153/2026",
+  "type": "beschr-tw",
+  "type_label": "Beschränkte Ausschreibung mit Teilnahmewettbewerb"
+ },
+ "contract": {
+  "title": "Ausschreibung 2026-17 – Machbarkeitsstudie für Wärmenetz, Los D, Hammstedt",
+  "main_cpv": {
+   "code": "71314000",
+   "label": "Energie und zugehörige Leistungen"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2026-08-15",
+  "tenders_received": 5,
+  "winner": {
+   "org_id": "ORG-CC-02",
+   "name": "Aquaplan Nord Ingenieure GmbH",
+   "city": "Dernlage",
+   "sme": true
+  },
+  "contract_value": {
+   "amount": 42000,
+   "currency": "EUR"
+  }
+ }
+}

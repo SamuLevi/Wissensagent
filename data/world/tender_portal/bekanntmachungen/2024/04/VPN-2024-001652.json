@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2024-001652",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "E4",
+ "publication_date": "2024-04-05",
+ "language": "DEU",
+ "related_notice": "VPN-2024-000483",
+ "buyer": {
+  "org_id": "ORG-M-001",
+  "name": "Stadt Brunsmühlen",
+  "email": "a.soelzer@brunsmuehlen.example"
+ },
+ "procedure": {
+  "id": "79c0feec-d813-475f-8904-433772c84698",
+  "internal_id": "VgSt-2024-222",
+  "type": "verh-tw",
+  "type_label": "Verhandlungsvergabe mit Teilnahmewettbewerb"
+ },
+ "contract": {
+  "title": "2024/015 – Mittagessen in Kita Brunsmühlen – Los 1",
+  "main_cpv": {
+   "code": "55524000",
+   "label": "Verpflegung von Schulen"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2024-03-13",
+  "tenders_received": 11,
+  "winner": {
+   "org_id": "ORG-C_OPS-F-T404",
+   "name": "Albers Catering KG",
+   "city": "Brunsmühlen",
+   "sme": true
+  },
+  "contract_value": {
+   "amount": 54500,
+   "currency": "EUR"
+  }
+ }
+}

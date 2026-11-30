@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2023-004855",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "E4",
+ "publication_date": "2023-12-11",
+ "language": "DEU",
+ "related_notice": "VPN-2023-003114",
+ "buyer": {
+  "org_id": "ORG-M-134",
+  "name": "Stadt Kaltrode",
+  "email": "angela.kitzmann@kaltrode.example"
+ },
+ "procedure": {
+  "id": "c025b470-00ea-468d-8fea-957443e5cb41",
+  "internal_id": "Az. 60-104/2023",
+  "type": "interesse",
+  "type_label": "Verhandlungsvergabe – Aufforderung zur Interessenbekundung"
+ },
+ "contract": {
+  "title": "Los 6 – Technische Gebäudeausrüstung – Sporthalle Kaltrode, HOAI-2023-112",
+  "main_cpv": {
+   "code": "71321000",
+   "label": "Technische Planungsleistungen für maschinen- und elektrotechnische Gebäudeanlagen"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2023-11-27",
+  "tenders_received": 6,
+  "winner": {
+   "org_id": "ORG-C_OPS-F-T245",
+   "name": "Thies Haustechnikplanung KG",
+   "city": "Kaltrode",
+   "sme": true
+  },
+  "contract_value": {
+   "amount": 81500,
+   "currency": "EUR"
+  }
+ }
+}

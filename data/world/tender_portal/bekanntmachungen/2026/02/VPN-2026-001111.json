@@ -1,0 +1,127 @@
+{
+ "notice_id": "VPN-2026-001111",
+ "notice_uuid": "49f6b2d3-f910-4296-8916-ac3c57460001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "16",
+ "legal_basis": {
+  "code": "32014L0024",
+  "national": "VgV"
+ },
+ "publication_date": "2026-02-18",
+ "dispatch_date": "2026-02-17",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-080",
+  "name": "Stadt Hollfurt",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Schulstraße 4",
+   "postal_code": "15868",
+   "city": "Hollfurt",
+   "nuts": "DE40",
+   "country": "DEU"
+  },
+  "contact_point": "Vergabestelle",
+  "contact_name": null,
+  "email": "rathaus@hollfurt.example",
+  "phone": "+49 5918 270252",
+  "url": "https://www.hollfurt.example"
+ },
+ "procedure": {
+  "id": "49f6b2d3-f910-4296-8916-ac3c5746134f",
+  "internal_id": "Az. 60-215/2026",
+  "type": "neg-w-call",
+  "type_label": "Verhandlungsverfahren mit Teilnahmewettbewerb",
+  "regime": "VgV",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Ausschreibung 2026-04 – Rathaus-Erweiterung, Los III, Lindenallee, Hollfurt",
+  "description": "Planung von Anbauten und Umbauarbeiten am Rathaus. Leistungen umfassen Leistungsphase 3-9 nach HOAI, voraussichtliche Fertigstellung Q4 2026+1.",
+  "nature": "services",
+  "main_cpv": {
+   "code": "71221000",
+   "label": "Dienstleistungen von Architekturbüros für Gebäude"
+  },
+  "additional_cpv": [
+   {
+    "code": "71220000",
+    "label": "Architekturentwurf"
+   }
+  ],
+  "estimated_value": {
+   "amount": 1530000,
+   "currency": "EUR"
+  },
+  "place_of_performance": {
+   "town": "Hollfurt",
+   "postal_code": "15868",
+   "nuts": "DE40",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": {
+    "amount": 1530000,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 70
+    },
+    {
+     "type": "quality",
+     "name": "Qualität des Konzepts",
+     "weight": 30
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Hollfurt",
+    "postal_code": "15868",
+    "nuts": "DE40",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false,
+   "candidates": {
+    "min": 3,
+    "max": 6
+   }
+  }
+ ],
+ "deadlines": {
+  "receipt_requests": "2026-03-23T14:30",
+  "questions": "2026-03-13",
+  "tender_validity_days": 90
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/49f6b2d3-f910-4296-8916-ac3c5746134f",
+  "languages": [
+   "DEU"
+  ],
+  "form": "elektronisch über die Vergabeplattform"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2026-001111",
+  "restricted": false
+ },
+ "review": {
+  "body": "Vergabekammer des Landes Brandenburg, Potsdam"
+ }
+}

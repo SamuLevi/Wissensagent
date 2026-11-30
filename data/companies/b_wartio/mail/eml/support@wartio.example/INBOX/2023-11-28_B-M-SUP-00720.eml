@@ -1,0 +1,29 @@
+Message-ID: <3cda0fd3dcfa15a0.b-m-sup-00720@trupp-aufzugsservice.example>
+Date: Tue, 28 Nov 2023 22:27:40 +0100
+From: "Dipl.-Ing. Dina Zorbach" <dina.zorbach@trupp-aufzugsservice.example>
+To: Wartio Support <support@wartio.example>
+Subject: Integration =?utf-8?q?schl=C3=A4gt_mit_HTTP_429_fehl_=E2=80=93?=
+ dringender Bug?
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Sehr geehrtes Wartio-Supportteam,
+
+seit heute Morgen erhalten wir bei jedem Aufruf unserer Wartio-Connect-Schnit=
+tstelle den HTTP-Status 429. Das ist nicht nur =C3=A4rgerlich, das ist ein ko=
+mpletter Produktionsstopper =E2=80=93 und das, obwohl Sie uns vor Wochen zuge=
+sichert haben, dass das Rate-Limit erst ab 1000 Anfragen pro Minute greift. J=
+etzt sitzen wir mit 600 Anfragen pro Minute fest, weil Ihr System uns blockie=
+rt. Wie bitte? Wir haben nicht nur ein Service-Level-Agreement, wir haben auc=
+h Aufz=C3=BCge, die ohne unsere Telemetrie nicht mehr laufen d=C3=BCrfen. Als=
+o bitte sofort pr=C3=BCfen, warum Ihr System uns f=C3=A4lschlicherweise limit=
+iert und das Problem beheben =E2=80=93 sonst m=C3=BCssen wir uns nach einem a=
+lternativen Anbieter umsehen.
+
+CC: Gesch=C3=A4ftsf=C3=BChrung, IT-Leitung
+
+Mit (nicht) freundlichen Gr=C3=BC=C3=9Fen,
+
+Dipl.-Ing. Dina Zorbach, Monteurin, Trupp Aufzugsservice KG, phone +49 7814 7=
+56936

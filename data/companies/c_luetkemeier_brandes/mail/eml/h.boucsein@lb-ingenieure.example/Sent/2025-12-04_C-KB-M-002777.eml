@@ -1,0 +1,26 @@
+Message-ID: <2a589e5857cad19d.c-kb-m-002777@lb-ingenieure.example>
+Date: Thu, 04 Dec 2025 16:04:00 +0100
+From: Hanns Boucsein <h.boucsein@lb-ingenieure.example>
+To: Oliver Winter <o.winter@lb-ingenieure.example>
+Subject: Magdeburg: =?utf-8?q?Bau=C3=BCberwachung?= Vertretung
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hallo Oliver,
+
+ich habe die aktuelle Bau=C3=BCberwachung f=C3=BCr das Magdeburg-Projekt gepr=
+=C3=BCft und festgestellt, dass wir f=C3=BCr die Vertretung in der n=C3=A4chs=
+ten Phase noch einen IT-Kontakt ben=C3=B6tigen. Im Anhang siehst du den Log-A=
+uszug der letzten 48 h (siehe Code-Block unten). Bitte pr=C3=BCfe, ob die Net=
+zwerk-Switches gem=C3=A4=C3=9F DIN EN 61850 korrekt konfiguriert sind und gib=
+ mir ein kurzes Feedback, ob du die Vertretung =C3=BCbernehmen kannst.
+
+```log
+2025-12-04 08:15:32 INFO Switch-01: VLAN 10 aktiv
+2025-12-04 08:16:01 WARN Switch-01: Port 3 flapping
+2025-12-04 08:17:45 INFO Switch-02: Firmware v2.3.1 geladen
+```
+
+Danke und beste Gr=C3=BC=C3=9Fe,
+Hanns

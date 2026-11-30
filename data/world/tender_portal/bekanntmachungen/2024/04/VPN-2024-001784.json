@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2024-001784",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "E4",
+ "publication_date": "2024-04-11",
+ "language": "DEU",
+ "related_notice": "VPN-2024-000161",
+ "buyer": {
+  "org_id": "ORG-U-128",
+  "name": "Stadtwerke Korshof GmbH",
+  "email": "roberto.ehlert@stadtwerke-korshof.example"
+ },
+ "procedure": {
+  "id": "5373d089-9d34-4878-97d4-ccb08ccb59ff",
+  "internal_id": "ZV24107",
+  "type": "sekt-neg",
+  "type_label": "Verhandlungsverfahren mit Teilnahmewettbewerb (Sektorenauftraggeber, unterhalb EU-Schwellenwert)"
+ },
+ "contract": {
+  "title": "Trinkwasser-Verbundleitung Korshof – Planungsleistungen",
+  "main_cpv": {
+   "code": "71322000",
+   "label": "Planung von Ingenieurbauwerken (Tiefbau)"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2024-03-18",
+  "tenders_received": 6,
+  "winner": {
+   "org_id": "ORG-CC-02",
+   "name": "Aquaplan Nord Ingenieure GmbH",
+   "city": "Dernlage",
+   "sme": true
+  },
+  "contract_value": {
+   "amount": 58800,
+   "currency": "EUR"
+  }
+ }
+}

@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2025-006557",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "29",
+ "publication_date": "2025-12-05",
+ "language": "DEU",
+ "related_notice": "VPN-2025-004726",
+ "buyer": {
+  "org_id": "ORG-M-108",
+  "name": "Stadt Frieberg",
+  "email": "ole.warmer@frieberg.example"
+ },
+ "procedure": {
+  "id": "14c54cb4-4f9d-4f53-f5cb-e706a13119ab",
+  "internal_id": "VgSt-2025-070",
+  "type": "neg-w-call",
+  "type_label": "Verhandlungsverfahren mit Teilnahmewettbewerb"
+ },
+ "contract": {
+  "title": "Vergabe 2025/2025 – Schulverpflegung – Los 1 – Hauptstraße Frieberg",
+  "main_cpv": {
+   "code": "55524000",
+   "label": "Verpflegung von Schulen"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2025-11-10",
+  "tenders_received": 2,
+  "winner": {
+   "org_id": "ORG-C_OPS-F-T1031",
+   "name": "Brinkmann Catering e.K.",
+   "city": "Frieberg",
+   "sme": true
+  },
+  "contract_value": {
+   "amount": 283000,
+   "currency": "EUR"
+  }
+ }
+}

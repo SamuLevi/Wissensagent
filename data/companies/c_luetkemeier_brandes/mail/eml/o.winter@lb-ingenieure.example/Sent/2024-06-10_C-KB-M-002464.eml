@@ -1,0 +1,66 @@
+Message-ID: <f4b42400698b1684.c-kb-m-002464@lb-ingenieure.example>
+Date: Mon, 10 Jun 2024 10:42:00 +0200
+From: Oliver Winter <o.winter@lb-ingenieure.example>
+To: Tobias Rehkopf <t.rehkopf@lb-ingenieure.example>,
+ Elizabeth =?utf-8?q?R=C3=A4del?= <e.raedel@lb-ingenieure.example>
+Subject: AW: Passwortwechsel und VPN
+In-Reply-To: <666b50771a775611.c-kb-m-002463@lb-ingenieure.example>
+References: <400019f30de86962.c-kb-m-002461@lb-ingenieure.example>
+ <c452ae0af519545e.c-kb-m-002462@lb-ingenieure.example>
+ <666b50771a775611.c-kb-m-002463@lb-ingenieure.example>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hallo Tobias, hallo Elizabeth,
+
+nach R=C3=BCcksprache mit dem Netzwerkteam kann das Update-Fenster auf 02:30-=
+03:30 UTC verk=C3=BCrzt werden, ohne die Firmware-Checksum-Validierung zu gef=
+=C3=A4hrden. Der Rollback-Timer von 15 min wird aktiviert.
+
+Zusammenfassung der Aktionen:
+- **Passwortwechsel**: bereits abgeschlossen (Neues Passwort sicher gespeiche=
+rt).
+- **VPN-Update**: Start 02:30 UTC, Abschluss 03:20 UTC, Tunnel wieder online =
+03:25 UTC.
+- **Monitoring**: Durchsatz =E2=89=A5120 Mbps, Latenz =E2=89=A422 ms, keine A=
+nomalien im Log-File (siehe Elizabeths Markdown).
+
+Der Pumpen-Start kann wie geplant um 03:30 UTC durchgef=C3=BChrt werden, da d=
+ie VPN-Verbindung bereits stabil ist. Bitte best=C3=A4tigt, dass der ge=C3=A4=
+nderte Zeitplan f=C3=BCr euch akzeptabel ist.
+
+Gru=C3=9F,
+Oliver
+
+-----Urspr=C3=BCngliche Nachricht-----
+Von: Elizabeth R=C3=A4del <e.raedel@lb-ingenieure.example>
+Gesendet: 07.06.2024 16:56
+
+> Hi Oliver, hi Tobias,
+>=20
+> ich habe das Log-File des VPN-Updates im Markdown-Format angeh=C3=A4ngt, da=
+mit wir es im Ticket-System direkt referenzieren k=C3=B6nnen.
+>=20
+> ```markdown
+> # VPN Update Log =E2=80=93 02.06.2024
+> - 02:00 UTC =E2=80=93 Update gestartet (Cisco ASA 5506-X, FW 9.12)
+> - 02:12 UTC =E2=80=93 Firmware checksum OK (SHA-256: a1b2c3d4...)
+> - 02:30 UTC =E2=80=93 Tunnel teardown
+> - 02:45 UTC =E2=80=93 Update abgeschlossen
+> - 02:50 UTC =E2=80=93 Tunnel re-established (status: UP)
+> - 03:00 UTC =E2=80=93 Post-update health check (no errors)
+> ```
+>=20
+> Die aktuelle VPN-Verbindung zeigt im Monitoring-Dashboard (Grafana, Panel I=
+D 42) einen Durchsatz von 120 Mbps (Norm: =E2=89=A5100 Mbps) und Latenz von 2=
+2 ms (Norm: =E2=89=A430 ms). Damit liegt alles im Soll.
+>=20
+> Falls das engere Zeitfenster (02:30-03:30 UTC) realisierbar ist, setze ich =
+den automatischen Rollback-Timer auf 15 min, um bei Problemen sofort zur=C3=
+=BCckzurollen.
+>=20
+> Bitte gebt mir Bescheid, ob wir das so umsetzen.
+>=20
+> Gru=C3=9F,
+> Elizabeth

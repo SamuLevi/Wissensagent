@@ -1,0 +1,112 @@
+{
+ "notice_id": "VPN-2025-002525",
+ "notice_uuid": "b3818fbd-8ab8-4578-f392-54308cf00001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "UVgO"
+ },
+ "publication_date": "2025-05-08",
+ "dispatch_date": "2025-05-07",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-150",
+  "name": "Gemeinde Kaltwede",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Hauptstraße 39a",
+   "postal_code": "09481",
+   "city": "Kaltwede",
+   "nuts": "DED4",
+   "country": "DEU"
+  },
+  "contact_point": "Zentrale Vergabestelle",
+  "contact_name": "Adalbert Pölitz",
+  "email": "adalbert.poelitz@kaltwede.example",
+  "phone": "+49 6826 40056",
+  "url": "https://www.kaltwede.example"
+ },
+ "procedure": {
+  "id": "b3818fbd-8ab8-4578-f392-54308cf00bc3",
+  "internal_id": "66.2-2025-0107",
+  "type": "oeff",
+  "type_label": "Öffentliche Ausschreibung",
+  "regime": "UVgO",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Los 5 – Schulcatering für Berufsschule Kaltwede (2025/013)",
+  "description": "Bereitstellung von warmen Gerichten für 180 Auszubildende, 4-mal wöchentlich, Laufzeit 01.09.2025 bis 31.08.2026.",
+  "nature": "services",
+  "main_cpv": {
+   "code": "55524000",
+   "label": "Verpflegung von Schulen"
+  },
+  "additional_cpv": [
+   {
+    "code": "55523100",
+    "label": "Verpflegung von Schulen und Kitas"
+   }
+  ],
+  "estimated_value": null,
+  "place_of_performance": {
+   "town": "Kaltwede",
+   "postal_code": "09481",
+   "nuts": "DED4",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": null,
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 100
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Kaltwede",
+    "postal_code": "09481",
+    "nuts": "DED4",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false
+  }
+ ],
+ "deadlines": {
+  "receipt_tenders": "2025-05-21T12:00",
+  "questions": "2025-05-12",
+  "tender_validity_days": 60
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/b3818fbd-8ab8-4578-f392-54308cf00bc3",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2025-002525",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

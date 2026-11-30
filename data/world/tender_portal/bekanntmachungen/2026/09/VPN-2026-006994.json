@@ -1,0 +1,123 @@
+{
+ "notice_id": "VPN-2026-006994",
+ "notice_uuid": "43b8063d-edd8-4dae-ad2a-8f9b7daf0001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "16",
+ "legal_basis": {
+  "code": "32014L0024",
+  "national": "VOB/A-EU"
+ },
+ "publication_date": "2026-09-28",
+ "dispatch_date": "2026-09-25",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-V-105",
+  "name": "Trink- und Abwasserverband Tiesen",
+  "legal_type": "pub-undert",
+  "activity": "env",
+  "address": {
+   "street": "Kanalstraße 65",
+   "postal_code": "39217",
+   "city": "Tiesen",
+   "nuts": "DEE0",
+   "country": "DEU"
+  },
+  "contact_point": "Betriebsleiter/in",
+  "contact_name": "Agnieszka Benthin",
+  "email": "a.benthin@trink--und-abwasserverband-tiesen.example",
+  "phone": "+49 2255 548580",
+  "url": "https://www.trink--und-abwasserverband-tiesen.example"
+ },
+ "procedure": {
+  "id": "43b8063d-edd8-4dae-ad2a-8f9b7dafad28",
+  "internal_id": "VgSt-2026-113",
+  "type": "open",
+  "type_label": "Offenes Verfahren",
+  "regime": "VOB/A-EU",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Schachtsanierung – Objekt Tiesen – Los 5 (2026/09)",
+  "description": "Renovierung von 8 Wartungsschächten inkl. Dichtheitsprüfung, geplante Arbeiten 4 Wochen im Q3 2026.",
+  "nature": "works",
+  "main_cpv": {
+   "code": "45232410",
+   "label": "Kanalisationsarbeiten"
+  },
+  "additional_cpv": [
+   {
+    "code": "45232411",
+    "label": "Abwasserleitungsbau"
+   },
+   {
+    "code": "45232440",
+    "label": "Bau von Abwasserrohrleitungen"
+   }
+  ],
+  "estimated_value": {
+   "amount": 5970000,
+   "currency": "EUR"
+  },
+  "place_of_performance": {
+   "town": "Tiesen",
+   "postal_code": "39217",
+   "nuts": "DEE0",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": {
+    "amount": 5970000,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 100
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Tiesen",
+    "postal_code": "39217",
+    "nuts": "DEE0",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false
+  }
+ ],
+ "deadlines": {
+  "receipt_tenders": "2026-10-29T10:30",
+  "questions": "2026-10-19",
+  "tender_validity_days": 60
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/43b8063d-edd8-4dae-ad2a-8f9b7dafad28",
+  "languages": [
+   "DEU"
+  ],
+  "form": "elektronisch über die Vergabeplattform"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2026-006994",
+  "restricted": false
+ },
+ "review": {
+  "body": "Vergabekammer des Landes Sachsen-Anhalt, Halle (Saale)"
+ },
+ "additional_information": "Es gelten die vergaberechtlichen Vorschriften in der Fassung des Vergabebeschleunigungsgesetzes (in Kraft seit 01.07.2026). Zur Eignung sind zunächst Eigenerklärungen vorzulegen; Nachweise werden nur von dem Bieter angefordert, der für den Zuschlag vorgesehen ist."
+}

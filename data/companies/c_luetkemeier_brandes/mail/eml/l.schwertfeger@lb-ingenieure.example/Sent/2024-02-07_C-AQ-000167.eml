@@ -1,0 +1,44 @@
+Message-ID: <3883517dda3d3190.c-aq-000167@lb-ingenieure.example>
+Date: Wed, 07 Feb 2024 16:07:00 +0100
+From: Leonie Schwertfeger <l.schwertfeger@lb-ingenieure.example>
+To: Jan-Philipp =?utf-8?q?Kr=C3=B6ger?= <j.kroeger@lb-ingenieure.example>
+Subject: AW: Ausschreibung =?utf-8?q?Niem=C3=BCnde=3A?= Erstellung eines
+ kommunalen =?utf-8?q?W=C3=A4rmeplans_nach_WPG_=E2=80=93_Niem=C3=BCnde?=
+In-Reply-To: <ca132aa90b5ef17f.c-aq-000166@lb-ingenieure.example>
+References: <ca132aa90b5ef17f.c-aq-000166@lb-ingenieure.example>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hi Jan-Philipp,
+
+> **Analyse der Ausschreibung**
+> - **Referenzen**: 2 Kommunale W=C3=A4rmeplanung (wir haben 0)
+> - **Projektleitung**: min. 3=E2=80=AFJahre Erfahrung (unsere WL=E2=80=91Lei=
+tung hat 2=E2=80=AFJahre)
+> - **Abgeschlossene W=C3=A4rmepl=C3=A4ne**: min. 1 (wir haben 0)
+>
+> **Bewertung**
+> - **Fachliche Passung**: ja
+> - **Referenzen/Personal**: nicht erf=C3=BCllt
+>
+Kurz gesagt, wir erf=C3=BCllen die Mindestanforderungen nicht. Das bedeutet, =
+dass wir technisch zwar ein gutes Angebot h=C3=A4tten, die formalen Kriterien=
+ jedoch ein Ausschlusskriterium sind.
+
+Aus IT=E2=80=91Sicht gibt es keine H=C3=BCrden =E2=80=93 wir k=C3=B6nnten das=
+ Angebot schnell in unserem System anlegen (siehe Log=E2=80=91Snippet unten),=
+ aber das Ergebnis w=C3=A4re ein automatischer Ausschluss.
+
+```
+[2024-09-30 10:12:03] INFO: Ausschreibung VPN-2024-000574 geladen
+[2024-09-30 10:12:04] CHECK: Referenzen =3D 0/2 -> FAIL
+[2024-09-30 10:12:04] CHECK: Projektleitung Erfahrung =3D 2y/3y -> FAIL
+[2024-09-30 10:12:04] RESULT: Nicht teilnahmef=C3=A4hig
+```
+
+Lass mich wissen, ob du trotzdem ein internes Pitch=E2=80=91Dokument vorberei=
+ten willst =E2=80=93 ich kann das Template gern anlegen.
+
+Viele Gr=C3=BC=C3=9Fe,
+Leonie

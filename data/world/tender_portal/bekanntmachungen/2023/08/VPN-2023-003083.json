@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2023-003083",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "E4",
+ "publication_date": "2023-08-16",
+ "language": "DEU",
+ "related_notice": "VPN-2023-002305",
+ "buyer": {
+  "org_id": "ORG-V-093",
+  "name": "Wasserverband Falkstadt",
+  "email": "walfried.mans@wasserverband-falkstadt.example"
+ },
+ "procedure": {
+  "id": "862343fd-6ae5-4057-907d-f0b3470b667b",
+  "internal_id": "V 12/2023",
+  "type": "sekt-neg",
+  "type_label": "Verhandlungsverfahren mit Teilnahmewettbewerb (Sektorenauftraggeber, unterhalb EU-Schwellenwert)"
+ },
+ "contract": {
+  "title": "Verbindungsleitung DN 250 zwischen Wasserwerk Falkstadt und Hochbehälter Bruchwiesen",
+  "main_cpv": {
+   "code": "71322000",
+   "label": "Planung von Ingenieurbauwerken (Tiefbau)"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2023-08-05",
+  "tenders_received": 6,
+  "winner": {
+   "org_id": "ORG-CC-07",
+   "name": "Dr. Pahlke Ingenieure GmbH",
+   "city": "Oldenheide",
+   "sme": true
+  },
+  "contract_value": {
+   "amount": 301000,
+   "currency": "EUR"
+  }
+ }
+}

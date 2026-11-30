@@ -1,0 +1,29 @@
+{
+ "notice_id": "VPN-2026-000502",
+ "notice_type": "corr",
+ "form_type": "change",
+ "notice_subtype": "E3",
+ "publication_date": "2026-01-26",
+ "language": "DEU",
+ "changed_notice": "VPN-2026-000400",
+ "buyer": {
+  "org_id": "ORG-M-089",
+  "name": "Stadt Grevstadt",
+  "email": "christel.binner@grevstadt.example"
+ },
+ "procedure": {
+  "id": "b4a986a6-365e-43c2-9e2d-4781f44abe17",
+  "internal_id": "VgSt-2026-082"
+ },
+ "contract": {
+  "title": "Kita Grevstadt – Trockenbauarbeiten, Vg. 2026/027, Los A"
+ },
+ "change_reason": "Änderung des geschätzten Auftragswerts",
+ "changes": [
+  {
+   "section": "contract.estimated_value",
+   "old": 40000,
+   "new": 46400
+  }
+ ]
+}

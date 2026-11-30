@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Document xmlns="urn:iso:std:iso:20022:tech:xsd:camt.053.001.08" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+<BkToCstmrStmt>
+<GrpHdr><MsgId>999630002026082700110</MsgId><CreDtTm>2026-08-27T21:42:00+02:00</CreDtTm></GrpHdr>
+<Stmt><Id>202600110</Id><ElctrncSeqNb>110</ElctrncSeqNb><CreDtTm>2026-08-27T21:42:00+02:00</CreDtTm>
+<FrToDt><FrDtTm>2026-08-27T00:00:00+02:00</FrDtTm><ToDtTm>2026-08-27T23:59:59+02:00</ToDtTm></FrToDt>
+<Acct><Id><IBAN>DE63999630000408812300</IBAN></Id><Ccy>EUR</Ccy><Ownr><Nm>Voßkamp Pumpenwerk GmbH &amp; Co. KG</Nm></Ownr><Svcr><FinInstnId><BICFI>EWVBDE3MXXX</BICFI><Nm>Ems-Weser Volksbank eG</Nm></FinInstnId></Svcr></Acct>
+<Bal><Tp><CdOrPrtry><Cd>PRCD</Cd></CdOrPrtry></Tp><Amt Ccy="EUR">1901487.41</Amt><CdtDbtInd>CRDT</CdtDbtInd><Dt><Dt>2026-08-26</Dt></Dt></Bal>
+<Bal><Tp><CdOrPrtry><Cd>CLBD</Cd></CdOrPrtry></Tp><Amt Ccy="EUR">1296213.46</Amt><CdtDbtInd>CRDT</CdtDbtInd><Dt><Dt>2026-08-27</Dt></Dt></Bal>
+<TxsSummry><TtlNtries><NbOfNtries>7</NbOfNtries></TtlNtries></TxsSummry>
+<Ntry><Amt Ccy="EUR">1428.00</Amt><CdtDbtInd>CRDT</CdtDbtInd><Sts><Cd>BOOK</Cd></Sts><BookgDt><Dt>2026-08-27</Dt></BookgDt><ValDt><Dt>2026-08-27</Dt></ValDt><AcctSvcrRef>260827400001</AcctSvcrRef><BkTxCd><Domn><Cd>PMNT</Cd><Fmly><Cd>RCDT</Cd><SubFmlyCd>ESCT</SubFmlyCd></Fmly></Domn><Prtry><Cd>NTRF+166+00931</Cd><Issr>DK</Issr></Prtry></BkTxCd>
+<NtryDtls><TxDtls><Refs><EndToEndId>PAY7636353959</EndToEndId></Refs><Amt Ccy="EUR">1428.00</Amt><CdtDbtInd>CRDT</CdtDbtInd><RltdPties><Dbtr><Pty><Nm>Gemeindewerke Falkstadt AöR</Nm></Pty></Dbtr><DbtrAcct><Id><IBAN>DE71999290001806455596</IBAN></Id></DbtrAcct></RltdPties><RltdAgts><DbtrAgt><FinInstnId><BICFI>WLSBDE2BXXX</BICFI></FinInstnId></DbtrAgt></RltdAgts><RmtInf><Ustrd>KD-NR K-10361 RE 26-13804</Ustrd></RmtInf></TxDtls></NtryDtls>
+<AddtlNtryInf>GUTSCHR. UEBERWEISUNG</AddtlNtryInf></Ntry>
+<Ntry><Amt Ccy="EUR">799.98</Amt><CdtDbtInd>CRDT</CdtDbtInd><Sts><Cd>BOOK</Cd></Sts><BookgDt><Dt>2026-08-27</Dt></BookgDt><ValDt><Dt>2026-08-27</Dt></ValDt><AcctSvcrRef>260827400002</AcctSvcrRef><BkTxCd><Domn><Cd>PMNT</Cd><Fmly><Cd>RCDT</Cd><SubFmlyCd>ESCT</SubFmlyCd></Fmly></Domn><Prtry><Cd>NTRF+166+00931</Cd><Issr>DK</Issr></Prtry></BkTxCd>
+<NtryDtls><TxDtls><Refs><EndToEndId>NOTPROVIDED</EndToEndId></Refs><Amt Ccy="EUR">799.98</Amt><CdtDbtInd>CRDT</CdtDbtInd><RltdPties><Dbtr><Pty><Nm>Brauerei Müller GmbH</Nm></Pty></Dbtr><DbtrAcct><Id><IBAN>DE96999700007100386574</IBAN></Id></DbtrAcct></RltdPties><RltdAgts><DbtrAgt><FinInstnId><BICFI>IGBKDE7MXXX</BICFI></FinInstnId></DbtrAgt></RltdAgts><RmtInf><Ustrd>Rechnung RE26-12708</Ustrd></RmtInf></TxDtls></NtryDtls>
+<AddtlNtryInf>GUTSCHR. UEBERWEISUNG</AddtlNtryInf></Ntry>
+<Ntry><Amt Ccy="EUR">218700.69</Amt><CdtDbtInd>DBIT</CdtDbtInd><Sts><Cd>BOOK</Cd></Sts><BookgDt><Dt>2026-08-27</Dt></BookgDt><ValDt><Dt>2026-08-27</Dt></ValDt><AcctSvcrRef>260827400003</AcctSvcrRef><BkTxCd><Domn><Cd>PMNT</Cd><Fmly><Cd>ICDT</Cd><SubFmlyCd>ESCT</SubFmlyCd></Fmly></Domn><Prtry><Cd>NTRF+116+00931</Cd><Issr>DK</Issr></Prtry></BkTxCd>
+<NtryDtls><TxDtls><Refs><EndToEndId>NOTPROVIDED</EndToEndId></Refs><Amt Ccy="EUR">218700.69</Amt><CdtDbtInd>DBIT</CdtDbtInd><RltdPties><Cdtr><Pty><Nm>Gesundheitskasse Westfalen-Lippe</Nm></Pty></Cdtr><CdtrAcct><Id><IBAN>DE39999400006600812733</IBAN></Id></CdtrAcct></RltdPties><RmtInf><Ustrd>BEITRAGSNACHWEIS 26/08 BETRIEBSNR 34712805 VOSSKAMP PUMPENWERK</Ustrd></RmtInf></TxDtls></NtryDtls>
+<AddtlNtryInf>SEPA-UEBERWEISUNG</AddtlNtryInf></Ntry>
+<Ntry><Amt Ccy="EUR">188325.60</Amt><CdtDbtInd>DBIT</CdtDbtInd><Sts><Cd>BOOK</Cd></Sts><BookgDt><Dt>2026-08-27</Dt></BookgDt><ValDt><Dt>2026-08-27</Dt></ValDt><AcctSvcrRef>260827400004</AcctSvcrRef><BkTxCd><Domn><Cd>PMNT</Cd><Fmly><Cd>ICDT</Cd><SubFmlyCd>ESCT</SubFmlyCd></Fmly></Domn><Prtry><Cd>NTRF+116+00931</Cd><Issr>DK</Issr></Prtry></BkTxCd>
+<NtryDtls><TxDtls><Refs><EndToEndId>NOTPROVIDED</EndToEndId></Refs><Amt Ccy="EUR">188325.60</Amt><CdtDbtInd>DBIT</CdtDbtInd><RltdPties><Cdtr><Pty><Nm>BKK Verl-Gütersloh</Nm></Pty></Cdtr><CdtrAcct><Id><IBAN>DE75999630004401200455</IBAN></Id></CdtrAcct></RltdPties><RmtInf><Ustrd>BEITRAGSNACHWEIS 26/08 BETRIEBSNR 34712805 VOSSKAMP PUMPENWERK</Ustrd></RmtInf></TxDtls></NtryDtls>
+<AddtlNtryInf>SEPA-UEBERWEISUNG</AddtlNtryInf></Ntry>
+<Ntry><Amt Ccy="EUR">127575.41</Amt><CdtDbtInd>DBIT</CdtDbtInd><Sts><Cd>BOOK</Cd></Sts><BookgDt><Dt>2026-08-27</Dt></BookgDt><ValDt><Dt>2026-08-27</Dt></ValDt><AcctSvcrRef>260827400005</AcctSvcrRef><BkTxCd><Domn><Cd>PMNT</Cd><Fmly><Cd>ICDT</Cd><SubFmlyCd>ESCT</SubFmlyCd></Fmly></Domn><Prtry><Cd>NTRF+116+00931</Cd><Issr>DK</Issr></Prtry></BkTxCd>
+<NtryDtls><TxDtls><Refs><EndToEndId>NOTPROVIDED</EndToEndId></Refs><Amt Ccy="EUR">127575.41</Amt><CdtDbtInd>DBIT</CdtDbtInd><RltdPties><Cdtr><Pty><Nm>Ersatzkasse Nord-West</Nm></Pty></Cdtr><CdtrAcct><Id><IBAN>DE32999200001172300988</IBAN></Id></CdtrAcct></RltdPties><RmtInf><Ustrd>BEITRAGSNACHWEIS 26/08 BETRIEBSNR 34712805 VOSSKAMP PUMPENWERK</Ustrd></RmtInf></TxDtls></NtryDtls>
+<AddtlNtryInf>SEPA-UEBERWEISUNG</AddtlNtryInf></Ntry>
+<Ntry><Amt Ccy="EUR">48600.15</Amt><CdtDbtInd>DBIT</CdtDbtInd><Sts><Cd>BOOK</Cd></Sts><BookgDt><Dt>2026-08-27</Dt></BookgDt><ValDt><Dt>2026-08-27</Dt></ValDt><AcctSvcrRef>260827400006</AcctSvcrRef><BkTxCd><Domn><Cd>PMNT</Cd><Fmly><Cd>ICDT</Cd><SubFmlyCd>ESCT</SubFmlyCd></Fmly></Domn><Prtry><Cd>NTRF+116+00931</Cd><Issr>DK</Issr></Prtry></BkTxCd>
+<NtryDtls><TxDtls><Refs><EndToEndId>NOTPROVIDED</EndToEndId></Refs><Amt Ccy="EUR">48600.15</Amt><CdtDbtInd>DBIT</CdtDbtInd><RltdPties><Cdtr><Pty><Nm>IKK Westfalen Handwerk</Nm></Pty></Cdtr><CdtrAcct><Id><IBAN>DE98999290007716503120</IBAN></Id></CdtrAcct></RltdPties><RmtInf><Ustrd>BEITRAGSNACHWEIS 26/08 BETRIEBSNR 34712805 VOSSKAMP PUMPENWERK</Ustrd></RmtInf></TxDtls></NtryDtls>
+<AddtlNtryInf>SEPA-UEBERWEISUNG</AddtlNtryInf></Ntry>
+<Ntry><Amt Ccy="EUR">24300.08</Amt><CdtDbtInd>DBIT</CdtDbtInd><Sts><Cd>BOOK</Cd></Sts><BookgDt><Dt>2026-08-27</Dt></BookgDt><ValDt><Dt>2026-08-27</Dt></ValDt><AcctSvcrRef>260827400007</AcctSvcrRef><BkTxCd><Domn><Cd>PMNT</Cd><Fmly><Cd>ICDT</Cd><SubFmlyCd>ESCT</SubFmlyCd></Fmly></Domn><Prtry><Cd>NTRF+116+00931</Cd><Issr>DK</Issr></Prtry></BkTxCd>
+<NtryDtls><TxDtls><Refs><EndToEndId>NOTPROVIDED</EndToEndId></Refs><Amt Ccy="EUR">24300.08</Amt><CdtDbtInd>DBIT</CdtDbtInd><RltdPties><Cdtr><Pty><Nm>Minijob-Zentrale Bochum</Nm></Pty></Cdtr><CdtrAcct><Id><IBAN>DE19999360000012000077</IBAN></Id></CdtrAcct></RltdPties><RmtInf><Ustrd>BEITRAGSNACHWEIS 26/08 BETRIEBSNR 34712805 VOSSKAMP PUMPENWERK</Ustrd></RmtInf></TxDtls></NtryDtls>
+<AddtlNtryInf>SEPA-UEBERWEISUNG</AddtlNtryInf></Ntry>
+</Stmt>
+</BkToCstmrStmt>
+</Document>

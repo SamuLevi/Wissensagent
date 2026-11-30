@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2026-002463",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "29",
+ "publication_date": "2026-04-13",
+ "language": "DEU",
+ "related_notice": "VPN-2025-006626",
+ "buyer": {
+  "org_id": "ORG-M-026",
+  "name": "Gemeinde Sonnsiek",
+  "email": "m.mans@sonnsiek.example"
+ },
+ "procedure": {
+  "id": "923f82a2-4242-4b1c-9f5d-89380b01622b",
+  "internal_id": "WV-2025-159",
+  "type": "neg-w-call",
+  "type_label": "Verhandlungsverfahren mit Teilnahmewettbewerb"
+ },
+ "contract": {
+  "title": "Ausschreibung 2025-010 – Sanierung Grundschule West, Los C, Sonnsiek",
+  "main_cpv": {
+   "code": "71221000",
+   "label": "Dienstleistungen von Architekturbüros für Gebäude"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2026-04-04",
+  "tenders_received": 4,
+  "winner": {
+   "org_id": "ORG-C_OPS-F-T1141",
+   "name": "Thies Architekten AG",
+   "city": "Sonnsiek",
+   "sme": true
+  },
+  "contract_value": {
+   "amount": 368000,
+   "currency": "EUR"
+  }
+ }
+}

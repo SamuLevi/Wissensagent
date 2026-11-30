@@ -1,0 +1,39 @@
+Message-ID: <890fb7963c94823b.c-aq-000097@lb-ingenieure.example>
+Date: Fri, 21 Jul 2023 13:21:00 +0200
+From: Matthias Tegeler <m.tegeler@lb-ingenieure.example>
+To: Claudia Meyerhoff <c.meyerhoff@lb-ingenieure.example>
+Subject: AW: Ausschreibung Grevborn: =?utf-8?q?Kl=C3=A4ranlage_Grevborn_?=
+ =?utf-8?b?4oCT?= Anpassung an die Anforderungen der Kom
+In-Reply-To: <9de95684c1f6227f.c-aq-000096@lb-ingenieure.example>
+References: <9de95684c1f6227f.c-aq-000096@lb-ingenieure.example>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hallo Claudia,
+
+kurzer Status zum Check der Ausschreibung `VPN-2023-002674`.
+
+Ich habe die Anforderungen gegen unsere aktuellen Datenbank abgeglichen:
+
+```text
+[CHECK]
+Fachliche Passung: OK
+Umsatz: OK
+Personal: OK
+Referenzen: FAIL
+```
+
+Das Problem: Von der Stadt Grevborn werden **1 Referenz** f=C3=BCr 'Objektpla=
+nung Kl=C3=A4ranlagen' gefordert.
+
+```log
+L+B_Referenzen_Klaeranlagen: 0
+Status: NICHT ERF=C3=9CLLT
+```
+
+Fachlich und personell w=C3=A4ren wir zwar dort (23 km Entfernung), aber ohne=
+ die Referenz scheitern wir bereits an der Eignungspr=C3=BCfung.
+
+Gru=C3=9F
+Matthias

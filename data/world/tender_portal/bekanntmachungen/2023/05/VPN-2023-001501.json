@@ -1,0 +1,127 @@
+{
+ "notice_id": "VPN-2023-001501",
+ "notice_uuid": "f8453351-a7f2-4af1-dfbe-41af79c70001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "UVgO"
+ },
+ "publication_date": "2023-05-03",
+ "dispatch_date": "2023-05-01",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-U-111",
+  "name": "Stadtwerke Tiefeld GmbH",
+  "legal_type": "pub-undert",
+  "activity": "env",
+  "address": {
+   "street": "Brunnenweg 18a",
+   "postal_code": "95126",
+   "city": "Tiefeld",
+   "nuts": "DE24",
+   "country": "DEU"
+  },
+  "contact_point": "Einkauf",
+  "contact_name": "Alfredo Seidel",
+  "email": "a.seidel@stadtwerke-tiefeld.example",
+  "phone": "+49 8073 244132",
+  "url": "https://www.stadtwerke-tiefeld.example"
+ },
+ "procedure": {
+  "id": "f8453351-a7f2-4af1-dfbe-41af79c77e70",
+  "internal_id": "2023/035-V",
+  "type": "beschr-tw",
+  "type_label": "Beschränkte Ausschreibung mit Teilnahmewettbewerb",
+  "regime": "UVgO",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Objektbewachung – Los 2 – Einkaufszentrum \"CityCenter\" Tiefeld",
+  "description": "Umfangreiche Objektbewachung des Einkaufszentrums CityCenter in Tiefeld mit wöchentlicher Kontrollen und Alarmmanagement für das Kalenderjahr 2023.",
+  "nature": "services",
+  "main_cpv": {
+   "code": "79710000",
+   "label": "Dienstleistungen von Sicherheitsdiensten"
+  },
+  "additional_cpv": [
+   {
+    "code": "79714000",
+    "label": "Überwachungsdienste"
+   }
+  ],
+  "estimated_value": {
+   "amount": 37600,
+   "currency": "EUR"
+  },
+  "place_of_performance": {
+   "town": "Tiefeld",
+   "postal_code": "95126",
+   "nuts": "DE24",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": {
+    "amount": 37600,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 50
+    },
+    {
+     "type": "quality",
+     "name": "Qualifikation des eingesetzten Personals",
+     "weight": 50
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Tiefeld",
+    "postal_code": "95126",
+    "nuts": "DE24",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false,
+   "candidates": {
+    "min": 3,
+    "max": 5
+   }
+  }
+ ],
+ "deadlines": {
+  "receipt_requests": "2023-05-22T14:00",
+  "questions": "2023-05-12",
+  "tender_validity_days": 60
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/f8453351-a7f2-4af1-dfbe-41af79c77e70",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2023-001501",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Release Process</title><meta name="author" content="Tobias Lang"><meta name="generator" content="Kolibri Webdienst">
+<meta name="dcterms.created" content="2024-05-21T00:00:00"><meta name="dcterms.modified" content="2024-05-21T00:00:00">
+
+<style>
+:root { --accent: #0F6E73; } * { box-sizing: border-box; }
+body { margin: 0; background: #f6f6f4; color: #252a2e; font: 16px/1.6 "Asap",sans-serif; }
+header { background: white; border-top: 5px solid var(--accent); border-bottom: 1px solid #ddd; padding: 22px max(24px, calc((100vw - 1100px)/2)); }
+header img { max-width: 240px; max-height: 58px; } header a { color: var(--accent); font-size: 22px; text-decoration: none; }
+.shell { max-width: 1100px; margin: 28px auto; display: grid; grid-template-columns: 230px minmax(0,1fr); gap: 32px; padding: 0 24px; }
+nav { align-self: start; border-left: 3px solid var(--accent); padding-left: 16px; }
+nav a { display: block; margin-bottom: 12px;font-size: 14px; }
+main { background: white; padding: 30px 38px; min-width: 0; border: 1px solid #e4e5e3; }
+h1,h2,h3 { line-height: 1.25; color: var(--accent); } h1 { font-size: 32px; } h2 { margin-top: 32px; font-size: 23px; }
+a { color: var(--accent); } img { max-width: 100%; } table { width:100%; border-collapse: collapse; font-size: 14px; }
+td,th { border-bottom: 1px solid #d6d9d9; padding: 10px; text-align: left; } th { background: #eef2f1; } tr:nth-child(even) { background: #f8f9f8; }
+pre { overflow:auto; padding:18px; background:#f2f4f5; } code { font-family:'DejaVu Sans Mono',monospace; }
+footer { max-width: 1050px; margin: 24px auto; padding: 18px 24px; font-size: 12px; color: #666; border-top: 1px solid #ddd; }
+.breadcrumbs { max-width: 1050px; margin: 18px auto 0; padding: 0 24px; font-size: 13px; color: #67727b; }
+.edited { border-bottom: 1px solid #e4e5e3; padding-bottom: 12px; margin-bottom: 22px; font-size: 12px; color: #68727a; }
+
+body { background: #eef1f4; }
+header { border-top: none; padding-top: 16px; padding-bottom: 16px; background: #26394b; color: white; font-weight: bold; }
+header a { color: white; font-size: 19px; }
+nav { border-left: none; padding: 14px; background: #e6ebef; }
+main { border-radius: 3px; }
+
+.archive-banner { font: 12px/1.4 monospace; background: #fff8d6; color: #4a4a4a; border-bottom: 1px solid #e0d38a; padding: 6px 12px; }
+.applies { display: inline-block; font-size: 12px; color: #555; border: 1px solid #ccc; border-radius: 10px; padding: 1px 9px; margin-bottom: 10px; }
+@media(max-width:750px) { .shell { display:block; } nav { margin-bottom:20px; } main { padding:20px; } }
+</style></head><body>
+<header><a href="PRD - Customer portal.html">Wartio Handbook</a></header>
+<div class="breadcrumbs" aria-label="Folder path">share / product</div>
+<div class="shell"><nav aria-label="Pages in this folder"><a href="PRD - Customer portal.html">PRD – Customer Portal</a><a href="PRD - Offline sync v2.html">PRD – Offline Sync v2</a><a href="Release process.html">Release Process</a><a href="Roadmap 2023 H2.html">Roadmap 2023 H2</a><a href="Roadmap 2024.html">Roadmap 2024</a><a href="Roadmap 2025.html">Roadmap 2025</a><a href="Roadmap 2026.html">Roadmap 2026</a></nav><main><div class="edited">Last edited by Tobias Lang on 2024-05-21</div><h1>Release Process</h1> <p><strong>Date:</strong> 2024-05-21<br> <strong>Author:</strong> Tobias Lang<br> <strong>Owner:</strong> Tobias Lang  </p> <hr> <h2>Overview</h2> <table> <thead> <tr> <th>Release type</th> <th>Frequency</th> <th>Typical cadence</th> <th>Deployment day</th> </tr> </thead> <tbody> <tr> <td><strong>Minor release</strong></td> <td>Every 3–4 months (approx.)</td> <td>Planned feature set + bug fixes</td> <td><strong>Tuesday</strong> (never on Friday)</td> </tr> <tr> <td><strong>Patch release</strong></td> <td>As needed</td> <td>Critical hot-fixes, security updates</td> <td><strong>Tuesday</strong> (never on Friday)</td> </tr> </tbody> </table> <blockquote> <p><strong>Note:</strong> All releases are coordinated through the <code>wartio/support</code> project. Milestones are named after the fix version, e.g. <code>4.2.2</code>, <code>app 3.1.2</code>, <code>fw 2.1.0</code>.</p> </blockquote> <hr> <h2>Release Timeline (Minor)</h2> <ol> <li><strong>Feature freeze</strong> – 1 week before staging soak begins.  </li> <li><strong>Staging soak</strong> – Minimum <strong>3 days</strong> on the staging environment.  </li> <li><strong>Release notes preparation</strong> – Drafted in the docs repo and posted to<br> <code>https://docs.wartio.example/release-notes</code>.  </li> <li><strong>Support hand-over</strong> – Release notes are sent to the Support team <strong>2 days</strong> before the public deployment.  </li> <li><strong>Production deployment</strong> – Tuesday (never Friday).  </li> </ol> <p><em>Patch releases follow the same steps but skip the staging soak if the change is trivial and has been validated on staging already.</em></p> <hr> <h2>Mobile App Releases</h2> <table> <thead> <tr> <th>Step</th> <th>Description</th> </tr> </thead> <tbody> <tr> <td><strong>Store review</strong></td> <td>All mobile releases must pass the respective app-store review process.</td> </tr> <tr> <td><strong>MDM customers</strong></td> <td>Managed-Device-Management customers typically lag <strong>1–3 versions</strong> behind the public app version.</td> </tr> <tr> <td><strong>Minimum app version</strong></td> <td>The server may raise the <em>minimum required app version</em> <strong>only</strong> when the change is announced in the release notes.</td> </tr> </tbody> </table> <hr> <h2>Milestone Naming (wartio/support)</h2> <ul> <li>Milestones are created with the exact fix version string, e.g.:  </li> <li><code>4.2.2</code> – server/backend minor release  </li> <li><code>app 3.1.2</code> – mobile app version  </li> <li><code>fw 2.1.0</code> – firmware version  </li> </ul> <p>These milestones drive the issue tracking and are used to generate the release notes automatically.</p> <hr> <h2>Checklist (for each release)</h2> <ul> <li>[ ] Update version numbers in all repositories.  </li> <li>[ ] Create a milestone in <code>wartio/support</code> with the correct fix version.  </li> <li>[ ] Merge all feature-freeze PRs.  </li> <li>[ ] Deploy to staging and start 3-day soak.  </li> <li>[ ] Draft release notes and push to <code>docs.wartio.example/release-notes</code>.  </li> <li>[ ] Send release notes to Support (2 days before production).  </li> <li>[ ] Verify mobile app store submission (if applicable).  </li> <li>[ ] Confirm no Friday deployments are scheduled.  </li> <li>[ ] Deploy to production on Tuesday.  </li> <li>[ ] Post-deployment health check and rollback plan ready.  </li> </ul> <hr> <h2>Known Issues / TODOs</h2> <ul> <li><strong>TODO:</strong> Automate the 2-day pre-release note email to Support.  </li> <li><strong>TODO:</strong> Review the MDM lag policy for upcoming major version bump.  </li> <li>Outdated: Some older patches still reference the deprecated <code>wartio/legacy</code> repo – needs cleanup.  </li> </ul> <hr> <p><em>Last edited by Tobias Lang on 2024-05-21.</em></p></main></div>
+
+</body></html>

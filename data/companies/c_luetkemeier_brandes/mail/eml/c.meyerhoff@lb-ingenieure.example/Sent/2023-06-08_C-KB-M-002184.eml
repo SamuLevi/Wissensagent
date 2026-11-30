@@ -1,0 +1,47 @@
+Message-ID: <1a0d8094d2e3f7d5.c-kb-m-002184@lb-ingenieure.example>
+Date: Thu, 08 Jun 2023 09:22:00 +0200
+From: Claudia Meyerhoff <c.meyerhoff@lb-ingenieure.example>
+To: Theo Wernecke <t.wernecke@lb-ingenieure.example>
+Subject: AW: ProjektZeit: Stunden bis Montag 12 Uhr buchen
+In-Reply-To: <1658f14056c25b34.c-kb-m-002183@lb-ingenieure.example>
+References: <ddb2090e1117f597.c-kb-m-002181@lb-ingenieure.example>
+ <14084397c84f1343.c-kb-m-002182@lb-ingenieure.example>
+ <1658f14056c25b34.c-kb-m-002183@lb-ingenieure.example>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hallo Theo,
+
+danke f=C3=BCr deine R=C3=BCckfragen. Bitte ordne die Stunden dem Kostentr=C3=
+=A4ger Projekt-Nr. 2023-07 zu und f=C3=BCge zu jeder Buchung eine kurze T=C3=
+=A4tigkeitsbeschreibung von maximal 30 Zeichen hinzu. Das Format ist Dezimals=
+tunden (z. B. 7.5).
+
+Wenn du das erledigt hast, gib mir kurz Bescheid, dann leite ich das an das C=
+ontrolling weiter.
+
+Beste Gr=C3=BC=C3=9Fe
+
+-----Urspr=C3=BCngliche Nachricht-----
+Von: Birgit Sander <b.sander@lb-ingenieure.example>
+Gesendet: 08.06.2023 09:51
+
+> Hallo Claudia,
+>=20
+> ich habe ein kurzes Script vorbereitet, das die eingereichten Stunden autom=
+atisch in das Controlling-Report-Template =C3=BCberf=C3=BChrt. Hier der Code-=
+Snippet (Markdown-Block):
+>=20
+> ```python
+> import pandas as pd
+> df =3D pd.read_excel('stunden.xlsx')
+> report =3D df.groupby('Projekt').sum()
+> report.to_excel('monthly_report.xlsx')
+> ```
+>=20
+> Falls du noch Anpassungen brauchst (z. B. zus=C3=A4tzliche Spalten), melde =
+dich bitte.
+>=20
+> Viele Gr=C3=BC=C3=9Fe,
+> Birgit

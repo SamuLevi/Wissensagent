@@ -1,0 +1,117 @@
+{
+ "notice_id": "VPN-2025-001535",
+ "notice_uuid": "475f78ef-0fb8-4721-b5f5-d9eb72560001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "16",
+ "legal_basis": {
+  "code": "32014L0024",
+  "national": "VgV"
+ },
+ "publication_date": "2025-03-21",
+ "dispatch_date": "2025-03-20",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-143",
+  "name": "Gemeinde Tannhorst",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Marktplatz 18",
+   "postal_code": "07616",
+   "city": "Tannhorst",
+   "nuts": "DEG0",
+   "country": "DEU"
+  },
+  "contact_point": "Bauamt, Sachgebiet Tiefbau",
+  "contact_name": "Birgitta Schlosser",
+  "email": "birgitta.schlosser@tannhorst.example",
+  "phone": "+49 4430 69489",
+  "url": "https://www.tannhorst.example"
+ },
+ "procedure": {
+  "id": "475f78ef-0fb8-4721-b5f5-d9eb7256551b",
+  "internal_id": "VgSt-2025-252",
+  "type": "open",
+  "type_label": "Offenes Verfahren",
+  "regime": "VgV",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Sicherheitsdienst – Gewerbepark Süd, Los 4, VN 2025-19",
+  "description": "Bereitstellung von 4 Sicherheitskräften für den Gewerbepark in Tannhorst, Schichtbetrieb, Vertragsdauer 18 Monate.",
+  "nature": "services",
+  "main_cpv": {
+   "code": "79710000",
+   "label": "Dienstleistungen von Sicherheitsdiensten"
+  },
+  "additional_cpv": [
+   {
+    "code": "79714000",
+    "label": "Überwachungsdienste"
+   }
+  ],
+  "estimated_value": null,
+  "place_of_performance": {
+   "town": "Tannhorst",
+   "postal_code": "07616",
+   "nuts": "DEG0",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": null,
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 60
+    },
+    {
+     "type": "quality",
+     "name": "Qualität des Konzepts",
+     "weight": 40
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Tannhorst",
+    "postal_code": "07616",
+    "nuts": "DEG0",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false
+  }
+ ],
+ "deadlines": {
+  "receipt_tenders": "2025-04-22T14:00",
+  "questions": "2025-04-11",
+  "tender_validity_days": 45
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/475f78ef-0fb8-4721-b5f5-d9eb7256551b",
+  "languages": [
+   "DEU"
+  ],
+  "form": "elektronisch über die Vergabeplattform"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2025-001535",
+  "restricted": false
+ },
+ "review": {
+  "body": "Vergabekammer Freistaat Thüringen, Weimar"
+ }
+}

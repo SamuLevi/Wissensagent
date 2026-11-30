@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2025-003021",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "E4",
+ "publication_date": "2025-06-02",
+ "language": "DEU",
+ "related_notice": "VPN-2025-001027",
+ "buyer": {
+  "org_id": "ORG-U-111",
+  "name": "Stadtwerke Tiefeld GmbH",
+  "email": "a.seidel@stadtwerke-tiefeld.example"
+ },
+ "procedure": {
+  "id": "9fe32006-8974-4e32-e542-0c64d363ff0f",
+  "internal_id": "2025/140-V",
+  "type": "sekt-neg",
+  "type_label": "Verhandlungsverfahren mit Teilnahmewettbewerb (Sektorenauftraggeber, unterhalb EU-Schwellenwert)"
+ },
+ "contract": {
+  "title": "Verbindungsleitung DN 300 zwischen Wasserwerk Tiefeld und Hochbehälter Tannenhof",
+  "main_cpv": {
+   "code": "71322000",
+   "label": "Planung von Ingenieurbauwerken (Tiefbau)"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2025-05-18",
+  "tenders_received": 5,
+  "winner": {
+   "org_id": "ORG-CC-04",
+   "name": "Kessel + Rohlfing Beratende Ingenieure PartGmbB",
+   "city": "Wesfeld",
+   "sme": false
+  },
+  "contract_value": {
+   "amount": 49700,
+   "currency": "EUR"
+  }
+ }
+}

@@ -1,0 +1,56 @@
+Message-ID: <7a9e442616481fc1.c-kb-m-002717@lb-ingenieure.example>
+Date: Wed, 21 Jan 2026 11:46:00 +0100
+From: Sven Oltrogge <s.oltrogge@lb-ingenieure.example>
+To: Matthias Tegeler <m.tegeler@lb-ingenieure.example>
+Subject: AW: Bielefeld: =?utf-8?q?Unterst=C3=BCtzung?= CAD gesucht
+In-Reply-To: <067ff8700768f4ad.c-kb-m-002716@lb-ingenieure.example>
+References: <067ff8700768f4ad.c-kb-m-002716@lb-ingenieure.example>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hi Matthias,
+
+ich habe gerade in unserem Ressourcen-Dashboard nachgeschaut =E2=80=93 wir ha=
+ben tats=C3=A4chlich drei CAD-Spezialisten, die im gew=C3=BCnschten Zeitraum =
+frei sind. Die beiden Kollegen sind mit **Plant 3D** und **Revit MEP** vertra=
+ut, der dritte hat Erfahrung im IFC-Export.
+
+Hier ein kurzer Code-Snippet, das die Verf=C3=BCgbarkeit pr=C3=BCft:
+```python
+import pandas as pd
+df =3D pd.read_excel('resource_pool.xlsx')
+available =3D df[(df['Skill'].str.contains('CAD')) & (df['Free_From'] <=3D '2=
+026-02-01')]
+print(available)
+```
+Ich kann die beiden sofort einplanen und den dritten als Backup bereithalten.=
+ Lass mich wissen, ob das f=C3=BCr dich passt, dann erstelle ich die Offerte.
+
+Beste Gr=C3=BC=C3=9Fe,
+Sven
+
+-----Urspr=C3=BCngliche Nachricht-----
+Von: Matthias Tegeler <m.tegeler@lb-ingenieure.example>
+Gesendet: 21.01.2026 09:01
+
+> Hallo Sven,
+>=20
+> f=C3=BCr das aktuelle Projekt in Bielefeld ben=C3=B6tigen wir dringend zus=
+=C3=A4tzliche Unterst=C3=BCtzung im CAD-Umfeld. Konkret geht es um die Modell=
+ierung von Rohrleitungsnetzen in **AutoCAD Plant 3D**. Wir haben bereits die =
+Grundgeometrie, ben=C3=B6tigen aber noch:
+>=20
+> - 3 x erfahrene CAD-Operatoren f=C3=BCr 2 Wochen
+> - Unterst=C3=BCtzung beim Export in IFC
+> - Qualit=C3=A4tssicherung der erstellten Modelle
+>=20
+> K=C3=B6nntest du mir bitte bis Ende der Woche eine =C3=9Cbersicht der verf=
+=C3=BCgbaren Ressourcen schicken? Ein kurzer Log-Auszug aus unserem internen =
+System k=C3=B6nnte helfen, den Aufwand abzusch=C3=A4tzen:
+> ```
+> [2026-01-20 09:15] RESOURCE_POOL: 5 CAD-Engineers idle
+> [2026-01-20 09:17] PROJECT_BIELEFELD: CAD-Demand =3D 3 Engineers (2 weeks)
+> ```
+> Danke und viele Gr=C3=BC=C3=9Fe,
+> Matthias

@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2026-003429",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "E4",
+ "publication_date": "2026-05-18",
+ "language": "DEU",
+ "related_notice": "VPN-2026-000388",
+ "buyer": {
+  "org_id": "ORG-U-144",
+  "name": "Stadtwerke Ahnbach GmbH",
+  "email": "franjo.misicher@stadtwerke-ahnbach.example"
+ },
+ "procedure": {
+  "id": "db2ab021-4450-423b-eba2-3023f15bb642",
+  "internal_id": "ZV26196",
+  "type": "sekt-neg",
+  "type_label": "Verhandlungsverfahren mit Teilnahmewettbewerb (Sektorenauftraggeber, unterhalb EU-Schwellenwert)"
+ },
+ "contract": {
+  "title": "Ertüchtigung Hochbehälter und Druckerhöhung Ahnbach",
+  "main_cpv": {
+   "code": "71322000",
+   "label": "Planung von Ingenieurbauwerken (Tiefbau)"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2026-04-27",
+  "tenders_received": 7,
+  "winner": {
+   "org_id": "ORG-CC-09",
+   "name": "Siedlungswasser Consult Ost GmbH",
+   "city": "Hagheide",
+   "sme": false
+  },
+  "contract_value": {
+   "amount": 141000,
+   "currency": "EUR"
+  }
+ }
+}

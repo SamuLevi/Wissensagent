@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2023-004639",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "E4",
+ "publication_date": "2023-11-27",
+ "language": "DEU",
+ "related_notice": "VPN-2023-003398",
+ "buyer": {
+  "org_id": "ORG-M-016",
+  "name": "Stadt Hagkamp",
+  "email": "edwin.pruschke@hagkamp.example"
+ },
+ "procedure": {
+  "id": "585a4751-058a-4943-c9bc-8b321f34f99b",
+  "internal_id": "WV-2023-106",
+  "type": "verh-tw",
+  "type_label": "Verhandlungsvergabe mit Teilnahmewettbewerb"
+ },
+ "contract": {
+  "title": "Los 1 2023-011 – Objektplanung Feuerwehrhaus Süd, Hauptstraße, Hagkamp",
+  "main_cpv": {
+   "code": "71221000",
+   "label": "Dienstleistungen von Architekturbüros für Gebäude"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2023-11-17",
+  "tenders_received": 4,
+  "winner": {
+   "org_id": "ORG-C_OPS-F-T259",
+   "name": "Ziemer Architekten GmbH",
+   "city": "Hagkamp",
+   "sme": true
+  },
+  "contract_value": {
+   "amount": 180000,
+   "currency": "EUR"
+  }
+ }
+}

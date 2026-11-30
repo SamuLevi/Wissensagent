@@ -1,0 +1,94 @@
+Message-ID: <33d3f28675112aaa.c-kb-m-000784@lb-ingenieure.example>
+Date: Fri, 02 Aug 2024 13:03:00 +0200
+From: Elizabeth =?utf-8?q?R=C3=A4del?= <e.raedel@lb-ingenieure.example>
+To: Marie-Therese Nette <marie-therese.nette@stadtwerke-hagkamp.example>
+Cc: Liane Cichorius <l.cichorius@lb-ingenieure.example>
+Subject: AW: =?utf-8?q?Kostensch=C3=A4tzung_f=C3=BCr?= Projekt LB-23-020
+ Wasserwerk =?utf-8?q?Ert=C3=BCchtigung?= Hagkamp
+In-Reply-To: <016eab5d23030b74.c-kb-m-000783@stadtwerke-hagkamp.example>
+References: <016eab5d23030b74.c-kb-m-000783@stadtwerke-hagkamp.example>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hallo Marie-Therese,
+
+ich habe die Aufstellung in ein Ticket =C3=BCberf=C3=BChrt, damit wir die =C3=
+=84nderungen versionieren k=C3=B6nnen. Hier ein kurzer =C3=9Cberblick im Mark=
+down-Format:
+
+```markdown
+# Kostensch=C3=A4tzung LB-23-020
+
+## 1. Materialkosten
+- Beton C30/37: 115 =E2=82=AC/m=C2=B3 =C3=97 250 m=C2=B3 =3D **28.750 =E2=82=
+=AC**
+- Stahltr=C3=A4ger: 1.200 =E2=82=AC/t =C3=97 12 t =3D **14.400 =E2=82=AC**
+
+## 2. Arbeitszeit
+- Facharbeiter: 45 =E2=82=AC/h =C3=97 1.200 h =3D **54.000 =E2=82=AC**
+- Spezialisten: 60 =E2=82=AC/h =C3=97 300 h =3D **18.000 =E2=82=AC**
+
+## 3. Maschinenmiete
+- Mobilkran 150 t: 250 =E2=82=AC/Tag =C3=97 30 Tage =3D **7.500 =E2=82=AC**
+
+## 4. Sonstiges
+- VDI-Pr=C3=BCfungen: **8.200 =E2=82=AC**
+- Unvorhergesehenes: 5 % Puffer =3D **5.500 =E2=82=AC**
+```
+
+Log-Auszug aus dem Kosten-Calculator (v1.3):
+```
+2024-07-28 09:14:32 INFO Material: Beton 250 m=C2=B3 @115 =E2=82=AC/m=C2=B3 =
+=3D 28750
+2024-07-28 09:14:35 INFO Labor: Facharbeiter 1200h @45 =E2=82=AC/h =3D 54000
+2024-07-28 09:14:38 INFO Equipment: Kran 30d @250 =E2=82=AC/d =3D 7500
+2024-07-28 09:14:41 INFO Misc: VDI Pr=C3=BCfungen =3D 8200
+2024-07-28 09:14:44 INFO Total =3D 106 950 =E2=82=AC
+```
+
+Bitte pr=C3=BCft die Zahlen und gebt mir Bescheid, falls ich etwas anpassen s=
+oll.
+
+Viele Gr=C3=BC=C3=9Fe
+
+--=20
+Elizabeth R=C3=A4del
+Bauingenieurin
+L=C3=BCtkemeier + Brandes Ingenieurgesellschaft mbH
+Am Sparrenhang 4, 33602 Bielefeld
+Tel. +49 511 338620-30
+e.raedel@lb-ingenieure.example
+www.lb-ingenieure.example
+
+-----Urspr=C3=BCngliche Nachricht-----
+Von: Marie-Therese Nette <marie-therese.nette@stadtwerke-hagkamp.example>
+Gesendet: 31.07.2024 17:13
+
+> Sehr geehrte Frau Cichorius,
+>=20
+> vielen Dank f=C3=BCr die bisherigen Unterlagen. Bitte pr=C3=BCfen Sie die n=
+achfolgende Kostensch=C3=A4tzung und geben Sie uns R=C3=BCckmeldung. Ich habe=
+ die Punkte nummeriert, um eine strukturierte Bearbeitung zu erm=C3=B6glichen:
+>=20
+> 1. **Materialkosten** =E2=80=93 Basierend auf DIN 18300 betragen die Kosten=
+ f=C3=BCr Beton C30/37 ca. 115 =E2=82=AC/m=C2=B3. F=C3=BCr das Projekt werden=
+ voraussichtlich 250 m=C2=B3 ben=C3=B6tigt (Gesamt: 28.750 =E2=82=AC).
+> 2. **Arbeitszeit** =E2=80=93 Laut TV=C3=B6D wird ein Facharbeiter mit 45 =
+=E2=82=AC/Std. veranschlagt. Die gesch=C3=A4tzte Arbeitszeit betr=C3=A4gt 1.2=
+00 h (Gesamt: 54.000 =E2=82=AC).
+> 3. **Maschinenmiete** =E2=80=93 Mobilkran (Typ 150 t) =C3=A0 250 =E2=82=AC/=
+Tag f=C3=BCr 30 Tage (Gesamt: 7.500 =E2=82=AC).
+> 4. **Sonstiges** =E2=80=93 Pr=C3=BCfungen nach VDI 6022, Schmutzwasser-Ents=
+orgung, etc., pauschal 8.200 =E2=82=AC.
+>=20
+> Bitte beantworten Sie folgende Fragen:
+> - Sind die angenommenen Materialmengen realistisch?
+> - Gibt es zus=C3=A4tzliche Auflagen seitens der Beh=C3=B6rde, die wir ber=
+=C3=BCcksichtigen m=C3=BCssen?
+> - K=C3=B6nnen Sie eine detaillierte Aufstellung der Arbeitszeit nach Gewerk=
+en liefern?
+>=20
+> Ich freue mich auf Ihre R=C3=BCckmeldung bis sp=C3=A4testens 10.08.2024.
+>=20
+> Mit freundlichen Gr=C3=BC=C3=9Fen

@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2026-006108",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "E4",
+ "publication_date": "2026-08-28",
+ "language": "DEU",
+ "related_notice": "VPN-2026-003067",
+ "buyer": {
+  "org_id": "ORG-M-005",
+  "name": "Stadt Elsingen",
+  "email": "b.patberg@elsingen.example"
+ },
+ "procedure": {
+  "id": "d336d7da-adaf-4f54-dc77-6566a256d84c",
+  "internal_id": "VgSt-2026-010",
+  "type": "interesse",
+  "type_label": "Verhandlungsvergabe – Aufforderung zur Interessenbekundung"
+ },
+ "contract": {
+  "title": "Ausschreibung 2026-18/18 – Bodengutachten – Forschungszentrum Elsingen",
+  "main_cpv": {
+   "code": "71351000",
+   "label": "Geologische Dienstleistungen"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2026-08-20",
+  "tenders_received": 3,
+  "winner": {
+   "org_id": "ORG-C_OPS-F-T1325",
+   "name": "Brinkmann Handel und Service e.K.",
+   "city": "Elsingen",
+   "sme": true
+  },
+  "contract_value": {
+   "amount": 33800,
+   "currency": "EUR"
+  }
+ }
+}

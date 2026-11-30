@@ -1,0 +1,118 @@
+{
+ "notice_id": "VPN-2025-004480",
+ "notice_uuid": "5fbb2480-08d1-4de9-e12b-3be52e9a0001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "16",
+ "legal_basis": {
+  "code": "32014L0024",
+  "national": "VgV"
+ },
+ "publication_date": "2025-08-18",
+ "dispatch_date": "2025-08-15",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-050",
+  "name": "Stadt Oldenmühlen",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Marktplatz 1a",
+   "postal_code": "88129",
+   "city": "Oldenmühlen",
+   "nuts": "DE14",
+   "country": "DEU"
+  },
+  "contact_point": "Bauamt, Sachgebiet Tiefbau",
+  "contact_name": "Laura Junken",
+  "email": "laura.junken@oldenmuehlen.example",
+  "phone": "+49 6446 136919",
+  "url": "https://www.oldenmuehlen.example"
+ },
+ "procedure": {
+  "id": "5fbb2480-08d1-4de9-e12b-3be52e9ae07c",
+  "internal_id": "66.2-2025-0072",
+  "type": "open",
+  "type_label": "Offenes Verfahren",
+  "regime": "VgV",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Ausschreibung 2025-027: Kita-Ausstattung, Spieltische und Regale in Oldenmühlen",
+  "description": "Lieferung von 30 multifunktionalen Spieltischen und 150 Regalelementen für Kindertagesstätten, Ausführung bis Q2 2025.",
+  "nature": "supplies",
+  "main_cpv": {
+   "code": "39160000",
+   "label": "Schulmöbel"
+  },
+  "additional_cpv": [
+   {
+    "code": "39130000",
+    "label": "Büromöbel"
+   }
+  ],
+  "estimated_value": {
+   "amount": 364000,
+   "currency": "EUR"
+  },
+  "place_of_performance": {
+   "town": "Oldenmühlen",
+   "postal_code": "88129",
+   "nuts": "DE14",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": {
+    "amount": 364000,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 100
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Oldenmühlen",
+    "postal_code": "88129",
+    "nuts": "DE14",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false
+  }
+ ],
+ "deadlines": {
+  "receipt_tenders": "2025-09-18T10:00",
+  "questions": "2025-09-09",
+  "tender_validity_days": 90
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/5fbb2480-08d1-4de9-e12b-3be52e9ae07c",
+  "languages": [
+   "DEU"
+  ],
+  "form": "elektronisch über die Vergabeplattform"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2025-004480",
+  "restricted": false
+ },
+ "review": {
+  "body": "Vergabekammer Baden-Württemberg, Karlsruhe"
+ }
+}

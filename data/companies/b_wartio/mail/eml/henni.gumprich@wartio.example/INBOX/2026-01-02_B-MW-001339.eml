@@ -1,0 +1,30 @@
+Message-ID: <d0dadccdc544f265.b-mw-001339@wartio.example>
+Date: Fri, 02 Jan 2026 08:34:00 +0100
+From: Michael Costa <michael.costa@wartio.example>
+To: Henni Gumprich <henni.gumprich@wartio.example>
+Subject: Churn Risk / Pricing Feedback
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hi Henni,
+
+We are seeing a spike in negative churn signals following the pricing change =
+and the end of the Starter plan.
+
+**Current Status:**
+*   15% increase in 'cancel subscription' tags in tickets.
+*   High sentiment score for "impractical pricing".
+
+Attached log extracts from the past 48h:
+```
+[ERR_404] User: u_8821 - "No trial left, want to cancel."
+[WARN] User: u_1092 - "Starter plan removed, checking competitors."
+```
+
+I have updated the **Churn Risk List** in the CS portal with priority flags. =
+Please review the SRE side for any stability issues that might be exacerbatin=
+g this perception.
+
+Best,
+Michael

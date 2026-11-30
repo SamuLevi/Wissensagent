@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2023-004788",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "29",
+ "publication_date": "2023-12-06",
+ "language": "DEU",
+ "related_notice": "VPN-2023-003717",
+ "buyer": {
+  "org_id": "ORG-M-103",
+  "name": "Stadt Uttrode",
+  "email": "tony.franke@uttrode.example"
+ },
+ "procedure": {
+  "id": "9f0045e4-e5fe-4198-e738-de1c961077dc",
+  "internal_id": "66.3-2023-0005",
+  "type": "neg-w-call",
+  "type_label": "Verhandlungsverfahren mit Teilnahmewettbewerb"
+ },
+ "contract": {
+  "title": "Vergabe 2023-18 – Unterhaltsreinigung Sporthalle Uttrode – Los 4C",
+  "main_cpv": {
+   "code": "90911200",
+   "label": "Gebäudereinigung"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2023-11-21",
+  "tenders_received": 4,
+  "winner": {
+   "org_id": "ORG-C_OPS-F-T280",
+   "name": "Brandt Gebäudeservice e.K.",
+   "city": "Uttrode",
+   "sme": true
+  },
+  "contract_value": {
+   "amount": 351000,
+   "currency": "EUR"
+  }
+ }
+}

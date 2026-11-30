@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2025-000067",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "E4",
+ "publication_date": "2025-01-06",
+ "language": "DEU",
+ "related_notice": "VPN-2024-004592",
+ "buyer": {
+  "org_id": "ORG-M-066",
+  "name": "Stadt Fellfeld",
+  "email": "m.oderwald@fellfeld.example"
+ },
+ "procedure": {
+  "id": "3d603066-bcb3-42cd-d5b2-384fd600e231",
+  "internal_id": "Az. 60-166/2024",
+  "type": "verh-tw",
+  "type_label": "Verhandlungsvergabe mit Teilnahmewettbewerb"
+ },
+ "contract": {
+  "title": "Vergabe 2024/011 – Kehrmaschine Ersatzteile Fellfeld – Los 1",
+  "main_cpv": {
+   "code": "34144210",
+   "label": "Feuerwehrfahrzeuge"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2024-12-25",
+  "tenders_received": 9,
+  "winner": {
+   "org_id": "ORG-C_OPS-F-T333",
+   "name": "Wessels Handel und Service AG",
+   "city": "Rahlholz",
+   "sme": true
+  },
+  "contract_value": {
+   "amount": 112000,
+   "currency": "EUR"
+  }
+ }
+}

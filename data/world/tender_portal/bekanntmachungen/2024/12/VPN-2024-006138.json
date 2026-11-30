@@ -1,0 +1,123 @@
+{
+ "notice_id": "VPN-2024-006138",
+ "notice_uuid": "85f4c80b-4a99-4930-b9b3-29c68ae00001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "UVgO"
+ },
+ "publication_date": "2024-12-12",
+ "dispatch_date": "2024-12-11",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-153",
+  "name": "Gemeinde Kaltborn",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Am Bauhof 44",
+   "postal_code": "08547",
+   "city": "Kaltborn",
+   "nuts": "DED4",
+   "country": "DEU"
+  },
+  "contact_point": "Bauamt, Sachgebiet Tiefbau",
+  "contact_name": "Gerta Junken",
+  "email": "g.junken@kaltborn.example",
+  "phone": "+49 6523 687969",
+  "url": "https://www.kaltborn.example"
+ },
+ "procedure": {
+  "id": "85f4c80b-4a99-4930-b9b3-29c68ae00941",
+  "internal_id": "Az. 60-107/2024",
+  "type": "oeff",
+  "type_label": "Öffentliche Ausschreibung",
+  "regime": "UVgO",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Los 2 – Arbeitskleidung für kommunale Notdienste Kaltborn",
+  "description": "Mengen: 400 wasserdichte Overalls, 400 Sicherheitsschuhe, Lieferung bis 31.10.2024.",
+  "nature": "supplies",
+  "main_cpv": {
+   "code": "18100000",
+   "label": "Berufskleidung"
+  },
+  "additional_cpv": [
+   {
+    "code": "35113400",
+    "label": "Schutzkleidung"
+   }
+  ],
+  "estimated_value": {
+   "amount": 175000,
+   "currency": "EUR"
+  },
+  "place_of_performance": {
+   "town": "Kaltborn",
+   "postal_code": "08547",
+   "nuts": "DED4",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": {
+    "amount": 175000,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 80
+    },
+    {
+     "type": "quality",
+     "name": "Qualifikation des eingesetzten Personals",
+     "weight": 20
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Kaltborn",
+    "postal_code": "08547",
+    "nuts": "DED4",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false
+  }
+ ],
+ "deadlines": {
+  "receipt_tenders": "2025-01-10T11:30",
+  "questions": "2025-01-03",
+  "tender_validity_days": 90
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/85f4c80b-4a99-4930-b9b3-29c68ae00941",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2024-006138",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

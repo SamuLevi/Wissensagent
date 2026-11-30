@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2024-003635",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "29",
+ "publication_date": "2024-07-22",
+ "language": "DEU",
+ "related_notice": "VPN-2024-002018",
+ "buyer": {
+  "org_id": "ORG-M-117",
+  "name": "Gemeinde Brethof",
+  "email": "diethelm.gotthard@brethof.example"
+ },
+ "procedure": {
+  "id": "170da028-fb18-41c4-a2c8-f6681755ad5d",
+  "internal_id": "ZV24233",
+  "type": "neg-w-call",
+  "type_label": "Verhandlungsverfahren mit Teilnahmewettbewerb"
+ },
+ "contract": {
+  "title": "Los 2 – Catering für Schulveranstaltungen – Musterweg Brethof – Vergabe-Nr. 2024-04",
+  "main_cpv": {
+   "code": "55524000",
+   "label": "Verpflegung von Schulen"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2024-06-28",
+  "tenders_received": 10,
+  "winner": {
+   "org_id": "ORG-C_OPS-F-T494",
+   "name": "Lüdeke Catering GmbH",
+   "city": "Brethof",
+   "sme": true
+  },
+  "contract_value": {
+   "amount": 314000,
+   "currency": "EUR"
+  }
+ }
+}

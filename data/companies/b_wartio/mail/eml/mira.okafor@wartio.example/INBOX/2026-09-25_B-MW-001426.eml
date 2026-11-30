@@ -1,0 +1,49 @@
+Message-ID: <fa8a987d669124a2.b-mw-001426@wartio.example>
+Date: Fri, 25 Sep 2026 15:10:00 +0200
+From: Katrin Seidel <katrin.seidel@wartio.example>
+To: Mira Okafor <mira.okafor@wartio.example>
+Subject: Re: Cyber Resilience Act: Firmware Reporting
+In-Reply-To: <eb099dee9f54131c.b-mw-001424@wartio.example>
+References: <eb099dee9f54131c.b-mw-001424@wartio.example>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hi Mira,
+
+- Got it.
+- Will draft the report template.
+- Coordinate with Legal by EOD.
+
+asap.
+
+Katrin
+
+-----Original message-----
+Von: Mira Okafor
+Gesendet: 25.09.2026
+Betreff: Cyber Resilience Act: Firmware Reporting
+
+Hi Katrin,
+
+According to the new Cyber Resilience Act, any actively exploited vulnerabili=
+ty in our gateway firmware now triggers mandatory reporting. In short:
+
+```markdown
+- Target: Gateway firmware
+- Trigger: Active exploitation
+- Requirement: Report to national authority within 72h
+- Documentation: Log entry + mitigation plan
+```
+
+Logs example:
+```
+2026-09-25 14:32:07 INFO: Vulnerability CVE-2026-1234 detected in firmware v2=
+.4.1
+2026-09-25 14:32:08 WARN: Reporting to authority initiated
+```
+
+Please confirm that the compliance team has the necessary templates.
+
+Regards,
+Mira

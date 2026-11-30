@@ -1,0 +1,30 @@
+Message-ID: <28ce95a14ee41d04.c-kb-m-002611@lb-ingenieure.example>
+Date: Mon, 09 Dec 2024 11:53:00 +0100
+From: Matthias Tegeler <m.tegeler@lb-ingenieure.example>
+To: Dennis Hiller <d.hiller@lb-ingenieure.example>
+Subject: AW: Telemetrie im Betriebskonzept (Wartio Connect)
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hey Dennis,
+
+wie besprochen, habe ich das aktuelle BG-AW-01 Dokument gepr=C3=BCft =E2=80=
+=93 es empfiehlt eindeutig die Einf=C3=BChrung von Telemetrie mit Cloud-Alarm=
+ierung f=C3=BCr unser Wartio-Connect-Projekt. Anbei ein kurzer Auszug aus den=
+ Log-Samples, die wir bereits im Test-Umfeld sammeln konnten:
+
+```
+2024-11-30 14:02:17 INFO  TelemetryEngine - SensorID=3D12, Temp=3D23.5=C2=B0C=
+, Voltage=3D3.7V
+2024-11-30 14:02:18 WARN  TelemetryEngine - SensorID=3D7, BatteryLow=3DTrue
+2024-11-30 14:02:20 ERROR TelemetryEngine - ConnectionTimeout, retrying...
+```
+
+Die Cloud-Alarmierung l=C3=A4sst sich =C3=BCber das vorhandene AWS SNS Topic =
+`wartio-alerts` anbinden. Ich habe bereits einen Terraform-Snippet vorbereite=
+t, den ich dir im Anhang schicke. Bitte pr=C3=BCfe, ob das in deinem GIS-Work=
+flow passt und melde dich mit Feedback.
+
+LG,
+Matthias

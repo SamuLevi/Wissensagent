@@ -1,0 +1,66 @@
+Message-ID: <293ee7d3bf38cd2a.c-kb-m-002293@lb-ingenieure.example>
+Date: Wed, 28 Jan 2026 09:56:00 +0100
+From: Matthias Tegeler <m.tegeler@lb-ingenieure.example>
+To: Leonie Schwertfeger <l.schwertfeger@lb-ingenieure.example>
+Subject: AW: Personalengpass bei den Abwasserprojekten
+In-Reply-To: <0789060ecd8e43e7.c-kb-m-002292@lb-ingenieure.example>
+References: <0789060ecd8e43e7.c-kb-m-002292@lb-ingenieure.example>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hallo Leonie,
+
+danke f=C3=BCr die Infos. Ich habe sofort das Ressourcen-Dashboard gepr=C3=BC=
+ft:
+
+```json
+{
+  "KA-Nord": {"Team": 8, "Auslastung": "115%"},
+  "KA-S=C3=BCd": {"Team": 7, "Auslastung": "108%"},
+  "KA-Ost": {"Team": 6, "Auslastung": "110%"}
+}
+```
+
+Wir k=C3=B6nnen **zwei Ingenieure** aus dem Bielefelder Support-Team f=C3=BCr=
+ die n=C3=A4chsten drei Wochen freigeben. Zus=C3=A4tzlich stelle ich intern e=
+in **Automatisierung-Script** bereit, das die w=C3=B6chentlichen Report-Expor=
+ts =C3=BCbernimmt.
+
+```bash
+#!/bin/bash
+# Exportiere Projekt-Reports
+python export_reports.py --proj KA-Nord KA-S=C3=BCd KA-Ost --format csv
+```
+
+Lass mich wissen, wann die =C3=9Cbergabe stattfinden soll, und ich koordinier=
+e das On-Boarding.
+
+Viele Gr=C3=BC=C3=9Fe,
+Matthias
+
+-----Urspr=C3=BCngliche Nachricht-----
+Von: Leonie Schwertfeger <l.schwertfeger@lb-ingenieure.example>
+Gesendet: 27.01.2026 16:06
+
+> Hi Matthias,
+>=20
+> wir haben aktuell einen **Personalengpass** in den laufenden Gro=C3=9F-Kl=
+=C3=A4ranlagenprojekten. Die Ressourcen-Auslastung liegt bei =C3=BCber 110 % =
+und wir riskieren Verz=C3=B6gerungen bei den Meilensteinen.
+>=20
+> ```log
+> 2026-01-27 08:15:00 INFO  Ressourcen-Check gestartet
+> 2026-01-27 08:16:12 WARN  Kapazit=C3=A4t =C3=BCberschritten: 112 %
+> 2026-01-27 08:16:45 INFO  Betroffene Projekte: KA-Nord, KA-S=C3=BCd, KA-Ost
+> ```
+>=20
+> K=C3=B6nntest du bitte pr=C3=BCfen, ob wir **zus=C3=A4tzliche Fachkr=C3=A4f=
+te** aus Bielefeld kurzfristig einsetzen k=C3=B6nnen? Eventuell ein tempor=C3=
+=A4res **Cross-Training** mit den IT-Teams, um die Dokumentations- und Report=
+ing-Tasks zu entlasten.
+>=20
+> Danke f=C3=BCr dein schnelles Feedback!
+>=20
+> Liebe Gr=C3=BC=C3=9Fe,
+> Leonie

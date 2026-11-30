@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2024-003719",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "29",
+ "publication_date": "2024-07-26",
+ "language": "DEU",
+ "related_notice": "VPN-2024-001405",
+ "buyer": {
+  "org_id": "ORG-M-069",
+  "name": "Gemeinde Bretrode",
+  "email": "alice.vollbrecht@bretrode.example"
+ },
+ "procedure": {
+  "id": "91354beb-099c-4782-888f-9701f23b6cee",
+  "internal_id": "Az. 60-141/2024",
+  "type": "neg-w-call",
+  "type_label": "Verhandlungsverfahren mit Teilnahmewettbewerb"
+ },
+ "contract": {
+  "title": "Ausschreibung 2024-010 – Sanierung Grundschule West, Los C, Bretrode",
+  "main_cpv": {
+   "code": "71221000",
+   "label": "Dienstleistungen von Architekturbüros für Gebäude"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2024-07-06",
+  "tenders_received": 6,
+  "winner": {
+   "org_id": "ORG-C_OPS-F-T456",
+   "name": "Uhde Architekten e.K.",
+   "city": "Bretrode",
+   "sme": true
+  },
+  "contract_value": {
+   "amount": 630000,
+   "currency": "EUR"
+  }
+ }
+}

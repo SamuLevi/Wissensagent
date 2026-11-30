@@ -1,0 +1,29 @@
+Message-ID: <a019ce239c1e66a2.c-kb-m-002943@lb-ingenieure.example>
+Date: Mon, 06 Jul 2026 11:59:00 +0200
+From: Oliver Winter <o.winter@lb-ingenieure.example>
+To: Matthias Tegeler <m.tegeler@lb-ingenieure.example>
+Subject: AW: Server Bielefeld =?utf-8?b?4oCTIFBlcmZvcm1hbmNl4oCRRW5ncMOkc3Nl?=
+ und =?utf-8?q?VPN=E2=80=91Stabilit=C3=A4t?=
+In-Reply-To: <85f3ac78579efe63.c-kb-m-002942@lb-ingenieure.example>
+References: <67f9f743fc88df7b.c-kb-m-002941@lb-ingenieure.example>
+ <85f3ac78579efe63.c-kb-m-002942@lb-ingenieure.example>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hallo Matthias,
+
+Best=C3=A4tigung: Firmware-Upgrade auf 2.4.0 wurde im Lab auf einem identisch=
+en Test-Node durchgef=C3=BChrt (CPU-Last < 30 %, VPN-Latenz 68 ms, RFC 8949-K=
+onformit=C3=A4t gepr=C3=BCft). =C3=84nderungen am QoS-Profil wurden gem=C3=A4=
+=C3=9F IEC 60870-5-104 implementiert, DSCP-Wert EF (46) gesetzt.
+
+Ich habe das Change-Package **CP-2026-BIE-04** vorbereitet und in das CMDB-Sy=
+stem eingepflegt. Alle betroffenen Services (Web-App, DB-Cluster, VPN-Gateway=
+) erhalten ein kurzes Downtime-Fenster von 5 Min. w=C3=A4hrend des Switchover=
+. Bitte stelle sicher, dass das Ticket **CR-2026-BIE-04** die korrekten Geneh=
+migungen (Leitung IT, Sicherheit) enth=C3=A4lt.
+
+Ich melde mich, sobald das Rollout abgeschlossen ist.
+
+Viele Gr=C3=BC=C3=9Fe

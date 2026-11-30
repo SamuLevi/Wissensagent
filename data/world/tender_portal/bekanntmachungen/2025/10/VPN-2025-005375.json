@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2025-005375",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "E4",
+ "publication_date": "2025-10-06",
+ "language": "DEU",
+ "related_notice": "VPN-2025-004080",
+ "buyer": {
+  "org_id": "ORG-M-066",
+  "name": "Stadt Fellfeld",
+  "email": "m.oderwald@fellfeld.example"
+ },
+ "procedure": {
+  "id": "1fea1f02-4114-43f1-b268-428c79f66211",
+  "internal_id": "Az. 60-229/2025",
+  "type": "verh-tw",
+  "type_label": "Verhandlungsvergabe mit Teilnahmewettbewerb"
+ },
+ "contract": {
+  "title": "Auftrag 2025-089: Gebäudereinigung kommunale Sportanlagen Fellfeld",
+  "main_cpv": {
+   "code": "90911200",
+   "label": "Gebäudereinigung"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2025-09-25",
+  "tenders_received": 11,
+  "winner": {
+   "org_id": "ORG-C_OPS-F-T987",
+   "name": "Wittkopp Gebäudeservice GmbH & Co. KG",
+   "city": "Fellfeld",
+   "sme": true
+  },
+  "contract_value": {
+   "amount": 38800,
+   "currency": "EUR"
+  }
+ }
+}

@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2026-000702",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "E4",
+ "publication_date": "2026-02-04",
+ "language": "DEU",
+ "related_notice": "VPN-2025-005650",
+ "buyer": {
+  "org_id": "ORG-M-079",
+  "name": "Stadt Gersrode",
+  "email": "arnulf.dietz@gersrode.example"
+ },
+ "procedure": {
+  "id": "48999aea-08bd-4d88-e18e-e270644faa2f",
+  "internal_id": "2025/152-V",
+  "type": "verh-tw",
+  "type_label": "Verhandlungsvergabe mit Teilnahmewettbewerb"
+ },
+ "contract": {
+  "title": "Regenwasserbewirtschaftung Baugebiet Heidesiedlung, Gersrode",
+  "main_cpv": {
+   "code": "71322000",
+   "label": "Planung von Ingenieurbauwerken (Tiefbau)"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2026-01-22",
+  "tenders_received": 5,
+  "winner": {
+   "org_id": "ORG-C_OPS-IB-T050",
+   "name": "Ingenieurbüro Wittkopp & Ziemer",
+   "city": "Gersrode",
+   "sme": true
+  },
+  "contract_value": {
+   "amount": 35500,
+   "currency": "EUR"
+  }
+ }
+}

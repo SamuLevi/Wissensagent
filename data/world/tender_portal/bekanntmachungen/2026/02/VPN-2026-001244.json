@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2026-001244",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "E4",
+ "publication_date": "2026-02-23",
+ "language": "DEU",
+ "related_notice": "VPN-2025-006585",
+ "buyer": {
+  "org_id": "ORG-V-140",
+  "name": "Wasserverband Fellmünde",
+  "email": "gesa.flantz@wasserverband-fellmuende.example"
+ },
+ "procedure": {
+  "id": "cd47a750-4872-4639-80f3-6d1d8ef46ae4",
+  "internal_id": "ZV25003",
+  "type": "sekt-neg",
+  "type_label": "Verhandlungsverfahren mit Teilnahmewettbewerb (Sektorenauftraggeber, unterhalb EU-Schwellenwert)"
+ },
+ "contract": {
+  "title": "Trinkwasserversorgungskonzept und Resilienzbetrachtung Fellmünde",
+  "main_cpv": {
+   "code": "71800000",
+   "label": "Beratung im Bereich Wasserversorgung und Abfallentsorgung"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2026-02-02",
+  "tenders_received": 6,
+  "winner": {
+   "org_id": "ORG-CC-10",
+   "name": "Bauer Kühn Partner Ingenieure",
+   "city": "Hammdorf",
+   "sme": true
+  },
+  "contract_value": {
+   "amount": 88100,
+   "currency": "EUR"
+  }
+ }
+}

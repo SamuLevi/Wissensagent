@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2023-004976",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "E4",
+ "publication_date": "2023-12-19",
+ "language": "DEU",
+ "related_notice": "VPN-2023-004226",
+ "buyer": {
+  "org_id": "ORG-U-120",
+  "name": "Gemeindewerke Oldenborn AöR",
+  "email": "a.karz@gemeindewerke-oldenborn-aoer.example"
+ },
+ "procedure": {
+  "id": "4b284205-fe3b-4ae7-9b3f-a38397d543e6",
+  "internal_id": "VgSt-2023-225",
+  "type": "verh-tw",
+  "type_label": "Verhandlungsvergabe mit Teilnahmewettbewerb"
+ },
+ "contract": {
+  "title": "Sanitär-Planung – Sporthalle Oldenborn – VK-2023-22, Los 3",
+  "main_cpv": {
+   "code": "71321000",
+   "label": "Technische Planungsleistungen für maschinen- und elektrotechnische Gebäudeanlagen"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2023-12-08",
+  "tenders_received": 1,
+  "winner": {
+   "org_id": "ORG-C_OPS-F-T319",
+   "name": "Thies Haustechnikplanung GmbH",
+   "city": "Oldenborn",
+   "sme": true
+  },
+  "contract_value": {
+   "amount": 30900,
+   "currency": "EUR"
+  }
+ }
+}

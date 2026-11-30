@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2024-005903",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "29",
+ "publication_date": "2024-11-27",
+ "language": "DEU",
+ "related_notice": "VPN-2024-004021",
+ "buyer": {
+  "org_id": "ORG-M-066",
+  "name": "Stadt Fellfeld",
+  "email": "m.oderwald@fellfeld.example"
+ },
+ "procedure": {
+  "id": "0be58e78-9362-48fa-ad17-1289aceb25db",
+  "internal_id": "Az. 60-251/2024",
+  "type": "neg-w-call",
+  "type_label": "Verhandlungsverfahren mit Teilnahmewettbewerb"
+ },
+ "contract": {
+  "title": "Deichverstärkung Fellfeld – Los 4 – Auftragsnummer 2024-04",
+  "main_cpv": {
+   "code": "71311000",
+   "label": "Beratung im Bereich Tiefbau"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2024-11-11",
+  "tenders_received": 4,
+  "winner": {
+   "org_id": "ORG-C_OPS-IB-T036",
+   "name": "Ingenieurbüro Wessels & Lüdeke",
+   "city": "Fellfeld",
+   "sme": true
+  },
+  "contract_value": {
+   "amount": 311000,
+   "currency": "EUR"
+  }
+ }
+}

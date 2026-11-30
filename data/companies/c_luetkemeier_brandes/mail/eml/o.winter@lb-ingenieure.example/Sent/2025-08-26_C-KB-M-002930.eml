@@ -1,0 +1,29 @@
+Message-ID: <08db0cedcd173ba0.c-kb-m-002930@lb-ingenieure.example>
+Date: Tue, 26 Aug 2025 10:16:00 +0200
+From: Oliver Winter <o.winter@lb-ingenieure.example>
+To: Friedrich-Wilhelm Adolph <f.adolph@lb-ingenieure.example>
+Subject: Server in Bielefeld reagiert langsam, =?utf-8?q?VPN=E2=80=91Verbind?=
+ =?utf-8?q?ung_pr=C3=BCfen?=
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hallo Friedrich-Wilhelm,
+
+ich habe seit heute Morgen (26.08.2025) mehrere Performance-Meldungen vom Bie=
+lefelder Standort erhalten. Die wichtigsten Punkte im =C3=9Cberblick:
+1. CPU-Auslastung des Hauptservers konstant > 85 % (gemessen =C3=BCber iLO). =
+
+2. Netzwerkdurchsatz =C3=BCber das VPN-Tunnel (IPSec, ESP 256-Bit) liegt bei =
+durchschnittlich 12 Mbit/s, Zielwert laut SLA 50 Mbit/s.=20
+3. Latenzzeiten zu den internen Datenbanken > 250 ms, gemessen mit ping =E2=
+=80=93n 10 10.0.0.5.=20
+4. Keine kritischen Fehlermeldungen im Syslog, jedoch wiederholte =E2=80=9ETC=
+P retransmission=E2=80=9C Eintr=C3=A4ge.
+
+Bitte pr=C3=BCfe, ob das VPN-Gateway in Bielefeld aktuelle Firmware (Version =
+3.2.1) nutzt und ob QoS-Regeln korrekt angewendet werden. Eventuell ist ein N=
+eustart des VPN-Tunnels n=C3=B6tig, bevor wir weitere Ma=C3=9Fnahmen (z. B. L=
+oad-Balancing) planen.
+
+Viele Gr=C3=BC=C3=9Fe

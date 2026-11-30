@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2026-000987",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "29",
+ "publication_date": "2026-02-13",
+ "language": "DEU",
+ "related_notice": "VPN-2025-005752",
+ "buyer": {
+  "org_id": "ORG-M-036",
+  "name": "Gemeinde Varnholz",
+  "email": "otmar.foerster@varnholz.example"
+ },
+ "procedure": {
+  "id": "24bd7e2e-ec94-4e61-9b03-45a8809f03ac",
+  "internal_id": "ZV25159",
+  "type": "neg-w-call",
+  "type_label": "Verhandlungsverfahren mit Teilnahmewettbewerb"
+ },
+ "contract": {
+  "title": "Ausschreibung 2025/14 – TLF-Kleinlöschfahrzeug, Los 3, Markt Varnholz",
+  "main_cpv": {
+   "code": "34144210",
+   "label": "Feuerwehrfahrzeuge"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2026-01-25",
+  "tenders_received": 4,
+  "winner": {
+   "org_id": "ORG-C_OPS-F-T1081",
+   "name": "Ebeling Handel und Service GmbH",
+   "city": "Varnholz",
+   "sme": true
+  },
+  "contract_value": {
+   "amount": 256000,
+   "currency": "EUR"
+  }
+ }
+}

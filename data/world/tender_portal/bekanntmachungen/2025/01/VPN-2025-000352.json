@@ -1,0 +1,107 @@
+{
+ "notice_id": "VPN-2025-000352",
+ "notice_uuid": "459d39a0-46a2-4ca0-ec57-4835827d0001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "UVgO"
+ },
+ "publication_date": "2025-01-21",
+ "dispatch_date": "2025-01-18",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-050",
+  "name": "Stadt Oldenmühlen",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Marktplatz 1a",
+   "postal_code": "88129",
+   "city": "Oldenmühlen",
+   "nuts": "DE14",
+   "country": "DEU"
+  },
+  "contact_point": "Bauamt, Sachgebiet Tiefbau",
+  "contact_name": "Laura Junken",
+  "email": "laura.junken@oldenmuehlen.example",
+  "phone": "+49 6446 136919",
+  "url": "https://www.oldenmuehlen.example"
+ },
+ "procedure": {
+  "id": "459d39a0-46a2-4ca0-ec57-4835827d6994",
+  "internal_id": "66.3-2025-0048",
+  "type": "oeff",
+  "type_label": "Öffentliche Ausschreibung",
+  "regime": "UVgO",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Ausschreibung 2025-091 – Neubau-Büromöbel für das Bürgerbüro Oldenmühlen",
+  "description": "Lieferung von 60 modularen Arbeitsplätzen, inkl. höhenverstellbarer Tische, Lieferung bis 15.04.2025.",
+  "nature": "supplies",
+  "main_cpv": {
+   "code": "39160000",
+   "label": "Schulmöbel"
+  },
+  "additional_cpv": [],
+  "estimated_value": null,
+  "place_of_performance": {
+   "town": "Oldenmühlen",
+   "postal_code": "88129",
+   "nuts": "DE14",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": null,
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 100
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Oldenmühlen",
+    "postal_code": "88129",
+    "nuts": "DE14",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false
+  }
+ ],
+ "deadlines": {
+  "receipt_tenders": "2025-02-10T12:30",
+  "questions": "2025-01-31",
+  "tender_validity_days": 30
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/459d39a0-46a2-4ca0-ec57-4835827d6994",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2025-000352",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

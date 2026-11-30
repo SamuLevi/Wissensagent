@@ -1,0 +1,113 @@
+{
+ "notice_id": "VPN-2023-001278",
+ "notice_uuid": "75bd7bbb-b297-4b6c-ed64-d2a52c2b0001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "UVgO"
+ },
+ "publication_date": "2023-04-18",
+ "dispatch_date": "2023-04-16",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-050",
+  "name": "Stadt Oldenmühlen",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Marktplatz 1a",
+   "postal_code": "88129",
+   "city": "Oldenmühlen",
+   "nuts": "DE14",
+   "country": "DEU"
+  },
+  "contact_point": "Bauamt, Sachgebiet Tiefbau",
+  "contact_name": "Laura Junken",
+  "email": "laura.junken@oldenmuehlen.example",
+  "phone": "+49 6446 136919",
+  "url": "https://www.oldenmuehlen.example"
+ },
+ "procedure": {
+  "id": "75bd7bbb-b297-4b6c-ed64-d2a52c2b74ce",
+  "internal_id": "66.2-2023-0180",
+  "type": "oeff",
+  "type_label": "Öffentliche Ausschreibung",
+  "regime": "UVgO",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Los 3 – Finanzsoftware – Vergabe Nr. 2023/015 – Berliner Allee – Oldenmühlen",
+  "description": "Einführung einer cloud-basierten Finanzbuchhaltungssoftware mit Schnittstellen zu bestehenden ERP-Systemen. Laufzeitvertrag: 24 Monate, inkl. Wartung.",
+  "nature": "services",
+  "main_cpv": {
+   "code": "48000000",
+   "label": "Softwarepaket und Informationssysteme"
+  },
+  "additional_cpv": [],
+  "estimated_value": {
+   "amount": 169000,
+   "currency": "EUR"
+  },
+  "place_of_performance": {
+   "town": "Oldenmühlen",
+   "postal_code": "88129",
+   "nuts": "DE14",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": {
+    "amount": 169000,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 100
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Oldenmühlen",
+    "postal_code": "88129",
+    "nuts": "DE14",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false
+  }
+ ],
+ "deadlines": {
+  "receipt_tenders": "2023-05-09T12:00",
+  "questions": "2023-05-02",
+  "tender_validity_days": 60
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/75bd7bbb-b297-4b6c-ed64-d2a52c2b74ce",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2023-001278",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

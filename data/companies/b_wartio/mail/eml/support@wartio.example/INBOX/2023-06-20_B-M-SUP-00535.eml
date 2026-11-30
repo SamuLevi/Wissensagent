@@ -1,0 +1,47 @@
+Message-ID: <bd24e0018f3bbd2b.b-m-sup-00535@adolph-maschinenbau.example>
+Date: Tue, 20 Jun 2023 10:04:36 +0200
+From: Vincenzo Ruppert <vincenzo.ruppert@adolph-maschinenbau.example>
+To: Wartio Support <support@wartio.example>
+Subject: Dispatch Board shows technicians of another site
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Sehr geehrtes Wartio-Support-Team,
+
+wir haben ein kritisches Anzeigeproblem in unserer Wartio-Instanz (https://ad=
+olph-mb.app.wartio.example, Version: Wartio 3.2.2).
+
+Betroffene Personen/Assets: 3 Techniker (s. Anhang).
+
+Schritte zur Reproduktion:
+1. Als Administrator im Portal anmelden.
+2. Auf das Dispatch-Board (Einsatz=C3=BCbersicht) wechseln.
+3. Filter "Standort" auf "Werk Leipzig" setzen.
+4. Die angezeigte Techniker-Liste pr=C3=BCfen.
+
+Erwartetes Ergebnis:
+- Nur Techniker des Standorts Leipzig (z. B. S. M=C3=BCller, T. Schmidt, K. W=
+eber) werden angezeigt.
+
+Tats=C3=A4chliches Ergebnis:
+- Die Liste enth=C3=A4lt zus=C3=A4tzlich f=C3=BCnf Techniker des Standorts Dr=
+esden, die nicht zu unserem Mandanten geh=C3=B6ren.
+
+Wir vermuten, dass ein Datenbank-Join oder ein Caching-Problem den falschen S=
+tandort-Mapping verursacht. Bitte pr=C3=BCfen Sie die Zuordnung von Benutzer-=
+IDs zu Standort-IDs in der Tabelle `technician_assignments`.
+
+Ein Screenshot des Dispatch-Boards mit den fehlerhaften Eintr=C3=A4gen ist di=
+esem Ticket beigef=C3=BCgt.
+
+Wir bitten um zeitnahe Analyse und R=C3=BCckmeldung, da die falsche Anzeige z=
+u Fehlzuweisungen im Feldservice f=C3=BChrt.
+
+Mit freundlichen Gr=C3=BC=C3=9Fen,
+Vincenzo Ruppert
+Leitung Kundendienst
+Adolph Maschinenbau AG
+phone +49 8708 986785
+
+(Anhang: Screenshot - siehe Mail)

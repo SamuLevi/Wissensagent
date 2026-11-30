@@ -1,0 +1,123 @@
+{
+ "notice_id": "VPN-2023-003836",
+ "notice_uuid": "1d0f6b8d-d71c-4422-aec2-d2c9481a0001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "16",
+ "legal_basis": {
+  "code": "32014L0024",
+  "national": "VgV"
+ },
+ "publication_date": "2023-10-06",
+ "dispatch_date": "2023-10-05",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-053",
+  "name": "Stadt Zellwede",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Siemensring 109",
+   "postal_code": "01844",
+   "city": "Zellwede",
+   "nuts": "DED2",
+   "country": "DEU"
+  },
+  "contact_point": "Zentrale Vergabestelle",
+  "contact_name": "Hans-Helmut Gute",
+  "email": "h.gute@zellwede.example",
+  "phone": "+49 5888 223139",
+  "url": "https://www.zellwede.example"
+ },
+ "procedure": {
+  "id": "1d0f6b8d-d71c-4422-aec2-d2c9481a3df0",
+  "internal_id": "Az. 60-100/2023",
+  "type": "open",
+  "type_label": "Offenes Verfahren",
+  "regime": "VgV",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Vg.-Nr. 2023/19 – Los 6: Waldweg Zellwede – LED-Beleuchtung",
+  "description": "Installation von 30 energiesparenden LED-Leuchten entlang des Waldwegs, Ausführung Q2 2023.",
+  "nature": "supplies",
+  "main_cpv": {
+   "code": "34928500",
+   "label": "Straßenbeleuchtungsausrüstung"
+  },
+  "additional_cpv": [
+   {
+    "code": "45316110",
+    "label": "Installation von Straßenbeleuchtung"
+   }
+  ],
+  "estimated_value": {
+   "amount": 827000,
+   "currency": "EUR"
+  },
+  "place_of_performance": {
+   "town": "Zellwede",
+   "postal_code": "01844",
+   "nuts": "DED2",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": {
+    "amount": 827000,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 50
+    },
+    {
+     "type": "quality",
+     "name": "Lieferzeit und Service",
+     "weight": 50
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Zellwede",
+    "postal_code": "01844",
+    "nuts": "DED2",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false
+  }
+ ],
+ "deadlines": {
+  "receipt_tenders": "2023-11-13T10:00",
+  "questions": "2023-11-03",
+  "tender_validity_days": 90
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/1d0f6b8d-d71c-4422-aec2-d2c9481a3df0",
+  "languages": [
+   "DEU"
+  ],
+  "form": "elektronisch über die Vergabeplattform"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2023-003836",
+  "restricted": false
+ },
+ "review": {
+  "body": "Vergabekammer des Freistaates Sachsen, Leipzig"
+ }
+}

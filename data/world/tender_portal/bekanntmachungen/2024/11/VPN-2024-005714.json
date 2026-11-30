@@ -1,0 +1,117 @@
+{
+ "notice_id": "VPN-2024-005714",
+ "notice_uuid": "a77f0861-ff57-4164-a954-7521fcaa0001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "16",
+ "legal_basis": {
+  "code": "32014L0024",
+  "national": "VgV"
+ },
+ "publication_date": "2024-11-19",
+ "dispatch_date": "2024-11-17",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-V-035",
+  "name": "Trink- und Abwasserverband Ilmholz",
+  "legal_type": "pub-undert",
+  "activity": "env",
+  "address": {
+   "street": "An der Pumpstation 85a",
+   "postal_code": "06268",
+   "city": "Ilmholz",
+   "nuts": "DEE0",
+   "country": "DEU"
+  },
+  "contact_point": "Betriebsleiter/in",
+  "contact_name": "Ljubica Fliegner",
+  "email": "l.fliegner@trink--und-abwasserverband-ilmholz.example",
+  "phone": "+49 6424 366210",
+  "url": "https://www.trink--und-abwasserverband-ilmholz.example"
+ },
+ "procedure": {
+  "id": "a77f0861-ff57-4164-a954-7521fcaa7641",
+  "internal_id": "WV-2024-209",
+  "type": "open",
+  "type_label": "Offenes Verfahren",
+  "regime": "VgV",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "TV-Inspektion 2024/007 – Krankenhausanlage Ilmholz – Los C",
+  "description": "TV-Inspektion der Kanalisationsanlagen des Krankenhauses, 200 m Leitung, Auswertung bis 05.05.2024.",
+  "nature": "services",
+  "main_cpv": {
+   "code": "90491000",
+   "label": "Inspektion von Abwasserkanälen"
+  },
+  "additional_cpv": [
+   {
+    "code": "90470000",
+    "label": "Reinigung von Abwasserkanälen"
+   }
+  ],
+  "estimated_value": null,
+  "place_of_performance": {
+   "town": "Ilmholz",
+   "postal_code": "06268",
+   "nuts": "DEE0",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": null,
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 80
+    },
+    {
+     "type": "quality",
+     "name": "Qualität des Konzepts",
+     "weight": 20
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Ilmholz",
+    "postal_code": "06268",
+    "nuts": "DEE0",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false
+  }
+ ],
+ "deadlines": {
+  "receipt_tenders": "2025-01-06T14:00",
+  "questions": "2024-12-27",
+  "tender_validity_days": 45
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/a77f0861-ff57-4164-a954-7521fcaa7641",
+  "languages": [
+   "DEU"
+  ],
+  "form": "elektronisch über die Vergabeplattform"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2024-005714",
+  "restricted": false
+ },
+ "review": {
+  "body": "Vergabekammer des Landes Sachsen-Anhalt, Halle (Saale)"
+ }
+}

@@ -1,0 +1,113 @@
+{
+ "notice_id": "VPN-2023-002509",
+ "notice_uuid": "31f48519-5d28-474a-c0a7-24302e200001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "VOB/A"
+ },
+ "publication_date": "2023-07-06",
+ "dispatch_date": "2023-07-05",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-137",
+  "name": "Stadt Wilhof",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Hafenstraße 74",
+   "postal_code": "03096",
+   "city": "Wilhof",
+   "nuts": "DE40",
+   "country": "DEU"
+  },
+  "contact_point": "Zentrale Vergabestelle",
+  "contact_name": "Mechthild Mans",
+  "email": "mechthild.mans@wilhof.example",
+  "phone": "+49 5137 342885",
+  "url": "https://www.wilhof.example"
+ },
+ "procedure": {
+  "id": "31f48519-5d28-474a-c0a7-24302e20fe4c",
+  "internal_id": "V 213/2023",
+  "type": "oeff",
+  "type_label": "Öffentliche Ausschreibung",
+  "regime": "VOB/A",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Dachsanierung Grundschule Wilhof – Abschlussarbeiten, VN 2023/167, Los I",
+  "description": "Installation von Dachbegrünung und Abschlusselementen, 1 500 m², Ausführungszeit 6 Wochen.",
+  "nature": "works",
+  "main_cpv": {
+   "code": "45210000",
+   "label": "Bauleistungen im Hochbau"
+  },
+  "additional_cpv": [],
+  "estimated_value": {
+   "amount": 1300000,
+   "currency": "EUR"
+  },
+  "place_of_performance": {
+   "town": "Wilhof",
+   "postal_code": "03096",
+   "nuts": "DE40",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": {
+    "amount": 1300000,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 100
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Wilhof",
+    "postal_code": "03096",
+    "nuts": "DE40",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false
+  }
+ ],
+ "deadlines": {
+  "receipt_tenders": "2023-08-01T12:30",
+  "questions": "2023-07-21",
+  "tender_validity_days": 90
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/31f48519-5d28-474a-c0a7-24302e20fe4c",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2023-002509",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

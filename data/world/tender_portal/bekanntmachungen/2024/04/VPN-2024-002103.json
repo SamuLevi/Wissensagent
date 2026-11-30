@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2024-002103",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "E4",
+ "publication_date": "2024-04-29",
+ "language": "DEU",
+ "related_notice": "VPN-2024-000415",
+ "buyer": {
+  "org_id": "ORG-M-093",
+  "name": "Gemeinde Falkstadt",
+  "email": "i.bloch@falkstadt.example"
+ },
+ "procedure": {
+  "id": "04c7f2f6-b6d2-49e1-ae29-0fe7851ec461",
+  "internal_id": "ZV24045",
+  "type": "verh-tw",
+  "type_label": "Verhandlungsvergabe mit Teilnahmewettbewerb"
+ },
+ "contract": {
+  "title": "Dienstleistung Kommunale Wärmeplanung Gemeinde Falkstadt",
+  "main_cpv": {
+   "code": "71314000",
+   "label": "Energie und zugehörige Leistungen"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2024-04-15",
+  "tenders_received": 7,
+  "winner": {
+   "org_id": "ORG-CC-08",
+   "name": "Wärmewende Kommunal GmbH",
+   "city": "Dallfeld",
+   "sme": false
+  },
+  "contract_value": {
+   "amount": 29300,
+   "currency": "EUR"
+  }
+ }
+}

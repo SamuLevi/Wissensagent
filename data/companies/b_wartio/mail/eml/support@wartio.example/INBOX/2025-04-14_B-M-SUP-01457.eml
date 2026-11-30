@@ -1,0 +1,42 @@
+Message-ID: <a254b269489a0cca.b-m-sup-01457@ring-maschinenbau.example>
+Date: Mon, 14 Apr 2025 15:45:01 +0200
+From: Gerhard Mielcarek <gerhard.mielcarek@ring-maschinenbau.example>
+To: Wartio Support <support@wartio.example>
+Subject: Maintenance plan did not create work order
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+support@wartio.example
+
+Problem: Der Wartungsplan hat diesen Monat keinen Auftrag erzeugt.
+URL: https://ring-mb.app.wartio.example
+Version: Wartio 4.6.3
+Betroffene Einheiten: 2
+
+Schritte zum Reproduzieren:
+1. =C3=96ffnen Sie den Wartungsplan im Dashboard.
+2. Klick auf "Plan ausf=C3=BChren" f=C3=BCr den aktuellen Monat.
+3. Erwartet: Automatischer Auftrag wird erstellt und erscheint in der Auftrag=
+sliste.
+4. Tats=C3=A4chlich: Kein neuer Auftrag, Liste bleibt unver=C3=A4ndert.
+
+Erwartet: Der Auftrag sollte automatisch generiert werden.
+Tats=C3=A4chlich: Keine Erstellung, kein Eintrag.
+
+Logauszug:
+```
+2025-04-14 16:12:03 INFO  Scheduler - Plan execution started for tenant ring-=
+mb
+2025-04-14 16:12:04 WARN  WorkOrderService - No assets found for schedule ID =
+42
+2025-04-14 16:12:04 ERROR WorkOrderCreator - Failed to create work order: Nul=
+lReferenceException
+2025-04-14 16:12:05 INFO  Scheduler - Plan execution finished
+```
+
+Bitte pr=C3=BCfen.
+
+Gerhard Mielcarek, Disponent Kundendienst, Ring Maschinenbau GmbH, phone +49 =
+4555 327312
+Gesendet von meinem iPhone

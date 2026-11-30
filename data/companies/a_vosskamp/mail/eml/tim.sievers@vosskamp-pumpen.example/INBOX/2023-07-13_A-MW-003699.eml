@@ -1,0 +1,28 @@
+Message-ID: <3a0843d5a6ad77f9.a-mw-003699@vosskamp-pumpen.example>
+Date: Thu, 13 Jul 2023 13:23:00 +0200
+From: Jose Aumann <jose.aumann@vosskamp-pumpen.example>
+To: Tim Sievers <tim.sievers@vosskamp-pumpen.example>
+Subject: Einrichtung der internen Meldestelle nach Hinweisgeberschutzgesetz
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hi Tim,
+
+wie besprochen, haben wir ab sofort eine interne Meldestelle f=C3=BCr Hinweis=
+geber eingerichtet. Die Ombudsstelle wird von den Anw=C3=A4lten Eberhardt bet=
+reut.
+
+```bash
+# Beispiel: Meldung per Ticket
+curl -X POST  \
+    -H "Content-Type: application/json" \
+    -d '{"name":"<anonymous>","beschreibung":"..."}'
+```
+
+Bitte pr=C3=BCfe die Anbindung an unser Elektronik-Monitoring und gib R=C3=BC=
+ckmeldung, falls Anpassungen n=C3=B6tig sind.
+
+Viele Gr=C3=BC=C3=9Fe,
+Jose Aumann
+Pr=C3=BCffeldtechniker

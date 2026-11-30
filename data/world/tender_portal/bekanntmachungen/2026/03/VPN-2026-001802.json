@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2026-001802",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "30",
+ "publication_date": "2026-03-16",
+ "language": "DEU",
+ "related_notice": "VPN-2025-006627",
+ "buyer": {
+  "org_id": "ORG-U-109",
+  "name": "Gemeindewerke Kettkamp AöR",
+  "email": "irmtraud.soeding@gemeindewerke-kettkamp-aoer.example"
+ },
+ "procedure": {
+  "id": "ffe6f30e-f214-43b2-cb14-30af7d1f764d",
+  "internal_id": "WV-2025-117",
+  "type": "neg-w-call",
+  "type_label": "Verhandlungsverfahren mit Teilnahmewettbewerb"
+ },
+ "contract": {
+  "title": "Neubau Filteranlage und Reinwasserbehälter Wasserwerk Lindenweg",
+  "main_cpv": {
+   "code": "71322000",
+   "label": "Planung von Ingenieurbauwerken (Tiefbau)"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2026-02-20",
+  "tenders_received": 8,
+  "winner": {
+   "org_id": "ORG-C_OPS-IB-T053",
+   "name": "Ingenieurbüro Wessels & Wessels",
+   "city": "Kettkamp",
+   "sme": true
+  },
+  "contract_value": {
+   "amount": 758000,
+   "currency": "EUR"
+  }
+ }
+}

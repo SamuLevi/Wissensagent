@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2023-001348",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "E4",
+ "publication_date": "2023-04-21",
+ "language": "DEU",
+ "related_notice": "VPN-2023-000082",
+ "buyer": {
+  "org_id": "ORG-M-048",
+  "name": "Stadt Elsstedt",
+  "email": "r.koch-ii@elsstedt.example"
+ },
+ "procedure": {
+  "id": "1b08fada-a586-42bc-a6a3-df6e09f9e4f0",
+  "internal_id": "VgSt-2023-231",
+  "type": "oeff",
+  "type_label": "Öffentliche Ausschreibung"
+ },
+ "contract": {
+  "title": "Regenrückhaltebecken Elsstedt (Objektplanung)",
+  "main_cpv": {
+   "code": "71322000",
+   "label": "Planung von Ingenieurbauwerken (Tiefbau)"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2023-04-10",
+  "tenders_received": 3,
+  "winner": {
+   "org_id": "ORG-C",
+   "name": "Lütkemeier + Brandes Ingenieurgesellschaft mbH",
+   "city": "Hannover",
+   "sme": true
+  },
+  "contract_value": {
+   "amount": 129900.0,
+   "currency": "EUR"
+  }
+ }
+}

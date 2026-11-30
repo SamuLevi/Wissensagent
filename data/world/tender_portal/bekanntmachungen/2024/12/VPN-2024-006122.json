@@ -1,0 +1,118 @@
+{
+ "notice_id": "VPN-2024-006122",
+ "notice_uuid": "cef0c467-3317-451f-d8ad-077af0550001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "VOB/A"
+ },
+ "publication_date": "2024-12-10",
+ "dispatch_date": "2024-12-08",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-V-055",
+  "name": "Abwasserzweckverband Gunthausen",
+  "legal_type": "pub-undert",
+  "activity": "env",
+  "address": {
+   "street": "Schulstraße 2a",
+   "postal_code": "65174",
+   "city": "Gunthausen",
+   "nuts": "DE71",
+   "country": "DEU"
+  },
+  "contact_point": "Betriebsleiter/in",
+  "contact_name": "Lieschen Knappe",
+  "email": "lieschen.knappe@abwasserzweckverband-gunthausen.example",
+  "phone": "+49 2714 374640",
+  "url": "https://www.abwasserzweckverband-gunthausen.example"
+ },
+ "procedure": {
+  "id": "cef0c467-3317-451f-d8ad-077af055688d",
+  "internal_id": "66.3-2024-0116",
+  "type": "oeff",
+  "type_label": "Öffentliche Ausschreibung",
+  "regime": "VOB/A",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Bauausführung Pumpwerk, Vergabe 2024-89, Gunthausen",
+  "description": "Installation von Pumpen, Antrieben und zugehörigen Steuerungen. 3 Pumpen, Ausführungszeitraum 5 Monate, Beginn Mai 2024.",
+  "nature": "works",
+  "main_cpv": {
+   "code": "45252100",
+   "label": "Bau von Abwasserbehandlungsanlagen"
+  },
+  "additional_cpv": [
+   {
+    "code": "45317000",
+    "label": "Sonstige elektrische Installationsarbeiten"
+   }
+  ],
+  "estimated_value": {
+   "amount": 576000,
+   "currency": "EUR"
+  },
+  "place_of_performance": {
+   "town": "Gunthausen",
+   "postal_code": "65174",
+   "nuts": "DE71",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": {
+    "amount": 576000,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 100
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Gunthausen",
+    "postal_code": "65174",
+    "nuts": "DE71",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false
+  }
+ ],
+ "deadlines": {
+  "receipt_tenders": "2025-01-07T11:00",
+  "questions": "2024-12-31",
+  "tender_validity_days": 30
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/cef0c467-3317-451f-d8ad-077af055688d",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2024-006122",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

@@ -1,0 +1,34 @@
+Message-ID: <a7212148b840288b.c-kb-m-002539@lb-ingenieure.example>
+Date: Thu, 05 Jun 2025 10:29:00 +0200
+From: Christian Nohlmans <c.nohlmans@lb-ingenieure.example>
+To: Theo Wernecke <t.wernecke@lb-ingenieure.example>
+Subject: Projektbesprechung Abteilung
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hallo Theo,
+
+ich habe das aktuelle Issue-Board f=C3=BCr das Projekt **Abteilung** aktualis=
+iert. Unten siehst du den aktuellen Status der Tasks im Markdown-Format:
+
+```markdown
+- [x] Anforderungsspezifikation pr=C3=BCfen
+- [ ] Datenbank-Schema entwerfen (Owner: Christian)
+- [ ] API-Schnittstelle definieren
+- [ ] Testumgebung aufsetzen
+```
+
+Im Logfile vom Build-Server (12.06.2025 08:14) gab es einen Fehler beim Deplo=
+y-Step:
+
+```
+ERROR: Deployment failed at step 'upload_artifacts'
+Detail: Permission denied for user 'ci_user'
+```
+
+K=C3=B6nntest du bitte pr=C3=BCfen, ob die Zugriffsrechte korrekt gesetzt sin=
+d? Falls du weitere Infos brauchst, sag Bescheid.
+
+Viele Gr=C3=BC=C3=9Fe
+Christian

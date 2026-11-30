@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2023-002208",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "29",
+ "publication_date": "2023-06-19",
+ "language": "DEU",
+ "related_notice": "VPN-2023-000867",
+ "buyer": {
+  "org_id": "ORG-U-111",
+  "name": "Stadtwerke Tiefeld GmbH",
+  "email": "a.seidel@stadtwerke-tiefeld.example"
+ },
+ "procedure": {
+  "id": "aa7b9d08-928d-4664-e34d-ffddaf4587e9",
+  "internal_id": "2023/212-V",
+  "type": "neg-w-call",
+  "type_label": "Verhandlungsverfahren mit Teilnahmewettbewerb"
+ },
+ "contract": {
+  "title": "Vg-2024-08 – Bauabsteckung – Wohnungsbau Tiefeld – Los 1",
+  "main_cpv": {
+   "code": "71355000",
+   "label": "Vermessungsarbeiten"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2023-06-07",
+  "tenders_received": 10,
+  "winner": {
+   "org_id": "ORG-C_OPS-F-T080",
+   "name": "Kuhlmann Vermessung GmbH",
+   "city": "Tiefeld",
+   "sme": true
+  },
+  "contract_value": {
+   "amount": 178000,
+   "currency": "EUR"
+  }
+ }
+}

@@ -1,0 +1,28 @@
+Message-ID: <d8fbabec7ff21f78.c-kb-m-002932@lb-ingenieure.example>
+Date: Tue, 26 Aug 2025 11:41:00 +0200
+From: Oliver Winter <o.winter@lb-ingenieure.example>
+To: Friedrich-Wilhelm Adolph <f.adolph@lb-ingenieure.example>
+Subject: AW: Server in Bielefeld reagiert langsam, =?utf-8?q?VPN=E2=80=91Ver?=
+ =?utf-8?q?bindung_pr=C3=BCfen?=
+In-Reply-To: <3067f69b099b9c6a.c-kb-m-002931@lb-ingenieure.example>
+References: <08db0cedcd173ba0.c-kb-m-002930@lb-ingenieure.example>
+ <3067f69b099b9c6a.c-kb-m-002931@lb-ingenieure.example>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hallo Friedrich-Wilhelm,
+
+nach dem geplanten Neustart des VPN-Tunnels (27.08.2025, 09:15 Uhr) haben sic=
+h die Kennzahlen wie folgt entwickelt:
+- Durchsatz: 48 Mbit/s (=C2=B1 3 Mbit/s)
+- Latenz: 78 ms (Durchschnitt, 10-Ping-Messung)
+- CPU-Auslastung: 67 % (nach 15 Minuten stabil)
+
+Die Werte liegen nun innerhalb der SLA-Grenzen. Ich empfehle, das Monitoring =
+f=C3=BCr die n=C3=A4chsten 48 Stunden beizubehalten und bei Abweichungen sofo=
+rt ein Incident-Ticket zu =C3=B6ffnen. Sollte die CPU-Last erneut =C3=BCber 8=
+0 % steigen, pr=C3=BCfen wir die M=C3=B6glichkeit einer zus=C3=A4tzlichen Anw=
+endung auf den zweiten Cluster-Node.
+
+Beste Gr=C3=BC=C3=9Fe

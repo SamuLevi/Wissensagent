@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2023-004927",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "29",
+ "publication_date": "2023-12-15",
+ "language": "DEU",
+ "related_notice": "VPN-2023-003775",
+ "buyer": {
+  "org_id": "ORG-M-063",
+  "name": "Stadt Rahlbach",
+  "email": "hans-ulrich.schottin@rahlbach.example"
+ },
+ "procedure": {
+  "id": "9947e101-81f3-42ed-e0e4-a8e5136685ea",
+  "internal_id": "2023/177-V",
+  "type": "neg-w-call",
+  "type_label": "Verhandlungsverfahren mit Teilnahmewettbewerb"
+ },
+ "contract": {
+  "title": "Ausschreibung 2023-022 – Sanierung Grundschule Ost, Lindenweg, Rahlbach",
+  "main_cpv": {
+   "code": "71221000",
+   "label": "Dienstleistungen von Architekturbüros für Gebäude"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2023-11-23",
+  "tenders_received": 5,
+  "winner": {
+   "org_id": "ORG-C_OPS-F-T283",
+   "name": "Hilmer Architekten e.K.",
+   "city": "Rahlbach",
+   "sme": true
+  },
+  "contract_value": {
+   "amount": 1270000,
+   "currency": "EUR"
+  }
+ }
+}

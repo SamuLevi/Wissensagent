@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2023-003801",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "29",
+ "publication_date": "2023-10-05",
+ "language": "DEU",
+ "related_notice": "VPN-2023-001758",
+ "buyer": {
+  "org_id": "ORG-V-128",
+  "name": "Trink- und Abwasserverband Korshof",
+  "email": "joerg-peter.geisler@trink--und-abwasserverband-korshof.example"
+ },
+ "procedure": {
+  "id": "b1f6361f-adca-4be9-9460-fd150cfa5088",
+  "internal_id": "WV-2023-230",
+  "type": "open",
+  "type_label": "Offenes Verfahren"
+ },
+ "contract": {
+  "title": "Ingenieurleistungen Aufbereitung Enthärtung Korshof",
+  "main_cpv": {
+   "code": "71322000",
+   "label": "Planung von Ingenieurbauwerken (Tiefbau)"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2023-09-13",
+  "tenders_received": 4,
+  "winner": {
+   "org_id": "ORG-C",
+   "name": "Lütkemeier + Brandes Ingenieurgesellschaft mbH",
+   "city": "Hannover",
+   "sme": true
+  },
+  "contract_value": {
+   "amount": 356000.0,
+   "currency": "EUR"
+  }
+ }
+}

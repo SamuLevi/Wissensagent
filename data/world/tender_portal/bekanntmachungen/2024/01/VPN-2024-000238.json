@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2024-000238",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "29",
+ "publication_date": "2024-01-12",
+ "language": "DEU",
+ "related_notice": "VPN-2023-003907",
+ "buyer": {
+  "org_id": "ORG-M-118",
+  "name": "Stadt Kronstadt",
+  "email": "carlos.ortmann@kronstadt.example"
+ },
+ "procedure": {
+  "id": "d5eb8636-be77-4066-fd81-f1b52371e06c",
+  "internal_id": "V 175/2023",
+  "type": "neg-w-call",
+  "type_label": "Verhandlungsverfahren mit Teilnahmewettbewerb"
+ },
+ "contract": {
+  "title": "HOAI-Leistung 530 – Verkehrsgutachten für Neubaugebiet Kronstadt",
+  "main_cpv": {
+   "code": "71311200",
+   "label": "Beratung im Verkehrswesen"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2023-12-27",
+  "tenders_received": 10,
+  "winner": {
+   "org_id": "ORG-C_OPS-F-T294",
+   "name": "Hilmer Verkehrsplanung GmbH & Co. KG",
+   "city": "Kronstadt",
+   "sme": true
+  },
+  "contract_value": {
+   "amount": 255000,
+   "currency": "EUR"
+  }
+ }
+}

@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2026-003245",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "29",
+ "publication_date": "2026-05-11",
+ "language": "DEU",
+ "related_notice": "VPN-2026-001111",
+ "buyer": {
+  "org_id": "ORG-M-080",
+  "name": "Stadt Hollfurt",
+  "email": "rathaus@hollfurt.example"
+ },
+ "procedure": {
+  "id": "49f6b2d3-f910-4296-8916-ac3c5746134f",
+  "internal_id": "Az. 60-215/2026",
+  "type": "neg-w-call",
+  "type_label": "Verhandlungsverfahren mit Teilnahmewettbewerb"
+ },
+ "contract": {
+  "title": "Ausschreibung 2026-04 – Rathaus-Erweiterung, Los III, Lindenallee, Hollfurt",
+  "main_cpv": {
+   "code": "71221000",
+   "label": "Dienstleistungen von Architekturbüros für Gebäude"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2026-04-21",
+  "tenders_received": 1,
+  "winner": {
+   "org_id": "ORG-C_OPS-F-T1221",
+   "name": "Wessels Architekten KG",
+   "city": "Hollfurt",
+   "sme": true
+  },
+  "contract_value": {
+   "amount": 1250000,
+   "currency": "EUR"
+  }
+ }
+}

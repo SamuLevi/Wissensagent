@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2026-004270",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "E4",
+ "publication_date": "2026-06-15",
+ "language": "DEU",
+ "related_notice": "VPN-2026-001672",
+ "buyer": {
+  "org_id": "ORG-M-013",
+  "name": "Gemeinde Schwarzkamp",
+  "email": "henny.wulf@schwarzkamp.example"
+ },
+ "procedure": {
+  "id": "668eb5fb-f74d-4e16-dbfb-0acfd03d5a30",
+  "internal_id": "2026/097-V",
+  "type": "verh-tw",
+  "type_label": "Verhandlungsvergabe mit Teilnahmewettbewerb"
+ },
+ "contract": {
+  "title": "Gewässerrenaturierung Schwarzkamp – Los F – Ausschreibung 2026-015",
+  "main_cpv": {
+   "code": "71311000",
+   "label": "Beratung im Bereich Tiefbau"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2026-06-06",
+  "tenders_received": 4,
+  "winner": {
+   "org_id": "ORG-C_OPS-IB-T062",
+   "name": "Ingenieurbüro Kröger & Pieper",
+   "city": "Schwarzkamp",
+   "sme": true
+  },
+  "contract_value": {
+   "amount": 75000,
+   "currency": "EUR"
+  }
+ }
+}

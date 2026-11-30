@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2023-004849",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "29",
+ "publication_date": "2023-12-11",
+ "language": "DEU",
+ "related_notice": "VPN-2023-002584",
+ "buyer": {
+  "org_id": "ORG-M-141",
+  "name": "Gemeinde Tierode",
+  "email": "selim.gutknecht@tierode.example"
+ },
+ "procedure": {
+  "id": "55e93238-3e2f-4071-fbf0-d4c0e6927f23",
+  "internal_id": "Az. 60-251/2023",
+  "type": "neg-w-call",
+  "type_label": "Verhandlungsverfahren mit Teilnahmewettbewerb"
+ },
+ "contract": {
+  "title": "Klärschlamm-Entsorgung, Los 6 – Vergabe 2024-07, Industriestraße Tierode",
+  "main_cpv": {
+   "code": "90513000",
+   "label": "Behandlung und Beseitigung von ungefährlichen Abfällen"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2023-11-21",
+  "tenders_received": 6,
+  "winner": {
+   "org_id": "ORG-C_OPS-F-T210",
+   "name": "Wittkopp Entsorgung GmbH",
+   "city": "Tierode",
+   "sme": true
+  },
+  "contract_value": {
+   "amount": 399000,
+   "currency": "EUR"
+  }
+ }
+}

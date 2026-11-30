@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2026-002684",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "E4",
+ "publication_date": "2026-04-20",
+ "language": "DEU",
+ "related_notice": "VPN-2026-000687",
+ "buyer": {
+  "org_id": "ORG-M-004",
+  "name": "Gemeinde Trebstedt",
+  "email": "k.froehlich@trebstedt.example"
+ },
+ "procedure": {
+  "id": "afc571c9-525b-476e-ac76-68fffe5672f6",
+  "internal_id": "66.3-2026-0072",
+  "type": "verh-tw",
+  "type_label": "Verhandlungsvergabe mit Teilnahmewettbewerb"
+ },
+ "contract": {
+  "title": "Erstellung eines kommunalen Wärmeplans nach WPG – Trebstedt",
+  "main_cpv": {
+   "code": "71314000",
+   "label": "Energie und zugehörige Leistungen"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2026-03-29",
+  "tenders_received": 6,
+  "winner": {
+   "org_id": "ORG-CC-02",
+   "name": "Aquaplan Nord Ingenieure GmbH",
+   "city": "Dernlage",
+   "sme": true
+  },
+  "contract_value": {
+   "amount": 67000,
+   "currency": "EUR"
+  }
+ }
+}

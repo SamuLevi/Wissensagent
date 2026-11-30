@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2026-000365",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "E4",
+ "publication_date": "2026-01-19",
+ "language": "DEU",
+ "related_notice": "VPN-2025-004891",
+ "buyer": {
+  "org_id": "ORG-M-005",
+  "name": "Stadt Elsingen",
+  "email": "b.patberg@elsingen.example"
+ },
+ "procedure": {
+  "id": "817c6457-b0ab-4568-efcd-41e002a6c0a5",
+  "internal_id": "VgSt-2025-056",
+  "type": "beschr-tw",
+  "type_label": "Beschränkte Ausschreibung mit Teilnahmewettbewerb"
+ },
+ "contract": {
+  "title": "Los 4 – Sanierung Schachtanlage Elsingen – Vergabe 2025",
+  "main_cpv": {
+   "code": "45232410",
+   "label": "Kanalisationsarbeiten"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2025-12-27",
+  "tenders_received": 12,
+  "winner": {
+   "org_id": "ORG-C_OPS-F-T1044",
+   "name": "Thies Tiefbau GmbH & Co. KG",
+   "city": "Elsingen",
+   "sme": true
+  },
+  "contract_value": {
+   "amount": 4790000,
+   "currency": "EUR"
+  }
+ }
+}

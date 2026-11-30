@@ -1,0 +1,43 @@
+Message-ID: <16c2415796a24e00.c-kb-m-000051@lb-ingenieure.example>
+Date: Wed, 12 Jul 2023 14:29:00 +0200
+From: Hanns Boucsein <h.boucsein@lb-ingenieure.example>
+To: Polina =?utf-8?q?H=C3=A4ring?= <p.haering@girschner-tiefbau.example>
+Subject: =?utf-8?q?Pr=C3=BCfung_Abschlagsrechnung_=E2=80=93?= Projekt
+ LB-21-009
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hallo Polina,
+
+ich habe die aktuelle Abschlagsrechnung (Nr. 2023-04) im System gepr=C3=BCft =
+und ein paar Unstimmigkeiten entdeckt. Bitte pr=C3=BCfe die angeh=C3=A4ngten =
+Log-Files und das Markdown-Snippet, das ich aus dem ERP-Export extrahiert hab=
+e:
+
+```json
+{
+  "Rechnung": "2023-04",
+  "Betrag": 58700.00,
+  "Leistung": "Rohre verlegt, Abschnitt A",
+  "Status": "Offen"
+}
+```
+
+Im Log-File `payment_check.log` steht ein Fehlermeldungscode **ERR-402** f=C3=
+=BCr die Position 3 (Materialkosten). Laut Genehmigung (Az. 66.49-512/22) d=
+=C3=BCrfen die Materialkosten nur bis **45.000 =E2=82=AC** betragen. Bitte ko=
+rrigiere das und gib mir Bescheid, damit wir die Freigabe an die Stadtwerke O=
+ldensen weiterleiten k=C3=B6nnen.
+
+Viele Gr=C3=BC=C3=9Fe,
+Hanns
+
+--=20
+Hanns Boucsein
+Bauleiter
+L=C3=BCtkemeier + Brandes Ingenieurgesellschaft mbH
+Elbuferweg 21, 39104 Magdeburg
+Tel. +49 511 338620-58
+h.boucsein@lb-ingenieure.example
+www.lb-ingenieure.example

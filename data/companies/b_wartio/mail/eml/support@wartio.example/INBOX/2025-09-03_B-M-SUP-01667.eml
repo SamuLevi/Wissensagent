@@ -1,0 +1,56 @@
+Message-ID:
+ <801dd40f7f9d82d6.b-m-sup-01667@gemeindewerke-lindstadt-aoer.example>
+Date: Wed, 03 Sep 2025 09:20:16 +0200
+From: Carl Krebs <carl.krebs@gemeindewerke-lindstadt-aoer.example>
+To: Wartio Support <support@wartio.example>
+Subject: Datenanzeige bei Pumpstation fehlt trotz angebundener Steuerung
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Sehr geehrtes Wartio-Support-Team,
+
+ich melde ein Problem mit einer unserer Pumpstationen. Die Steuerung zeigt "c=
+onnected" an, aber im Wartio-Dashboard werden keinerlei Daten angezeigt.
+
+Instance URL / Tenant: gw-lindstadt.app.wartio.example
+Version: Wartio 4.8.3
+Betroffene Anzahl: 30
+
+Schritte zur Reproduktion:
+1. In Wartio anmelden und zum Bereich "Pumpen" navigieren.
+2. Die betroffene Station ausw=C3=A4hlen.
+3. Auf "Live-Daten" klicken.
+4. Beobachten, dass kein Diagramm geladen wird.
+5. In der Steuerung pr=C3=BCfen =E2=80=93 dort steht "connected".
+
+Erwartetes Ergebnis:
+- Die Live-Daten der Pumpstation sollten im Dashboard angezeigt werden.
+
+Tats=C3=A4chliches Ergebnis:
+- Es werden keine Daten angezeigt, obwohl die Steuerung als verbunden gemelde=
+t ist.
+
+Log-Auszug (15:19 Uhr, 3. September 2025):
+```
+2025-09-03T15:19:02.123Z INFO  Connector - Connection established to VOSS-Con=
+trol 3
+2025-09-03T15:19:05.487Z WARN  DataFetcher - No telemetry received for statio=
+n ID 42
+2025-09-03T15:19:07.902Z ERROR DataProcessor - NullPointerException while par=
+sing payload
+2025-09-03T15:19:10.011Z INFO  Scheduler - Next poll scheduled in 60 seconds
+2025-09-03T15:19:12.334Z WARN  HealthCheck - Station ID 42 reports connected =
+but no data
+2025-09-03T15:19:15.678Z INFO  UI - User "c.krebs" refreshed station view
+```
+
+Bitte pr=C3=BCfen Sie das Problem und geben Sie uns R=C3=BCckmeldung, ob ein =
+Fix bereits geplant ist.
+
+Vielen Dank und freundliche Gr=C3=BC=C3=9Fe,
+
+Carl Krebs
+Leitung Service
+Gemeindewerke Lindstadt A=C3=B6R
+Telefon +49 7346 62240

@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2026-003790",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "E4",
+ "publication_date": "2026-05-29",
+ "language": "DEU",
+ "related_notice": "VPN-2026-002207",
+ "buyer": {
+  "org_id": "ORG-U-111",
+  "name": "Stadtwerke Tiefeld GmbH",
+  "email": "a.seidel@stadtwerke-tiefeld.example"
+ },
+ "procedure": {
+  "id": "5043bde7-a338-4ef9-89a1-4dfb1eb79c7c",
+  "internal_id": "2026/245-V",
+  "type": "verh-tw",
+  "type_label": "Verhandlungsvergabe mit Teilnahmewettbewerb"
+ },
+ "contract": {
+  "title": "Auftrag 2026-14 – Support für Schul-IT Tiefeld",
+  "main_cpv": {
+   "code": "72000000",
+   "label": "IT-Dienste"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2026-05-20",
+  "tenders_received": 7,
+  "winner": {
+   "org_id": "ORG-C_OPS-F-T1275",
+   "name": "Nolte IT-Service AG",
+   "city": "Tiefeld",
+   "sme": true
+  },
+  "contract_value": {
+   "amount": 98500,
+   "currency": "EUR"
+  }
+ }
+}

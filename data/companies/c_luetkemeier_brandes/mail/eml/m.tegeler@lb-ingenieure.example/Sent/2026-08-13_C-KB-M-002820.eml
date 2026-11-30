@@ -1,0 +1,32 @@
+Message-ID: <25a49718d8dfee6a.c-kb-m-002820@lb-ingenieure.example>
+Date: Thu, 13 Aug 2026 10:00:00 +0200
+From: Matthias Tegeler <m.tegeler@lb-ingenieure.example>
+To: =?utf-8?q?J=C3=B6rg-Peter?= Wirth <j.wirth@lb-ingenieure.example>
+Subject: =?utf-8?q?Projekt=C3=BCbergabe_Bielefeld_=E2=80=93_n=C3=A4chste?=
+ Schritte
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hallo J=C3=B6rg-Peter,
+
+wie besprochen, =C3=BCbergebe ich dir heute das aktuelle Projektpaket f=C3=BC=
+r die Bielefeld-Standort-Modernisierung. Im Anhang findest du das ZIP-File `B=
+ielefeld_Projekt_2026.zip` mit allen relevanten Dokumenten, inkl.:
+
+- `Projektplan.xlsx`
+- `Risikoanalyse.docx`
+- `Deployment_Script.sh`
+
+```bash
+# Beispiel: Deployment-Script starten
+chmod +x Deployment_Script.sh
+./Deployment_Script.sh --env prod
+```
+
+Bitte pr=C3=BCfe die `README.md` im Root des Archivs, dort sind die n=C3=A4ch=
+sten Meilensteine und die offenen Tickets aufgelistet. Gib mir bis zum 20.08.=
+2026 R=C3=BCckmeldung, ob die Umgebung bereit ist f=C3=BCr den Cut-over.
+
+Viele Gr=C3=BC=C3=9Fe
+Matthias

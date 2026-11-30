@@ -1,0 +1,40 @@
+Message-ID: <c51ecefa43cedd3e.c-mw-001434@lb-ingenieure.example>
+Date: Fri, 31 May 2024 13:43:00 +0200
+From: Matthias Tegeler <m.tegeler@lb-ingenieure.example>
+To: Zoran =?utf-8?q?R=C3=B6hrdanz?= <z.roehrdanz@lb-ingenieure.example>
+Subject: Neuer Auftrag LB-24-004 =?utf-8?q?=E2=80=93_Generalentw=C3=A4sserun?=
+ =?utf-8?q?gsplan_L=C3=BCthagen?=
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+**From:** Matthias Tegeler <matthias.t@luebrandes.example>
+**To:** Zoran R=C3=B6hrdanz <zoran.r@luebrandes.example>
+**Date:** 31.05.2024
+**Subject:** Neuer Auftrag LB-24-004 =E2=80=93 Generalentw=C3=A4sserungsplan =
+L=C3=BCthagen
+
+---
+
+```yaml
+Auftrag:
+  Nummer: LB-24-004
+  Projekt: Generalentw=C3=A4sserungsplan L=C3=BCthagen
+  Kunde: Stadt L=C3=BCthagen
+  Projektleitung: Sebastian Trub
+  Standort: L=C3=BCthagen (Koord. 52.1234N, 10.5678E)
+  Frist: 30.09.2024
+```
+
+Bitte richte das GIS-Team ein, die vorhandenen Katasterdaten zu pr=C3=BCfen u=
+nd die neuen Gel=C3=A4ndedaten zu importieren. Erstelle zun=C3=A4chst einen =
+=C3=9Cberblicks-Layer mit:
+- Flurst=C3=BCcke (DXF =E2=86=92 Shapefile)
+- Gew=C3=A4ssernetz (WMS-Service)
+- vorhandene Entw=C3=A4sserungsleitungen (EPSG:25832)
+
+Setze dich bis **03.06.2024** mit mir in Verbindung, wenn du offene Punkte ha=
+st.
+
+Danke und viele Gr=C3=BC=C3=9Fe,
+Matthias

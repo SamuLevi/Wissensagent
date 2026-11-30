@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2024-004054",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "E4",
+ "publication_date": "2024-08-16",
+ "language": "DEU",
+ "related_notice": "VPN-2024-002537",
+ "buyer": {
+  "org_id": "ORG-M-004",
+  "name": "Gemeinde Trebstedt",
+  "email": "k.froehlich@trebstedt.example"
+ },
+ "procedure": {
+  "id": "9ba61786-b002-44b5-b8f8-e52ef506a4d9",
+  "internal_id": "66.4-2024-0106",
+  "type": "interesse",
+  "type_label": "Verhandlungsvergabe – Aufforderung zur Interessenbekundung"
+ },
+ "contract": {
+  "title": "Ertüchtigung der Kläranlage Trebstedt (Ausbaugröße 8.000 EW) – Objektplanung und TA",
+  "main_cpv": {
+   "code": "71322000",
+   "label": "Planung von Ingenieurbauwerken (Tiefbau)"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2024-07-23",
+  "tenders_received": 9,
+  "winner": {
+   "org_id": "ORG-CC-02",
+   "name": "Aquaplan Nord Ingenieure GmbH",
+   "city": "Dernlage",
+   "sme": true
+  },
+  "contract_value": {
+   "amount": 230000,
+   "currency": "EUR"
+  }
+ }
+}

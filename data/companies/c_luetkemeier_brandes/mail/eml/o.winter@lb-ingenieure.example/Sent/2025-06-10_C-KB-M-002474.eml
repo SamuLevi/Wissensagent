@@ -1,0 +1,55 @@
+Message-ID: <8d7c5aa06de9a11f.c-kb-m-002474@lb-ingenieure.example>
+Date: Tue, 10 Jun 2025 11:35:00 +0200
+From: Oliver Winter <o.winter@lb-ingenieure.example>
+To: Walter Bender <w.bender@lb-ingenieure.example>
+Subject: AW: Passwortwechsel und VPN-Konfiguration
+In-Reply-To: <4dfc0335c5680713.c-kb-m-002473@lb-ingenieure.example>
+References: <4dfc0335c5680713.c-kb-m-002473@lb-ingenieure.example>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hallo Walter,
+
+die Passwort=C3=A4nderung wurde gem=C3=A4=C3=9F den Vorgaben durchgef=C3=BChr=
+t:
+- Neues Passwort: 14-stellig, Kombination aus A-Z, a-z, 0-9, !@#
+- Eingespielt in RADIUS-Server 2.5.3, Test-User erfolgreich authentifiziert (=
+RTT 42 ms).
+- Change-Log-Eintrag erstellt (Ticket-2025-06-02, Datum 02.06.2025, verantwor=
+tlicher IT-Admin).
+
+Die VPN-Parameter wurden gepr=C3=BCft:
+- IPsec-Modus: Tunnel, ESP-AES-256, HMAC-SHA-256
+- Schl=C3=BCssel-L=C3=A4nge: 256 Bit, Konform zu DIN TS 965
+- Zertifikate (SHA-2-256) g=C3=BCltig bis 30.09.2026
+Alle Werte liegen innerhalb der Normgrenzen. Keine Abweichungen festgestellt.
+
+Falls weitere Ma=C3=9Fnahmen n=C3=B6tig sind, bitte R=C3=BCckmeldung.
+
+Gru=C3=9F
+Oliver
+
+-----Urspr=C3=BCngliche Nachricht-----
+Von: Walter Bender <w.bender@lb-ingenieure.example>
+Gesendet: 02.06.2025 10:32
+
+> Hallo Oliver,
+>=20
+> im Rahmen des aktuellen Sicherheits-Audits muss das Nutzerpasswort f=C3=BCr=
+ den VPN-Server bis zum 15.06.2025 gem=C3=A4=C3=9F ISO/IEC 27001 ge=C3=A4nder=
+t werden. Bitte f=C3=BChre folgende Schritte durch:
+> 1. Generiere ein neues Passwort mit mindestens 12 Zeichen, inkl. Gro=C3=9F-=
+/Kleinbuchstaben, Ziffern und Sonderzeichen.
+> 2. Aktualisiere das Passwort im RADIUS-Server (Version 2.5.3) und teste die=
+ Authentifizierung mit einem Test-User.
+> 3. Dokumentiere die =C3=84nderung im Change-Log (Ticket-Nr. 2025-06-02) und=
+ informiere das Projektteam.
+> Zus=C3=A4tzlich pr=C3=BCfe bitte, ob die aktuelle VPN-Konfiguration (IPsec,=
+ AES-256, SHA-2) den Vorgaben der DIN TS 965 entspricht. Bei Abweichungen bit=
+te umgehend melden.
+>=20
+> Danke f=C3=BCr die zeitnahe Umsetzung.
+>=20
+> Viele Gr=C3=BC=C3=9Fe
+> Walter

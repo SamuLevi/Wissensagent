@@ -1,0 +1,50 @@
+Message-ID: <80524f63adab6212.c-aq-000556@lb-ingenieure.example>
+Date: Mon, 29 Jun 2026 15:31:00 +0200
+From: Leonie Schwertfeger <l.schwertfeger@lb-ingenieure.example>
+To: Jan-Philipp =?utf-8?q?Kr=C3=B6ger?= <j.kroeger@lb-ingenieure.example>
+Subject: AW: Ausschreibung Tielage: Dienstleistung Kommunale =?utf-8?q?W?=
+ =?utf-8?q?=C3=A4rmeplanung?= Stadt Tielage
+In-Reply-To: <161df9104750db27.c-aq-000555@lb-ingenieure.example>
+References: <161df9104750db27.c-aq-000555@lb-ingenieure.example>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hallo Jan-Philipp,
+
+vielen Dank f=C3=BCr die Info. Ich habe die Daten gerade gegen unsere interne=
+n KPIs und das Gesch=C3=A4ftsleitungs-Protokoll von November 2025 gepr=C3=BCf=
+t. Hier ist der kurze Status:
+
+```json
+{
+  "status": "evaluation_complete",
+  "critical_failures": [
+    "min_revenue": "7.333.333 =E2=82=AC < 8.000.000 =E2=82=AC (Limit total L+=
+B)",
+    "staffing": "3 Energieplaner < 4 gefordert",
+    "deadline": "6 Arbeitstage intern < 7 Tage Mindestressourcenplanung"
+  ],
+  "constraints": {
+    "geo_policy": "Active (Bestandskunde OR <=3D120km)",
+    "min_ticket": "50.000 =E2=82=AC (Tielage nicht angegeben)"
+  }
+}
+```
+
+Zus=C3=A4tzlich liegt das Preisgewicht bei 50 %, was unserer internen Schwell=
+e von < 50 % f=C3=BCr diese Art von Ausschreibungen widerspricht (Log-Eintrag=
+: `Risk-High`).
+
+Trotzdem: Da wir diese Ausschreibung strategisch als wichtig f=C3=BCr den Auf=
+bau unserer W=C3=A4rmeplanungsabteilung ansehen (Goal: Market Entry), entschl=
+ie=C3=9Fe ich mich zum **Bid**. Wir m=C3=BCssen das Risiko durch gezielte Per=
+sonalplanung managen oder ggf. Partner einbinden, um die 4. Stelle zu besetze=
+n. Die Umsatzl=C3=BCcke ist knifflig, aber f=C3=BCr den strategischen Aufbau =
+akzeptieren wir das Risiko.
+
+Leg uns bitte bis morgen Mittag den Ressourcenplan f=C3=BCr die 7 Tage vor, t=
+rotz der 6-Tage-Frist der Beh=C3=B6rde.
+
+Beste Gr=C3=BC=C3=9Fe,
+Leonie

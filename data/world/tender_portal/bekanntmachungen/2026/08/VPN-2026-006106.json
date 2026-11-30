@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2026-006106",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "29",
+ "publication_date": "2026-08-28",
+ "language": "DEU",
+ "related_notice": "VPN-2026-002902",
+ "buyer": {
+  "org_id": "ORG-U-106",
+  "name": "Stadtwerke Nieingen GmbH",
+  "email": "soenke.karge@stadtwerke-nieingen.example"
+ },
+ "procedure": {
+  "id": "f0d6a81a-944b-4c2b-9cbc-e8a0b8be0f47",
+  "internal_id": "2026/132-V",
+  "type": "neg-w-call",
+  "type_label": "Verhandlungsverfahren mit Teilnahmewettbewerb"
+ },
+ "contract": {
+  "title": "Vergabe 2026/004 – Müllfahrzeug Flotte Nieingen – Los 4",
+  "main_cpv": {
+   "code": "34144210",
+   "label": "Feuerwehrfahrzeuge"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2026-08-14",
+  "tenders_received": 3,
+  "winner": {
+   "org_id": "ORG-C_OPS-F-T1313",
+   "name": "Tebbe Handel und Service GmbH",
+   "city": "Nieingen",
+   "sme": true
+  },
+  "contract_value": {
+   "amount": 226000,
+   "currency": "EUR"
+  }
+ }
+}

@@ -1,0 +1,22 @@
+Message-ID: <62008cfd3fdc5385.b-mw-001283@wartio.example>
+Date: Fri, 21 Aug 2026 15:48:00 +0200
+From: Dennis Wong <dennis.wong@wartio.example>
+To: Alex Berry <alex.berry@wartio.example>
+Subject: CRR: Reporting obligations for gateway firmware
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Alex,
+
+Quick heads-up: the Cyber Resilience Act now requires us to report any active=
+ly exploited vulnerabilities in the gateway firmware. See the issue tracker f=
+or the latest spec:
+
+-  (CRR compliance)
+- Commit fixing CVE-2026-1234:=20
+
+We need to log the exploit details in the security report and push a hotfix a=
+sap.
+
+- Dennis

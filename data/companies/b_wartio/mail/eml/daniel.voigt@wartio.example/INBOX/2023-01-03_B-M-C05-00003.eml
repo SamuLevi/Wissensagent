@@ -1,0 +1,33 @@
+Message-ID: <b5b834d9d39bb360.b-m-c05-00003@vosskamp-pumpen.example>
+Date: Tue, 03 Jan 2023 12:18:51 +0100
+From: Isabella Zimmer <isabella.zimmer@vosskamp-pumpen.example>
+To: Daniel Voigt <daniel.voigt@wartio.example>
+Subject: Empfehlung: Wiek Facility Services =?utf-8?b?4oCT?= Wartio Interesse
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hallo Daniel,
+
+die Wiek Facility Services GmbH aus Guntburg betreut 355 Objekte mit einem Te=
+am von 18 Technikern (ca. 150 MA). Aktuell arbeiten sie mit einer selbstgebau=
+ten Datenbank, die kaum Reporting-Funktionen bietet und zu Dateninkonsistenze=
+n f=C3=BChrt.
+
+Sie haben Interesse an **Wartio** gezeigt, um ihre Betriebsabl=C3=A4ufe zu di=
+gitalisieren und ein zentrales Dashboard f=C3=BCr alle betreuten Objekte zu e=
+rhalten. Derzeit planen sie eine Evaluation im Q1 2023.
+
+Kontakt:
+- Wolf-Dietrich Lange, Gesch=C3=A4ftsf=C3=BChrung
+- E-Mail: wolf-dietrich.lange@wiek-facility-services.example
+- Telefon: +49 8558 492197
+
+Hier ein kurzer Log-Auszug zur aktuellen Datenbankstruktur:
+```
+TABLE assets {
+  id INT PRIMARY KEY,
+  name VARCHAR(255),
+  status ENUM('active','maintenance','retired')
+}
+```

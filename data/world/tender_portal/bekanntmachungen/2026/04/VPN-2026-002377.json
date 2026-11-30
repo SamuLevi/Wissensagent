@@ -1,0 +1,123 @@
+{
+ "notice_id": "VPN-2026-002377",
+ "notice_uuid": "e0adc700-031f-4f2f-a8c6-077836400001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "16",
+ "legal_basis": {
+  "code": "32014L0024",
+  "national": "VgV"
+ },
+ "publication_date": "2026-04-08",
+ "dispatch_date": "2026-04-05",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-072",
+  "name": "Gemeinde Birksen",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Am Wasserwerk 79",
+   "postal_code": "95183",
+   "city": "Birksen",
+   "nuts": "DE24",
+   "country": "DEU"
+  },
+  "contact_point": "Zentrale Vergabestelle",
+  "contact_name": "Eckehard Rörricht",
+  "email": "e.roerricht@birksen.example",
+  "phone": "+49 5834 53039",
+  "url": "https://www.birksen.example"
+ },
+ "procedure": {
+  "id": "e0adc700-031f-4f2f-a8c6-07783640f2ec",
+  "internal_id": "Az. 60-114/2026",
+  "type": "open",
+  "type_label": "Offenes Verfahren",
+  "regime": "VgV",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Los 3 – Betreuung von Flüchtlingsunterkunft \"Sicheres Heim\" Birksen – 2026-18",
+  "description": "Sozialpädagogische Betreuung, 5 Stunden täglich, für 90 Personen, Laufzeit 01.04.2026 bis 30.09.2026.",
+  "nature": "services",
+  "main_cpv": {
+   "code": "85312000",
+   "label": "Sozialfürsorgeleistungen"
+  },
+  "additional_cpv": [
+   {
+    "code": "80400000",
+    "label": "Erwachsenenbildung"
+   }
+  ],
+  "estimated_value": {
+   "amount": 487000,
+   "currency": "EUR"
+  },
+  "place_of_performance": {
+   "town": "Birksen",
+   "postal_code": "95183",
+   "nuts": "DE24",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": {
+    "amount": 487000,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 60
+    },
+    {
+     "type": "quality",
+     "name": "Nachhaltigkeit",
+     "weight": 40
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Birksen",
+    "postal_code": "95183",
+    "nuts": "DE24",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false
+  }
+ ],
+ "deadlines": {
+  "receipt_tenders": "2026-05-08T12:00",
+  "questions": "2026-04-30",
+  "tender_validity_days": 60
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/e0adc700-031f-4f2f-a8c6-07783640f2ec",
+  "languages": [
+   "DEU"
+  ],
+  "form": "elektronisch über die Vergabeplattform"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2026-002377",
+  "restricted": false
+ },
+ "review": {
+  "body": "Vergabekammer Südbayern, München"
+ }
+}

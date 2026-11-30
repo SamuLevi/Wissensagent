@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2023-003137",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "E4",
+ "publication_date": "2023-08-21",
+ "language": "DEU",
+ "related_notice": "VPN-2023-001604",
+ "buyer": {
+  "org_id": "ORG-M-043",
+  "name": "Gemeinde Ilmingen",
+  "email": "kenneth.hornig@ilmingen.example"
+ },
+ "procedure": {
+  "id": "74131e87-d626-49e2-f53a-afc33507e822",
+  "internal_id": "ZV23258",
+  "type": "verh-tw",
+  "type_label": "Verhandlungsvergabe mit Teilnahmewettbewerb"
+ },
+ "contract": {
+  "title": "Tragwerksplanung kommunaler Bahnhof, Los 3, Auftrags-Nr. 2023/219",
+  "main_cpv": {
+   "code": "71327000",
+   "label": "Tragwerksplanung"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2023-08-03",
+  "tenders_received": 1,
+  "winner": {
+   "org_id": "ORG-C_OPS-F-T138",
+   "name": "Kuhlmann Tragwerksplanung e.K.",
+   "city": "Ilmingen",
+   "sme": true
+  },
+  "contract_value": {
+   "amount": 43200,
+   "currency": "EUR"
+  }
+ }
+}

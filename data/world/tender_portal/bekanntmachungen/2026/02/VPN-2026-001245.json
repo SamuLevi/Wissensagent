@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2026-001245",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "29",
+ "publication_date": "2026-02-23",
+ "language": "DEU",
+ "related_notice": "VPN-2025-006713",
+ "buyer": {
+  "org_id": "ORG-M-001",
+  "name": "Stadt Brunsmühlen",
+  "email": "a.soelzer@brunsmuehlen.example"
+ },
+ "procedure": {
+  "id": "d489c4b5-e057-49e5-9b91-c3f58dc95128",
+  "internal_id": "VgSt-2025-047",
+  "type": "neg-w-call",
+  "type_label": "Verhandlungsverfahren mit Teilnahmewettbewerb"
+ },
+ "contract": {
+  "title": "Vorplanung Spurenstoffelimination und Filtration KA Brunsmühlen",
+  "main_cpv": {
+   "code": "71241000",
+   "label": "Durchführbarkeitsstudie, Beratung, Analyse"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2026-02-05",
+  "tenders_received": 3,
+  "winner": {
+   "org_id": "ORG-CC-10",
+   "name": "Bauer Kühn Partner Ingenieure",
+   "city": "Hammdorf",
+   "sme": true
+  },
+  "contract_value": {
+   "amount": 344000,
+   "currency": "EUR"
+  }
+ }
+}

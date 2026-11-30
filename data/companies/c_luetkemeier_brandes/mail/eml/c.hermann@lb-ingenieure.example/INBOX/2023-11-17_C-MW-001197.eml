@@ -1,0 +1,52 @@
+Message-ID: <3ef396d5b1cdd696.c-mw-001197@lb-ingenieure.example>
+Date: Fri, 17 Nov 2023 10:41:00 +0100
+From: Vladimir Gehringer <v.gehringer@lb-ingenieure.example>
+To: Christa Hermann <c.hermann@lb-ingenieure.example>
+Subject: Neuer Auftrag LB-23-010 =?utf-8?b?4oCT?= Pumpwerk Sanierung Korshof
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+**From:** Vladimir Gehringer <v.gehringer@lb-ingenieure.example>
+**To:** Christa Hermann <christa.hermann@lb-brandes.example>
+**Subject:** Neuer Auftrag LB-23-010 =E2=80=93 Pumpwerk Sanierung Korshof
+**Date:** 17.11.2023
+
+---
+
+Hey Christa,
+
+wir haben den neuen Auftrag **LB-23-010** f=C3=BCr die Pumpwerk-Sanierung Kor=
+shof (Trink- und Abwasserverband Korshof, Projektleitung: Fredy Trapp) erhalt=
+en. Bitte erstelle im System den entsprechenden **Ticket-Eintrag** und lege d=
+ie initialen Dokumente an.
+
+```json
+{
+  "project": "LB-23-010",
+  "title": "Pumpwerk Sanierung Korshof",
+  "client": "Trink- und Abwasserverband Korshof",
+  "pm": "Fredy Trapp",
+  "status": "Neu",
+  "priority": "Hoch"
+}
+```
+
+Falls du beim Upload auf Fehlermeldungen st=C3=B6=C3=9Ft, hier ein kurzer Log=
+-Auszug vom Server:
+
+```
+[2023-11-17 09:42:13] ERROR: Upload failed =E2=80=93 file size exceeds limit =
+(12 MB > 10 MB)
+[2023-11-17 09:42:15] INFO: Retrying with chunked upload...
+[2023-11-17 09:42:19] SUCCESS: File uploaded successfully.
+```
+
+Bitte best=C3=A4tige, sobald das Ticket angelegt ist, und gib mir Bescheid, f=
+alls du weitere Infos brauchst.
+
+Cheers,
+Vladimir Gehringer
+Werkstudent IT
+L=C3=BCtkemeier + Brandes Ingenieurgesellschaft mbH
+---

@@ -1,0 +1,43 @@
+Message-ID: <337442ff3ea37822.b-mw-001416@wartio.example>
+Date: Tue, 07 Feb 2023 12:18:00 +0100
+From: Anastazja Humeniuk <anastazja.humeniuk@wartio.example>
+To: Sofia Marquardt <sofia.marquardt@wartio.example>
+Subject: Re: Password Manager Rollout =?utf-8?b?4oCT?= Shared Vaults per Team
+In-Reply-To: <b6b59c7024da5eaf.b-mw-001415@wartio.example>
+References: <b6b59c7024da5eaf.b-mw-001415@wartio.example>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+MIME-Version: 1.0
+
+Hi Sofia,
+
+Here is the initial prototype in Markdown:
+
+```
+# Team Vault UI
+- Input field: `password`
+- Permissions dropdown: `read/write/admin`
+- Error log example:
+  ```
+  [ERROR] 2023-02-07 09:12:45 - Permission denied for user 'john.doe'
+  ```
+```
+I will refine the design and push the updated file to the repo by **02/20**.
+
+Best,
+Anastazja
+
+-----Original message-----
+Von: Sofia Marquardt
+Gesendet: 07.02.2023
+Betreff: Password Manager Rollout – Shared Vaults per Team
+
+Hi Anastazja,
+
+- Same rollout as above, need your design input.
+- Create a prototype for the team vault UI.
+- Include error handling for permission issues.
+- Deliverables due **02/20/2023** **asap**.
+
+Thanks,
+Sofia

@@ -1,0 +1,48 @@
+Message-ID: <b9e472a11f2089c3.c-kb-m-001878@lb-ingenieure.example>
+Date: Thu, 19 Mar 2026 09:01:00 +0100
+From: Hanns Boucsein <h.boucsein@lb-ingenieure.example>
+To: Metin Weihmann <m.weihmann@abwasserzweckverband-brethagen.example>
+Subject: =?utf-8?q?Leitungsausk=C3=BCnfte?= zum Projekt LB-25-025
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hallo Metin,
+
+ich habe gerade das Monitoring-Dashboard des Kanalbaus (LB-25-025) aktualisie=
+rt. Bitte pr=C3=BCfe die aktuellen Leitungsdaten und gib mir Bescheid, falls =
+noch offene Fragen bestehen.
+
+```json
+{
+  "Projekt": "LB-25-025",
+  "Leitung": {
+    "Durchmesser": "300 mm",
+    "Material": "HDPE",
+    "L=C3=A4nge": "1 200 m",
+    "Druckverlust": "2,3 m/100 m"
+  },
+  "Status": "In-Bau"
+}
+```
+
+Log-Auszug vom 18.03.2026:
+```
+[18-03-2026 07:45] Sensor-A1: OK
+[18-03-2026 08:12] Pump-B3: Druck 1.8 bar
+[18-03-2026 09:03] Valve-C2: geschlossen
+```
+
+K=C3=B6nntest du mir die aktuellen Norm- und Pr=C3=BCfanforderungen (z. B. DI=
+N 18381) f=C3=BCr die Weiterverarbeitung senden? Danke!
+
+Viele Gr=C3=BC=C3=9Fe
+
+--=20
+Hanns Boucsein
+Bauleiter
+L=C3=BCtkemeier + Brandes Ingenieurgesellschaft mbH
+Elbuferweg 21, 39104 Magdeburg
+Tel. +49 511 338620-58
+h.boucsein@lb-ingenieure.example
+www.lb-ingenieure.example

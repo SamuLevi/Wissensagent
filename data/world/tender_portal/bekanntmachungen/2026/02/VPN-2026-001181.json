@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2026-001181",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "E4",
+ "publication_date": "2026-02-20",
+ "language": "DEU",
+ "related_notice": "VPN-2025-006231",
+ "buyer": {
+  "org_id": "ORG-M-099",
+  "name": "Stadt Eschburg",
+  "email": "marisa.neuschaefer@eschburg.example"
+ },
+ "procedure": {
+  "id": "277e21db-efce-4118-b3c7-2f9f9d0ddd3b",
+  "internal_id": "66.2-2025-0135",
+  "type": "oeff",
+  "type_label": "Öffentliche Ausschreibung"
+ },
+ "contract": {
+  "title": "Vergabe 2025-119: Unterhaltsreinigung Schulhof Eschburg",
+  "main_cpv": {
+   "code": "90911200",
+   "label": "Gebäudereinigung"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2026-02-04",
+  "tenders_received": 5,
+  "winner": {
+   "org_id": "ORG-C_OPS-F-T1112",
+   "name": "Bödeker Gebäudeservice GmbH",
+   "city": "Eschburg",
+   "sme": true
+  },
+  "contract_value": {
+   "amount": 129000,
+   "currency": "EUR"
+  }
+ }
+}

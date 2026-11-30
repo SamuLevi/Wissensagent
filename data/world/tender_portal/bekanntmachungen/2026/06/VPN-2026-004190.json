@@ -1,0 +1,123 @@
+{
+ "notice_id": "VPN-2026-004190",
+ "notice_uuid": "e53b1d9e-c631-434f-a5d9-73a6ea420001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "UVgO"
+ },
+ "publication_date": "2026-06-11",
+ "dispatch_date": "2026-06-09",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-U-011",
+  "name": "Gemeindewerke Lindstadt AöR",
+  "legal_type": "pub-undert",
+  "activity": "env",
+  "address": {
+   "street": "Feldweg 76",
+   "postal_code": "01332",
+   "city": "Lindstadt",
+   "nuts": "DED2",
+   "country": "DEU"
+  },
+  "contact_point": "Einkauf",
+  "contact_name": "Bertha Lange",
+  "email": "bertha.lange@gemeindewerke-lindstadt-aoer.example",
+  "phone": "+49 7346 62244",
+  "url": "https://www.gemeindewerke-lindstadt-aoer.example"
+ },
+ "procedure": {
+  "id": "e53b1d9e-c631-434f-a5d9-73a6ea426223",
+  "internal_id": "V 255/2026",
+  "type": "oeff",
+  "type_label": "Öffentliche Ausschreibung",
+  "regime": "UVgO",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Vergabe 2026-001 Los 1 Laboranalysen Trinkwasser Lindstadt",
+  "description": "Durchführung von Laboranalysen des Trinkwassers für das gesamte Versorgungsgebiet in Lindstadt über das Kalenderjahr 2026.",
+  "nature": "services",
+  "main_cpv": {
+   "code": "71900000",
+   "label": "Laborleistungen"
+  },
+  "additional_cpv": [
+   {
+    "code": "71610000",
+    "label": "Prüfung und Analyse von Zusammensetzung und Reinheit"
+   }
+  ],
+  "estimated_value": {
+   "amount": 32500,
+   "currency": "EUR"
+  },
+  "place_of_performance": {
+   "town": "Lindstadt",
+   "postal_code": "01332",
+   "nuts": "DED2",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": {
+    "amount": 32500,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 50
+    },
+    {
+     "type": "quality",
+     "name": "Qualität des Konzepts",
+     "weight": 50
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Lindstadt",
+    "postal_code": "01332",
+    "nuts": "DED2",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false
+  }
+ ],
+ "deadlines": {
+  "receipt_tenders": "2026-06-29T12:00",
+  "questions": "2026-06-19",
+  "tender_validity_days": 60
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/e53b1d9e-c631-434f-a5d9-73a6ea426223",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2026-004190",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

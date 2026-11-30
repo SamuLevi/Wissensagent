@@ -1,0 +1,112 @@
+{
+ "notice_id": "VPN-2023-003663",
+ "notice_uuid": "d7d9ac37-51bb-4cc5-fb80-f7c545430001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "VOB/A"
+ },
+ "publication_date": "2023-09-25",
+ "dispatch_date": "2023-09-22",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-061",
+  "name": "Gemeinde Orbwald",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Bahnhofstraße 68b",
+   "postal_code": "86692",
+   "city": "Orbwald",
+   "nuts": "DE27",
+   "country": "DEU"
+  },
+  "contact_point": "Bauamt, Sachgebiet Tiefbau",
+  "contact_name": "Bartholomäus Wesack",
+  "email": "bartholomaeus.wesack@orbwald.example",
+  "phone": "+49 2680 176970",
+  "url": "https://www.orbwald.example"
+ },
+ "procedure": {
+  "id": "d7d9ac37-51bb-4cc5-fb80-f7c54543dbea",
+  "internal_id": "ZV23104",
+  "type": "oeff",
+  "type_label": "Öffentliche Ausschreibung",
+  "regime": "VOB/A",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Vergabe 2023-01/02 Heizungs- und Lüftungsinstallation Schule am Orbwald",
+  "description": "Installation einer neuen Heizungs- und Lüftungsanlage für die Gesamtschule, Leistungsumfang 350 m², Ausführungszeitraum von 01.09. bis 30.11.2023.",
+  "nature": "works",
+  "main_cpv": {
+   "code": "45330000",
+   "label": "Klempner- und Installationsarbeiten"
+  },
+  "additional_cpv": [
+   {
+    "code": "45332000",
+    "label": "Wasser- und Abwasserinstallationsarbeiten"
+   }
+  ],
+  "estimated_value": null,
+  "place_of_performance": {
+   "town": "Orbwald",
+   "postal_code": "86692",
+   "nuts": "DE27",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": null,
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 100
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Orbwald",
+    "postal_code": "86692",
+    "nuts": "DE27",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false
+  }
+ ],
+ "deadlines": {
+  "receipt_tenders": "2023-10-09T14:00",
+  "questions": "2023-09-29",
+  "tender_validity_days": 90
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/d7d9ac37-51bb-4cc5-fb80-f7c54543dbea",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2023-003663",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

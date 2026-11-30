@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2024-004272",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "E4",
+ "publication_date": "2024-09-02",
+ "language": "DEU",
+ "related_notice": "VPN-2024-003300",
+ "buyer": {
+  "org_id": "ORG-U-094",
+  "name": "Stadtwerke Holllage GmbH",
+  "email": "gotthard.hentschel@stadtwerke-holllage.example"
+ },
+ "procedure": {
+  "id": "c1a23cb2-2d50-4489-f5b8-27133b803dc4",
+  "internal_id": "WV-2024-212",
+  "type": "beschr-tw",
+  "type_label": "Beschränkte Ausschreibung mit Teilnahmewettbewerb"
+ },
+ "contract": {
+  "title": "Bauausführung Gebläse, Vg-Nr. 2024-167, Holllage",
+  "main_cpv": {
+   "code": "45252100",
+   "label": "Bau von Abwasserbehandlungsanlagen"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2024-08-13",
+  "tenders_received": 11,
+  "winner": {
+   "org_id": "ORG-K-114",
+   "name": "Sorgatz Haustechnik AG",
+   "city": "Mersrode",
+   "sme": true
+  },
+  "contract_value": {
+   "amount": 1240000,
+   "currency": "EUR"
+  }
+ }
+}

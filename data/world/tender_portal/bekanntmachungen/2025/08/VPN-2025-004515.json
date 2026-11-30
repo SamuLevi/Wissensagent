@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2025-004515",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "E4",
+ "publication_date": "2025-08-20",
+ "language": "DEU",
+ "related_notice": "VPN-2025-002093",
+ "buyer": {
+  "org_id": "ORG-M-078",
+  "name": "Stadt Schwarzdorf",
+  "email": "michaela.van-der-dussen@schwarzdorf.example"
+ },
+ "procedure": {
+  "id": "48016fe9-9bbb-4116-871b-b6aa8537f9f1",
+  "internal_id": "Az. 60-040/2025",
+  "type": "verh-tw",
+  "type_label": "Verhandlungsvergabe mit Teilnahmewettbewerb"
+ },
+ "contract": {
+  "title": "Pumpwerk Sanierung Schwarzdorf",
+  "main_cpv": {
+   "code": "71322000",
+   "label": "Planung von Ingenieurbauwerken (Tiefbau)"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2025-07-26",
+  "tenders_received": 3,
+  "winner": {
+   "org_id": "ORG-C",
+   "name": "Lütkemeier + Brandes Ingenieurgesellschaft mbH",
+   "city": "Hannover",
+   "sme": true
+  },
+  "contract_value": {
+   "amount": 82100.0,
+   "currency": "EUR"
+  }
+ }
+}

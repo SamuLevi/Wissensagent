@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2026-005161",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "29",
+ "publication_date": "2026-07-20",
+ "language": "DEU",
+ "related_notice": "VPN-2026-001345",
+ "buyer": {
+  "org_id": "ORG-M-102",
+  "name": "Stadt Hammrode",
+  "email": "m.trubin@hammrode.example"
+ },
+ "procedure": {
+  "id": "69f336a9-ae47-4698-b57a-69b00db69a18",
+  "internal_id": "V 192/2026",
+  "type": "neg-w-call",
+  "type_label": "Verhandlungsverfahren mit Teilnahmewettbewerb"
+ },
+ "contract": {
+  "title": "Ausschreibung 2026/0303 – Pumpeninstandsetzung, Rahmenvertrag, Hammrode",
+  "main_cpv": {
+   "code": "42122000",
+   "label": "Pumpen"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2026-07-06",
+  "tenders_received": 2,
+  "winner": {
+   "org_id": "ORG-A",
+   "name": "Voßkamp Pumpenwerk GmbH & Co. KG",
+   "city": "Verl",
+   "sme": false
+  },
+  "contract_value": {
+   "amount": 242000,
+   "currency": "EUR"
+  }
+ }
+}

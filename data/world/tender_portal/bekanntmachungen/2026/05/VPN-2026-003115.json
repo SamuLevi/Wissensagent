@@ -1,0 +1,116 @@
+{
+ "notice_id": "VPN-2026-003115",
+ "notice_uuid": "945c11c6-467a-480b-f933-133b8e5d0001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "VOB/A"
+ },
+ "publication_date": "2026-05-05",
+ "dispatch_date": "2026-05-02",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-U-015",
+  "name": "Gemeindewerke Lohmingen AöR",
+  "legal_type": "pub-undert",
+  "activity": "env",
+  "address": {
+   "street": "Carl-Benz-Straße 25a",
+   "postal_code": "25551",
+   "city": "Lohmingen",
+   "nuts": "DEF0",
+   "country": "DEU"
+  },
+  "contact_point": "Technischer Leiter",
+  "contact_name": "Holm Stolze",
+  "email": "holm.stolze@gemeindewerke-lohmingen-aoer.example",
+  "phone": "+49 5238 921196",
+  "url": "https://www.gemeindewerke-lohmingen-aoer.example"
+ },
+ "procedure": {
+  "id": "945c11c6-467a-480b-f933-133b8e5dbc8e",
+  "internal_id": "66.4-2026-0076",
+  "type": "beschr-tw",
+  "type_label": "Beschränkte Ausschreibung mit Teilnahmewettbewerb",
+  "regime": "VOB/A",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Vergabe 2026-102 – Dachsanierung Grundschule Lohmingen – Los 2 – Abdichtung",
+  "description": "Erneuerung der Dachabdichtung inklusive Bitumenlage und Dachrinnen, ca. 2.300 m², Fertigstellung bis 15.11.2026.",
+  "nature": "works",
+  "main_cpv": {
+   "code": "45210000",
+   "label": "Bauleistungen im Hochbau"
+  },
+  "additional_cpv": [
+   {
+    "code": "45261000",
+    "label": "Dachdeckerarbeiten"
+   }
+  ],
+  "estimated_value": null,
+  "place_of_performance": {
+   "town": "Lohmingen",
+   "postal_code": "25551",
+   "nuts": "DEF0",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": null,
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 100
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Lohmingen",
+    "postal_code": "25551",
+    "nuts": "DEF0",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false,
+   "candidates": {
+    "min": 3,
+    "max": 5
+   }
+  }
+ ],
+ "deadlines": {
+  "receipt_requests": "2026-05-21T11:00",
+  "questions": "2026-05-12",
+  "tender_validity_days": 60
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/945c11c6-467a-480b-f933-133b8e5dbc8e",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2026-003115",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

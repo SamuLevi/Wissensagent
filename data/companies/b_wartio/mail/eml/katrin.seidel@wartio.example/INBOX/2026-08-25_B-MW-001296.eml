@@ -1,0 +1,28 @@
+Message-ID: <651199606b7a47a0.b-mw-001296@wartio.example>
+Date: Tue, 25 Aug 2026 15:54:00 +0200
+From: Mira Okafor <mira.okafor@wartio.example>
+To: Katrin Seidel <katrin.seidel@wartio.example>
+Subject: Release 5.5: CRA Compliance & Build Status
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Katrin,
+
+Status update on **Release 5.5** for the CRA preparation.
+
+### Components
+*   **SBOM Export**: Feature branch merged.
+*   **WG-200 Firmware**: Signed images ready for v2.4.
+*   **Mobile App**: v4.3 build pending code-signing review.
+
+### Log Excerpt (CI/CD Pipeline)
+```
+[INFO] SBOM generated successfully (sha256:8f3a...)
+[WARN] Mobile sign step queued, priority: high
+```
+
+Expecting full readiness by Friday. Let's align on the official announcement =
+email draft.
+
+Mira

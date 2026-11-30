@@ -1,0 +1,122 @@
+{
+ "notice_id": "VPN-2026-003978",
+ "notice_uuid": "a07f30bb-436f-411d-885a-a00597910001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "UVgO"
+ },
+ "publication_date": "2026-06-03",
+ "dispatch_date": "2026-05-31",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-031",
+  "name": "Gemeinde Hollsiek",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Gewerbering 136",
+   "postal_code": "72589",
+   "city": "Hollsiek",
+   "nuts": "DE14",
+   "country": "DEU"
+  },
+  "contact_point": "Bauamt, Sachgebiet Tiefbau",
+  "contact_name": "Daniel Textor",
+  "email": "daniel.textor@hollsiek.example",
+  "phone": "+49 4884 10147",
+  "url": "https://www.hollsiek.example"
+ },
+ "procedure": {
+  "id": "a07f30bb-436f-411d-885a-a00597919318",
+  "internal_id": "66.3-2026-0133",
+  "type": "oeff",
+  "type_label": "Öffentliche Ausschreibung",
+  "regime": "UVgO",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "2026/003 – Hydranten Beschaffung, Los 1, Hollsiek",
+  "description": "Beschaffung und Aufstellung von 30 Hydranten (Typ 3) mit Anschlussarbeiten, Ausführung bis 15.2026.",
+  "nature": "supplies",
+  "main_cpv": {
+   "code": "38421100",
+   "label": "Wasserzähler"
+  },
+  "additional_cpv": [
+   {
+    "code": "44163000",
+    "label": "Rohre und Zubehör"
+   },
+   {
+    "code": "42131000",
+    "label": "Hähne, Ventile und ähnliche Armaturen"
+   }
+  ],
+  "estimated_value": {
+   "amount": 33400,
+   "currency": "EUR"
+  },
+  "place_of_performance": {
+   "town": "Hollsiek",
+   "postal_code": "72589",
+   "nuts": "DE14",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": {
+    "amount": 33400,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 100
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Hollsiek",
+    "postal_code": "72589",
+    "nuts": "DE14",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false
+  }
+ ],
+ "deadlines": {
+  "receipt_tenders": "2026-06-26T12:30",
+  "questions": "2026-06-16",
+  "tender_validity_days": 30
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/a07f30bb-436f-411d-885a-a00597919318",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2026-003978",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

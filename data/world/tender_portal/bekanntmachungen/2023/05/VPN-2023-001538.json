@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2023-001538",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "E4",
+ "publication_date": "2023-05-05",
+ "language": "DEU",
+ "related_notice": "VPN-2023-000284",
+ "buyer": {
+  "org_id": "ORG-M-108",
+  "name": "Stadt Frieberg",
+  "email": "ole.warmer@frieberg.example"
+ },
+ "procedure": {
+  "id": "9267e45d-530f-499d-93f5-77a7ad6c6383",
+  "internal_id": "VgSt-2023-109",
+  "type": "verh-tw",
+  "type_label": "Verhandlungsvergabe mit Teilnahmewettbewerb"
+ },
+ "contract": {
+  "title": "Ingenieurleistungen Druckleitung Neubau Frieberg",
+  "main_cpv": {
+   "code": "71322000",
+   "label": "Planung von Ingenieurbauwerken (Tiefbau)"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2023-04-27",
+  "tenders_received": 7,
+  "winner": {
+   "org_id": "ORG-C",
+   "name": "Lütkemeier + Brandes Ingenieurgesellschaft mbH",
+   "city": "Hannover",
+   "sme": true
+  },
+  "contract_value": {
+   "amount": 51200.0,
+   "currency": "EUR"
+  }
+ }
+}

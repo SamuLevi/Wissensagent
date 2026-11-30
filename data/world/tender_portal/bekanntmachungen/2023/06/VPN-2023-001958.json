@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2023-001958",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "E4",
+ "publication_date": "2023-06-02",
+ "language": "DEU",
+ "related_notice": "VPN-2023-000409",
+ "buyer": {
+  "org_id": "ORG-M-044",
+  "name": "Gemeinde Hammstedt",
+  "email": "h.rogner@hammstedt.example"
+ },
+ "procedure": {
+  "id": "ec79c741-4ea4-4dc1-f8d8-982d3225af23",
+  "internal_id": "VgSt-2023-135",
+  "type": "oeff",
+  "type_label": "Öffentliche Ausschreibung"
+ },
+ "contract": {
+  "title": "Kita Hammstedt – Trockenbauarbeiten, Vg. 2023/027, Los A",
+  "main_cpv": {
+   "code": "45210000",
+   "label": "Bauleistungen im Hochbau"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2023-05-17",
+  "tenders_received": 5,
+  "winner": {
+   "org_id": "ORG-C_OPS-F-T032",
+   "name": "Rehbein Bau e.K.",
+   "city": "Hammstedt",
+   "sme": true
+  },
+  "contract_value": {
+   "amount": 36300,
+   "currency": "EUR"
+  }
+ }
+}

@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2023-004205",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "E4",
+ "publication_date": "2023-10-30",
+ "language": "DEU",
+ "related_notice": "VPN-2023-002652",
+ "buyer": {
+  "org_id": "ORG-M-089",
+  "name": "Stadt Grevstadt",
+  "email": "christel.binner@grevstadt.example"
+ },
+ "procedure": {
+  "id": "649b8cd2-7038-461f-f38c-3465d921bc99",
+  "internal_id": "VgSt-2023-114",
+  "type": "oeff",
+  "type_label": "Öffentliche Ausschreibung"
+ },
+ "contract": {
+  "title": "Bauleistung 2023-16: Erneuerung von Gebläsen im Pumpwerk Grevstadt",
+  "main_cpv": {
+   "code": "45252100",
+   "label": "Bau von Abwasserbehandlungsanlagen"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2023-10-21",
+  "tenders_received": 1,
+  "winner": {
+   "org_id": "ORG-K-242",
+   "name": "Geisel Kanalbau GmbH",
+   "city": "Tannfurt",
+   "sme": true
+  },
+  "contract_value": {
+   "amount": 425000,
+   "currency": "EUR"
+  }
+ }
+}

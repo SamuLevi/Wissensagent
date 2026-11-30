@@ -1,0 +1,83 @@
+Message-ID: <7aa8d1e741fb7b92.b-mw-000578@wartio.example>
+Date: Mon, 16 Feb 2026 12:18:00 +0100
+From: Elif =?utf-8?q?Y=C4=B1ld=C4=B1z?= <elif.yldz@wartio.example>
+To: Team <team@wartio.example>
+Subject: Document: Supplier Questionnaires (NIS2) =?utf-8?b?4oCT?= Process
+ Flow  
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Document: Supplier Questionnaires (NIS2) =E2=80=93 Process Flow =20
+Date: 2026-02-16 =20
+Author: Elif Y=C4=B1ld=C4=B1z, Head of Security =20
+
+--- =20
+
+Scope =20
+All incoming supplier security questionnaires that reference the NIS2 directi=
+ve must be handled centrally by the Security team. This ensures consistent an=
+swers, proper risk assessment, and compliance with internal policies.
+
+Procedure =20
+
+1. Reception =20
+   - Suppliers send questionnaires directly to the designated contact address=
+ security@wartio.example. =20
+   - The mailbox is monitored by the Security team via the Vaultkey mailbox i=
+ntegration.
+
+2. Initial Triage =20
+   - The first responder logs the receipt in Dealbook CRM under the =E2=80=9C=
+Supplier Questionnaire=E2=80=9D activity type, attaching the original file.  =
+
+   - If the questionnaire is unrelated to NIS2 (e.g., GDPR only), it is route=
+d to the appropriate department; otherwise, it proceeds to step 3.
+
+3. Assignment =20
+   - The Security lead (currently Elif Y=C4=B1ld=C4=B1z) assigns the question=
+naire to a security analyst in Peoplebase using the =E2=80=9CAssign Task=E2=
+=80=9D function. =20
+   - The analyst receives a notification in Parley and a task entry in Device=
+Hub for tracking.
+
+4. Response Drafting =20
+   - The assigned analyst prepares a draft response using the internal Handbo=
+ok templates for NIS2. =20
+   - All draft content is stored in Gitea as a private repository branch titl=
+ed `questionnaire-<supplier-name>-draft`.
+
+5. Review & Approval =20
+   - The draft is reviewed by the Security lead. =20
+   - Upon approval, the final version is merged into the `master` branch of t=
+he repository and exported as a PDF.
+
+6. Delivery =20
+   - The approved PDF is sent back to the supplier from the security@ address=
+. =20
+   - A copy of the final response is archived in Vaultkey for audit purposes.
+
+7. Record Keeping =20
+   - The completed questionnaire entry in Dealbook CRM is marked =E2=80=9CClo=
+sed =E2=80=93 NIS2=E2=80=9D. =20
+   - All related artifacts (original questionnaire, draft, final PDF) remain =
+linked in the CRM record.
+
+Responsibilities =20
+
+| Role | Responsibility |
+|------|----------------|
+| Security Team (security@) | Central receipt, logging, and dispatching of qu=
+estionnaires. |
+| Assigned Analyst | Drafting response using Handbook templates, storing work=
+ in Gitea. |
+| Security Lead (Head of Security) | Review, final approval, and ensuring com=
+pliance with NIS2. |
+| Compliance Auditor | Periodic review of archived responses in Vaultkey. |
+
+Notes =20
+
+- Do not answer questionnaires directly from personal mailboxes. =20
+- Use only the approved templates; custom wording must be approved by the Sec=
+urity Lead. =20
+- All communications must be traceable in Dealbook CRM for audit readiness.

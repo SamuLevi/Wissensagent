@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2026-002861",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "29",
+ "publication_date": "2026-04-27",
+ "language": "DEU",
+ "related_notice": "VPN-2026-000352",
+ "buyer": {
+  "org_id": "ORG-M-140",
+  "name": "Gemeinde Fellmünde",
+  "email": "diethelm.heinz@fellmuende.example"
+ },
+ "procedure": {
+  "id": "81ebdb85-b1a8-49c6-e2e4-fe788ab4d29c",
+  "internal_id": "2026/137-V",
+  "type": "neg-w-call",
+  "type_label": "Verhandlungsverfahren mit Teilnahmewettbewerb"
+ },
+ "contract": {
+  "title": "Radwegeplanung – Erweiterung Westkreis Fellmünde – Los D",
+  "main_cpv": {
+   "code": "71311200",
+   "label": "Beratung im Verkehrswesen"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2026-04-08",
+  "tenders_received": 9,
+  "winner": {
+   "org_id": "ORG-C_OPS-F-T1174",
+   "name": "Meinert Verkehrsplanung KG",
+   "city": "Fellmünde",
+   "sme": true
+  },
+  "contract_value": {
+   "amount": 457000,
+   "currency": "EUR"
+  }
+ }
+}

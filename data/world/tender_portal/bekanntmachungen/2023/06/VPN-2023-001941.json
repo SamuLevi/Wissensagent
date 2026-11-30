@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2023-001941",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "E4",
+ "publication_date": "2023-06-01",
+ "language": "DEU",
+ "related_notice": "VPN-2023-000352",
+ "buyer": {
+  "org_id": "ORG-M-090",
+  "name": "Gemeinde Radkamp",
+  "email": "w.finke@radkamp.example"
+ },
+ "procedure": {
+  "id": "1903ece3-7333-4fae-899d-9002040cd099",
+  "internal_id": "WV-2023-202",
+  "type": "oeff",
+  "type_label": "Öffentliche Ausschreibung"
+ },
+ "contract": {
+  "title": "Vergabe 2023-022 Eigenkontrolle Klärwerk Radkamp – Los E",
+  "main_cpv": {
+   "code": "71900000",
+   "label": "Laborleistungen"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2023-05-18",
+  "tenders_received": 4,
+  "winner": {
+   "org_id": "ORG-C_OPS-F-T027",
+   "name": "Meinert Handel und Service KG",
+   "city": "Radkamp",
+   "sme": true
+  },
+  "contract_value": {
+   "amount": 50000,
+   "currency": "EUR"
+  }
+ }
+}

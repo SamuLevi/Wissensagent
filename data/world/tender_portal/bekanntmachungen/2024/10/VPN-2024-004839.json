@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2024-004839",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "E4",
+ "publication_date": "2024-10-01",
+ "language": "DEU",
+ "related_notice": "VPN-2024-003674",
+ "buyer": {
+  "org_id": "ORG-M-026",
+  "name": "Gemeinde Sonnsiek",
+  "email": "m.mans@sonnsiek.example"
+ },
+ "procedure": {
+  "id": "a6835011-3fd4-4a4e-bcad-f124c5cf22f9",
+  "internal_id": "WV-2024-27",
+  "type": "verh-tw",
+  "type_label": "Verhandlungsvergabe mit Teilnahmewettbewerb"
+ },
+ "contract": {
+  "title": "Vergabe Nr. 2024-01 – Netzwerkbetreuung für Rathausstraße Sonnsiek",
+  "main_cpv": {
+   "code": "72000000",
+   "label": "IT-Dienste"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2024-09-08",
+  "tenders_received": 6,
+  "winner": {
+   "org_id": "ORG-C_OPS-F-T601",
+   "name": "Ziemer IT-Service AG",
+   "city": "Sonnsiek",
+   "sme": true
+  },
+  "contract_value": {
+   "amount": 27300,
+   "currency": "EUR"
+  }
+ }
+}

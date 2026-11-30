@@ -1,0 +1,68 @@
+Message-ID: <1c9645e4299a3cf2.c-kb-m-002796@lb-ingenieure.example>
+Date: Tue, 28 Feb 2023 14:31:00 +0100
+From: Ulrike Brandes <u.brandes@lb-ingenieure.example>
+To: Matthias Tegeler <m.tegeler@lb-ingenieure.example>
+Subject: AW: =?utf-8?q?Projekt=C3=BCbergabe_Bielefeld_=E2=80=93_n=C3=A4chste?=
+ Schritte
+In-Reply-To: <5f653beedfce2d3b.c-kb-m-002795@lb-ingenieure.example>
+References: <5f653beedfce2d3b.c-kb-m-002795@lb-ingenieure.example>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Liebe(r) Matthias,
+
+vielen Dank f=C3=BCr die =C3=BCbersichtliche Aufbereitung. Ich habe die Punkt=
+e gepr=C3=BCft und m=C3=B6chte im Folgenden R=C3=BCckfragen sowie Punkte zur =
+weiteren Abstimmung auflisten:
+
+1. **CAD-Modelle**: Sind s=C3=A4mtliche St=C3=BCcklisten inklusive Materialke=
+nnzahlen integriert? Bitte best=C3=A4tige, dass die Version 2.1 final ist.
+2. **Datenbank-Migration**: Der Log-Auszug sieht gut aus, jedoch fehlt die An=
+gabe zur Backup-Strategie. Wie wurde das Pre-Migration-Backup gesichert?
+3. **Handover-Datum**: Der 05.03.2023 ist f=C3=BCr uns machbar, jedoch ben=C3=
+=B6tigen wir bis sp=C3=A4testens 02.03.2023 die Freigabe der finalen Pr=C3=BC=
+fberichte.
+4. **Ressourcenplanung**: Gibt es noch offene Punkte hinsichtlich der Vor-Ort=
+-Techniker f=C3=BCr die Inbetriebnahme? Bitte liste die noch zuzuweisenden Pe=
+rsonen auf.
+
+Bitte beantworte die Fragen bis zum 01.03.2023, damit wir den Zeitplan einhal=
+ten k=C3=B6nnen.
+
+Mit freundlichen Gr=C3=BC=C3=9Fen
+Ulrike Brandes
+
+-----Urspr=C3=BCngliche Nachricht-----
+Von: Matthias Tegeler <m.tegeler@lb-ingenieure.example>
+Gesendet: 28.02.2023 13:14
+
+> Hi Ulrike,
+>=20
+> wie besprochen, hier ein kurzer =C3=9Cberblick =C3=BCber den aktuellen Stan=
+d der Projekt=C3=BCbergabe in Bielefeld:
+>=20
+> ```json
+> {
+>   "status": "ready",
+>   "open_issues": [],
+>   "handover_date": "2023-03-05"
+> }
+> ```
+>=20
+> - Die letzten CAD-Modelle sind im gemeinsamen Repo unter `/projects/bielefe=
+ld/v2` abgelegt.
+> - Die Datenbank-Migration (v12 =E2=86=92 v13) wurde erfolgreich getestet, L=
+og-Auszug siehe unten:
+>=20
+> ```
+> 2023-02-27 14:32:10 INFO  Migration started
+> 2023-02-27 14:33:05 INFO  Table 'sensor_data' altered
+> 2023-02-27 14:34:12 INFO  Migration completed without errors
+> ```
+>=20
+> Bitte gib mir ein kurzes Feedback, ob wir den Termin am 05.03.2023 festhalt=
+en k=C3=B6nnen.
+>=20
+> LG,
+> Matthias

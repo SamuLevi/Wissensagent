@@ -1,0 +1,30 @@
+Message-ID: <4a8f660adbbebca8.c-kb-m-002004@lb-ingenieure.example>
+Date: Mon, 22 Jan 2024 15:19:00 +0100
+From: Carolina =?utf-8?q?H=C3=A4nel?= <c.haenel@lb-ingenieure.example>
+To: Ulrike Brandes <u.brandes@lb-ingenieure.example>
+Subject: Frage zur Auffangwanne beim =?utf-8?q?F=C3=A4llmittellager?=
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hi Ulrike,
+
+ich habe gerade das aktuelle Layout des F=C3=A4llmittellagers gepr=C3=BCft un=
+d bin mir unsicher bez=C3=BCglich der Dimensionierung der Auffangwanne. K=C3=
+=B6nntest du mir bitte best=C3=A4tigen, welche Kapazit=C3=A4t wir hier ansetz=
+en sollten? Im Anhang siehst du einen kurzen Log-Auszug aus unserem Berechnun=
+gs-Tool:
+
+```
+# Log: Berechnung Auffangwanne
+max_volume_container =3D 1250  # l
+required_tray_volume =3D max_volume_container * 1.1
+print(f"Required tray volume: {required_tray_volume} l")
+```
+
+Damit w=C3=A4re die Mindestgr=C3=B6=C3=9Fe der Wanne etwa 1375 l. Bitte sag m=
+ir, ob das mit unseren Vorgaben =C3=BCbereinstimmt oder ob wir einen Sicherhe=
+itsfaktor einplanen sollen.
+
+Viele Gr=C3=BC=C3=9Fe,
+Carolina

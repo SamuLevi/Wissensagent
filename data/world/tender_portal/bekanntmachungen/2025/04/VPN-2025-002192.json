@@ -1,0 +1,123 @@
+{
+ "notice_id": "VPN-2025-002192",
+ "notice_uuid": "ee0755e0-a503-4605-f849-e1f523050001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "UVgO"
+ },
+ "publication_date": "2025-04-23",
+ "dispatch_date": "2025-04-22",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-068",
+  "name": "Stadt Eckkamp",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Lindenallee 37a",
+   "postal_code": "93180",
+   "city": "Eckkamp",
+   "nuts": "DE23",
+   "country": "DEU"
+  },
+  "contact_point": "Zentrale Vergabestelle",
+  "contact_name": "Burkhardt Mans",
+  "email": "b.mans@eckkamp.example",
+  "phone": "+49 4046 500775",
+  "url": "https://www.eckkamp.example"
+ },
+ "procedure": {
+  "id": "ee0755e0-a503-4605-f849-e1f52305523c",
+  "internal_id": "2025/126-V",
+  "type": "oeff",
+  "type_label": "Öffentliche Ausschreibung",
+  "regime": "UVgO",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Vergabe 2025-001: Gebäudereinigung Rathaus Eckkamp",
+  "description": "Umfassende Unterhaltsreinigung des Rathauses in Eckkamp für das Jahr 2025 mit wöchentlicher Grundreinigung und monatlicher Sonderpflege.",
+  "nature": "services",
+  "main_cpv": {
+   "code": "90911200",
+   "label": "Gebäudereinigung"
+  },
+  "additional_cpv": [
+   {
+    "code": "90911300",
+    "label": "Fensterreinigung"
+   }
+  ],
+  "estimated_value": {
+   "amount": 150000,
+   "currency": "EUR"
+  },
+  "place_of_performance": {
+   "town": "Eckkamp",
+   "postal_code": "93180",
+   "nuts": "DE23",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": {
+    "amount": 150000,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 50
+    },
+    {
+     "type": "quality",
+     "name": "Qualität des Konzepts",
+     "weight": 50
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Eckkamp",
+    "postal_code": "93180",
+    "nuts": "DE23",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false
+  }
+ ],
+ "deadlines": {
+  "receipt_tenders": "2025-05-09T11:00",
+  "questions": "2025-04-29",
+  "tender_validity_days": 90
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/ee0755e0-a503-4605-f849-e1f52305523c",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2025-002192",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

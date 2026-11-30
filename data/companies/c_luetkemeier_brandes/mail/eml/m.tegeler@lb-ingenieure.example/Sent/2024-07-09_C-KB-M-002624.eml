@@ -1,0 +1,50 @@
+Message-ID: <14b126bf7f7a95fb.c-kb-m-002624@lb-ingenieure.example>
+Date: Tue, 09 Jul 2024 20:18:00 +0200
+From: Matthias Tegeler <m.tegeler@lb-ingenieure.example>
+To: Gunter Fischer <g.fischer@lb-ingenieure.example>
+Subject: AW: Telemetrie im Betriebskonzept (Wartio Connect)
+In-Reply-To: <6d51998f0c7fbdb3.c-kb-m-002623@lb-ingenieure.example>
+References: <6d51998f0c7fbdb3.c-kb-m-002623@lb-ingenieure.example>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hallo Gunter,
+
+hier ein kurzer =C3=9Cberblick zur Telemetrie-Einbindung:
+
+```json
+{
+  "sensors": ["cpu", "memory", "disk_io"],
+  "interval": "30s",
+}
+```
+
+- **Log-Level**: INFO f=C3=BCr regul=C3=A4re Messwerte, WARN bei Schwellen=C3=
+=BCberschreitung.
+- **Alarmierung**: Cloud-Push bei CPU > 85 % =C3=BCber 5 Minuten.
+- **Storage**: Aktuell haben wir 2 TB freien Platz auf dem Monitoring-Server,=
+ das reicht f=C3=BCr die ersten 6 Monate.
+
+Bitte gib mir Bescheid, ob die vorgeschlagenen Parameter passen oder Anpassun=
+gen n=C3=B6tig sind.
+
+Beste Gr=C3=BC=C3=9Fe
+Matthias
+
+-----Urspr=C3=BCngliche Nachricht-----
+Von: Gunter Fischer <g.fischer@lb-ingenieure.example>
+Gesendet: 09.07.2024 21:15
+
+> Sehr geehrter Herr Tegeler,
+>=20
+> im Rahmen des aktuellen Projekts "Wartio Connect" hat das Gutachten BG-AW-0=
+1 die Implementierung von Telemetrie mit Cloud-Alarmierung empfohlen. Bitte p=
+r=C3=BCfen Sie, welche Daten wir hierf=C3=BCr erfassen sollten und ob die bes=
+tehende Infrastruktur hierf=C3=BCr ausreichend dimensioniert ist.
+>=20
+> Wir ben=C3=B6tigen Ihre R=C3=BCckmeldung bis zum 15.07.2024, damit wir den =
+Zeitplan einhalten k=C3=B6nnen.
+>=20
+> Mit freundlichen Gr=C3=BC=C3=9Fen
+> Gunter Fischer

@@ -1,0 +1,38 @@
+Message-ID: <806358586f017cce.b-m-sup-01451@ehlert-gebaeudetechnik.example>
+Date: Thu, 17 Apr 2025 08:53:45 +0200
+From: =?utf-8?q?Dr=2E_Carl-Heinz_D=C3=B6rschner?=
+ <c.doerschner@ehlert-gebaeudetechnik.example>
+To: Wartio Support <support@wartio.example>
+Subject: Integration von Wartio Connect meldet HTTP 429
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Sehr geehrtes Wartio-Support-Team,
+
+im Rahmen der Anbindung unserer VOSS-Control 3 Pumpencontroller =C3=BCber das=
+ WG-200-Retrofit-Modul an Wartio Connect erhalten wir seit heute, 17.04.2025,=
+ wiederholt den HTTP-Statuscode 429 (Too Many Requests). Die betroffenen Ger=
+=C3=A4te melden dies beim Synchronisationsversuch um 09:45 Uhr.
+
+Bitte pr=C3=BCfen Sie:
+1. Gibt es seitens Wartio ein aktuelles Rate-Limit f=C3=BCr die Telemetrie-AP=
+I? Falls ja, wie hoch ist das zul=C3=A4ssige Anfrageintervall?
+2. K=C3=B6nnen wir =C3=BCber die Konfiguration des WG-200 die Frequenz der Da=
+tensendungen reduzieren, um das Limit einzuhalten?
+3. Gibt es eine M=C3=B6glichkeit, das Rate-Limit tempor=C3=A4r zu erh=C3=B6he=
+n, da wir in den n=C3=A4chsten Tagen eine Systemwartung planen und daher verm=
+ehrt Daten =C3=BCbertragen m=C3=BCssen?
+4. Ist das Problem m=C3=B6glicherweise auf eine fehlerhafte Retry-Logik in un=
+serer Middleware zur=C3=BCckzuf=C3=BChren? Wenn ja, welche Empfehlungen haben=
+ Sie f=C3=BCr ein robustes Retry-Verfahren?
+
+Wir ben=C3=B6tigen dringend eine L=C3=B6sung, da die kontinuierliche =C3=9Cbe=
+rwachung der Pumpenleistung f=C3=BCr unseren Kundenbetrieb essentiell ist.
+
+Vielen Dank im Voraus f=C3=BCr Ihre Unterst=C3=BCtzung.
+
+Mit freundlichen Gr=C3=BC=C3=9Fen,
+Dr. Carl-Heinz D=C3=B6rschner
+Disponent, Ehlert Geb=C3=A4udetechnik GmbH
+phone +49 9242 58079

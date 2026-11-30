@@ -1,0 +1,25 @@
+Message-ID: <85090a299d0763de.c-kb-m-002948@lb-ingenieure.example>
+Date: Mon, 11 Dec 2023 14:32:00 +0100
+From: Oliver Winter <o.winter@lb-ingenieure.example>
+To: Hanns Boucsein <h.boucsein@lb-ingenieure.example>
+Subject: Server Bielefeld langsam / VPN
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hallo Hanns,
+
+ich habe die Performance-Metriken des Bielefelder Servers (IP 10.12.34.5) aus=
+gewertet. Die wichtigsten Ergebnisse:
+
+- CPU-Auslastung: 92 % (Durchschnitt =C3=BCber 15 min)
+- RAM-Auslastung: 78 % (8 GB von 10 GB belegt)
+- Netzwerkdurchsatz: 1,2 Mbit/s (max. 100 Mbit/s laut Vertrag)
+- VPN-Tunnel-Latenz: 185 ms (Soll < 100 ms gem=C3=A4=C3=9F DIN EN 50173-1)
+
+Die Anomalie liegt eindeutig im VPN-Tunnel. Bitte pr=C3=BCfe, ob die aktuelle=
+ Konfiguration (IKEv2, AES-256, DH-Group 14) mit dem Gegenpart =C3=BCbereinst=
+immt und ob ggf. ein MTU-Problem (Fragmentierung) besteht. Ich schlage vor, z=
+un=C3=A4chst den MTU-Wert auf 1400 Byte zu setzen und die Logs zu sammeln.
+
+Beste Gr=C3=BC=C3=9Fe

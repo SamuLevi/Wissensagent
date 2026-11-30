@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2023-004684",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "E4",
+ "publication_date": "2023-11-29",
+ "language": "DEU",
+ "related_notice": "VPN-2023-002985",
+ "buyer": {
+  "org_id": "ORG-U-105",
+  "name": "Stadtwerke Tiesen GmbH",
+  "email": "nico.wieloch@stadtwerke-tiesen.example"
+ },
+ "procedure": {
+  "id": "a31ecda9-0570-4044-cdfe-42b4ae5f49b0",
+  "internal_id": "V 36/2023",
+  "type": "oeff",
+  "type_label": "Öffentliche Ausschreibung"
+ },
+ "contract": {
+  "title": "Ausschreibung 2023/072 – Gebäudeversicherung für Verwaltungsgebäude Tiesen – Los E",
+  "main_cpv": {
+   "code": "66510000",
+   "label": "Versicherungsdienstleistungen"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2023-11-08",
+  "tenders_received": 3,
+  "winner": {
+   "org_id": "ORG-C_OPS-F-T234",
+   "name": "Uhde Handel und Service GmbH & Co. KG",
+   "city": "Tiesen",
+   "sme": true
+  },
+  "contract_value": {
+   "amount": 23100,
+   "currency": "EUR"
+  }
+ }
+}

@@ -1,0 +1,38 @@
+Message-ID: <b1a71ffd2ab93760.c-mw-001208@lb-ingenieure.example>
+Date: Thu, 16 Apr 2026 09:47:00 +0200
+From: Birgit Sander <b.sander@lb-ingenieure.example>
+To: Claudia Meyerhoff <c.meyerhoff@lb-ingenieure.example>
+Subject: Neuer Auftrag LB-26-009: Pumpwerk Sanierung =?utf-8?q?L=C3=BCthagen?=
+ =?utf-8?q?_=E2=80=93?= Buchhaltung
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hallo Claudia,
+
+neuer Auftrag **LB-26-009** (Pumpwerk Sanierung L=C3=BCthagen, Projektleitung=
+ Walter Bender) ist im System angelegt. Bitte pr=C3=BCfe die Angebotskalkulat=
+ion, damit ich die Rechnungspositionen anlegen kann.
+
+```json
+{
+  "project": "LB-26-009",
+  "client": "Stadt L=C3=BCthagen",
+  "cost_center": "PUMP-SAN",
+  "currency": "EUR"
+}
+```
+
+Log-Auszug aus unserem ERP (Stand 16.04.2026):
+```
+2026-04-16 08:12:03 INFO  Auftrag LB-26-009 erstellt
+2026-04-16 08:12:07 DEBUG Kreditoren-Stammdaten geladen
+2026-04-16 08:12:12 INFO  Reise-Kosten-Template f=C3=BCr Walter Bender bereit
+```
+
+Bitte gib mir bis **EOD 18.04.2026** Bescheid, ob die Kostenschl=C3=BCssel pa=
+ssen, dann kann ich die Reisekostenfreigabe automatisieren.
+
+Viele Gr=C3=BC=C3=9Fe,
+Birgit Sander
+Buchhaltung =E2=80=93 Reisekosten & Kreditoren

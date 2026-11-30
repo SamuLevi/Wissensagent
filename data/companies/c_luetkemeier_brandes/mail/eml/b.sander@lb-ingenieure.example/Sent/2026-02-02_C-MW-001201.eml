@@ -1,0 +1,24 @@
+Message-ID: <01a06b11e29725dd.c-mw-001201@lb-ingenieure.example>
+Date: Mon, 02 Feb 2026 13:47:00 +0100
+From: Birgit Sander <b.sander@lb-ingenieure.example>
+To: Claudia Meyerhoff <c.meyerhoff@lb-ingenieure.example>
+Subject: DMS Nachgehen-GO-LIVE: Statusbericht & Offene Punkte
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hi Claudia,
+
+das DMS-Launch-Log ist voll. Wir haben massive Dubletten im Ordner `/projekte=
+/2026`. Additionally missing directories.
+
+```log
+[ERROR] Folder '_Migration_Rest' contains 500+ orphaned files.
+[WARN] User X still saving to G:\ (Legacy Path).
+```
+
+Kollegen speichern noch auf `G:`. Bitte kl=C3=A4re das in der Akquise-Schulun=
+g. Wir brauchen ein Clean-Up-Script vor dem Q1-Reporting.
+
+Best,
+Birgit

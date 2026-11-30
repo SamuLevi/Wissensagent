@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2026-000236",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "E4",
+ "publication_date": "2026-01-12",
+ "language": "DEU",
+ "related_notice": "VPN-2025-006227",
+ "buyer": {
+  "org_id": "ORG-M-108",
+  "name": "Stadt Frieberg",
+  "email": "e.schueler@frieberg.example"
+ },
+ "procedure": {
+  "id": "9eb701d6-140c-4340-ac4a-de6014f0d2a1",
+  "internal_id": "VgSt-2025-221",
+  "type": "oeff",
+  "type_label": "Öffentliche Ausschreibung"
+ },
+ "contract": {
+  "title": "Vergabe 2025-17 – Drucker für Fachbereiche, Los 2, Campus Frieberg",
+  "main_cpv": {
+   "code": "30213000",
+   "label": "Personalcomputer"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2025-12-25",
+  "tenders_received": 12,
+  "winner": {
+   "org_id": "ORG-C_OPS-F-T1111",
+   "name": "Hagedorn IT-Systemhaus AG",
+   "city": "Frieberg",
+   "sme": true
+  },
+  "contract_value": {
+   "amount": 104000,
+   "currency": "EUR"
+  }
+ }
+}

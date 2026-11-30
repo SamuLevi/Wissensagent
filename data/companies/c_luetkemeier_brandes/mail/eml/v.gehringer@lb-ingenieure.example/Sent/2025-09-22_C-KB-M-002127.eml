@@ -1,0 +1,30 @@
+Message-ID: <e332074c88a49faa.c-kb-m-002127@lb-ingenieure.example>
+Date: Mon, 22 Sep 2025 13:03:00 +0200
+From: Vladimir Gehringer <v.gehringer@lb-ingenieure.example>
+To: Oliver Winter <o.winter@lb-ingenieure.example>
+Subject: DMS-Migration: Ordner fehlen nach Umzug
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hey Oliver,
+
+ich habe gerade das Ergebnis der Docuvault-Go-Live (15.09.2025) gepr=C3=BCft =
+und dabei festgestellt, dass mehrere Projektordner nicht im erwarteten Pfad e=
+rscheinen. Sie liegen stattdessen im Verzeichnis `_Migration_Rest`. Hier ein =
+kurzer Log-Auszug:
+
+```
+2025-09-22 09:13:42 INFO  MigrationCheck: Verzeichnis _Migration_Rest gefunde=
+n, 12 Ordner vorhanden
+2025-09-22 09:13:45 WARN  FolderAccess: Ordner "Projekt_XYZ" ist noch nicht s=
+chreibgesch=C3=BCtzt
+2025-09-22 09:13:48 INFO  MigrationCheck: Erwarteter Pfad \DMS\Projekte\Proje=
+kt_XYZ nicht gefunden
+```
+
+K=C3=B6nntest du bitte pr=C3=BCfen, ob das Verschieben der Ordner noch ausste=
+ht und ob wir den Schreibschutz aktivieren m=C3=BCssen? Danke!
+
+Gru=C3=9F,
+Vladimir

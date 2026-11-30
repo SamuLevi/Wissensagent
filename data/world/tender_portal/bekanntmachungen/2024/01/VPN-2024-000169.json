@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2024-000169",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "E4",
+ "publication_date": "2024-01-09",
+ "language": "DEU",
+ "related_notice": "VPN-2023-004327",
+ "buyer": {
+  "org_id": "ORG-M-113",
+  "name": "Stadt Tielage",
+  "email": "wolf-dietrich.bien@tielage.example"
+ },
+ "procedure": {
+  "id": "190873c5-33ce-4eb0-f9c3-e35c3df8d3c2",
+  "internal_id": "VgSt-2023-056",
+  "type": "verh-tw",
+  "type_label": "Verhandlungsvergabe mit Teilnahmewettbewerb"
+ },
+ "contract": {
+  "title": "Instandsetzung der Wasserkammern Hochbehälter Am Hochfeld",
+  "main_cpv": {
+   "code": "71322000",
+   "label": "Planung von Ingenieurbauwerken (Tiefbau)"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2023-12-24",
+  "tenders_received": 7,
+  "winner": {
+   "org_id": "ORG-CC-05",
+   "name": "Ingenieurgesellschaft Nordwasser mbH",
+   "city": "Dörrode",
+   "sme": true
+  },
+  "contract_value": {
+   "amount": 50400,
+   "currency": "EUR"
+  }
+ }
+}

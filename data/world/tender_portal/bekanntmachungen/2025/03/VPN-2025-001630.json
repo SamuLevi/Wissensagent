@@ -1,0 +1,112 @@
+{
+ "notice_id": "VPN-2025-001630",
+ "notice_uuid": "a7c038d1-b0fe-4caf-b629-270995de0001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "UVgO"
+ },
+ "publication_date": "2025-03-26",
+ "dispatch_date": "2025-03-25",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-053",
+  "name": "Stadt Zellwede",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Siemensring 109",
+   "postal_code": "01844",
+   "city": "Zellwede",
+   "nuts": "DED2",
+   "country": "DEU"
+  },
+  "contact_point": "Zentrale Vergabestelle",
+  "contact_name": "Hans-Helmut Gute",
+  "email": "h.gute@zellwede.example",
+  "phone": "+49 5888 223139",
+  "url": "https://www.zellwede.example"
+ },
+ "procedure": {
+  "id": "a7c038d1-b0fe-4caf-b629-270995de11b0",
+  "internal_id": "Az. 60-219/2025",
+  "type": "oeff",
+  "type_label": "Öffentliche Ausschreibung",
+  "regime": "UVgO",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Öffentliche Ausschreibung 2025/102 – Toner und Verbrauchsmaterialien für Drucker, Los 3 – Verwaltungsgebäude – Zellwede",
+  "description": "Bereitstellung von Tonerkartuschen (Schwarz, Cyan, Magenta, Gelb) für alle Netzwerkdrucker des Verwaltungsgebäudes in Zellwede für das Jahr 2025.",
+  "nature": "supplies",
+  "main_cpv": {
+   "code": "30192000",
+   "label": "Büroartikel"
+  },
+  "additional_cpv": [],
+  "estimated_value": null,
+  "place_of_performance": {
+   "town": "Zellwede",
+   "postal_code": "01844",
+   "nuts": "DED2",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": null,
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 70
+    },
+    {
+     "type": "quality",
+     "name": "Lieferzeit und Service",
+     "weight": 30
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Zellwede",
+    "postal_code": "01844",
+    "nuts": "DED2",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false
+  }
+ ],
+ "deadlines": {
+  "receipt_tenders": "2025-04-22T10:00",
+  "questions": "2025-04-16",
+  "tender_validity_days": 60
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/a7c038d1-b0fe-4caf-b629-270995de11b0",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2025-001630",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

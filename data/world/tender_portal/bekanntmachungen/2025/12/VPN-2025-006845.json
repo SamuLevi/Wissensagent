@@ -1,0 +1,123 @@
+{
+ "notice_id": "VPN-2025-006845",
+ "notice_uuid": "e7037ac1-7a0c-4210-db08-9d4c5ad40001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "16",
+ "legal_basis": {
+  "code": "32014L0024",
+  "national": "VgV"
+ },
+ "publication_date": "2025-12-19",
+ "dispatch_date": "2025-12-17",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-051",
+  "name": "Stadt Bretmünde",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Schulstraße 35",
+   "postal_code": "06780",
+   "city": "Bretmünde",
+   "nuts": "DEE0",
+   "country": "DEU"
+  },
+  "contact_point": "Zentrale Vergabestelle",
+  "contact_name": "Oskar Hänel",
+  "email": "o.haenel@bretmuende.example",
+  "phone": "+49 3016 807952",
+  "url": "https://www.bretmuende.example"
+ },
+ "procedure": {
+  "id": "e7037ac1-7a0c-4210-db08-9d4c5ad440ad",
+  "internal_id": "Az. 60-230/2025",
+  "type": "open",
+  "type_label": "Offenes Verfahren",
+  "regime": "VgV",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "V-2025-010 – Webseitenrelaunch der Stadt Bretmünde – Los E",
+  "description": "Komplette Neuentwicklung der städtischen Homepage, responsive Design, Integration von Open-Data-Schnittstellen, Fertigstellung Q3 2025.",
+  "nature": "services",
+  "main_cpv": {
+   "code": "72000000",
+   "label": "IT-Dienste"
+  },
+  "additional_cpv": [
+   {
+    "code": "72611000",
+    "label": "Technische Computerunterstützung"
+   }
+  ],
+  "estimated_value": {
+   "amount": 596000,
+   "currency": "EUR"
+  },
+  "place_of_performance": {
+   "town": "Bretmünde",
+   "postal_code": "06780",
+   "nuts": "DEE0",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": {
+    "amount": 596000,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 50
+    },
+    {
+     "type": "quality",
+     "name": "Lieferzeit und Service",
+     "weight": 50
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Bretmünde",
+    "postal_code": "06780",
+    "nuts": "DEE0",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false
+  }
+ ],
+ "deadlines": {
+  "receipt_tenders": "2026-02-03T11:30",
+  "questions": "2026-01-23",
+  "tender_validity_days": 90
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/e7037ac1-7a0c-4210-db08-9d4c5ad440ad",
+  "languages": [
+   "DEU"
+  ],
+  "form": "elektronisch über die Vergabeplattform"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2025-006845",
+  "restricted": false
+ },
+ "review": {
+  "body": "Vergabekammer des Landes Sachsen-Anhalt, Halle (Saale)"
+ }
+}

@@ -1,0 +1,43 @@
+07:05 Bianka: alarm triggered – mqtt_lag up to 8min, ingest_rows flat, cpu spike on ingest node.
+ 07:06 Marta: saw same on my IoT dashboard, devices not reporting.
+ 07:07 Arjun: ok, let’s start digging. any recent deploys?
+ 07:07 Bianka: web v3.2.0 hotfix at 06:55 – CSS fix, should be unrelated.
+ 07:08 Marta: also nightly backup started at 06:50 on DB node, CPU ~95% now.
+ 07:09 Arjun: backup could be it? but lag is on MQTT ingest, not DB API.
+ 07:10 Bianka: pulling logs…
+ 07:10 Bianka: 2023-04-19T07:04:58Z INFO mqtt_consumer processed 0 msgs in last 60s
+ 07:11 Marta: that’s weird, we should see thousands per minute.
+ 07:12 Arjun: could be noisy tenant flooding? any spikes in tenant traffic?
+ 07:13 Bianka: looking at tenant_metrics → no abnormal spikes, all ~normal.
+ 07:14 Marta: also note: backup job overlaps, but DB latency ~2s, not 9min.
+ 07:15 Arjun: let’s rollback the web hotfix just in case.
+ 07:16 Bianka: rollback started…
+ 07:17 Marta: rollback completed, still same lag.
+ 07:18 Arjun: okay, drop that. focus on ingest service.
+ 07:19 Bianka: checking thread count – ps -T -p 11234 shows 1 worker thread for MQTT consumer.
+ 07:20 Marta: after GA launch device count jumped from 12k to 45k.
+ 07:21 Arjun: that could be it. single thread can’t keep up.
+ 07:22 Bianka: confirming – ingest consumer queue length ~ 5400 msgs, growing.
+ 07:23 Marta: metric queue_depth was 0 before launch, now 5400.
+ 07:24 Arjun: any config for shared subscriptions?
+ 07:25 Bianka: not in v3.2.0, but v3.2.1 adds parallel workers.
+ 07:26 Marta: can we hot‑swap the binary?
+ 07:27 Arjun: let’s deploy v3.2.1 to ingest node now.
+ 07:28 Bianka: deploying…
+ 07:29 Bianka: deploy logs: starting worker pool with 8 threads, enabling shared MQTT subscriptions.
+ 07:30 Marta: also added batch DB writes in same release.
+ 07:31 Arjun: good. monitor lag.
+ 07:32 Bianka: lag now 4min, decreasing.
+ 07:33 Marta: ingest_rows climbing again.
+ 07:34 Bianka: cpu back to ~30%, queue depth down to 1200.
+ 07:35 Arjun: looks like we’re on track.
+ 07:36 Bianka: lag now 1:30, should clear soon.
+ 07:37 Marta: nice, devices back online.
+ 07:38 Arjun: keep an eye for the next 15 min, ensure stable.
+ 07:39 Bianka: all metrics normalizing, lag <30s.
+ 07:40 Marta: thank you!
+ 07:41 Arjun: good work team.
+ 07:42 Mira (CTO): saw the incident, glad it’s resolved. Anything I need to know?
+ 07:43 Bianka: root cause was single‑threaded MQTT consumer overwhelmed by GA device surge. Fixed with v3.2.1 parallel workers.
+ 07:44 Mira: thanks, keep me posted on any lingering issues.
+ 07:45 Jonas (CEO): thanks all, appreciate the quick fix.

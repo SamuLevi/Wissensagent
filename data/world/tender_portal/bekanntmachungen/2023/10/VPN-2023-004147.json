@@ -1,0 +1,121 @@
+{
+ "notice_id": "VPN-2023-004147",
+ "notice_uuid": "7349be8f-fbc3-4ff9-81c9-3b797ddf0001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "UVgO"
+ },
+ "publication_date": "2023-10-25",
+ "dispatch_date": "2023-10-24",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-027",
+  "name": "Stadt Immborn",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Am Wasserwerk 130",
+   "postal_code": "66802",
+   "city": "Immborn",
+   "nuts": "DEB3",
+   "country": "DEU"
+  },
+  "contact_point": "Bauamt, Sachgebiet Tiefbau",
+  "contact_name": "Juan Ruppert",
+  "email": "j.ruppert@immborn.example",
+  "phone": "+49 2166 162413",
+  "url": "https://www.immborn.example"
+ },
+ "procedure": {
+  "id": "7349be8f-fbc3-4ff9-81c9-3b797ddf0593",
+  "internal_id": "WV-2023-206",
+  "type": "beschr-tw",
+  "type_label": "Beschränkte Ausschreibung mit Teilnahmewettbewerb",
+  "regime": "UVgO",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Vg. 2023-017 – Objektplanung Neubau Kita „Waldlicht“, Los 4, Immborn",
+  "description": "Entwurfs- und Ausführungsplanung für ein energieeffizientes Kita-Gebäude mit 120 Plätzen. Bauzeit 22 Monate, Beginn voraussichtlich April 2023.",
+  "nature": "services",
+  "main_cpv": {
+   "code": "71221000",
+   "label": "Dienstleistungen von Architekturbüros für Gebäude"
+  },
+  "additional_cpv": [
+   {
+    "code": "71220000",
+    "label": "Architekturentwurf"
+   }
+  ],
+  "estimated_value": null,
+  "place_of_performance": {
+   "town": "Immborn",
+   "postal_code": "66802",
+   "nuts": "DEB3",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": null,
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 50
+    },
+    {
+     "type": "quality",
+     "name": "Lieferzeit und Service",
+     "weight": 50
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Immborn",
+    "postal_code": "66802",
+    "nuts": "DEB3",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false,
+   "candidates": {
+    "min": 3,
+    "max": 5
+   }
+  }
+ ],
+ "deadlines": {
+  "receipt_requests": "2023-11-13T12:30",
+  "questions": "2023-11-07",
+  "tender_validity_days": 90
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/7349be8f-fbc3-4ff9-81c9-3b797ddf0593",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2023-004147",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

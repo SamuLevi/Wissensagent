@@ -1,0 +1,61 @@
+Message-ID: <4c682b14906daa0d.a-mw-000580@vosskamp-pumpen.example>
+Date: Mon, 16 Jan 2023 09:51:00 +0100
+From: IT-Abteilung <it@vosskamp-pumpen.example>
+To: Alle Mitarbeitenden <alle@vosskamp-pumpen.example>
+Subject: Wartungsfenster Dateiserver  
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+IT-Info: Wartungsfenster Dateiserver =20
+
+Datum: 16.01.2023 =20
+Verfasser: Ilija Beyer =E2=80=93 Systemadministrator =20
+
+--- =20
+
+Geplantes Wartungsfenster =20
+
+| Tag               | Uhrzeit      | Betroffene Laufwerke | Status anderer Di=
+enste |
+|-------------------|--------------|----------------------|------------------=
+------|
+| Samstag, 21.01.2023 | 08:00 =E2=80=93 14:00 Uhr | S: und P: (nicht erreichb=
+ar) | Kolibri: weiterhin erreichbar |
+
+Was bedeutet das f=C3=BCr Sie?
+
+- Zugriff auf die Laufwerke S: und P: ist w=C3=A4hrend des genannten Zeitraum=
+s nicht m=C3=B6glich. =20
+- Alle Dateizugriffe, Backups und Skripte, die diese Laufwerke nutzen, m=C3=
+=BCssen vor 08:00 Uhr abgeschlossen oder auf einen sp=C3=A4teren Zeitpunkt ve=
+rschoben werden. =20
+- Kolibri (unser Netzwerk-Datenservice) bleibt ohne Unterbrechung erreichbar,=
+ sodass Anwendungen, die ausschlie=C3=9Flich auf diesen Service zugreifen, we=
+iter funktionieren. =20
+
+Vorbereitung =20
+
+1. Offene Dateien schlie=C3=9Fen =E2=80=93 Stellen Sie sicher, dass keine wic=
+htigen Dateien mehr auf S: oder P: ge=C3=B6ffnet sind. =20
+2. Laufwerksabh=C3=A4ngige Jobs pausieren =E2=80=93 Planen Sie ggf. automatis=
+che Backups, Synchronisationen oder Batch-Jobs um. =20
+3. Mitarbeiter informieren =E2=80=93 Leiten Sie diese Information an betroffe=
+ne Teams und Abteilungen weiter. =20
+
+Nach dem Wartungsfenster =20
+
+- Die Laufwerke S: und P: stehen ab 14:00 Uhr wieder zur Verf=C3=BCgung. =20
+- Pr=C3=BCfen Sie bitte kurz, ob alle Zugriffe wieder funktionieren und melde=
+n Sie eventuelle Auff=C3=A4lligkeiten umgehend an den IT-Support. =20
+
+--- =20
+
+Hinweis: Bei dringenden Fragen oder Problemen w=C3=A4hrend des Wartungsfenste=
+rs wenden Sie sich bitte an den IT-Helpdesk (Telefon: interne Durchwahl 1234,=
+ E-Mail: it-support@vosskamp-pumpen.example). =20
+
+Vielen Dank f=C3=BCr Ihr Verst=C3=A4ndnis und Ihre Unterst=C3=BCtzung! =20
+
+*Ilija Beyer* =20
+Systemadministrator, Vo=C3=9Fkamp Pumpenwerk GmbH & Co. KG

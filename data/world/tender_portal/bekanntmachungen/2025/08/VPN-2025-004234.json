@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2025-004234",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "E4",
+ "publication_date": "2025-08-04",
+ "language": "DEU",
+ "related_notice": "VPN-2025-002650",
+ "buyer": {
+  "org_id": "ORG-V-054",
+  "name": "Abwasserzweckverband Eckmühlen",
+  "email": "margret.klapp@abwasserzweckverband-eckmuehlen.example"
+ },
+ "procedure": {
+  "id": "fc7184f5-cc22-4dcb-dba4-324f7788e1ca",
+  "internal_id": "V 121/2025",
+  "type": "interesse",
+  "type_label": "Verhandlungsvergabe – Aufforderung zur Interessenbekundung"
+ },
+ "contract": {
+  "title": "Ingenieurleistungen Erneuerung Mischwasserkanal Breite Straße, Eckmühlen",
+  "main_cpv": {
+   "code": "71322000",
+   "label": "Planung von Ingenieurbauwerken (Tiefbau)"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2025-07-22",
+  "tenders_received": 3,
+  "winner": {
+   "org_id": "ORG-C_OPS-IB-T013",
+   "name": "Ingenieurbüro Brinkmann",
+   "city": "Schwarzkamp",
+   "sme": true
+  },
+  "contract_value": {
+   "amount": 40300,
+   "currency": "EUR"
+  }
+ }
+}

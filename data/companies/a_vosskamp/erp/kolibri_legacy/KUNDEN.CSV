@@ -1,0 +1,575 @@
+KDNR;MC;NAME1;NAME2;STR;PLZ;ORT;LKZ;TEL;EMAIL;USTID;ZB;RGR;VT;ISB;KAM;KRLIM;SPERR;ANLDAT;AEDAT
+K-10006;LÜTKEMEIER+B;Lütkemeier + Brandes Ingenieur;gesellschaft mbH;Am Leineufer 17;30159;Hannover;DE;;info@lb-ingenieure.example;DE233771053;Z2;05;BOL;HAH;;5000;;22.06.2023;22.06.2023
+K-10015;STADTBRUNSMÜ;Stadt Brunsmühlen;;An der Pumpstation 65a;37355;Brunsmühlen;DE;+49 3817 901966;rathaus@brunsmuehlen.example;DE629131484;Z2;12;GRO;SUE;;126000;;16.02.2021;16.02.2021
+K-10024;STADTWERKEBR;Stadtwerke Brunsmühlen GmbH;;Mühlenweg 93;37355;Brunsmühlen;DE;+49 6530 990092;info@stadtwerke-brunsmuehlen.example;DE305730797;Z1;12;SI1;HUE;J;500000;;25.06.2012;25.06.2012
+K-10029;STADTHOLLENS;Stadt Hollensiek;;Feldweg 18;51578;Hollensiek;DE;+49 9569 580469;rathaus@hollensiek.example;DE673643028;Z1;12;MOS;PAF;;18000;;30.07.2004;30.07.2004
+K-10036;STADTWERKEHO;Stadtwerke Hollensiek GmbH;;Im Gewerbepark 35;51578;Hollensiek;DE;+49 5784 724664;info@stadtwerke-hollensiek.example;DE450237876;Z2;12;MOS;PAF;;309000;;03.08.2015;03.08.2015
+K-10043;STADTWENDELS;Stadt Wendelstedt;;Carl-Benz-Straße 38;26524;Wendelstedt;DE;+49 9043 210057;rathaus@wendelstedt.example;DE731936687;Z1;12;GRO;SUE;;60000;;11.06.2005;11.06.2005
+K-10047;STADTWERKEEL;Stadtwerke Elsingen GmbH;;Mühlenweg 44;31683;Elsingen;DE;+49 9063 564137;info@stadtwerke-elsingen.example;DE781974946;Z2;12;SI1;HUE;J;62000;;29.05.2008;29.05.2008
+K-10061;ABWASSERZWEC;Abwasserzweckverband Schwarzbo;rn;Lindenallee 124;93089;Schwarzborn;DE;+49 5736 738537;info@abwasserzweckverband-schwarzborn.example;DE786991727;Z1;12;ZOR;BIG;;346000;;20.01.2010;23.05.2024
+K-10062;STADTBRUNSTA;Stadt Brunstadt;;Am Wasserwerk 117;45475;Brunstadt;DE;+49 6365 40119;rathaus@brunstadt.example;DE683362513;Z2;12;ST8;PAF;;20000;;18.01.1999;18.01.1999
+K-10069;STADTWERKEBR;Stadtwerke Brunstadt GmbH;;Gewerbering 120;45475;Brunstadt;DE;+49 8798 820260;info@stadtwerke-brunstadt.example;DE285462745;Z1;12;SI1;REN;J;500000;;12.12.2020;12.12.2020
+K-10075;GEMEINDEWERK;Gemeindewerke Schwarzkamp AöR;;Bahnhofstraße 139a;49659;Schwarzkamp;DE;+49 6559 139504;info@gemeindewerke-schwarzkamp-aoer.example;DE968622222;Z2;12;SI1;HUE;J;500000;;20.10.2019;20.10.2019
+K-10081;GEMEINDELOHM;Gemeinde Lohmingen;;Gewerbering 44a;25551;Lohmingen;DE;+49 7791 86415;rathaus@lohmingen.example;DE182672648;Z1;12;GRO;HAH;;37000;;16.08.2009;16.08.2009
+K-10090;GEMEINDEWERK;Gemeindewerke Bretkamp AöR;;Werkstraße 53a;21720;Bretkamp;DE;+49 8881 810105;info@gemeindewerke-bretkamp-aoer.example;DE847709596;Z1;12;SI1;HUE;J;500000;;25.07.2017;25.07.2017
+K-10092;STADTHAGINGE;Stadt Hagingen;;Rathausplatz 131;38271;Hagingen;DE;+49 5082 256755;rathaus@hagingen.example;DE345927018;Z1;12;BOL;SUE;;164000;;19.08.2020;19.08.2020
+K-10097;STADTWERKEHA;Stadtwerke Hagingen GmbH;;Werkstraße 10;38271;Hagingen;DE;+49 8685 718104;info@stadtwerke-hagingen.example;DE919038201;Z1;12;SC3;REN;J;183000;;17.09.2013;17.09.2013
+K-10106;GEMEINDESONN;Gemeinde Sonnsiek;;Brunnenweg 15a;51369;Sonnsiek;DE;+49 6719 667976;rathaus@sonnsiek.example;DE423478389;Z2;12;ZIM;PAF;;183000;;20.04.1998;20.04.1998
+K-10108;STADTIMMBORN;Stadt Immborn;;Am Wasserwerk 130;66802;Immborn;DE;+49 2166 162461;rathaus@immborn.example;DE127415758;Z1;12;LOE;KL1;;53000;;05.06.2023;05.06.2023
+K-10109;GEMEINDEWERK;Gemeindewerke Oldenbeck AöR;;Dieselstraße 135;27386;Oldenbeck;DE;+49 3995 369506;info@gemeindewerke-oldenbeck-aoer.example;DE119396584;Z1;12;GRO;HAH;;65000;;08.02.2000;09.05.2024
+K-10114;STADTAHNRODE;Stadt Ahnrode;;Hauptstraße 120;90429;Ahnrode;DE;+49 6505 627304;rathaus@ahnrode.example;DE318392440;Z1;12;ZOR;BIG;;28000;;22.03.1996;21.05.2024
+K-10122;STADTWERKEAH;Stadtwerke Ahnrode GmbH;;Hafenstraße 93;90429;Ahnrode;DE;+49 9001 703497;info@stadtwerke-ahnrode.example;DE526173639;Z1;12;JUE;HUE;J;255000;;19.10.2013;19.10.2013
+K-10129;GEMEINDEWERK;Gemeindewerke Hollsiek AöR;;Zum Klärwerk 119;72589;Hollsiek;DE;+49 9940 395367;info@gemeindewerke-hollsiek-aoer.example;DE639091360;Z1;12;JUE;REN;J;500000;;31.10.1999;31.10.1999
+K-10138;STADTWERKEBR;Stadtwerke Brunhorst GmbH;;Brunnenweg 68;35398;Brunhorst;DE;+49 6220 596250;info@stadtwerke-brunhorst.example;DE201529137;Z1;12;SC3;REN;J;200000;;02.10.2003;02.10.2003
+K-10144;GEMEINDEWERK;Gemeindewerke Varnholz AöR;;Am Wasserwerk 96a;35410;Varnholz;DE;+49 2994 949021;info@gemeindewerke-varnholz-aoer.example;DE884728778;Z1;12;HA1;HER;;89000;;09.01.1992;02.05.2024
+K-10153;TRINK-UNDABW;Trink- und Abwasserverband Var;nholz;Uferstraße 98;35410;Varnholz;DE;+49 5858 389673;info@trink--und-abwasserverband-varnholz.example;DE852712413;Z2;12;HEN;MAN;;44000;;13.12.1997;13.12.1997
+K-10161;WASSERVERBAN;Wasserverband Quermühlen;;Rathausplatz 128;65617;Quermühlen;DE;+49 4009 671802;info@wasserverband-quermuehlen.example;DE448499083;Z1;12;LOE;KL1;;265000;;14.08.2014;14.08.2014
+K-10168;STADTMÜNTBOR;Stadt Müntborn;;Mühlenweg 28;04654;Müntborn;DE;+49 5062 205724;rathaus@muentborn.example;DE976088841;Z1;12;HA1;MAN;;53000;;18.11.1994;19.05.2024
+K-10172;STADTKRONFUR;Stadt Kronfurt;;Borsigstraße 128;77709;Kronfurt;DE;+49 6862 292966;rathaus@kronfurt.example;DE234041129;Z1;12;LOE;BIG;;28000;;13.04.1997;13.04.1997
+K-10179;GEMEINDEWERK;Gemeindewerke Hammstedt AöR;;Robert-Bosch-Straße 71b;31629;Hammstedt;DE;+49 8561 981191;info@gemeindewerke-hammstedt-aoer.example;DE488660340;Z1;12;SI1;REN;J;500000;;04.06.2016;21.05.2024
+K-10183;STADTGREVSTE;Stadt Grevstedt;;Robert-Bosch-Straße 14;27404;Grevstedt;DE;+49 7155 17890;rathaus@grevstedt.example;DE441114459;Z2;12;BOL;SUE;;48000;;15.06.2021;15.06.2021
+K-10190;STADTELSSTED;Stadt Elsstedt;;Hauptstraße 115b;31552;Elsstedt;DE;+49 4829 181924;rathaus@elsstedt.example;DE749726833;Z1;12;GRO;SUE;;129000;;09.12.2012;09.12.2012
+K-10198;STADTWERKEEL;Stadtwerke Elsstedt GmbH;;Feldweg 20;31552;Elsstedt;DE;+49 6090 45032;info@stadtwerke-elsstedt.example;DE328130521;Z1;12;SI1;HUE;J;89000;;24.06.1992;24.06.1992
+K-10207;STADTBRETMÜN;Stadt Bretmünde;;Schulstraße 35;06780;Bretmünde;DE;+49 3016 807964;rathaus@bretmuende.example;DE940301464;Z1;12;HA1;MAN;;35000;;15.08.2009;15.08.2009
+K-10213;STADTWERKEWO;Stadtwerke Woltwede GmbH;;Zum Klärwerk 139;56357;Woltwede;DE;+49 3821 175660;info@stadtwerke-woltwede.example;DE521912954;Z1;12;SI1;HUE;J;114000;;03.02.2010;03.02.2010
+K-10215;STADTZELLWED;Stadt Zellwede;;Siemensring 109;01844;Zellwede;DE;+49 5888 223135;rathaus@zellwede.example;DE244465660;Z1;12;HEN;HER;;130000;;07.05.1999;06.05.2024
+K-10223;STADTECKMÜHL;Stadt Eckmühlen;;Am Bauhof 26b;03249;Eckmühlen;DE;+49 4196 472035;rathaus@eckmuehlen.example;DE165882204;Z1;12;SC3;REN;J;51000;;05.11.2006;05.11.2006
+K-10225;STADTWERKEEC;Stadtwerke Eckmühlen GmbH;;An der Pumpstation 39;03249;Eckmühlen;DE;+49 3801 501543;info@stadtwerke-eckmuehlen.example;DE749297656;Z1;12;SC3;REN;J;336000;;08.09.2005;08.09.2005
+K-10226;ABWASSERZWEC;Abwasserzweckverband Eckmühlen;;Uferstraße 78;03249;Eckmühlen;DE;+49 5055 353533;info@abwasserzweckverband-eckmuehlen.example;DE975672132;Z1;12;HA1;MAN;;29000;;26.06.2022;14.05.2024
+K-10235;STADTBIRKKAM;Stadt Birkkamp;;Zum Klärwerk 120;24933;Birkkamp;DE;+49 6980 410346;rathaus@birkkamp.example;DE602956669;Z1;12;BOL;SUE;;45000;;20.06.2000;22.05.2024
+K-10239;STADTWERKEBI;Stadtwerke Birkkamp GmbH;;Carl-Benz-Straße 2;24933;Birkkamp;DE;+49 2783 129023;info@stadtwerke-birkkamp.example;DE809955443;Z2;12;GRO;SUE;;173000;;09.01.2003;09.01.2003
+K-10244;GEMEINDEWERK;Gemeindewerke Orbwald AöR;;Carl-Benz-Straße 45;86692;Orbwald;DE;+49 2053 89508;info@gemeindewerke-orbwald-aoer.example;DE928249964;Z1;12;SC3;REN;J;212000;;09.01.1997;09.01.1997
+K-10250;TRINK-UNDABW;Trink- und Abwasserverband Orb;wald;Otto-Hahn-Straße 93a;86692;Orbwald;DE;+49 8483 27789;info@trink--und-abwasserverband-orbwald.example;DE498509789;Z2;12;HEI;BIG;;290000;;07.01.2015;07.01.2015
+K-10252;STADTWERKERA;Stadtwerke Rahlbach GmbH;;Carl-Benz-Straße 97;45122;Rahlbach;DE;+49 6572 139181;info@stadtwerke-rahlbach.example;DE882654155;Z1;12;SI1;HUE;J;233000;;08.02.1995;03.05.2024
+K-10259;GEMEINDEDÖRB;Gemeinde Dörbeck;;Otto-Hahn-Straße 79;32255;Dörbeck;DE;+49 9067 197963;rathaus@doerbeck.example;DE916850561;Z2;12;ST8;HOE;;43000;;28.07.2016;28.07.2016
+K-10268;WASSERVERBAN;Wasserverband Ahnstadt;;Feldweg 39;77813;Ahnstadt;DE;+49 2682 167277;info@wasserverband-ahnstadt.example;DE530919980;Z1;12;LOE;BIG;;376000;;12.06.2014;20.05.2024
+K-10274;ABWASSERZWEC;Abwasserzweckverband Eckkamp;;Schulstraße 98;93180;Eckkamp;DE;+49 3576 556443;info@abwasserzweckverband-eckkamp.example;DE314743440;Z1;12;SC3;HUE;J;102000;;04.10.2020;04.10.2020
+K-10275;GEMEINDEWERK;Gemeindewerke Bretrode AöR;;Am Bauhof 89b;24994;Bretrode;DE;+49 8625 995597;info@gemeindewerke-bretrode-aoer.example;DE140034858;Z1;12;GRO;SUE;;434000;;22.12.2012;22.12.2012
+K-10280;STADTWERKEGR;Stadtwerke Grevheide GmbH;;Am Wasserwerk 46;06463;Grevheide;DE;+49 3582 303834;info@stadtwerke-grevheide.example;DE824813675;Z1;12;SC3;HUE;J;500000;;20.12.1995;20.12.1995
+K-10294;GEMEINDEBIRK;Gemeinde Birksen;;Am Wasserwerk 79;95183;Birksen;DE;+49 5834 53056;rathaus@birksen.example;DE935797132;Z1;12;ZOR;KL1;;213000;;04.10.2005;14.05.2024
+K-10296;GEMEINDEWERK;Gemeindewerke Birksen AöR;;Marktplatz 57;95183;Birksen;DE;+49 7562 509135;info@gemeindewerke-birksen-aoer.example;DE361779035;Z1;12;SC3;HUE;J;368000;;23.04.2022;23.04.2022
+K-10302;GEMEINDEZELL;Gemeinde Zellrode;;Borsigstraße 28b;57645;Zellrode;DE;+49 4377 443409;rathaus@zellrode.example;DE487829132;Z2;12;ZIM;PAF;;107000;;29.09.2023;29.09.2023
+K-10310;GEMEINDEESCH;Gemeinde Eschwede;;An der Pumpstation 40a;22415;Eschwede;DE;+49 5578 562977;rathaus@eschwede.example;DE679115686;Z2;12;GRO;SUE;;6000;;27.10.2017;27.10.2017
+K-10319;STADTWERKEHO;Stadtwerke Hollfurt GmbH;;Feldweg 132;15868;Hollfurt;DE;+49 7722 292211;info@stadtwerke-hollfurt.example;DE531965044;Z2;12;JUE;REN;J;500000;;05.10.1999;05.10.1999
+K-10323;STADTWERKEFA;Stadtwerke Fahrstadt GmbH;;Lindenallee 68a;65925;Fahrstadt;DE;+49 3623 783584;info@stadtwerke-fahrstadt.example;DE123323624;Z1;12;JUE;HUE;J;500000;;18.03.1992;18.03.1992
+K-10327;ABWASSERZWEC;Abwasserzweckverband Elsrode;;Otto-Hahn-Straße 52;49843;Elsrode;DE;+49 9811 302784;info@abwasserzweckverband-elsrode.example;DE417044931;Z1;12;GRO;SUE;;52000;;25.04.2020;25.04.2020
+K-10333;GEMEINDEKALT;Gemeinde Kaltstedt;;Am Bauhof 108;72270;Kaltstedt;DE;+49 4389 596802;rathaus@kaltstedt.example;DE177802680;Z1;12;LOE;KL1;;33000;;27.12.2002;27.12.2002
+K-10340;GEMEINDEWERK;Gemeindewerke Kaltstedt AöR;;Am Bauhof 17;72270;Kaltstedt;DE;+49 2812 485280;info@gemeindewerke-kaltstedt-aoer.example;DE678156118;Z1;12;JUE;REN;J;73000;;03.11.1996;03.11.1996
+K-10345;WASSERVERBAN;Wasserverband Grevstadt;;Rathausplatz 100;30821;Grevstadt;DE;+49 6264 111500;info@wasserverband-grevstadt.example;DE520277867;Z2;12;BOL;HAH;;500000;;10.09.2012;09.05.2024
+K-10354;GEMEINDEWERK;Gemeindewerke Lindwede AöR;;Gewerbering 86;49609;Lindwede;DE;+49 9572 66647;info@gemeindewerke-lindwede-aoer.example;DE634369937;Z2;12;SI1;REN;J;500000;;19.10.1999;19.10.1999
+K-10361;GEMEINDEWERK;Gemeindewerke Falkstadt AöR;;Dieselstraße 95a;65582;Falkstadt;DE;+49 9035 846452;info@gemeindewerke-falkstadt-aoer.example;DE255421245;Z2;12;JUE;REN;J;500000;;09.06.1997;09.06.1997
+K-10366;STADTWERKEHO;Stadtwerke Holllage GmbH;;Kirchstraße 18a;38379;Holllage;DE;+49 8603 496760;info@stadtwerke-holllage.example;DE238277788;Z1;12;SI1;HUE;J;45000;;16.05.2016;16.05.2016
+K-10374;GEMEINDEGERS;Gemeinde Gersloh;;Am Wasserwerk 110;15345;Gersloh;DE;+49 5472 258777;rathaus@gersloh.example;DE419422785;Z1;12;HA1;HER;;51000;;09.01.1999;08.05.2024
+K-10378;GEMEINDEWERK;Gemeindewerke Gersloh AöR;;Schulstraße 68;15345;Gersloh;DE;+49 7811 47500;info@gemeindewerke-gersloh-aoer.example;DE597476393;Z1;12;SC3;REN;J;148000;;11.12.2000;28.05.2024
+K-10380;STADTNIEMÜND;Stadt Niemünde;;Werkstraße 16;30690;Niemünde;DE;+49 6664 23009;rathaus@niemuende.example;DE390702913;Z2;12;BOL;HAH;;230000;;06.10.1994;06.10.1994
+K-10388;STADTESCHBUR;Stadt Eschburg;;Werkstraße 45a;32255;Eschburg;DE;+49 3320 224278;rathaus@eschburg.example;DE771474830;Z1;12;SI1;REN;J;20000;;07.05.2002;07.05.2002
+K-10399;GEMEINDEKETT;Gemeinde Kettingen;;Robert-Bosch-Straße 122b;75194;Kettingen;DE;+49 6356 185217;rathaus@kettingen.example;DE760045606;Z2;12;LOE;KL1;;169000;;26.05.2003;26.05.2003
+K-10411;STADTWERKEHA;Stadtwerke Hammrode GmbH;;Carl-Benz-Straße 39;16356;Hammrode;DE;+49 3867 747919;info@stadtwerke-hammrode.example;DE862530770;Z1;12;SC3;REN;J;73000;;23.05.1997;23.05.1997
+K-10418;GEMEINDEWERK;Gemeindewerke Lemholz AöR;;Schulstraße 30a;53719;Lemholz;DE;+49 6303 908363;info@gemeindewerke-lemholz-aoer.example;DE466267139;Z2;12;SI1;REN;J;264000;;16.12.2019;16.12.2019
+K-10420;TRINK-UNDABW;Trink- und Abwasserverband Lem;holz;Gewerbering 8b;53719;Lemholz;DE;+49 8091 429227;info@trink--und-abwasserverband-lemholz.example;DE853652944;Z1;12;MOS;HOE;;146000;;30.01.2010;30.01.2010
+K-10427;STADTTIESEN;Stadt Tiesen;;Im Gewerbepark 73;39217;Tiesen;DE;+49 8859 652308;rathaus@tiesen.example;DE317511623;Z2;12;SC3;HUE;J;148000;;05.08.2015;05.08.2015
+K-10433;GEMEINDEWERK;Gemeindewerke Kettkamp AöR;;Lindenallee 28a;31867;Kettkamp;DE;+49 7949 779001;info@gemeindewerke-kettkamp-aoer.example;DE995197404;Z1;12;SC3;HUE;J;209000;;18.09.2000;18.09.2000
+K-10442;STADTWOLTSEN;Stadt Woltsen;;Am Wasserwerk 88a;06774;Woltsen;DE;+49 7238 148803;rathaus@woltsen.example;DE237898102;Z1;12;HEN;MAN;;17000;;30.05.2001;30.05.2001
+K-10454;STADTWERKEKR;Stadtwerke Kronstadt GmbH;;An der Pumpstation 104b;46348;Kronstadt;DE;+49 2322 639828;info@stadtwerke-kronstadt.example;DE566966650;Z1;12;SI1;REN;J;76000;;08.11.2011;08.11.2011
+K-10456;STADTWERKEWE;Stadtwerke Wendfurt GmbH;;Marktplatz 53b;36452;Wendfurt;DE;+49 9747 743986;info@stadtwerke-wendfurt.example;DE422620201;Z1;12;SI1;HUE;J;383000;;15.04.1995;15.04.1995
+K-10469;STADTRAHLHOL;Stadt Rahlholz;;Werkstraße 18;33600;Rahlholz;DE;+49 7467 331404;rathaus@rahlholz.example;DE432457093;Z1;12;SI1;HUE;J;446000;;16.02.2003;11.05.2024
+K-10472;STADTLÜTHAGE;Stadt Lüthagen;;Lindenallee 112;44782;Lüthagen;DE;+49 8255 392045;rathaus@luethagen.example;DE131608176;Z1;12;MOS;PAF;;25000;;06.11.2021;06.11.2021
+K-10477;STADTWERKEKO;Stadtwerke Korshof GmbH;;Feldweg 125a;21762;Korshof;DE;+49 5682 807019;info@stadtwerke-korshof.example;DE335282072;Z1;12;GRO;HAH;;37000;;27.07.2000;28.05.2024
+K-10483;TRINK-UNDABW;Trink- und Abwasserverband Kor;shof;Uferstraße 61;21762;Korshof;DE;+49 9066 516934;info@trink--und-abwasserverband-korshof.example;DE731640873;Z1;12;BOL;SUE;;103000;;10.07.2012;09.05.2024
+K-10484;STADTWERKEFR;Stadtwerke Frieingen GmbH;;Hauptstraße 37;48480;Frieingen;DE;+49 2848 67794;info@stadtwerke-frieingen.example;DE252658032;Z2;12;SI1;HUE;J;281000;;15.11.1993;15.11.1993
+K-10498;WASSERVERBAN;Wasserverband Walhagen;;Hafenstraße 36a;86674;Walhagen;DE;+49 5185 602856;info@wasserverband-walhagen.example;DE201343415;Z1;12;HEI;KL1;;231000;;11.12.2022;11.12.2022
+K-10501;STADTWESHOLZ;Stadt Wesholz;;Hafenstraße 109b;79669;Wesholz;DE;+49 9502 708688;rathaus@wesholz.example;DE443251812;Z1;12;LOE;BIG;;59000;;26.06.2013;26.06.2013
+K-10502;GEMEINDEIMMF;Gemeinde Immfurt;;Siemensring 32;87432;Immfurt;DE;+49 8101 973460;rathaus@immfurt.example;DE998121157;Z1;12;HEI;KL1;;45000;;28.02.2020;28.02.2020
+K-10511;GEMEINDEWERK;Gemeindewerke Immfurt AöR;;Borsigstraße 16;87432;Immfurt;DE;+49 3869 168131;info@gemeindewerke-immfurt-aoer.example;DE182491032;Z2;12;SC3;REN;J;209000;;29.04.2000;29.04.2000
+K-10515;GEMEINDETIER;Gemeinde Tierode;;Siemensring 14;46397;Tierode;DE;+49 6163 564184;rathaus@tierode.example;DE742518856;Z1;12;ZIM;HOE;;309000;;10.01.2007;10.01.2007
+K-10519;STADTORBLAGE;Stadt Orblage;;Industriestraße 42;51140;Orblage;DE;+49 8730 267353;rathaus@orblage.example;DE537837917;Z1;12;ZIM;HOE;;431000;;05.04.2012;21.05.2024
+K-10526;STADTWERKEOR;Stadtwerke Orblage GmbH;;Otto-Hahn-Straße 93;51140;Orblage;DE;+49 3904 951312;info@stadtwerke-orblage.example;DE429898150;Z1;12;SI1;HUE;J;191000;;05.11.2005;05.11.2005
+K-10528;STADTAHNBACH;Stadt Ahnbach;;Uferstraße 69;91355;Ahnbach;DE;+49 5080 537081;rathaus@ahnbach.example;DE544275514;Z1;12;ZOR;BIG;;40000;;06.10.2017;06.10.2017
+K-10537;WASSERVERBAN;Wasserverband Görslage;;Feldweg 14;06252;Görslage;DE;+49 9086 15430;info@wasserverband-goerslage.example;DE763807679;Z2;12;HEN;HER;;49000;;09.02.1997;09.02.1997
+K-10538;GEMEINDEWERK;Gemeindewerke Tieheide AöR;;Am Wasserwerk 32b;54597;Tieheide;DE;+49 8134 56338;info@gemeindewerke-tieheide-aoer.example;DE863991653;Z2;12;SC3;HUE;J;81000;;15.01.1993;15.01.1993
+K-10544;STADTWERKENI;Stadtwerke Nieburg GmbH;;Brunnenweg 3;48135;Nieburg;DE;+49 7530 377128;info@stadtwerke-nieburg.example;DE434743768;Z2;12;SI1;HUE;J;235000;;14.06.2016;14.06.2016
+K-10549;GEMEINDEWERK;Gemeindewerke Kaltwede AöR;;Am Bauhof 66;09481;Kaltwede;DE;+49 9017 409338;info@gemeindewerke-kaltwede-aoer.example;DE269365083;Z2;12;SC3;REN;J;179000;;13.11.1997;13.11.1997
+K-10550;STADTNEERSIE;Stadt Neersiek;;Otto-Hahn-Straße 70a;55758;Neersiek;DE;+49 2113 853752;rathaus@neersiek.example;DE790006082;Z1;12;ZIM;PAF;;97000;;21.02.2005;21.02.2005
+K-10553;STADTWERKENE;Stadtwerke Neersiek GmbH;;Zum Klärwerk 21;55758;Neersiek;DE;+49 8635 876385;info@stadtwerke-neersiek.example;DE918006883;Z2;12;SC3;HUE;J;200000;;07.03.1995;07.03.1995
+K-10557;GEMEINDEKALT;Gemeinde Kaltborn;;Am Bauhof 44;08547;Kaltborn;DE;+49 6523 687910;rathaus@kaltborn.example;DE614917534;Z1;12;HEN;HER;;200000;;06.04.2002;14.05.2024
+K-10561;LADECKBRUNNE;Ladeck Brunnenbau GmbH;;Gewerbering 135a;99081;Hammwald;DE;+49 8229 752475;info@ladeck-brunnenbau.example;DE334035906;Z1;22;HEN;MAN;;38000;;14.06.2015;14.06.2015
+K-10562;HELLWIGANLAG;Hellwig Anlagenbau e.K.;;Am Wasserwerk 30;98744;Ahlmühlen;DE;+49 5417 990043;info@hellwig-anlagenbau-ek.example;DE795598403;Z1;22;HEN;HER;;13000;;09.07.2011;09.07.2011
+K-10565;SCHWITALBRUN;Schwital Brunnenbau e.K.;;Uferstraße 13a;48249;Ullburg;DE;+49 6244 603587;info@schwital-brunnenbau-ek.example;DE473301655;Z3;22;ST8;HOE;;19000;;07.01.2019;08.05.2024
+K-10574;CONRADIBRUNN;Conradi Brunnenbau GmbH;;Am Bauhof 101;31191;Ullhorst;DE;+49 6009 958951;info@conradi-brunnenbau.example;DE347805328;Z1;22;BOL;SUE;;134000;;29.08.2000;29.08.2000
+K-10575;HUHNHAUSTECH;Huhn Haustechnik GmbH & Co. KG;;Bahnhofstraße 133;46322;Ahlholz;DE;+49 5406 484239;info@huhn-haustechnik.example;DE490399563;Z1;22;MOS;HOE;;27000;;05.03.1992;05.03.1992
+K-10580;MOHAUPTINDUS;Mohaupt Industrieservice AG;;Kanalstraße 71a;95025;Rieplage;DE;+49 9298 907455;info@mohaupt-industrieservice.example;DE487945763;Z2;22;HEI;BIG;;24000;;06.09.1992;06.09.1992
+K-10587;BINNERPUMPEN;Binner Pumpenservice GmbH;;Werkstraße 15b;45116;Langbeck;DE;+49 8735 622812;info@binner-pumpenservice.example;DE922800819;Z2;22;MOS;PAF;;88000;;28.02.2019;28.02.2019
+K-10594;HOLSTENROHRL;Holsten Rohrleitungsbau GmbH &; Co. KG;Carl-Benz-Straße 14;40472;Dernburg;DE;+49 2987 820079;info@holsten-rohrleitungsbau.example;DE595796762;Z1;22;ZIM;HOE;;60000;;02.01.2016;25.05.2024
+K-10600;REISINGINDUS;Reising Industrieservice GmbH ;& Co. KG;Werkstraße 42b;53222;Ahlhausen;DE;+49 5970 967015;info@reising-industrieservice.example;DE100014748;Z3;22;ZIM;HOE;;14000;;24.09.2007;24.09.2007
+K-10608;KREBSSANITÄR;Krebs Sanitär- und Heizungstec;hnik AG;Bahnhofstraße 97b;52068;Bordorf;DE;+49 2464 889905;info@krebs-sanitaer--und-heizungstechnik.example;DE660426623;Z2;22;ST8;HOE;;31000;;02.02.2019;02.02.2019
+K-10609;ZIEGERTANLAG;Ziegert Anlagenbau GmbH;;Dieselstraße 33a;97270;Grevhof;DE;+49 7441 788533;info@ziegert-anlagenbau.example;DE294076948;Z2;22;HEI;KL1;;33000;;21.11.2011;21.11.2011
+K-10617;WENDEUMWELTT;Wende Umwelttechnik GmbH;;Rathausplatz 45b;02829;Eschsiek;DE;+49 2316 224809;info@wende-umwelttechnik.example;DE122270552;Z1;22;HA1;MAN;;141000;;08.04.2001;08.04.2001
+K-10619;HANDEKANALBA;Hande Kanalbau GmbH;;Industriestraße 34;31622;Fahrwede;DE;+49 5224 771859;info@hande-kanalbau.example;DE104358681;Z2;22;BOL;HAH;;96000;;27.10.2022;27.10.2022
+K-10628;KLAPPELEKTRO;Klapp Elektro- und Anlagentech;nik GmbH;Brunnenweg 103b;75331;Orbborn;DE;+49 8990 238372;info@klapp-elektro--und-anlagentechnik.example;DE542385232;Z2;22;LOE;KL1;;118000;;30.03.2002;30.03.2002
+K-10635;JÄNTSCHINDUS;Jäntsch Industrieservice GmbH ;& Co. KG;Schulstraße 40a;70369;Vellwede;DE;+49 2816 935338;info@jaentsch-industrieservice.example;DE504071744;Z3;22;LOE;KL1;;17000;;15.03.2010;15.03.2010
+K-10640;PREISSINDUST;Preiß Industrieservice KG;;Feldweg 14;79804;Hellhagen;DE;+49 3261 886066;info@preiss-industrieservice.example;DE492613384;Z1;22;LOE;KL1;;127000;;30.09.2014;06.05.2024
+K-10641;HECKERROHRLE;Hecker Rohrleitungsbau GmbH;;Am Wasserwerk 107b;06463;Marmünde;DE;+49 8198 45140;info@hecker-rohrleitungsbau.example;DE734072412;Z1;22;HA1;HER;;61000;;26.03.2013;26.03.2013
+K-10644;FRANKEBRUNNE;Franke Brunnenbau AG;;Schulstraße 7;40789;Varnhorst;DE;+49 8358 692950;info@franke-brunnenbau.example;DE483970216;Z3;22;ZIM;PAF;;494000;;15.11.1996;15.11.1996
+K-10652;REICHMANNELE;Reichmann Elektro- und Anlagen;technik KG;Mühlenweg 92a;77784;Nordbrück;DE;+49 5096 164463;info@reichmann-elektro--und-anlagentechnik.example;DE678892029;Z3;22;LOE;BIG;;154000;;23.02.2020;23.02.2020
+K-10656;MUDEINDUSTRI;Mude Industrieservice AG;;Am Bauhof 66a;94152;Wendmühlen;DE;+49 6767 342906;info@mude-industrieservice.example;DE224509019;Z3;22;ZOR;BIG;;10000;;07.05.2014;07.05.2014
+K-10659;HÖFIGANLAGEN;Höfig Anlagenbau GmbH;;Schulstraße 61;26624;Dallbach;DE;+49 9068 332964;info@hoefig-anlagenbau.example;DE547752278;Z1;22;BOL;HAH;;39000;;29.04.1992;29.04.1992
+K-10662;WULFANLAGENB;Wulf Anlagenbau GmbH;;Im Gewerbepark 45a;55409;Ilmhagen;DE;+49 6440 866027;info@wulf-anlagenbau.example;DE612805529;Z3;22;MOS;PAF;;43000;;09.05.1996;09.05.1996
+K-10666;HORNIGHAUSTE;Hornig Haustechnik AG;;Gewerbering 6;03058;Radmünde;DE;+49 2876 997124;info@hornig-haustechnik.example;DE288848121;Z2;22;HA1;HER;;5000;;05.12.2006;05.12.2006
+K-10669;RIEHLROHRLEI;Riehl Rohrleitungsbau AG;;An der Pumpstation 90;65547;Tannloh;DE;+49 2993 816031;info@riehl-rohrleitungsbau.example;DE968567513;Z3;22;LOE;BIG;;12000;;19.01.2024;19.01.2024
+K-10676;KÖSTERKANALB;Köster Kanalbau GmbH & Co. KG;;Hafenstraße 139a;39240;Woltwald;DE;+49 6054 813497;info@koester-kanalbau.example;DE545239841;Z2;22;HEN;HER;;79000;;08.06.2001;08.06.2001
+K-10681;MÖCHLICHENPU;Möchlichen Pumpenservice AG;;Lindenallee 38a;50583;Radsen;DE;+49 2431 829203;info@moechlichen-pumpenservice.example;DE306644283;Z1;22;ST8;HOE;;32000;;11.06.2011;11.06.2011
+K-10683;NEUSCHÄFERRO;Neuschäfer Rohrleitungsbau Gmb;H;Marktplatz 34a;50606;Ullfeld;DE;+49 3379 847604;info@neuschaefer-rohrleitungsbau.example;DE211679148;Z3;22;ST8;PAF;;38000;;10.02.2002;10.02.2002
+K-10692;DIPPELWASSER;Dippel Wassertechnik KG;;Industriestraße 136;57612;Selborn;DE;+49 9138 446464;info@dippel-wassertechnik.example;DE356265348;Z3;22;ST8;PAF;;15000;;03.11.2020;24.05.2024
+K-10693;SCHUCHHARDTE;Schuchhardt Elektro- und Anlag;entechnik GmbH;Siemensring 73;65558;Hollhof;DE;+49 9060 980724;info@schuchhardt-elektro--und-anlagentechnik.example;DE690841177;Z1;22;LOE;KL1;;36000;;26.09.2012;26.09.2012
+K-10696;HELLWIGUMWEL;Hellwig Umwelttechnik AG;;Brunnenweg 13;06926;Lohmsiek;DE;+49 2006 642124;info@hellwig-umwelttechnik.example;DE685568850;Z1;22;HA1;MAN;;204000;;10.02.2004;28.05.2024
+K-10702;ERNSTELEKTRO;Ernst Elektro- und Anlagentech;nik KG;Am Wasserwerk 30;78199;Korslage;DE;+49 2561 224271;info@ernst-elektro--und-anlagentechnik.example;DE500720474;Z3;22;LOE;KL1;;24000;;05.10.2008;05.10.2008
+K-10709;MISICHERSANI;Misicher Sanitär- und Heizungs;technik GmbH;Brunnenweg 6b;95689;Pesfeld;DE;+49 4798 837102;info@misicher-sanitaer--und-heizungstechnik.example;DE902964635;Z1;22;ZOR;BIG;;93000;;14.05.2011;14.05.2011
+K-10714;MÜLICHENHAUS;Mülichen Haustechnik AG;;Rathausplatz 85;57609;Lemingen;DE;+49 4944 230931;info@muelichen-haustechnik.example;DE717760528;Z1;22;ZIM;PAF;;10000;;28.02.2007;28.02.2007
+K-10718;SCHÄFERBRUNN;Schäfer Brunnenbau GmbH;;Feldweg 27b;53602;Lütbeck;DE;+49 5233 831884;info@schaefer-brunnenbau.example;DE611388162;Z1;22;ZIM;HOE;;164000;;13.01.1997;13.01.1997
+K-10726;HOLZAPFELTIE;Holzapfel Tiefbau GmbH & Co. K;G;Otto-Hahn-Straße 32;63825;Fahrsen;DE;+49 3203 402994;info@holzapfel-tiefbau.example;DE905916277;Z2;22;LOE;BIG;;38000;;21.09.2006;21.09.2006
+K-10729;TRÖSTUMWELTT;Tröst Umwelttechnik AG;;Brunnenweg 11;29416;Guntloh;DE;+49 3650 395017;info@troest-umwelttechnik.example;DE216881394;Z1;22;GRO;SUE;;354000;;09.04.1993;16.05.2024
+K-10733;SALZTIEFBAUG;Salz Tiefbau GmbH;;An der Pumpstation 64;83508;Trebkamp;DE;+49 6300 347312;info@salz-tiefbau.example;DE566446595;Z1;22;HEI;BIG;;23000;;25.01.2013;25.01.2013
+K-10737;FINKEWASSERT;Finke Wassertechnik GmbH;;Im Gewerbepark 68;41457;Sonnstadt;DE;+49 6481 99057;info@finke-wassertechnik.example;DE842719494;Z1;22;ST8;HOE;;11000;;11.08.2013;11.08.2013
+K-10741;HORNICHWASSE;Hornich Wassertechnik AG;;Otto-Hahn-Straße 66;37434;Fahrmünde;DE;+49 8302 13988;info@hornich-wassertechnik.example;DE636222884;Z2;22;GRO;SUE;;13000;;06.11.2013;06.11.2013
+K-10742;HESSINDUSTRI;Heß Industrieservice AG;;Im Gewerbepark 34;70431;Derningen;DE;+49 4784 706171;info@hess-industrieservice.example;DE669055351;Z1;22;LOE;BIG;;12000;;09.10.1993;09.10.1993
+K-10749;HEINTIEFBAUG;Hein Tiefbau GmbH & Co. KG;;Borsigstraße 46b;24977;Wendhorst;DE;+49 9664 749575;info@hein-tiefbau.example;DE492555810;Z1;22;BOL;HAH;;113000;;18.06.1998;18.06.1998
+K-10758;HÖRLEELEKTRO;Hörle Elektro- und Anlagentech;nik GmbH;Industriestraße 29;38229;Ilmsen;DE;+49 5500 417207;info@hoerle-elektro--und-anlagentechnik.example;DE381398252;Z1;22;BOL;SUE;;111000;;06.01.1999;06.01.1999
+K-10761;JOCKELUMWELT;Jockel Umwelttechnik GmbH;;Kirchstraße 94;27389;Orbstedt;DE;+49 7806 708205;info@jockel-umwelttechnik.example;DE378944501;Z2;22;BOL;HAH;;29000;;16.01.1993;21.05.2024
+K-10769;DOWERGWASSER;Dowerg Wassertechnik KG;;Lindenallee 41b;01936;Mersborn;DE;+49 6344 487344;info@dowerg-wassertechnik.example;DE688316005;Z3;22;HA1;MAN;;19000;;30.06.2002;28.05.2024
+K-10770;ADLERTIEFBAU;Adler Tiefbau GmbH & Co. KG;;Uferstraße 130;04936;Ahlstedt;DE;+49 4685 449224;info@adler-tiefbau.example;DE482155580;Z1;22;HEN;MAN;;126000;;31.01.2021;31.01.2021
+K-10778;MANGOLDELEKT;Mangold Elektro- und Anlagente;chnik GmbH;Borsigstraße 38;31177;Zellbrück;DE;+49 9110 644456;info@mangold-elektro--und-anlagentechnik.example;DE270521998;Z6;22;BOL;HAH;;89000;;02.08.2002;02.08.2002
+K-10787;GREINGROTHTI;Grein Groth Tiefbau GmbH & Co.; KG;Marktplatz 131b;47441;Rahlkamp;DE;+49 7408 311870;info@grein-groth-tiefbau.example;DE567229136;Z6;22;ZIM;HOE;;31000;;27.04.2024;27.04.2024
+K-10791;KÄSTERHAUSTE;Käster Haustechnik AG;;Im Gewerbepark 10;34466;Immholz;DE;+49 9738 161763;info@kaester-haustechnik.example;DE410469371;Z1;22;HA1;MAN;;79000;;31.03.1994;23.05.2024
+K-10799;PERGANDESANI;Pergande Sanitär- und Heizungs;technik GmbH;Industriestraße 109a;37070;Orbberg;DE;+49 8952 50633;info@pergande-sanitaer--und-heizungstechnik.example;DE598315754;Z3;22;GRO;SUE;;23000;;20.10.2007;26.05.2024
+K-10805;JOPICHELEKTR;Jopich Elektro- und Anlagentec;hnik AG;Uferstraße 43;38835;Molllage;DE;+49 3439 505159;info@jopich-elektro--und-anlagentechnik.example;DE796677418;Z3;22;BOL;SUE;;340000;;26.01.1998;06.05.2024
+K-10809;HÖFIGHAUSTEC;Höfig Haustechnik KG;;Am Bauhof 5b;47163;Nierode;DE;+49 6012 920426;info@hoefig-haustechnik.example;DE367615218;Z3;22;ST8;HOE;;55000;;25.08.2021;25.08.2021
+K-10812;GIRSCHNERBRU;Girschner Brunnenbau e.K.;;Uferstraße 31;23826;Elssiek;DE;+49 5449 569585;info@girschner-brunnenbau-ek.example;DE965566025;Z3;22;GRO;HAH;;228000;;01.01.2014;07.05.2024
+K-10817;BOHLANDERANL;Bohlander Anlagenbau e.K.;;Zum Klärwerk 27b;14195;Varnrode;DE;+49 3333 527206;info@bohlander-anlagenbau-ek.example;DE966862915;Z1;22;HEN;HER;;15000;;28.11.2022;28.11.2022
+K-10825;POHLBRUNNENB;Pohl Brunnenbau GmbH;;Dieselstraße 20;09661;Hammlage;DE;+49 5271 796929;info@pohl-brunnenbau.example;DE856135527;Z1;22;HA1;HER;;47000;;02.02.2013;05.05.2024
+K-10828;BEERHAUSTECH;Beer Haustechnik KG;;Dieselstraße 136;32102;Wilsiek;DE;+49 7757 787074;info@beer-haustechnik.example;DE945785248;Z2;22;ZIM;HOE;;159000;;01.11.2011;21.05.2024
+K-10829;LANGEBRUNNEN;Lange Brunnenbau e.K.;;Am Bauhof 134b;47795;Mersheide;DE;+49 6067 157265;info@lange-brunnenbau-ek.example;DE195306297;Z1;22;ST8;HOE;;10000;;17.04.2002;17.04.2002
+K-10838;MANSPUMPENSE;Mans Pumpenservice AG;;Mühlenweg 69b;30655;Willoh;DE;+49 3472 981365;info@mans-pumpenservice.example;DE884968320;Z1;22;BOL;HAH;;34000;;13.06.2022;13.06.2022
+K-10844;STADELMANNHA;Stadelmann Haustechnik AG;;Schulstraße 105a;29481;Eschheide;DE;+49 4460 603128;info@stadelmann-haustechnik.example;DE575859685;Z3;22;BOL;SUE;;34000;;28.08.2008;28.08.2008
+K-10853;DOBESROHRLEI;Dobes Rohrleitungsbau GmbH;;Mühlenweg 70b;64743;Hellhorst;DE;+49 7289 965698;info@dobes-rohrleitungsbau.example;DE848234219;Z3;22;LOE;BIG;;28000;;18.05.2012;18.05.2012
+K-10855;HAASEROHRLEI;Haase Rohrleitungsbau GmbH;;Siemensring 60;39579;Rahlstadt;DE;+49 4444 87266;info@haase-rohrleitungsbau.example;DE634282538;Z2;22;HEN;HER;;22000;;10.07.2021;10.07.2021
+K-10856;TEXTORANLAGE;Textor Anlagenbau GmbH;;Am Bauhof 34;80315;Mersfurt;DE;+49 6851 510880;info@textor-anlagenbau.example;DE153893948;Z1;22;HEI;KL1;;14000;;10.11.2017;17.05.2024
+K-10863;HAHNHAUSTECH;Hahn Haustechnik AG;;Siemensring 101b;32044;Eschbrück;DE;+49 5387 203553;info@hahn-haustechnik.example;DE772099586;Z1;22;MOS;HOE;;74000;;09.10.2013;09.10.2013
+K-10871;PREISSELEKTR;PreiÃŸ Elektro- und Anlagentec;hnik GmbH;Rathausplatz 31;19386;Fellwald;DE;+49 5611 487791;info@preiss-elektro--und-anlagentechnik.example;DE654812515;Z6;22;BOL;HAH;;51000;;30.01.2015;30.01.2015
+K-10873;ROGNERBRUNNE;Rogner Brunnenbau GmbH & Co. K;G;Carl-Benz-Straße 126;21147;Oldenstedt;DE;+49 8063 787109;info@rogner-brunnenbau.example;DE990744996;Z1;22;BOL;HAH;;27000;;09.09.2023;14.05.2024
+K-10878;BRIEMERKANAL;Briemer Kanalbau GmbH & Co. KG;;Dieselstraße 62;85570;Pellloh;DE;+49 3002 436646;info@briemer-kanalbau.example;DE774083619;Z1;22;HEI;BIG;;39000;;18.10.2009;18.10.2009
+K-10887;KALLERTWASSE;Kallert Wassertechnik GmbH;;Robert-Bosch-Straße 57a;72474;Dörfeld;DE;+49 6114 686592;info@kallert-wassertechnik.example;DE652461564;Z1;22;LOE;KL1;;266000;;25.06.2005;25.06.2005
+K-10896;JÄNTSCHBRUNN;Jäntsch Brunnenbau GmbH & Co. ;KG;Dieselstraße 85;97215;Pellfeld;DE;+49 3366 960607;info@jaentsch-brunnenbau.example;DE192993243;Z1;22;ZOR;KL1;;49000;;01.02.2021;01.02.2021
+K-10903;SCHLOSSERKAN;Schlosser Kanalbau e.K.;;Brunnenweg 16;29413;Mersingen;DE;+49 6750 511002;info@schlosser-kanalbau-ek.example;DE472336501;Z1;22;GRO;SUE;;25000;;04.12.2002;04.12.2002
+K-10906;HEINHAUSTECH;Hein Haustechnik AG;;Zum Klärwerk 70;70567;Sonnhagen;DE;+49 9027 524519;info@hein-haustechnik.example;DE572403842;Z1;22;LOE;KL1;;30000;;08.04.2009;08.04.2009
+K-10909;LOOSROHRLEIT;Loos Rohrleitungsbau GmbH & Co;. KG;Schulstraße 114;31655;Ilmfurt;DE;+49 6459 926281;info@loos-rohrleitungsbau.example;DE460935139;Z6;22;GRO;HAH;;103000;;15.08.2014;15.08.2014
+K-10915;DEHMELWASSER;Dehmel Wassertechnik GmbH;;Feldweg 115b;45326;Dernholz;DE;+49 7835 556877;info@dehmel-wassertechnik.example;DE734495141;Z2;22;MOS;HOE;;62000;;02.07.2011;02.07.2011
+K-10918;STAHRHAUSTEC;Stahr Haustechnik e.K.;;Marktplatz 18;52047;Ullhagen;DE;+49 8252 259432;info@stahr-haustechnik-ek.example;DE484378671;Z6;22;ST8;HOE;;7000;;02.09.2022;02.09.2022
+K-10927;PUTZTIEFBAUG;Putz Tiefbau GmbH & Co. KG;;Feldweg 30;26937;Querwald;DE;+49 2961 146918;info@putz-tiefbau.example;DE994895197;Z1;22;GRO;SUE;;80000;;30.08.2003;03.05.2024
+K-10928;SÖLZERINDUST;Sölzer Industrieservice GmbH;;Marktplatz 46;27798;Borhorst;DE;+49 4069 722663;info@soelzer-industrieservice.example;DE687853323;Z1;22;BOL;SUE;;214000;;25.10.2023;25.10.2023
+K-10936;KRAUSSANITÄR;Kraus Sanitär- und Heizungstec;hnik GmbH;Kirchstraße 137a;23847;Ullhof;DE;+49 8299 516331;info@kraus-sanitaer--und-heizungstechnik.example;DE158694428;Z3;22;BOL;HAH;;74000;;09.12.2002;09.12.2002
+K-10944;MANSELEKTRO-;Mans Elektro- und Anlagentechn;ik GmbH;Rathausplatz 132b;21406;Hollstedt;DE;+49 2263 765545;info@mans-elektro--und-anlagentechnik.example;DE680790684;Z1;22;BOL;SUE;;204000;;13.10.2007;13.10.2007
+K-10948;TSCHENTSCHER;Tschentscher Umwelttechnik Gmb;H;Robert-Bosch-Straße 74;91622;Querdorf;DE;+49 4323 410389;info@tschentscher-umwelttechnik.example;DE120173117;Z2;22;ZOR;KL1;;68000;;05.04.2003;05.04.2003
+K-10952;AUCHSCHLAUCH;auch Schlauchin Wassertechnik ;e.K.;Carl-Benz-Straße 115;02633;Vellbrück;DE;+49 5028 295090;info@auch-schlauchin-wassertechnik-ek.example;DE507026245;Z1;22;HA1;HER;;467000;;30.10.2020;30.10.2020
+K-10960;BIENTIEFBAUE;Bien Tiefbau e.K.;;Dieselstraße 52;98587;Vellstedt;DE;+49 7900 514687;info@bien-tiefbau-ek.example;DE110938485;Z1;22;HEN;HER;;151000;;02.03.1993;02.03.1993
+K-10963;GUTKNECHTPUM;Gutknecht Pumpenservice e.K.;;Hafenstraße 115;99448;Fellsiek;DE;+49 2192 536028;info@gutknecht-pumpenservice-ek.example;DE210086306;Z1;22;HA1;MAN;;58000;;10.12.2008;10.12.2008
+K-10978;LANGESANITÄR;Lange Sanitär- und Heizungstec;hnik GmbH;Gewerbering 43;45124;Merssiek;DE;+49 7348 311279;info@lange-sanitaer--und-heizungstechnik.example;DE632098072;Z1;22;ZIM;HOE;;11000;;14.01.2011;14.01.2011
+K-10979;MISICHERROHR;Misicher Rohrleitungsbau e.K.;;Uferstraße 97b;50664;Wesmühlen;DE;+49 5498 606646;info@misicher-rohrleitungsbau-ek.example;DE490456606;Z3;22;ZIM;HOE;;40000;;13.03.1992;13.03.1992
+K-10983;SÜSSEBIERHAU;Süßebier Haustechnik e.K.;;Gewerbering 40a;47119;Orbsiek;DE;+49 2407 694744;info@suessebier-haustechnik-ek.example;DE881372665;Z1;22;ZIM;PAF;;6000;;17.08.2003;17.08.2003
+K-10985;SCHLOSSERROH;Schlosser Rohrleitungsbau GmbH;;Industriestraße 80;71060;Ahlkamp;DE;+49 9578 602078;info@schlosser-rohrleitungsbau.example;DE345910922;Z1;22;LOE;KL1;;17000;;12.02.2006;12.02.2006
+K-10993;NIEMEIERWASS;Niemeier Wassertechnik e.K.;;Carl-Benz-Straße 137b;26629;Falkdorf;DE;+49 2999 587941;info@niemeier-wassertechnik-ek.example;DE349049712;Z2;22;BOL;HAH;;168000;;15.02.2000;15.02.2000
+K-10995;RUPPERSBERGE;Ruppersberger Industrieservice; GmbH;Bahnhofstraße 14a;34111;Korswald;DE;+49 4649 895523;info@ruppersberger-industrieservice.example;DE864540993;Z1;22;HA1;HER;;31000;;29.12.1992;03.05.2024
+K-10997;PEUKERTANLAG;Peukert Anlagenbau KG;;Schulstraße 68;99768;Dallfurt;DE;+49 2975 567976;info@peukert-anlagenbau.example;DE728031368;Z1;22;HA1;HER;;204000;;04.08.2006;04.08.2006
+K-11002;SCHÄFERTIEFB;Schäfer Tiefbau GmbH & Co. KG;;Werkstraße 69b;06458;Pesstadt;DE;+49 8334 104747;info@schaefer-tiefbau.example;DE766323539;Z3;22;HEN;HER;;38000;;08.06.2001;08.06.2001
+K-11004;SORGATZHAUST;Sorgatz Haustechnik AG;;Rathausplatz 73a;29377;Mersrode;DE;+49 6284 469338;info@sorgatz-haustechnik.example;DE587438453;Z1;22;GRO;SUE;;43000;;11.06.2004;11.06.2004
+K-11009;DEHMELSANITÄ;Dehmel Sanitär- und Heizungste;chnik GmbH;Kanalstraße 74a;79400;Oldensiek;DE;+49 5142 659710;info@dehmel-sanitaer--und-heizungstechnik.example;DE100573763;Z1;22;LOE;BIG;;146000;;21.10.2006;21.10.2006
+K-11014;SEIFERTUMWEL;Seifert Umwelttechnik KG;;Im Gewerbepark 135;90321;Pellmühlen;DE;+49 8611 372525;info@seifert-umwelttechnik.example;DE770902288;Z1;22;ZOR;BIG;;96000;;02.01.1994;27.05.2024
+K-11016;ROHLEDERBRUN;Rohleder Brunnenbau GmbH & Co.; KG;Industriestraße 116;06667;Ahlfurt;DE;+49 8715 864203;info@rohleder-brunnenbau.example;DE394300500;Z1;22;HA1;MAN;;117000;;16.10.2000;16.10.2000
+K-11020;JÄHNROHRLEIT;Jähn Rohrleitungsbau KG;;Otto-Hahn-Straße 38b;60528;Sonnkamp;DE;+49 8123 693876;info@jaehn-rohrleitungsbau.example;DE721938264;Z1;22;LOE;BIG;;66000;;12.09.1994;16.05.2024
+K-11022;WILMSENUMWEL;Wilmsen Umwelttechnik GmbH;;Siemensring 71b;65626;Friestadt;DE;+49 2381 93142;info@wilmsen-umwelttechnik.example;DE215765799;Z1;22;LOE;KL1;;13000;;13.10.2018;13.10.2018
+K-11029;SÜSSEBIERHAU;Süßebier Haustechnik GmbH;;Robert-Bosch-Straße 114;88315;Zellheide;DE;+49 7606 901302;info@suessebier-haustechnik.example;DE630993226;Z1;22;HEI;KL1;;34000;;09.11.1999;09.11.1999
+K-11033;DÖRSCHNERELE;Dörschner Elektro- und Anlagen;technik GmbH;Bahnhofstraße 37;24811;Trebingen;DE;+49 4739 87880;info@doerschner-elektro--und-anlagentechnik.example;DE792734683;Z1;22;BOL;SUE;;112000;;01.04.2022;17.05.2024
+K-11041;SCHEELANLAGE;Scheel Anlagenbau GmbH;;Im Gewerbepark 120a;21033;Tanningen;DE;+49 6129 715727;info@scheel-anlagenbau.example;DE838408668;Z3;22;GRO;HAH;;130000;;01.11.2010;01.11.2010
+K-11043;SORGATZWASSE;Sorgatz Wassertechnik GmbH;;Gewerbering 106;56477;Niewede;DE;+49 3682 108784;info@sorgatz-wassertechnik.example;DE372289394;Z3;22;ST8;HOE;;32000;;17.12.2009;17.12.2009
+K-11047;SÖLZERELEKTR;Sölzer Elektro- und Anlagentec;hnik AG;Mühlenweg 27b;21220;Sachfeld;DE;+49 7906 336409;info@soelzer-elektro--und-anlagentechnik.example;DE867255843;Z2;22;BOL;HAH;;137000;;02.05.2007;02.05.2007
+K-11048;HEINUMWELTTE;Hein Umwelttechnik GmbH;;Borsigstraße 75;41238;Nieholz;DE;+49 4262 954435;info@hein-umwelttechnik.example;DE290812251;Z1;22;ZIM;PAF;;76000;;29.10.2015;29.10.2015
+K-11051;HOFMANNHAUST;Hofmann Haustechnik GmbH;;Kanalstraße 91b;34535;Varnstadt;DE;+49 2107 775054;info@hofmann-haustechnik.example;DE531457670;Z1;22;HA1;HER;;46000;;18.07.2023;23.05.2024
+K-11057;LOOSANLAGENB;Loos Anlagenbau GmbH;;Hafenstraße 69;46397;Orbmühlen;DE;+49 5022 564213;info@loos-anlagenbau.example;DE108452433;Z1;22;ZIM;PAF;;81000;;21.12.2002;24.05.2024
+K-11059;HESSHAUSTECH;Heß Haustechnik GmbH;;Hafenstraße 120b;41836;Merslage;DE;+49 5330 844164;info@hess-haustechnik.example;DE618827133;Z1;22;ZIM;PAF;;228000;;17.02.2024;17.02.2024
+K-11064;ACKERMANNROH;Ackermann Rohrleitungsbau KG;;Dieselstraße 22a;48153;Schwarzrode;DE;+49 9360 181843;info@ackermann-rohrleitungsbau.example;DE463744040;Z1;22;ST8;HOE;;56000;;20.04.2009;20.04.2009
+K-11070;PRUSCHKEPUMP;Pruschke Pumpenservice AG;;Gewerbering 123;06193;Ahnfurt;DE;+49 2207 938081;info@pruschke-pumpenservice.example;DE653809239;Z1;22;HEN;HER;;22000;;12.01.2010;12.01.2010
+K-11079;HENTSCHELHAU;Hentschel Haustechnik GmbH;;Otto-Hahn-Straße 98b;07646;Birkwald;DE;+49 8688 800758;info@hentschel-haustechnik.example;DE471126468;Z6;22;HEN;HER;;24000;;01.03.2018;01.03.2018
+K-11087;WELLERUMWELT;Weller Umwelttechnik GmbH;;Kanalstraße 62;57612;Ilmsiek;DE;+49 9832 764060;info@weller-umwelttechnik.example;DE940338440;Z6;22;MOS;HOE;;208000;;28.01.2011;28.01.2011
+K-11095;ATZLERROHRLE;Atzler Rohrleitungsbau GmbH;;Kirchstraße 122;58079;Ilmwald;DE;+49 4128 687427;info@atzler-rohrleitungsbau.example;DE984230124;Z1;22;ZIM;PAF;;19000;;15.09.2019;15.09.2019
+K-11101;JUNCKENTIEFB;Juncken Tiefbau GmbH;;Carl-Benz-Straße 110a;96145;Lemhorst;DE;+49 5314 45195;info@juncken-tiefbau.example;DE580953392;Z1;22;ZOR;KL1;;19000;;24.02.1997;13.05.2024
+K-11113;RÖRRICHTANLA;Rörricht Anlagenbau GmbH & Co.; KG;Otto-Hahn-Straße 9b;30130;Wesborn;DE;+49 9744 766073;info@roerricht-anlagenbau.example;DE440066738;Z6;22;GRO;SUE;;31000;;13.12.2023;13.12.2023
+K-11122;BAUMINDUSTRI;Baum Industrieservice GmbH;;Marktplatz 28;31784;Weshausen;DE;+49 3721 655735;info@baum-industrieservice.example;DE844898130;Z3;22;GRO;HAH;;29000;;28.10.2009;28.10.2009
+K-11131;BOHLANDERKAN;Bohlander Kanalbau AG;;Lindenallee 51b;37318;Woltstadt;DE;+49 9442 598555;info@bohlander-kanalbau.example;DE102004310;Z1;22;GRO;SUE;;103000;;10.12.2003;10.12.2003
+K-11136;REISINGSANIT;Reising Sanitär- und Heizungst;echnik AG;Carl-Benz-Straße 16;41236;Radfeld;DE;+49 2216 972556;info@reising-sanitaer--und-heizungstechnik.example;DE133200694;Z1;22;MOS;PAF;;196000;;01.06.2008;01.06.2008
+K-11142;GUDEUMWELTTE;Gude Umwelttechnik AG;;Robert-Bosch-Straße 25;04916;Falkfeld;DE;+49 6572 429985;info@gude-umwelttechnik.example;DE791297148;Z1;22;HEN;HER;;72000;;27.03.1999;27.03.1999
+K-11146;BIENHAUSTECH;Bien Haustechnik GmbH;;Am Wasserwerk 16a;25864;Neerbach;DE;+49 7049 648032;info@bien-haustechnik.example;DE494805329;Z1;22;GRO;HAH;;13000;;29.01.2021;29.01.2021
+K-11153;WAGENKNECHTP;Wagenknecht Pumpenservice GmbH;;Am Wasserwerk 137;49838;Sonnhausen;DE;+49 6833 219863;info@wagenknecht-pumpenservice.example;DE320489952;Z6;22;BOL;SUE;;58000;;16.12.1998;16.12.1998
+K-11158;BUTTEBRUNNEN;Butte Brunnenbau GmbH;;Bahnhofstraße 101;70788;Renkamp;DE;+49 4202 44091;info@butte-brunnenbau.example;DE490661813;Z6;22;LOE;BIG;;27000;;04.06.2001;04.06.2001
+K-11164;RUPPERTKANAL;Ruppert Kanalbau GmbH & Co. KG;;Kirchstraße 77;37345;Dallheide;DE;+49 9768 26223;info@ruppert-kanalbau.example;DE299163150;Z1;22;BOL;SUE;;407000;;10.08.1995;18.05.2024
+K-11177;BECKMANNWASS;Beckmann Wassertechnik GmbH;;Otto-Hahn-Straße 37a;29683;Schwarzhorst;DE;+49 2428 111307;info@beckmann-wassertechnik.example;DE832104097;Z6;22;GRO;SUE;;40000;;04.06.2015;04.06.2015
+K-11183;ETZLERROHRLE;Etzler Rohrleitungsbau GmbH;;Brunnenweg 110;30938;Riephausen;DE;+49 4579 195512;info@etzler-rohrleitungsbau.example;DE743421973;Z1;22;GRO;SUE;;20000;;13.03.2016;13.03.2016
+K-11191;SCHLOSSERSAN;Schlosser Sanitär- und Heizung;stechnik GmbH;Schulstraße 44a;59061;Fahrrode;DE;+49 8518 494625;info@schlosser-sanitaer--und-heizungstechnik.example;DE546521443;Z1;22;MOS;PAF;;81000;;01.06.2002;01.06.2002
+K-11196;ADOLPHPUMPEN;Adolph Pumpenservice GmbH;;Siemensring 70b;93066;Korsfeld;DE;+49 7182 611362;info@adolph-pumpenservice.example;DE188427616;Z1;22;ZOR;BIG;;39000;;05.04.1994;02.05.2024
+K-11201;PERGANDETIEF;Pergande Tiefbau KG;;Uferstraße 52b;91299;Grevhausen;DE;+49 4619 714638;info@pergande-tiefbau.example;DE940886008;Z2;22;ZOR;BIG;;6000;;10.10.2021;10.10.2021
+K-11206;GIRSCHNERTIE;Girschner Tiefbau GmbH;;Zum Klärwerk 117;70140;Rahlwede;DE;+49 9972 321954;info@girschner-tiefbau.example;DE699359607;Z2;22;LOE;KL1;;29000;;19.10.2011;19.10.2011
+K-11208;STAHRUMWELTT;Stahr Umwelttechnik GmbH;;Siemensring 120;26632;Grevmühlen;DE;+49 3048 599157;info@stahr-umwelttechnik.example;DE173707714;Z1;22;BOL;HAH;;17000;;19.06.1994;19.06.1994
+K-11213;ACKERMANNBRU;Ackermann Brunnenbau GmbH;;An der Pumpstation 91;89353;Marhagen;DE;+49 4275 600152;info@ackermann-brunnenbau.example;DE269716881;Z2;22;HEI;KL1;;81000;;05.02.1992;05.02.1992
+K-11214;SEIDELINDUST;Seidel Industrieservice e.K.;;Mühlenweg 91a;63897;Selfurt;DE;+49 4982 659347;info@seidel-industrieservice-ek.example;DE203501198;Z2;22;LOE;KL1;;239000;;30.07.1998;30.07.1998
+K-11220;KAMBSBRUNNEN;Kambs Brunnenbau AG;;Zum Klärwerk 43;35386;Trebwede;DE;+49 4776 957652;info@kambs-brunnenbau.example;DE380056592;Z1;22;HA1;HER;;41000;;24.03.2016;24.03.2016
+K-11221;KLEMTANLAGEN;Klemt Anlagenbau e.K.;;Industriestraße 81;21640;Ahlburg;DE;+49 5986 957171;info@klemt-anlagenbau-ek.example;DE882954303;Z1;22;BOL;SUE;;71000;;28.06.2006;28.06.2006
+K-11224;MÜHLEUMWELTT;Mühle Umwelttechnik e.K.;;Am Bauhof 103;95455;Mahrburg;DE;+49 4418 444426;info@muehle-umwelttechnik-ek.example;DE959936612;Z3;22;ZOR;KL1;;25000;;19.09.2006;19.09.2006
+K-11233;SCHMIDTKEWAS;Schmidtke Wassertechnik GmbH;;Siemensring 119b;31653;Dernheide;DE;+49 2011 934251;info@schmidtke-wassertechnik.example;DE402894138;Z3;22;GRO;HAH;;97000;;19.01.2024;20.05.2024
+K-11238;KOBELTANLAGE;Kobelt Anlagenbau KG;;Hauptstraße 67a;87435;Elswald;DE;+49 2213 80832;info@kobelt-anlagenbau.example;DE713232735;Z6;22;HEI;KL1;;68000;;29.04.2012;29.04.2012
+K-11243;JOHANNSANITÄ;Johann Sanitär- und Heizungste;chnik AG;Kanalstraße 58a;23847;Marlage;DE;+49 2547 599934;info@johann-sanitaer--und-heizungstechnik.example;DE535267158;Z1;22;GRO;SUE;;362000;;02.07.2002;02.07.2002
+K-11247;DÖRRBRUNNENB;Dörr Brunnenbau GmbH & Co. KG;;An der Pumpstation 21a;87484;Kalthorst;DE;+49 6932 669042;info@doerr-brunnenbau.example;DE374551552;Z1;22;HEI;KL1;;208000;;20.03.1999;20.03.1999
+K-11249;WEINHAGEKANA;Weinhage Kanalbau KG;;Kirchstraße 135b;31655;Neerhorst;DE;+49 9714 367993;info@weinhage-kanalbau.example;DE711574929;Z3;22;BOL;SUE;;293000;;25.12.1999;13.05.2024
+K-11257;KÜHNERTROHRL;Kühnert Rohrleitungsbau GmbH;;Feldweg 48;53110;Varnsen;DE;+49 4721 607130;info@kuehnert-rohrleitungsbau.example;DE901526861;Z3;22;ZIM;HOE;;142000;;06.05.1997;06.05.1997
+K-11263;TSCHENTSCHER;Tschentscher Elektro- und Anla;gentechnik KG;Werkstraße 92a;86607;Ahlhorst;DE;+49 4725 165057;info@tschentscher-elektro--und-anlagentechnik.example;DE464434273;Z1;22;HEI;BIG;;306000;;20.09.2001;20.09.2001
+K-11270;FRITSCHTIEFB;Fritsch Tiefbau AG;;Bahnhofstraße 61a;33769;Querkamp;DE;+49 5584 800150;info@fritsch-tiefbau.example;DE539573486;Z2;22;ZIM;PAF;;56000;;30.11.2019;17.05.2024
+K-11271;GUDEPUMPENSE;Gude Pumpenservice e.K.;;Im Gewerbepark 124a;54664;Ahlheide;DE;+49 5741 228722;info@gude-pumpenservice-ek.example;DE433181741;Z6;22;ST8;PAF;;72000;;13.08.1994;13.08.1994
+K-11275;HÖVELHAUSTEC;Hövel Haustechnik GmbH;;Kanalstraße 24;44128;Wendsen;DE;+49 9477 635481;info@hoevel-haustechnik.example;DE546710959;Z2;22;ZIM;HOE;;32000;;24.11.2011;24.11.2011
+K-11284;ZIMMERTIEFBA;Zimmer Tiefbau GmbH & Co. KG;;Bahnhofstraße 101;50926;Wesstedt;DE;+49 8996 491710;info@zimmer-tiefbau.example;DE892594034;Z2;22;ST8;PAF;;5000;;15.04.2001;11.05.2024
+K-11288;JUNKBRUNNENB;Junk Brunnenbau AG;;Marktplatz 66;99189;Kaltstadt;DE;+49 9408 700027;info@junk-brunnenbau.example;DE319497692;Z2;22;HEN;HER;;60000;;21.04.2006;03.05.2024
+K-11294;ETZOLDTIEFBA;Etzold Tiefbau AG;;Werkstraße 38;33547;Falkhagen;DE;+49 2534 788282;info@etzold-tiefbau.example;DE544608692;Z6;22;ST8;PAF;;17000;;12.05.2017;12.05.2017
+K-11302;ADOLPHBRUNNE;Adolph Brunnenbau GmbH;;Industriestraße 132b;46393;Müntholz;DE;+49 5174 159137;info@adolph-brunnenbau.example;DE924771048;Z3;22;ST8;HOE;;180000;;16.01.2024;10.05.2024
+K-11310;DÖRRROHRLEIT;Dörr Rohrleitungsbau GmbH;;Dieselstraße 89a;06449;Müntstadt;DE;+49 2468 107306;info@doerr-rohrleitungsbau.example;DE296312539;Z1;22;HEN;MAN;;73000;;31.12.2010;31.12.2010
+K-11318;KNAPPEINDUST;Knappe Industrieservice GmbH;;Werkstraße 130;58256;Eschbeck;DE;+49 2296 262767;info@knappe-industrieservice.example;DE341538215;Z3;22;ST8;PAF;;116000;;02.03.2020;02.03.2020
+K-11322;VOGTHAUSTECH;Vogt Haustechnik GmbH & Co. KG;;Hauptstraße 61;45117;Neerhagen;DE;+49 8125 805914;info@vogt-haustechnik.example;DE407307197;Z6;22;ST8;PAF;;54000;;24.10.2023;27.05.2024
+K-11327;SCHÜLERTIEFB;Schüler Tiefbau AG;;Dieselstraße 34;90327;Tiestedt;DE;+49 5677 159596;info@schueler-tiefbau.example;DE849446420;Z1;22;ZOR;BIG;;35000;;10.08.2021;10.05.2024
+K-11332;BOLANDERPUMP;Bolander Pumpenservice GmbH;;An der Pumpstation 106b;33441;Peshorst;DE;+49 5539 693695;info@bolander-pumpenservice.example;DE313778217;Z1;22;ZIM;HOE;;173000;;25.02.1995;21.05.2024
+K-11341;SIERINGELEKT;Siering Elektro- und Anlagente;chnik KG;Robert-Bosch-Straße 93b;30175;Müntmühlen;DE;+49 5927 140935;info@siering-elektro--und-anlagentechnik.example;DE282597904;Z2;22;BOL;HAH;;98000;;01.09.2019;01.09.2019
+K-11347;THANELKANALB;Thanel Kanalbau e.K.;;Brunnenweg 56a;53572;Kaltdorf;DE;+49 8778 645900;info@thanel-kanalbau-ek.example;DE682892466;Z6;22;ST8;PAF;;39000;;30.04.2006;30.04.2006
+K-11356;BARTHWASSERT;Barth Wassertechnik GmbH & Co.; KG;An der Pumpstation 92a;30171;Müntstedt;DE;+49 6245 372067;info@barth-wassertechnik.example;DE701829114;Z3;22;BOL;HAH;;48000;;19.02.2002;19.02.2002
+K-11361;PÖLITZELEKTR;Pölitz Elektro- und Anlagentec;hnik e.K.;Gewerbering 6a;08115;Guntmünde;DE;+49 3086 30059;info@poelitz-elektro--und-anlagentechnik-ek.example;DE889554575;Z1;22;HEN;HER;;74000;;13.03.2022;13.03.2022
+K-11365;FLANTZPUMPEN;Flantz Pumpenservice GmbH;;Uferstraße 109;96123;Selmühlen;DE;+49 9056 191015;info@flantz-pumpenservice.example;DE494947581;Z3;22;ZOR;BIG;;79000;;11.10.2021;11.10.2021
+K-11370;SCHÖNLANDTIE;Schönland Tiefbau e.K.;;Mühlenweg 124;49832;Langrode;DE;+49 8658 796486;info@schoenland-tiefbau-ek.example;DE432883434;Z3;22;BOL;SUE;;14000;;05.02.2015;05.02.2015
+K-11373;PECHELINDUST;Pechel Industrieservice KG;;An der Pumpstation 105;31673;Lindwald;DE;+49 9000 617203;info@pechel-industrieservice.example;DE175301294;Z2;22;GRO;HAH;;64000;;17.10.2007;17.10.2007
+K-11380;WAGNERTIEFBA;Wagner Tiefbau GmbH;;An der Pumpstation 95a;06543;Hellstadt;DE;+49 8293 331980;info@wagner-tiefbau.example;DE465583565;Z6;22;HA1;MAN;;234000;;25.04.2002;25.04.2002
+K-11387;BAUERKANALBA;Bauer Kanalbau GmbH & Co. KG;;Gewerbering 12;97067;Elshagen;DE;+49 3658 111372;info@bauer-kanalbau.example;DE534973497;Z1;22;ZOR;KL1;;28000;;03.01.2015;03.01.2015
+K-11388;JUNKENROHRLE;Junken Rohrleitungsbau GmbH;;Uferstraße 7b;49124;Bretsiek;DE;+49 8733 599375;info@junken-rohrleitungsbau.example;DE714124385;Z1;22;GRO;HAH;;29000;;01.07.2023;01.07.2023
+K-11395;BOLANDERANLA;Bolander Anlagenbau GmbH;;Kirchstraße 34;34112;Horsborn;DE;+49 9514 367303;info@bolander-anlagenbau.example;DE653013500;Z1;22;HA1;HER;;58000;;27.09.2009;27.09.2009
+K-11398;FLIEGNERTIEF;Fliegner Tiefbau GmbH;;Hauptstraße 4;38871;Dernwald;DE;+49 3454 247848;info@fliegner-tiefbau.example;DE774909529;Z1;22;GRO;SUE;;24000;;23.12.2016;23.12.2016
+K-11407;LÜBSWASSERTE;Lübs Wassertechnik GmbH;;Dieselstraße 77;22291;Radfurt;DE;+49 9567 188695;info@luebs-wassertechnik.example;DE906386064;Z6;22;GRO;SUE;;119000;;28.02.2012;28.02.2012
+K-11414;HARLOFFHAUST;Harloff Haustechnik GmbH;;Gewerbering 113;45466;Fahrsiek;DE;+49 7278 634579;info@harloff-haustechnik.example;DE953878391;Z3;22;MOS;PAF;;15000;;17.04.2020;17.04.2020
+K-11417;TRUPPINDUSTR;Trupp Industrieservice AG;;Im Gewerbepark 32b;36093;Rahlmünde;DE;+49 8245 863211;info@trupp-industrieservice.example;DE942456470;Z3;22;HEN;MAN;;101000;;18.05.2016;23.05.2024
+K-11421;HESERUMWELTT;Heser Umwelttechnik KG;;Feldweg 135a;52425;Korsborn;DE;+49 5926 833788;info@heser-umwelttechnik.example;DE496158198;Z3;22;MOS;HOE;;16000;;18.05.1994;18.05.1994
+K-11422;SONTAGTIEFBA;Sontag Tiefbau KG;;Dieselstraße 12;98617;Lemkamp;DE;+49 7852 750616;info@sontag-tiefbau.example;DE790159412;Z2;22;HA1;MAN;;133000;;09.12.2007;09.12.2007
+K-11423;BÄRERTIEFBAU;Bärer Tiefbau GmbH;;Robert-Bosch-Straße 72;26556;Mersburg;DE;+49 5014 342734;info@baerer-tiefbau.example;DE708184093;Z1;22;BOL;HAH;;51000;;20.10.2016;20.10.2016
+K-11426;ZORBACHKANAL;Zorbach Kanalbau GmbH & Co. KG;;Uferstraße 110;76273;Uttdorf;DE;+49 8861 892624;info@zorbach-kanalbau.example;DE454206137;Z1;22;LOE;BIG;;30000;;04.12.2004;04.12.2004
+K-11434;ZAHNANLAGENB;Zahn Anlagenbau KG;;Hafenstraße 127b;67225;Horswede;DE;+49 9969 282911;info@zahn-anlagenbau.example;DE425867977;Z1;22;LOE;BIG;;15000;;26.04.1998;25.05.2024
+K-11443;HÖFIGELEKTRO;Höfig Elektro- und Anlagentech;nik AG;Dieselstraße 54;87653;Hellsiek;DE;+49 8946 304135;info@hoefig-elektro--und-anlagentechnik.example;DE601489887;Z1;22;HEI;KL1;;24000;;31.01.1993;10.05.2024
+K-11448;HENSCHELROHR;Henschel Rohrleitungsbau KG;;Rathausplatz 14a;40190;Görsbeck;DE;+49 5437 820268;info@henschel-rohrleitungsbau.example;DE450161936;Z1;22;ZIM;HOE;;55000;;25.08.2002;25.08.2002
+K-11457;BIGGENBRUNNE;Biggen Brunnenbau GmbH & Co. K;G;Kanalstraße 35;52224;Kalthagen;DE;+49 2560 751519;info@biggen-brunnenbau.example;DE242635663;Z1;22;MOS;PAF;;75000;;11.09.2015;11.09.2015
+K-11462;KLAPPKANALBA;Klapp Kanalbau GmbH;;Rathausplatz 7;53545;Wendstadt;DE;+49 5998 269486;info@klapp-kanalbau.example;DE283469769;Z1;22;ST8;HOE;;35000;;12.02.1992;12.02.1992
+K-11471;SEGEBAHNANLA;Segebahn Anlagenbau GmbH;;Industriestraße 72;27726;Uttingen;DE;+49 8733 333939;info@segebahn-anlagenbau.example;DE398600884;Z3;22;GRO;HAH;;21000;;26.09.2020;26.09.2020
+K-11474;KEUDELINDUST;Keudel Industrieservice KG;;Am Bauhof 9a;88284;Müntloh;DE;+49 3301 539604;info@keudel-industrieservice.example;DE947517384;Z1;22;HEI;BIG;;66000;;17.12.2013;17.12.2013
+K-11482;NEUREUTHERHA;Neureuther Haustechnik KG;;Mühlenweg 16;91478;Renheide;DE;+49 3835 920133;info@neureuther-haustechnik.example;DE216035877;Z1;22;ZOR;BIG;;5000;;05.12.2014;05.12.2014
+K-11487;FECHNERSANIT;Fechner Sanitär- und Heizungst;echnik GmbH;Brunnenweg 7;78662;Elslage;DE;+49 8241 528381;info@fechner-sanitaer--und-heizungstechnik.example;DE824229404;Z1;22;LOE;KL1;;198000;;10.04.2004;10.04.2004
+K-11491;ECKBAUERKANA;Eckbauer Kanalbau GmbH;;Borsigstraße 42b;38097;Mersstedt;DE;+49 8194 372551;info@eckbauer-kanalbau.example;DE147455984;Z1;22;BOL;HAH;;164000;;17.01.2017;21.05.2024
+K-11492;RÖHRICHTROHR;Röhricht Rohrleitungsbau e.K.;;Mühlenweg 41;57629;Varningen;DE;+49 4673 517102;info@roehricht-rohrleitungsbau-ek.example;DE169684625;Z2;22;ST8;PAF;;87000;;11.01.2013;11.01.2013
+K-11493;BRIEMERROHRL;Briemer Rohrleitungsbau GmbH;;Siemensring 129b;47792;Kronhorst;DE;+49 9994 305096;info@briemer-rohrleitungsbau.example;DE524930942;Z3;22;ZIM;PAF;;240000;;23.12.1999;23.12.1999
+K-11496;WIELOCHBRUNN;Wieloch Brunnenbau GmbH & Co. ;KG;Carl-Benz-Straße 103;58634;Frieloh;DE;+49 6214 711281;info@wieloch-brunnenbau.example;DE540945968;Z1;22;ST8;HOE;;104000;;05.09.2012;11.05.2024
+K-11501;SCHÖNLANDELE;Schönland Elektro- und Anlagen;technik KG;Im Gewerbepark 2a;53539;Uttborn;DE;+49 3739 604747;info@schoenland-elektro--und-anlagentechnik.example;DE962546612;Z3;22;MOS;HOE;;258000;;12.06.2000;12.06.2000
+K-11509;SCHMIEDECKEK;Schmiedecke Kanalbau e.K.;;Am Bauhof 16a;35085;Müntwald;DE;+49 5337 973005;info@schmiedecke-kanalbau-ek.example;DE655816003;Z1;22;HA1;HER;;8000;;29.09.2004;29.09.2004
+K-11515;EBERTHWASSER;Eberth Wassertechnik AG;;Siemensring 126;72334;Müntfurt;DE;+49 9246 491401;info@eberth-wassertechnik.example;DE836148083;Z1;22;LOE;KL1;;30000;;21.05.2008;28.05.2024
+K-11523;KÄSTERANLAGE;Käster Anlagenbau AG;;Robert-Bosch-Straße 137;88289;Osterkamp;DE;+49 5324 227479;info@kaester-anlagenbau.example;DE914775383;Z1;22;HEI;BIG;;39000;;26.02.2007;26.02.2007
+K-11526;HOLSTENHAUST;Holsten Haustechnik GmbH;;Rathausplatz 101;94526;Brunhausen;DE;+49 6476 725425;info@holsten-haustechnik.example;DE122273196;Z3;22;ZOR;BIG;;100000;;25.11.2017;25.11.2017
+K-11527;WEINHOLDHAUS;Weinhold Haustechnik KG;;Gewerbering 20;01277;Langheide;DE;+49 7992 878485;info@weinhold-haustechnik.example;DE939297280;Z6;22;HEN;MAN;;26000;;23.02.1997;23.02.1997
+K-11528;RÖHRICHTBRUN;Röhricht Brunnenbau GmbH;;Uferstraße 129;16307;Tiebach;DE;+49 3787 284136;info@roehricht-brunnenbau.example;DE382090716;Z1;22;HA1;HER;;30000;;24.10.2003;24.10.2003
+K-11530;MISICHERPUMP;Misicher Pumpenservice GmbH;;An der Pumpstation 30;85385;Korsholz;DE;+49 5144 194265;info@misicher-pumpenservice.example;DE342770623;Z1;22;HEI;BIG;;98000;;18.10.1993;18.10.1993
+K-11532;GIERSCHNERRO;Gierschner Rohrleitungsbau Gmb;H & Co. KG;Rathausplatz 34b;46393;Wesmünde;DE;+49 5479 844555;info@gierschner-rohrleitungsbau.example;DE893784495;Z2;22;ST8;PAF;;31000;;27.05.1996;27.05.1996
+K-11535;GEISELKANALB;Geisel Kanalbau GmbH;;An der Pumpstation 70;30647;Tannfurt;DE;+49 9875 326839;info@geisel-kanalbau.example;DE234486682;Z1;22;GRO;HAH;;68000;;18.04.1999;18.04.1999
+K-11540;KUHLPUMPENSE;Kuhl Pumpenservice AG;;Rathausplatz 35a;23972;Falkhausen;DE;+49 3583 297054;info@kuhl-pumpenservice.example;DE571112979;Z1;22;GRO;SUE;;342000;;08.11.2008;08.11.2008
+K-11541;JUNITZTIEFBA;Junitz Tiefbau KG;;Kirchstraße 118b;26427;Wilrode;DE;+49 4326 832460;info@junitz-tiefbau.example;DE781549602;Z1;22;BOL;SUE;;49000;;13.06.2004;13.06.2004
+K-11545;FÖRSTERELEKT;Förster Elektro- und Anlagente;chnik AG;Kirchstraße 35;53539;Wendrode;DE;+49 9540 910687;info@foerster-elektro--und-anlagentechnik.example;DE959536371;Z3;22;ZIM;PAF;;12000;;02.04.2006;10.05.2024
+K-11546;GNATZPUMPENS;Gnatz Pumpenservice GmbH;;Uferstraße 97;31675;Sachhagen;DE;+49 6580 432860;info@gnatz-pumpenservice.example;DE497248474;Z1;22;GRO;SUE;;13000;;28.04.1998;28.04.1998
+K-11547;KNAPPESANITÄ;Knappe Sanitär- und Heizungste;chnik GmbH;An der Pumpstation 94;31655;Renberg;DE;+49 9697 885426;info@knappe-sanitaer--und-heizungstechnik.example;DE758034900;Z1;22;GRO;HAH;;56000;;16.06.2017;16.06.2017
+K-11549;KNAPPEWASSER;Knappe Wassertechnik GmbH;;Rathausplatz 17;73428;Görsstadt;DE;+49 7495 956086;info@knappe-wassertechnik.example;DE588012306;Z1;22;LOE;BIG;;63000;;16.02.2020;16.02.2020
+K-11553;JOCKELROHRLE;Jockel Rohrleitungsbau GmbH;;Kirchstraße 36;47118;Görsfurt;DE;+49 5174 472448;info@jockel-rohrleitungsbau.example;DE848655550;Z1;22;ZIM;HOE;;10000;;09.06.2013;09.06.2013
+K-11562;PATBERGANLAG;Patberg Anlagenbau GmbH;;Industriestraße 38a;55566;Pellmünde;DE;+49 2542 98528;info@patberg-anlagenbau.example;DE757148451;Z1;22;MOS;PAF;;52000;;01.07.2012;01.07.2012
+K-11566;RIEHLHAUSTEC;Riehl Haustechnik KG;;Dieselstraße 90;94379;Birkwede;DE;+49 8105 638981;info@riehl-haustechnik.example;DE700575643;Z1;22;HEI;BIG;;13000;;11.01.1998;11.01.1998
+K-11568;SCHÜLERUMWEL;Schüler Umwelttechnik GmbH;;Industriestraße 25;08359;Korsbeck;DE;+49 5262 424314;info@schueler-umwelttechnik.example;DE165416667;Z1;22;HEN;MAN;;65000;;19.04.2015;19.04.2015
+K-11573;MÖCHLICHENUM;Möchlichen Umwelttechnik GmbH;;Gewerbering 34;04618;Ostbach;DE;+49 9669 69601;info@moechlichen-umwelttechnik.example;DE137651527;Z1;22;HA1;MAN;;12000;;26.09.2007;26.09.2007
+K-11581;DÖHNHAUSTECH;Döhn Haustechnik GmbH;;Rathausplatz 135;39291;Wilborn;DE;+49 5528 572309;info@doehn-haustechnik.example;DE405321975;Z1;22;HA1;HER;;61000;;28.12.2021;24.05.2024
+K-11584;STEUERHAUSTE;Steuer Haustechnik GmbH;;Gewerbering 76b;59553;Oldenhorst;DE;+49 9406 340727;info@steuer-haustechnik.example;DE460790242;Z1;22;MOS;PAF;;5000;;19.07.1999;19.07.1999
+K-11591;BUCHHOLZBRUN;Buchholz Brunnenbau GmbH;;Mühlenweg 74b;50575;Peswede;DE;+49 6941 720355;info@buchholz-brunnenbau.example;DE620422613;Z1;22;MOS;PAF;;48000;;28.02.2008;28.02.2008
+K-11597;THIESSANITÄR;Thies Sanitär- und Heizungstec;hnik GmbH & Co. KG;Im Gewerbepark 73;64276;Ullfurt;DE;+49 5673 589558;info@thies-sanitaer--und-heizungstechnik.example;DE958643579;Z1;22;LOE;BIG;;91000;;26.02.2002;26.02.2002
+K-11600;ROHLEDERPUMP;Rohleder Pumpenservice KG;;Borsigstraße 56;38836;Trebhagen;DE;+49 8797 236530;info@rohleder-pumpenservice.example;DE515212438;Z2;22;GRO;HAH;;14000;;07.01.2001;07.01.2001
+K-11602;RUDOLPHHAUST;Rudolph Haustechnik AG;;Lindenallee 133;71549;Trebstadt;DE;+49 3722 640009;info@rudolph-haustechnik.example;DE844232964;Z2;22;LOE;BIG;;46000;;15.04.2004;17.05.2024
+K-11611;ROHRDEPOTMOS;RohrDepot Mosemann GmbH;;Borsigstraße 64;30417;Varndorf;DE;+49 9138 364485;info@rohrdepot-mosemann.example;DE141755570;Z1;32;GRO;SUE;;90000;;01.11.2012;01.11.2012
+K-11620;PROVERSANDET;ProVersand Etzler GmbH;;Hauptstraße 120;27446;Ahnberg;DE;+49 3555 77962;info@proversand-etzler.example;DE905744835;Z1;32;BOL;HAH;;189000;;26.08.1998;26.08.1998
+K-11629;HYDRODEPOTWI;HydroDepot Winkler GmbH & Co. ;KG;Borsigstraße 59;01458;Wendheide;DE;+49 9466 885548;info@hydrodepot-winkler.example;DE843974787;Z1;32;HA1;MAN;;188000;;04.10.1998;23.05.2024
+K-11634;HYDROVERSAND;HydroVersand Weihmann GmbH;;Bahnhofstraße 107b;38268;Lütloh;DE;+49 5630 574815;info@hydroversand-weihmann.example;DE461883711;Z1;32;GRO;HAH;;73000;;13.02.2012;13.05.2024
+K-11639;AQUAVERSANDT;AquaVersand Thanel GmbH & Co. ;KG;Otto-Hahn-Straße 134a;24641;Sellage;DE;+49 9328 225159;info@aquaversand-thanel.example;DE279934479;Z1;32;GRO;SUE;;500000;;14.06.2015;08.05.2024
+K-11657;TECHNOCENTER;TechnoCenter Rust KG;;Am Wasserwerk 22;25436;Fellsen;DE;+49 5225 783149;info@technocenter-rust.example;DE384429557;Z7;32;GRO;SUE;;500000;;20.04.2007;20.04.2007
+K-11659;TECHNOVERSAN;TechnoVersand Lindau GmbH;;Robert-Bosch-Straße 59;63126;Nieberg;DE;+49 7097 942083;info@technoversand-lindau.example;DE576704072;Z7;32;LOE;KL1;;183000;;03.03.2007;03.03.2007
+K-11663;PROPARTNERBO;ProPartner Bolnbach GmbH;;Industriestraße 32a;88400;Riephorst;DE;+49 5506 424992;info@propartner-bolnbach.example;DE101615216;Z1;32;HEI;BIG;;364000;;13.03.2015;13.03.2015
+K-11670;ROHRPARTNERT;RohrPartner Trapp KG;;Otto-Hahn-Straße 66;47624;Eschhagen;DE;+49 9186 532681;info@rohrpartner-trapp.example;DE745198920;Z7;32;ST8;PAF;;500000;;11.12.2012;11.12.2012
+K-11679;TECHNODEPOTE;TechnoDepot Eimer GmbH & Co. K;G;Robert-Bosch-Straße 46;21423;Trebfeld;DE;+49 2818 183590;info@technodepot-eimer.example;DE358555280;Z7;32;GRO;SUE;;308000;;14.10.1998;02.05.2024
+K-11680;TECHNOPARTNE;TechnoPartner Linke GmbH;;Feldweg 21a;53567;Fahrholz;DE;+49 9716 546521;info@technopartner-linke.example;DE854817411;Z7;32;ZIM;PAF;;500000;;11.05.2003;11.05.2003
+K-11684;HYDROPARTNER;HydroPartner Wagenknecht KG;;Feldweg 105;58095;Neerhausen;DE;+49 9482 329158;info@hydropartner-wagenknecht.example;DE395513810;Z1;32;MOS;PAF;;470000;;28.06.2010;28.06.2010
+K-11689;FLUIDVERSAND;FluidVersand Binner KG;;Lindenallee 84;48361;Rahlrode;DE;+49 2736 206332;info@fluidversand-binner.example;DE976624228;Z1;32;ZIM;PAF;;51000;;10.05.2016;10.05.2016
+K-11691;ROHRVERSANDF;RohrVersand Freudenberger GmbH; & Co. KG;Am Bauhof 41b;59227;Münthorst;DE;+49 3831 248917;info@rohrversand-freudenberger.example;DE352609655;Z1;32;MOS;PAF;;500000;;30.01.2024;30.01.2024
+K-11695;ROHRCENTERDE;RohrCenter Dehmel GmbH;;Mühlenweg 8a;45475;Fahrheide;DE;+49 6314 921550;info@rohrcenter-dehmel.example;DE217782262;Z7;32;ZIM;PAF;;198000;;09.05.2022;09.05.2022
+K-11701;PROHANDELWIE;ProHandel Wieloch GmbH & Co. K;G;Marktplatz 82b;39624;Hagstadt;DE;+49 6168 294955;info@prohandel-wieloch.example;DE301154454;Z7;32;HEN;MAN;;158000;;08.07.1994;08.07.1994
+K-11703;ROHRCENTERJU;RohrCenter Junken KG;;Am Wasserwerk 113b;57577;Dernstedt;DE;+49 3540 291801;info@rohrcenter-junken.example;DE206172813;Z7;32;ST8;HOE;;263000;;04.01.2011;04.01.2011
+K-11711;AQUAVERSANDW;AquaVersand Walter GmbH;;Mühlenweg 138b;50600;Falkrode;DE;+49 7566 183323;info@aquaversand-walter.example;DE772259810;Z7;32;ST8;HOE;;500000;;01.02.2000;01.02.2000
+K-11714;FLUIDDEPOTAT;FluidDepot Atzler GmbH;;Feldweg 78;03205;Neerkamp;DE;+49 3484 377752;info@fluiddepot-atzler.example;DE854042811;Z1;32;HEN;MAN;;83000;;12.09.1992;12.09.1992
+K-11716;HYDROCENTERH;HydroCenter Hövel KG;;Siemensring 66;67821;Lemburg;DE;+49 4558 296265;info@hydrocenter-hoevel.example;DE173994959;Z7;32;LOE;BIG;;92000;;21.04.2007;21.04.2007
+K-11719;FLUIDCENTERS;FluidCenter Schleich GmbH;;Hafenstraße 72a;38324;Wilholz;DE;+49 2830 229492;info@fluidcenter-schleich.example;DE964102030;Z1;32;BOL;HAH;;154000;;18.07.2019;18.07.2019
+K-11721;FLUIDDEPOTRU;FluidDepot Rudolph KG;;Carl-Benz-Straße 130;98646;Borborn;DE;+49 9868 74473;info@fluiddepot-rudolph.example;DE685183168;Z7;32;HA1;MAN;;500000;;12.10.2020;12.10.2020
+K-11727;PROHANDELSCH;ProHandel Schäfer GmbH;;Am Wasserwerk 113;64623;Borsen;DE;+49 8570 217886;info@prohandel-schaefer.example;DE465592323;Z1;32;LOE;KL1;;395000;;15.08.2015;15.08.2015
+K-11728;WENDEHOTELUN;Wende Hotel und Resort GmbH;;Gewerbering 90;91511;Mahrmühlen;DE;+49 8319 732378;info@wende-hotel-und-resort.example;DE708303198;Z3;15;ZOR;KL1;;10000;;27.01.1995;27.01.1995
+K-11735;GIESSEREIRUS;Gießerei Rust GmbH;;Hauptstraße 86;30966;Langmühlen;DE;+49 7119 516344;info@giesserei-rust.example;DE802687090;Z4;15;GRO;HAH;;294000;;21.11.2010;21.11.2010
+K-11739;STROHTEXTILV;Stroh Textilveredelung GmbH;;Werkstraße 24;02747;Mersfeld;DE;+49 3909 42664;info@stroh-textilveredelung.example;DE628293150;Z1;15;HEN;HER;;48000;;28.01.2003;28.01.2003
+K-11748;KIESWERKSCHE;Kieswerk Scheuermann AG;;Bahnhofstraße 94;21255;Pellsiek;DE;+49 4968 235918;info@kieswerk-scheuermann.example;DE943680770;Z1;15;GRO;HAH;;123000;;10.06.2018;12.05.2024
+K-11753;KIESWERKNEUR;Kieswerk Neureuther GmbH;;Am Wasserwerk 57;32045;Rahlsiek;DE;+49 3870 184170;info@kieswerk-neureuther.example;DE261354020;Z1;15;MOS;PAF;;22000;;28.04.2023;28.04.2023
+K-11757;AUTOWASCHANL;Autowaschanlagen Scholtz GmbH;;Am Bauhof 65;59514;Uttburg;DE;+49 2362 489466;info@autowaschanlagen-scholtz.example;DE515616861;Z3;15;ZIM;PAF;;47000;;27.12.1992;27.12.1992
+K-11760;LÖFFLERGIESS;LÃ¶ffler GieÃŸerei AG;;Rathausplatz 3a;98547;Horsloh;DE;+49 2071 850450;info@loeffler-giesserei.example;DE658960726;Z1;15;HEN;MAN;;30000;;09.08.1997;09.08.1997
+K-11765;PÄRTZELTKIES;Pärtzelt Kieswerk GmbH;;Werkstraße 50;83115;Oldenfurt;DE;+49 5002 775941;info@paertzelt-kieswerk.example;DE381774374;Z4;15;HEI;KL1;;5000;;24.06.2020;24.06.2020
+K-11769;FLEISCHWAREN;Fleischwaren Mies KG;;Uferstraße 139;60325;Eschmünde;DE;+49 4391 196006;info@fleischwaren-mies.example;DE499689688;Z4;15;LOE;KL1;;79000;;02.01.2017;02.01.2017
+K-11775;MOLKEREIODER;Molkerei Oderwald KG;;Lindenallee 59;21614;Trebbeck;DE;+49 6238 522190;info@molkerei-oderwald.example;DE500770073;Z3;15;BOL;SUE;;8000;;03.07.2018;03.07.2018
+K-11780;ZIRMEAUTOWAS;Zirme Autowaschanlagen GmbH;;Uferstraße 14b;49401;Lütrode;DE;+49 3692 729861;info@zirme-autowaschanlagen.example;DE587608037;Z1;15;BOL;HAH;;15000;;17.08.2012;17.08.2012
+K-11788;FLEISCHWAREN;Fleischwaren Hölzenbecher GmbH;;Am Bauhof 9a;41513;Ostfurt;DE;+49 5527 256311;info@fleischwaren-hoelzenbecher.example;DE288278025;Z4;15;ZIM;PAF;;173000;;09.10.2008;09.10.2008
+K-11789;LANGERNBIOGA;Langern Biogas GmbH;;Am Wasserwerk 13b;39264;Falkheide;DE;+49 8519 992328;info@langern-biogas.example;DE988364267;Z4;15;HA1;MAN;;11000;;01.04.2006;01.04.2006
+K-11792;OESTROVSKYBR;Oestrovsky Brauerei GmbH;;Hauptstraße 74;38229;Ostwede;DE;+49 8636 173318;info@oestrovsky-brauerei.example;DE946764775;Z1;15;BOL;HAH;;130000;;04.08.1995;04.08.1995
+K-11798;AGRARGENOSSE;Agrargenossenschaft Bonbach Gm;bH;Industriestraße 45a;35428;Hagwede;DE;+49 5934 677220;info@agrargenossenschaft-bonbach.example;DE845202542;Z1;15;HA1;MAN;;22000;;01.05.2021;01.05.2021
+K-11804;FLEISCHWAREN;Fleischwaren Keudel KG;;Industriestraße 35a;77652;Marstadt;DE;+49 5329 553839;info@fleischwaren-keudel.example;DE761832634;Z1;15;LOE;KL1;;52000;;29.04.2003;29.04.2003
+K-11812;GALVANIKLÖCH;Galvanik Löchel e.K.;;Kanalstraße 14b;29571;Eckfurt;DE;+49 7154 291869;info@galvanik-loechel-ek.example;DE305585811;Z1;15;BOL;HAH;;31000;;18.04.2015;18.04.2015
+K-11820;AUTOWASCHANL;Autowaschanlagen Dowerg e.K.;;Feldweg 39;08132;Hollburg;DE;+49 4535 445242;info@autowaschanlagen-dowerg-ek.example;DE123803784;Z4;15;HEN;HER;;99000;;17.12.1993;17.12.1993
+K-11822;BRAUEREISCHW;Brauerei Schwital GmbH;;Uferstraße 98b;29220;Rahlfeld;DE;+49 9171 658527;info@brauerei-schwital.example;DE421001884;Z1;15;BOL;SUE;;59000;;28.06.1994;28.06.1994
+K-11826;AUTOWASCHANL;Autowaschanlagen Mende GmbH;;Am Bauhof 32b;72757;Pellholz;DE;+49 4273 873217;info@autowaschanlagen-mende.example;DE212263937;Z1;15;LOE;BIG;;208000;;08.01.2023;08.01.2023
+K-11827;TEXTILVEREDE;Textilveredelung Rädel GmbH;;Bahnhofstraße 80;48135;Brunkamp;DE;+49 6897 373792;info@textilveredelung-raedel.example;DE671892461;Z1;15;ST8;HOE;;46000;;21.11.2010;07.05.2024
+K-11828;ETZLERFLEISC;Etzler Fleischwaren KG;;Werkstraße 83;19348;Fahrwald;DE;+49 3503 246638;info@etzler-fleischwaren.example;DE311899117;Z4;15;GRO;HAH;;118000;;16.07.1994;16.07.1994
+K-11834;BRAUEREIRENN;Brauerei Renner GmbH;;Schulstraße 56b;84144;Woltholz;DE;+49 7708 734883;info@brauerei-renner.example;DE526094869;Z4;15;HEI;BIG;;9000;;01.03.2017;01.03.2017
+K-11837;BIRNBAUMAGRA;Birnbaum Agrargenossenschaft G;mbH;Kirchstraße 124a;29476;Mollwede;DE;+49 2797 14596;info@birnbaum-agrargenossenschaft.example;DE939101943;Z1;15;BOL;HAH;;122000;;06.04.2021;17.05.2024
+K-11843;MANSGETRÄNKE;Mans Getränke KG;;Im Gewerbepark 4;33397;Immbach;DE;+49 3315 350625;info@mans-getraenke.example;DE758889776;Z1;15;ST8;PAF;;10000;;17.10.2007;17.10.2007
+K-11848;GETRÄNKEMETZ;Getränke Metz GmbH;;Schulstraße 101;63825;Mollbeck;DE;+49 5088 303776;info@getraenke-metz.example;DE592289798;Z4;15;LOE;BIG;;22000;;19.02.2000;19.02.2000
+K-11857;TEXTILVEREDE;Textilveredelung Mohaupt GmbH ;& Co. KG;Carl-Benz-Straße 1;06528;Hagloh;DE;+49 5173 192763;info@textilveredelung-mohaupt.example;DE420600652;Z1;15;HA1;HER;;120000;;24.06.2002;24.06.2002
+K-11862;FREIZEITBADS;Freizeitbad Speer e.K.;;Otto-Hahn-Straße 1;80291;Orbhagen;DE;+49 3890 492924;info@freizeitbad-speer-ek.example;DE850580622;Z1;15;HEI;KL1;;25000;;31.08.2022;17.05.2024
+K-11869;FLEISCHWAREN;Fleischwaren Ring GmbH & Co. K;G;Am Bauhof 43;02727;Renmühlen;DE;+49 4999 108284;info@fleischwaren-ring.example;DE281361990;Z3;15;HEN;HER;;30000;;08.09.2011;08.09.2011
+K-11879;MOLKEREIWEIS;Molkerei Weiß GmbH;;Industriestraße 75;06359;Zellloh;DE;+49 7804 701876;info@molkerei-weiss.example;DE293081381;Z1;15;HEN;MAN;;77000;;03.07.2018;03.07.2018
+K-11881;MOLKEREIKLEM;Molkerei Klemt KG;;Zum Klärwerk 57;52249;Riepdorf;DE;+49 5995 148678;info@molkerei-klemt.example;DE282643656;Z1;15;ST8;HOE;;19000;;11.01.2018;11.01.2018
+K-11885;HOTELUNDRESO;Hotel und Resort Christoph Gmb;H;Kirchstraße 75b;84543;Bretbeck;DE;+49 2367 404167;info@hotel-und-resort-christoph.example;DE111309079;Z3;15;HEI;KL1;;7000;;31.05.2006;31.05.2006
+K-11894;KIESWERKBAUM;Kieswerk Baum GmbH;;Otto-Hahn-Straße 46b;67308;Mollfurt;DE;+49 7109 10848;info@kieswerk-baum.example;DE785795104;Z1;15;LOE;KL1;;11000;;07.10.2000;07.10.2000
+K-11897;HANDEBIOGASE;Hande Biogas e.K.;;Zum Klärwerk 45;08237;Kronmühlen;DE;+49 4722 542629;info@hande-biogas-ek.example;DE762545522;Z4;15;HEN;MAN;;34000;;21.10.2000;21.10.2000
+K-11912;GIESSEREIJÄK;Gießerei Jäkel AG;;Am Wasserwerk 51a;75050;Guntlage;DE;+49 4640 683044;info@giesserei-jaekel.example;DE846580101;Z3;15;LOE;BIG;;12000;;05.03.2016;10.05.2024
+K-11919;AUTOWASCHANL;Autowaschanlagen Etzler GmbH;;Kirchstraße 8a;35385;Guntstedt;DE;+49 7456 50548;info@autowaschanlagen-etzler.example;DE116825226;Z1;15;HEN;HER;;19000;;14.01.1996;14.01.1996
+K-11926;MOLKEREIBOHL;Molkerei Bohlander GmbH;;Kirchstraße 43;08132;Dörwald;DE;+49 9097 198810;info@molkerei-bohlander.example;DE783084690;Z3;15;HA1;MAN;;39000;;17.05.2008;17.05.2008
+K-11929;POHLBIOGASE.;Pohl Biogas e.K.;;Hauptstraße 51b;39638;Eschholz;DE;+49 2038 365348;info@pohl-biogas-ek.example;DE509153964;Z1;15;HA1;MAN;;14000;;03.05.1996;03.05.1996
+K-11934;RÖHRDANZKUNS;Röhrdanz Kunststoffwerk GmbH;;An der Pumpstation 110;38140;Raddorf;DE;+49 5978 741765;info@roehrdanz-kunststoffwerk.example;DE513199142;Z3;15;BOL;SUE;;81000;;28.05.1996;28.05.1996
+K-11935;GALVANIKHARL;Galvanik Harloff AG;;Marktplatz 34;41748;Woltheide;DE;+49 3618 253759;info@galvanik-harloff.example;DE596861878;Z3;15;ZIM;HOE;;5000;;02.10.2003;02.10.2003
+K-11943;GETRÄNKEWEIS;Getränke Weiß GmbH & Co. KG;;Mühlenweg 57;42271;Brunwede;DE;+49 2969 567930;info@getraenke-weiss.example;DE218309224;Z1;15;ZIM;HOE;;40000;;27.05.2016;27.05.2016
+K-11946;PAPIERFABRIK;Papierfabrik Aumann GmbH & Co.; KG;Marktplatz 19a;52348;Dernberg;DE;+49 7229 70186;info@papierfabrik-aumann.example;DE833034936;Z1;15;ZIM;HOE;;90000;;16.04.2020;16.04.2020
+K-11951;SÖDINGAGRARG;Söding Agrargenossenschaft e.K;.;Otto-Hahn-Straße 74;47652;Wilmühlen;DE;+49 7287 948147;info@soeding-agrargenossenschaft-ek.example;DE467177173;Z1;15;ST8;HOE;;7000;;14.01.2013;14.01.2013
+K-11954;CHEMIEHILLER;Chemie Hiller GmbH;;Gewerbering 1;16816;Utthausen;DE;+49 2835 151334;info@chemie-hiller.example;DE479120531;Z4;15;HA1;HER;;9000;;02.12.1992;02.12.1992
+K-11956;HOTELUNDRESO;Hotel und Resort Eimer KG;;Bahnhofstraße 115b;52399;Selhof;DE;+49 5069 23453;info@hotel-und-resort-eimer.example;DE789600170;Z3;15;MOS;PAF;;64000;;13.03.2019;13.03.2019
+K-11958;MOLKEREISÖDI;Molkerei SÃ¶ding e.K.;;Brunnenweg 79;87629;Eckwede;DE;+49 9402 916656;info@molkerei-soeding-ek.example;DE898720919;Z3;15;HEI;KL1;;5000;;25.12.2023;25.12.2023
+K-11967;RITTERMOLKER;Ritter Molkerei GmbH;;Schulstraße 137a;25355;Pesrode;DE;+49 6968 839058;info@ritter-molkerei.example;DE804115539;Z4;15;GRO;HAH;;70000;;08.10.2017;08.10.2017
+K-11974;PAPIERFABRIK;Papierfabrik Ruppersberger Gmb;H;Hafenstraße 2;38312;Rahllage;DE;+49 4093 587689;info@papierfabrik-ruppersberger.example;DE708731593;Z1;15;GRO;HAH;;84000;;16.02.2014;16.02.2014
+K-11975;MOLKEREIEHLE;Molkerei Ehlert GmbH;;Am Bauhof 75b;47051;Varnbrück;DE;+49 4268 238032;info@molkerei-ehlert.example;DE434022081;Z1;15;ZIM;PAF;;106000;;04.09.2001;04.09.2001
+K-11983;THANELPAPIER;Thanel Papierfabrik AG;;Mühlenweg 130;06721;Ullloh;DE;+49 8482 126356;info@thanel-papierfabrik.example;DE267343946;Z3;15;HEN;MAN;;41000;;03.06.2001;03.06.2001
+K-11987;ALBERSGIESSE;Albers Gießerei GmbH;;Am Wasserwerk 17;30692;Weswede;DE;+49 9037 380141;info@albers-giesserei.example;DE418633829;Z1;15;BOL;SUE;;10000;;28.04.2008;28.04.2008
+K-11990;FREIZEITBADR;Freizeitbad Ruppert AG;;Im Gewerbepark 112;42097;Ullbrück;DE;+49 5684 636421;info@freizeitbad-ruppert.example;DE642811628;Z1;15;ST8;HOE;;7000;;23.01.1998;23.01.1998
+K-11991;BIOGASRIEHLG;Biogas Riehl GmbH;;Hafenstraße 107b;64711;Horsheide;DE;+49 9212 664757;info@biogas-riehl.example;DE185396795;Z3;15;LOE;BIG;;32000;;30.01.2016;30.01.2016
+K-11994;TEXTILVEREDE;Textilveredelung Etzler GmbH &; Co. KG;Borsigstraße 127b;74541;Lüthausen;DE;+49 6512 397811;info@textilveredelung-etzler.example;DE260198664;Z3;15;LOE;BIG;;215000;;01.07.1994;01.07.1994
+K-12003;CICHORIUSBIO;Cichorius Biogas GmbH;;Borsigstraße 95;31653;Hammsiek;DE;+49 5088 912661;info@cichorius-biogas.example;DE498079441;Z1;15;GRO;HAH;;15000;;12.02.2021;12.02.2021
+K-12005;FLEISCHWAREN;Fleischwaren Patberg GmbH;;Otto-Hahn-Straße 30;98630;Immlage;DE;+49 8777 830441;info@fleischwaren-patberg.example;DE397850726;Z4;15;HEN;MAN;;20000;;26.05.1995;26.05.1995
+K-12006;KUSCHFREIZEI;Kusch Freizeitbad KG;;Carl-Benz-Straße 95a;87616;Kronkamp;DE;+49 9376 25538;info@kusch-freizeitbad.example;DE352486694;Z4;15;HEI;KL1;;36000;;01.11.2000;01.11.2000
+K-12014;TEXTILVEREDE;Textilveredelung Freudenberger; GmbH;Uferstraße 36b;39167;Varnloh;DE;+49 7831 58184;info@textilveredelung-freudenberger.example;DE671535496;Z3;15;HEN;HER;;21000;;23.01.2017;23.01.2017
+K-12016;BIOGASDÖRING;Biogas Döring e.K.;;Borsigstraße 103;23898;Pelllage;DE;+49 3620 689894;info@biogas-doering-ek.example;DE413575527;Z1;15;BOL;SUE;;49000;;13.11.2017;13.11.2017
+K-12018;SCHLEICHPAPI;Schleich Papierfabrik KG;;Gewerbering 76a;59929;Uttbeck;DE;+49 7704 397082;info@schleich-papierfabrik.example;DE224099204;Z3;15;ST8;HOE;;343000;;22.09.1997;22.09.1997
+K-12026;BIOGASSEIPAG;Biogas Seip AG;;Siemensring 128;42369;Guntberg;DE;+49 2587 388467;info@biogas-seip.example;DE157894867;Z1;15;ST8;HOE;;14000;;28.10.1998;17.05.2024
+K-12029;FREIZEITBADP;Freizeitbad Plath GmbH;;Carl-Benz-Straße 89b;59062;Ketthof;DE;+49 4105 842621;info@freizeitbad-plath.example;DE676312190;Z4;15;ZIM;HOE;;77000;;16.03.2014;16.03.2014
+K-12031;ZUCKERFABRIK;Zuckerfabrik Bärer GmbH & Co. ;KG;Kirchstraße 137;66101;Uttfeld;DE;+49 8543 631326;info@zuckerfabrik-baerer.example;DE430217812;Z1;15;LOE;BIG;;30000;;20.03.2012;20.03.2012
+K-12038;GALVANIKBAUM;Galvanik Baum GmbH;;Hauptstraße 72;65424;Falkhof;DE;+49 6591 372029;info@galvanik-baum.example;DE160448119;Z3;15;LOE;BIG;;8000;;30.01.2015;30.01.2015
+K-12047;FLEISCHWAREN;Fleischwaren Grein Groth GmbH;;Im Gewerbepark 126;59491;Nordborn;DE;+49 2157 989843;info@fleischwaren-grein-groth.example;DE768695680;Z3;15;ZIM;HOE;;34000;;15.07.1994;15.07.1994
+K-12048;KADEKUNSTSTO;Kade Kunststoffwerk GmbH & Co.; KG;Werkstraße 57b;33687;Sachingen;DE;+49 8975 284882;info@kade-kunststoffwerk.example;DE837725654;Z4;15;ST8;HOE;;5000;;26.05.2018;26.05.2018
+K-12050;THANELBRAUER;Thanel Brauerei GmbH;;Rathausplatz 5;02689;Immbeck;DE;+49 9163 697701;info@thanel-brauerei.example;DE399332322;Z3;15;HA1;MAN;;31000;;06.12.1997;25.05.2024
+K-12052;HELLWIGBIOGA;Hellwig Biogas GmbH;;Gewerbering 35b;32420;Görskamp;DE;+49 4207 133903;info@hellwig-biogas.example;DE126616285;Z3;15;MOS;PAF;;5000;;27.04.2020;27.04.2020
+K-12057;KIESWERKTÄSC;Kieswerk Täsche KG;;Zum Klärwerk 21;02643;Immfeld;DE;+49 3065 477313;info@kieswerk-taesche.example;DE671610640;Z3;15;HEN;MAN;;274000;;22.02.2016;22.02.2016
+K-12066;FLEISCHWAREN;Fleischwaren Kuhl e.K.;;Otto-Hahn-Straße 127;70197;Kaltloh;DE;+49 9195 662344;info@fleischwaren-kuhl-ek.example;DE997601383;Z3;15;LOE;BIG;;333000;;29.05.2005;29.05.2005
+K-12070;KREUSELPAPIE;Kreusel Papierfabrik GmbH;;Lindenallee 70b;35573;Kettholz;DE;+49 6769 977510;info@kreusel-papierfabrik.example;DE135941507;Z4;15;HEN;HER;;6000;;17.03.2015;17.03.2015
+K-12078;BLOCHKLINIKU;Bloch Klinikum GmbH;;Marktplatz 28;32543;Varnkamp;DE;+49 6588 149400;info@bloch-klinikum.example;DE439171384;Z1;15;ZIM;PAF;;7000;;09.10.2000;22.05.2024
+K-12080;KREINBIOGASK;Krein Biogas KG;;An der Pumpstation 48b;42648;Eckholz;DE;+49 4242 14550;info@krein-biogas.example;DE361978435;Z3;15;ST8;PAF;;119000;;30.03.2016;07.05.2024
+K-12082;EBERTGALVANI;Ebert Galvanik GmbH & Co. KG;;Kanalstraße 110b;83489;Ahnhausen;DE;+49 6455 799081;info@ebert-galvanik.example;DE610501428;Z1;15;HEI;BIG;;57000;;16.10.2009;16.10.2009
+K-12090;KIESWERKKAUL;Kieswerk Kaul KG;;Dieselstraße 50a;47239;Peswald;DE;+49 9657 845748;info@kieswerk-kaul.example;DE656451890;Z3;15;ZIM;PAF;;20000;;19.01.2020;28.05.2024
+K-12098;STIEBITZBIOG;Stiebitz Biogas GmbH;;Carl-Benz-Straße 116;48136;Hollsen;DE;+49 9040 329142;info@stiebitz-biogas.example;DE678529753;Z3;15;ST8;PAF;;35000;;05.01.1996;05.01.1996
+K-12099;KLAPPFREIZEI;Klapp Freizeitbad KG;;Siemensring 11;53940;Mersloh;DE;+49 5393 541552;info@klapp-freizeitbad.example;DE358170999;Z3;15;ZIM;HOE;;162000;;18.09.2011;18.09.2011
+K-12105;TEXTILVEREDE;Textilveredelung Gehringer e.K;.;Kanalstraße 44b;60327;Eschstedt;DE;+49 6957 838035;info@textilveredelung-gehringer-ek.example;DE878447542;Z1;15;LOE;KL1;;25000;;22.02.1994;22.02.1994
+K-12109;LEHMANNZUCKE;Lehmann Zuckerfabrik AG;;Kirchstraße 58;29588;Grevingen;DE;+49 6303 540558;info@lehmann-zuckerfabrik.example;DE435365607;Z4;15;GRO;SUE;;13000;;23.05.1997;23.05.1997
+K-12114;GETRÄNKEHÄRI;Getränke Häring GmbH;;Lindenallee 52;44530;Ahlwald;DE;+49 8857 708293;info@getraenke-haering.example;DE176869392;Z1;15;MOS;HOE;;27000;;05.11.1999;04.05.2024
+K-12121;BECKERHOTELU;Becker Hotel und Resort GmbH;;Am Wasserwerk 116;96161;Pellbrück;DE;+49 5895 861061;info@becker-hotel-und-resort.example;DE785732605;Z4;15;ZOR;BIG;;132000;;05.09.1996;05.09.1996
+K-12127;HELLWIGTEXTI;Hellwig Textilveredelung AG;;Schulstraße 110;06193;Pellwede;DE;+49 2267 287010;info@hellwig-textilveredelung.example;DE991273842;Z4;15;HA1;HER;;15000;;23.11.2018;23.11.2018
+K-12135;PAPIERFABRIK;Papierfabrik Roskoth GmbH;;An der Pumpstation 14;46242;Wendkamp;DE;+49 3956 928823;info@papierfabrik-roskoth.example;DE343127896;Z1;15;ZIM;PAF;;31000;;20.07.2019;20.07.2019
+K-12143;FLEISCHWAREN;Fleischwaren Trommler GmbH;;Feldweg 61;40764;Mahrstedt;DE;+49 6893 172509;info@fleischwaren-trommler.example;DE807416817;Z1;15;ST8;HOE;;55000;;20.02.1996;20.02.1996
+K-12149;GIESSEREITIN;Gießerei Tintzmann KG;;Schulstraße 102;33719;Lemlage;DE;+49 4749 253279;info@giesserei-tintzmann.example;DE476073993;Z4;15;MOS;PAF;;24000;;11.05.2014;10.05.2024
+K-12151;ZUCKERFABRIK;Zuckerfabrik Aumann AG;;Industriestraße 89;58086;Mahrholz;DE;+49 8133 409998;info@zuckerfabrik-aumann.example;DE309350350;Z1;15;ST8;PAF;;99000;;07.11.1994;07.11.1994
+K-12152;GIESSEREIFIE;Gießerei Fiebig GmbH & Co. KG;;Kanalstraße 76a;02991;Ahnlage;DE;+49 8072 270147;info@giesserei-fiebig.example;DE904740226;Z1;15;HA1;HER;;63000;;23.10.2018;23.10.2018
+K-12161;NASERMOLKERE;Naser Molkerei GmbH;;Marktplatz 55a;32102;Pellberg;DE;+49 2555 865419;info@naser-molkerei.example;DE570865357;Z1;15;ZIM;PAF;;53000;;14.11.2012;14.11.2012
+K-12162;WEINHAGEFREI;Weinhage Freizeitbad GmbH;;Carl-Benz-Straße 35;90409;Sonnmühlen;DE;+49 7331 162470;info@weinhage-freizeitbad.example;DE460164456;Z3;15;ZOR;KL1;;20000;;18.05.1992;18.05.1992
+K-12169;GUNPFBIOGASG;Gunpf Biogas GmbH & Co. KG;;Mühlenweg 9;45117;Sachbach;DE;+49 8037 85178;info@gunpf-biogas.example;DE736030657;Z1;15;MOS;PAF;;41000;;02.07.2018;02.07.2018
+K-12172;KLINGELHÖFER;Klingelhöfer Kunststoffwerk e.;K.;Gewerbering 51b;33106;Wilwede;DE;+49 8645 986264;info@klingelhoefer-kunststoffwerk-ek.example;DE820402290;Z1;15;ZIM;HOE;;18000;;05.08.1997;05.08.1997
+K-12174;AGRARGENOSSE;Agrargenossenschaft Scheuerman;n AG;Schulstraße 28a;29479;Ahlwede;DE;+49 8402 480220;info@agrargenossenschaft-scheuermann.example;DE630460066;Z3;15;GRO;SUE;;11000;;30.10.2013;22.05.2024
+K-12183;HOTELUNDRESO;Hotel und Resort Mans KG;;Carl-Benz-Straße 92b;02828;Zelldorf;DE;+49 3032 266306;info@hotel-und-resort-mans.example;DE297502744;Z4;15;HEN;MAN;;97000;;04.02.2007;17.05.2024
+K-12190;HOTELUNDRESO;Hotel und Resort Hartmann GmbH;;Werkstraße 88;09108;Grevfeld;DE;+49 6372 328633;info@hotel-und-resort-hartmann.example;DE960100002;Z3;15;HEN;HER;;51000;;10.09.2007;13.05.2024
+K-12199;GALVANIKHAER;Galvanik Haering GmbH & Co. KG;;Am Bauhof 40b;23847;Müntbach;DE;+49 8615 502284;info@galvanik-haering.example;DE181345813;Z1;15;BOL;HAH;;42000;;07.04.2001;07.04.2001
+K-12204;FLEISCHWAREN;Fleischwaren Krein GmbH;;An der Pumpstation 133;40883;Ketthausen;DE;+49 8856 777838;info@fleischwaren-krein.example;DE849315241;Z1;15;ZIM;PAF;;75000;;10.09.2004;10.09.2004
+K-12206;GALVANIKMÖCH;Galvanik Möchlichen AG;;Rathausplatz 101b;06249;Varnmühlen;DE;+49 3773 352337;info@galvanik-moechlichen.example;DE919332410;Z1;15;HA1;MAN;;6000;;21.09.2011;04.05.2024
+K-12218;TEXTILVEREDE;Textilveredelung Mentzel KG;;Marktplatz 139;74887;Zellborn;DE;+49 2541 643616;info@textilveredelung-mentzel.example;DE471263757;Z1;15;LOE;BIG;;131000;;19.06.2016;19.06.2016
+K-12224;JUNGFERAUTOW;Jungfer Autowaschanlagen AG;;Kanalstraße 79;50739;Horshausen;DE;+49 4066 673010;info@jungfer-autowaschanlagen.example;DE385031030;Z4;15;ST8;PAF;;16000;;10.06.2021;10.06.2021
+K-12229;ZUCKERFABRIK;Zuckerfabrik Bachmann e.K.;;Lindenallee 109;27321;Steinwald;DE;+49 6349 598299;info@zuckerfabrik-bachmann-ek.example;DE623126843;Z1;15;BOL;HAH;;66000;;08.03.1992;08.03.1992
+K-12233;GETRÄNKEJACO;Getränke Jacobi Jäckel e.K.;;Im Gewerbepark 78;21493;Lütborn;DE;+49 9545 957430;info@getraenke-jacobi-jaeckel-ek.example;DE658479443;Z3;15;BOL;HAH;;53000;;03.05.1994;03.05.1994
+K-12239;WAGNERKLINIK;Wagner Klinikum AG;;Hauptstraße 53;48229;Steinstadt;DE;+49 5665 203279;info@wagner-klinikum.example;DE650899438;Z3;15;ZIM;PAF;;44000;;14.08.2021;14.08.2021
+K-12242;GIESSEREIRÄD;Gießerei Rädel GmbH;;Kanalstraße 74;07584;Dörstadt;DE;+49 4904 655505;info@giesserei-raedel.example;DE921920933;Z1;15;HEN;HER;;46000;;16.07.2009;16.07.2009
+K-12246;CHEMIEWAGENK;Chemie Wagenknecht GmbH;;Schulstraße 24a;34587;Trebheide;DE;+49 5381 195989;info@chemie-wagenknecht.example;DE872023724;Z3;15;HEN;MAN;;30000;;22.07.2006;22.07.2006
+K-12250;TEXTILVEREDE;Textilveredelung Wirth AG;;Borsigstraße 20;15752;Orbdorf;DE;+49 6374 414358;info@textilveredelung-wirth.example;DE953731375;Z4;15;HA1;MAN;;12000;;19.12.2003;08.05.2024
+K-12252;KUNSTSTOFFWE;Kunststoffwerk Heser GmbH;;Feldweg 22;59065;Niebrück;DE;+49 8361 668736;info@kunststoffwerk-heser.example;DE696689517;Z4;15;MOS;HOE;;21000;;21.08.2007;16.05.2024
+K-12258;GETRÄNKEWULF;Getränke Wulf e.K.;;Zum Klärwerk 50;06456;Lütlage;DE;+49 8821 788715;info@getraenke-wulf-ek.example;DE925937438;Z3;15;HA1;HER;;7000;;25.07.1993;25.07.1993
+K-12266;KUNSTSTOFFWE;Kunststoffwerk Rädel GmbH;;Marktplatz 62b;14789;Hammhagen;DE;+49 3965 633223;info@kunststoffwerk-raedel.example;DE140987697;Z4;15;HEN;HER;;59000;;11.05.2011;11.05.2011
+K-12270;PAPIERFABRIK;Papierfabrik Schwital KG;;Werkstraße 22;44869;Birksiek;DE;+49 6203 861836;info@papierfabrik-schwital.example;DE407758003;Z1;15;ZIM;PAF;;88000;;17.08.2012;17.08.2012
+K-12275;BIOGASSCHAAF;Biogas Schaaf GmbH;;Hafenstraße 73;08118;Lütwede;DE;+49 2520 453087;info@biogas-schaaf.example;DE525723452;Z3;15;HA1;HER;;90000;;31.01.2021;31.01.2021
+K-12284;RUSTZUCKERFA;Rust Zuckerfabrik GmbH;;Am Bauhof 30b;31632;Wesstadt;DE;+49 6964 789415;info@rust-zuckerfabrik.example;DE829777237;Z1;15;BOL;HAH;;9000;;04.12.2017;04.12.2017
+K-12292;BRAUEREISTAU;Brauerei Staude GmbH & Co. KG;;Siemensring 25a;88376;Korskamp;DE;+49 8866 326482;info@brauerei-staude.example;DE546453442;Z3;15;HEI;KL1;;6000;;17.08.2012;17.08.2012
+K-12294;BACHMANNGIES;Bachmann Gießerei e.K.;;Am Wasserwerk 129b;46393;Kettborn;DE;+49 2212 491702;info@bachmann-giesserei-ek.example;DE386801919;Z4;15;MOS;PAF;;22000;;24.08.1994;24.08.1994
+K-12298;DOWERGAGRARG;Dowerg Agrargenossenschaft Gmb;H;Carl-Benz-Straße 113;06094;Tannwald;DE;+49 2497 802629;info@dowerg-agrargenossenschaft.example;DE442153619;Z1;15;HEN;HER;;23000;;30.01.2021;30.01.2021
+K-12299;KOSTOLZINFLE;Kostolzin Fleischwaren KG;;Bahnhofstraße 65b;24793;Tannmühlen;DE;+49 6664 574888;info@kostolzin-fleischwaren.example;DE342247239;Z1;15;BOL;HAH;;27000;;23.02.2011;23.02.2011
+K-12301;HAASECHEMIEA;Haase Chemie AG;;Schulstraße 39;35606;Lemwald;DE;+49 6886 682775;info@haase-chemie.example;DE946351475;Z3;15;HA1;HER;;117000;;02.04.1996;27.05.2024
+K-12310;GALVANIKROHT;Galvanik Roht GmbH;;Rathausplatz 133;60423;Eckbeck;DE;+49 8629 85528;info@galvanik-roht.example;DE203091034;Z1;15;LOE;BIG;;52000;;24.05.1998;16.05.2024
+K-12314;STADELMANNKI;Stadelmann Kieswerk KG;;An der Pumpstation 126;64756;Kettmühlen;DE;+49 6369 284087;info@stadelmann-kieswerk.example;DE872067696;Z1;15;LOE;KL1;;6000;;27.09.2010;27.05.2024
+K-12316;AGRARGENOSSE;Agrargenossenschaft Gieß GmbH;;Am Bauhof 115;30151;Varnhausen;DE;+49 4890 381082;info@agrargenossenschaft-giess.example;DE361366598;Z3;15;GRO;SUE;;10000;;18.12.1996;18.12.1996
+K-12323;PREISSGALVAN;Preiß Galvanik GmbH & Co. KG;;Hauptstraße 102b;09474;Ilmbeck;DE;+49 4495 745313;info@preiss-galvanik.example;DE510127749;Z3;15;HA1;MAN;;17000;;28.07.2000;28.07.2000
+K-12326;GIESSEREIHEI;Gießerei Heinz GmbH;;Lindenallee 4;78112;Rahlbeck;DE;+49 3252 890933;info@giesserei-heinz.example;DE709100606;Z3;15;LOE;BIG;;52000;;15.01.2021;15.01.2021
+K-12334;GIESSEREIHAE;Gießerei Haering AG;;Borsigstraße 65;57584;Müntwede;DE;+49 8464 766647;info@giesserei-haering.example;DE624165684;Z4;15;ST8;PAF;;36000;;21.08.1999;20.05.2024
+K-12342;FLEISCHWAREN;Fleischwaren Jäkel KG;;Am Wasserwerk 106a;08315;Sachberg;DE;+49 3266 736643;info@fleischwaren-jaekel.example;DE940477263;Z3;15;HA1;MAN;;179000;;23.12.2010;23.12.2010
+K-12348;AGRARGENOSSE;Agrargenossenschaft Mühle GmbH; & Co. KG;Borsigstraße 2b;83059;Korshorst;DE;+49 7374 158582;info@agrargenossenschaft-muehle.example;DE797389997;Z3;15;HEI;BIG;;8000;;30.04.2005;22.05.2024
+K-12353;AGRARGENOSSE;Agrargenossenschaft Mälzer Gmb;H;Kirchstraße 129a;36166;Nordfurt;DE;+49 4874 119328;info@agrargenossenschaft-maelzer.example;DE443596307;Z1;15;HA1;HER;;5000;;23.11.2013;21.05.2024
+K-12358;KIESWERKAUCH;Kieswerk auch Schlauchin GmbH;;Kirchstraße 20;06925;Orbhof;DE;+49 2139 247830;info@kieswerk-auch-schlauchin.example;DE167845514;Z1;15;HA1;MAN;;22000;;21.04.2006;21.04.2006
+K-12362;RENNERPAPIER;Renner Papierfabrik e.K.;;Hafenstraße 73;87600;Uttfurt;DE;+49 4802 121878;info@renner-papierfabrik-ek.example;DE480538072;Z3;15;HEI;KL1;;20000;;21.06.2009;14.05.2024
+K-12363;BOLNBACHAGRA;Bolnbach Agrargenossenschaft G;mbH & Co. KG;Schulstraße 85;85773;Lohmloh;DE;+49 3570 219794;info@bolnbach-agrargenossenschaft.example;DE607954893;Z1;15;HEI;BIG;;30000;;25.04.2013;25.04.2013
+K-12372;BRAUEREIWERN;Brauerei Wernecke GmbH;;Mühlenweg 91b;09091;Kettberg;DE;+49 6803 758962;info@brauerei-wernecke.example;DE660322706;Z1;15;HA1;HER;;63000;;28.08.1996;28.08.1996
+K-12376;KIESWERKHÖLZ;Kieswerk Hölzenbecher GmbH;;Bahnhofstraße 23a;71134;Hammmühlen;DE;+49 9493 78610;info@kieswerk-hoelzenbecher.example;DE821576715;Z1;15;LOE;KL1;;74000;;10.12.1994;10.12.1994
+K-12381;TEXTILVEREDE;Textilveredelung Drub AG;;Im Gewerbepark 16;83276;Neerheide;DE;+49 7328 615618;info@textilveredelung-drub.example;DE270937622;Z3;15;HEI;KL1;;248000;;29.07.1997;29.07.1997
+K-12390;HERINGKIESWE;Hering Kieswerk GmbH;;Borsigstraße 110;76520;Elshausen;DE;+49 4936 945489;info@hering-kieswerk.example;DE810874560;Z1;15;LOE;BIG;;193000;;19.08.1997;26.05.2024
+K-12396;BRAUEREIMÜLL;Brauerei Müller GmbH;;Rathausplatz 88;27628;Borfeld;DE;+49 9965 492792;info@brauerei-mueller.example;DE160364914;Z1;15;GRO;SUE;;382000;;26.10.2023;26.10.2023
+K-12401;PAPIERFABRIK;Papierfabrik Scholl GmbH;;Otto-Hahn-Straße 31;06712;Ecklage;DE;+49 4237 377967;info@papierfabrik-scholl.example;DE626327569;Z1;15;HEN;HER;;34000;;08.10.2015;08.10.2015
+K-12408;BRAUEREISCHM;Brauerei Schmiedecke e.K.;;Industriestraße 78b;21365;Pellsen;DE;+49 9608 985124;info@brauerei-schmiedecke-ek.example;DE277080565;Z3;15;GRO;HAH;;24000;;22.07.2016;22.07.2016
+K-12412;SCHLOSSERKIE;Schlosser Kieswerk GmbH & Co. ;KG;Carl-Benz-Straße 71;44127;Hammsen;DE;+49 7687 88175;info@schlosser-kieswerk.example;DE170622216;Z1;15;ZIM;HOE;;39000;;28.09.1998;28.09.1998
+K-12418;HOTELUNDRESO;Hotel und Resort Ziegert GmbH ;& Co. KG;Im Gewerbepark 35a;32061;Jesmühlen;DE;+49 3809 247081;info@hotel-und-resort-ziegert.example;DE842421634;Z1;15;MOS;HOE;;95000;;18.10.2020;27.05.2024
+K-12425;AUTOWASCHANL;Autowaschanlagen Kitzmann GmbH;;Feldweg 55;57629;Lohmmünde;DE;+49 7850 779660;info@autowaschanlagen-kitzmann.example;DE592107995;Z1;15;ZIM;HOE;;24000;;24.05.2008;24.05.2008
+K-12426;AGRARGENOSSE;Agrargenossenschaft Buchholz G;mbH;Kirchstraße 51;77830;Rahlfurt;DE;+49 2156 479081;info@agrargenossenschaft-buchholz.example;DE167757643;Z4;15;LOE;BIG;;36000;;22.06.2014;22.06.2014
+K-12427;ZUCKERFABRIK;Zuckerfabrik Haering e.K.;;Marktplatz 74;35573;Langsiek;DE;+49 8236 276746;info@zuckerfabrik-haering-ek.example;DE436983841;Z3;15;HA1;MAN;;61000;;22.08.2003;07.05.2024
+K-12432;BRAUEREISTAH;Brauerei Stahr GmbH & Co. KG;;Uferstraße 108;29481;Görsrode;DE;+49 9307 383485;info@brauerei-stahr.example;DE355283699;Z1;15;BOL;HAH;;10000;;23.02.1996;23.02.1996
+K-12438;STAHRCHEMIEE;Stahr Chemie e.K.;;Kanalstraße 87;95440;Horsrode;DE;+49 8730 71389;info@stahr-chemie-ek.example;DE892890044;Z1;15;ZOR;KL1;;29000;;16.03.2012;16.03.2012
+K-12444;HEINRICHPAPI;Heinrich Papierfabrik KG;;Zum Klärwerk 28;04082;Woltborn;DE;+49 4870 687608;info@heinrich-papierfabrik.example;DE714110080;Z4;15;HEN;HER;;39000;;09.06.1993;09.06.1993
+K-12446;KADEZUCKERFA;Kade Zuckerfabrik GmbH;;Borsigstraße 135;49696;Eckwald;DE;+49 9065 693027;info@kade-zuckerfabrik.example;DE250760901;Z4;15;GRO;SUE;;7000;;17.11.2015;17.11.2015
+K-12451;GALVANIKSAGE;Galvanik Sager GmbH;;Marktplatz 48;46485;Selbrück;DE;+49 8315 624622;info@galvanik-sager.example;DE182465570;Z1;15;MOS;PAF;;15000;;11.04.1996;07.05.2024
+K-12462;MUDEBIOGASAG;Mude Biogas AG;;Kirchstraße 77a;23881;Neerbrück;DE;+49 7480 220113;info@mude-biogas.example;DE382815390;Z3;15;BOL;HAH;;138000;;25.01.2000;25.01.2000
+K-12468;JOCKELBIOGAS;Jockel Biogas GmbH;;An der Pumpstation 9a;52477;Birkbrück;DE;+49 6830 249116;info@jockel-biogas.example;DE566784729;Z4;15;ZIM;PAF;;13000;;27.02.2005;27.02.2005
+K-12474;BISCHOFPUMPE;Bischof Pumpen- und Anlagentec;hnik GesmbH;Marktplatz 59;2011;Innsbruck;AT;;info@bischof-pumpen--und-anlagentechnik.example;AT749025315;VK;28;ZAE;ZAE;;24000;;09.05.2003;09.05.2003
+K-12475;LAGLERPUMPEN;Lagler Pumpen- und Anlagentech;nik KG;Hafenstraße 98a;6541;Salzburg;AT;;info@lagler-pumpen--und-anlagentechnik.example;AT440667882;Z2;28;ZAE;HET;;22000;;25.03.2017;25.03.2017
+K-12483;SAGMEISTERPU;Sagmeister Pumpen- und Anlagen;technik KG;Kanalstraße 91;5623;Innsbruck;AT;;info@sagmeister-pumpen--und-anlagentechnik.example;AT669228099;Z4;28;ZAE;ZAE;;189000;;31.05.2021;31.05.2021
+K-12485;STOCKHAMMERP;Stockhammer Pumpen- und Anlage;ntechnik KG;Kanalstraße 54;8989;Salzburg;AT;;info@stockhammer-pumpen--und-anlagentechnik.example;AT629118540;Z2;28;ZAE;HET;;18000;;31.10.2005;31.10.2005
+K-12494;THURNERPUMPE;Thurner Pumpen- und Anlagentec;hnik GmbH;Industriestraße 139;7297;Linz;AT;;info@thurner-pumpen--und-anlagentechnik.example;AT420079434;Z4;28;ZAE;ZAE;;267000;;03.08.2016;03.08.2016
+K-12502;FORSTNERPUMP;Forstner Pumpen- und Anlagente;chnik KG;Am Bauhof 4b;1896;Villach;AT;;info@forstner-pumpen--und-anlagentechnik.example;AT233269791;Z4;28;ZAE;HET;;66000;;15.02.2008;15.02.2008
+K-12503;HACKLPUMPEN-;Hackl Pumpen- und Anlagentechn;ik GmbH;Schulstraße 23a;8447;St. Pölten;AT;;info@hackl-pumpen--und-anlagentechnik.example;AT331084174;Z1;28;ZAE;ZAE;;227000;;11.07.2015;11.07.2015
+K-12510;HORNPUMPEN-U;Horn Pumpen- und Anlagentechni;k GmbH;Bahnhofstraße 61b;2545;Wels;AT;;info@horn-pumpen--und-anlagentechnik.example;AT758587547;Z2;28;ZAE;HE1;;41000;;24.12.2023;24.12.2023
+K-12513;LAIMERPUMPEN;Laimer Pumpen- und Anlagentech;nik GesmbH;Siemensring 30b;2505;Wels;AT;;info@laimer-pumpen--und-anlagentechnik.example;AT204364159;VK;28;ZAE;ZAE;;7000;;17.11.2005;17.11.2005
+K-12517;STECHERPUMPE;Stecher Pumpen- und Anlagentec;hnik GmbH;Robert-Bosch-Straße 40;9236;Wels;AT;;info@stecher-pumpen--und-anlagentechnik.example;AT297411624;Z4;28;ZAE;ZAE;;491000;;24.11.2021;24.11.2021
+K-12524;HEISSPUMPEN-;Heiss Pumpen- und Anlagentechn;ik GmbH;Bahnhofstraße 69;2588;Wien;AT;;info@heiss-pumpen--und-anlagentechnik.example;AT111085395;Z4;28;ZAE;ZAE;;188000;;24.04.2010;22.05.2024
+K-12533;PÖSCHLPUMPEN;Pöschl Pumpen- und Anlagentech;nik KG;Kanalstraße 42b;2498;Innsbruck;AT;;info@poeschl-pumpen--und-anlagentechnik.example;AT419943420;Z4;28;ZAE;HE1;;402000;;24.11.2014;24.11.2014
+K-12534;JÖBSTLPUMPEN;Jöbstl Pumpen- und Anlagentech;nik KG;Kirchstraße 4b;4598;Linz;AT;;info@joebstl-pumpen--und-anlagentechnik.example;AT332903328;Z4;28;ZAE;HET;;56000;;21.10.2014;25.05.2024
+K-12536;REISINGERPUM;Reisinger Pumpen- und Anlagent;echnik KG;Hafenstraße 58a;6624;Linz;AT;;info@reisinger-pumpen--und-anlagentechnik.example;AT606757004;VK;28;ZAE;HE1;;27000;;28.12.2017;27.05.2024
+K-12543;BARTHPUMPEN-;Barth Pumpen- und Anlagentechn;ik KG;Dieselstraße 103;5924;Linz;AT;;info@barth-pumpen--und-anlagentechnik.example;AT489803243;Z4;28;ZAE;HET;;51000;;20.10.2013;20.10.2013
+K-12549;RUDOLFPUMPEN;Rudolf Pumpen- und Anlagentech;nik GmbH;Uferstraße 82;3084;Wien;AT;;info@rudolf-pumpen--und-anlagentechnik.example;AT248781112;Z4;28;ZAE;HET;;170000;;11.02.2024;21.05.2024
+K-12550;KRAINERPUMPE;Krainer Pumpen- und Anlagentec;hnik GmbH;Siemensring 25b;7148;Wien;AT;;info@krainer-pumpen--und-anlagentechnik.example;AT923476387;Z2;28;ZAE;HE1;;162000;;01.05.2024;01.05.2024
+K-12556;PFISTERPUMPE;Pfister Pumpen- und Anlagentec;hnik GmbH;Borsigstraße 16;4243;St. Pölten;AT;;info@pfister-pumpen--und-anlagentechnik.example;AT304392533;Z1;28;ZAE;HE1;;12000;;13.06.2010;13.06.2010
+K-12562;LACKNERPUMPE;Lackner Pumpen- und Anlagentec;hnik KG;Schulstraße 116b;6333;Graz;AT;;info@lackner-pumpen--und-anlagentechnik.example;AT714011420;Z4;28;ZAE;HET;;13000;;09.10.2013;02.05.2024
+K-12567;FUHRMANNPUMP;Fuhrmann Pumpen- und Anlagente;chnik GmbH;Im Gewerbepark 7;9206;Wien;AT;;info@fuhrmann-pumpen--und-anlagentechnik.example;AT553973062;Z2;28;ZAE;ZAE;;142000;;23.08.2002;23.08.2002
+K-12576;HELDPUMPEN-U;Held Pumpen- und Anlagentechni;k KG;Industriestraße 85b;9065;Wels;AT;;info@held-pumpen--und-anlagentechnik.example;AT342040349;Z4;28;ZAE;HET;;42000;;25.02.2002;25.02.2002
+K-12585;PUTZPUMPEN-U;Putz Pumpen- und Anlagentechni;k KG;Borsigstraße 83;7114;Salzburg;AT;;info@putz-pumpen--und-anlagentechnik.example;AT239306038;Z2;28;ZAE;ZAE;;134000;;12.05.2007;12.05.2007
+K-12593;HOFBAUERPUMP;Hofbauer Pumpen- und Anlagente;chnik GesmbH;Uferstraße 1;7307;Graz;AT;;info@hofbauer-pumpen--und-anlagentechnik.example;AT452231363;Z1;28;ZAE;HET;;500000;;11.03.1998;11.03.1998
+K-12605;SCHMIDTWASSE;Schmidt Wassertechnik AG;;An der Pumpstation 123;2050;Basel;CH;;info@schmidt-wassertechnik.example;CH101277557;Z1;28;ZAE;ZAE;;35000;;06.08.2023;12.05.2024
+K-12612;FRICKWASSERT;Frick Wassertechnik AG;;Dieselstraße 63b;9261;Zürich;CH;;info@frick-wassertechnik.example;CH850189217;Z4;28;ZAE;ZAE;;223000;;08.08.2013;08.08.2013
+K-12614;KÄLINWASSERT;Kälin Wassertechnik AG;;Kanalstraße 115;4312;Winterthur;CH;;info@kaelin-wassertechnik.example;CH385376184;Z4;28;ZAE;ZAE;;135000;;02.06.2012;02.06.2012
+K-12621;FREYWASSERTE;Frey Wassertechnik GmbH;;Dieselstraße 120;9648;Zürich;CH;;info@frey-wassertechnik.example;CH484328900;Z4;28;ZAE;HET;;54000;;14.08.2011;14.08.2011
+K-12633;RITTERWASSER;Ritter Wassertechnik AG;;Bahnhofstraße 52a;5418;Aarau;CH;;info@ritter-wassertechnik.example;CH170922707;Z2;28;ZAE;HE1;;239000;;05.05.1996;05.05.1996
+K-12636;FURRERWASSER;Furrer Wassertechnik GmbH;;Industriestraße 71;1645;Winterthur;CH;;info@furrer-wassertechnik.example;CH934146434;Z1;28;ZAE;ZAE;;53000;;20.02.1994;20.02.1994
+K-12642;KUNZWASSERTE;Kunz Wassertechnik AG;;Am Bauhof 135a;7171;Bern;CH;;info@kunz-wassertechnik.example;CH492527254;Z2;28;ZAE;ZAE;;299000;;30.11.2018;30.11.2018
+K-12644;BURRIWASSERT;Burri Wassertechnik GmbH;;Im Gewerbepark 127;8766;Luzern;CH;;info@burri-wassertechnik.example;CH665165068;Z4;28;ZAE;ZAE;;194000;;03.05.2017;03.05.2017
+K-12647;FISCHERWASSE;Fischer Wassertechnik GmbH;;Schulstraße 15;8611;Bern;CH;;info@fischer-wassertechnik.example;CH253550715;Z1;28;ZAE;HE1;;22000;;22.07.2009;22.07.2009
+K-12655;WENGERWASSER;Wenger Wassertechnik AG;;Werkstraße 13;8111;Bern;CH;;info@wenger-wassertechnik.example;CH451313574;VK;28;ZAE;ZAE;;500000;;16.02.2020;16.02.2020
+K-12664;HOTZWASSERTE;Hotz Wassertechnik AG;;Lindenallee 139b;6259;St. Gallen;CH;;info@hotz-wassertechnik.example;CH640148448;Z2;28;ZAE;HE1;;14000;;17.06.1998;17.06.1998
+K-12667;SCHÄRWASSERT;Schär Wassertechnik AG;;Hafenstraße 93;1434;Bern;CH;;info@schaer-wassertechnik.example;CH516805607;Z2;28;ZAE;HET;;500000;;16.10.1997;16.10.1997
+K-12669;WYSSWASSERTE;Wyss Wassertechnik AG;;Mühlenweg 88;8139;St. Gallen;CH;;info@wyss-wassertechnik.example;CH155103005;Z4;28;ZAE;HE1;;118000;;31.08.2000;31.08.2000
+K-12673;LANZWASSERTE;Lanz Wassertechnik AG;;Robert-Bosch-Straße 80;9228;Bern;CH;;info@lanz-wassertechnik.example;CH346923172;Z2;28;ZAE;ZAE;;290000;;28.01.2012;28.01.2012
+K-12681;HERZOGWASSER;Herzog Wassertechnik AG;;Uferstraße 1;2175;Aarau;CH;;info@herzog-wassertechnik.example;CH154644734;VK;28;ZAE;HE1;;147000;;23.08.1996;23.08.1996
+K-12688;FREIWASSERTE;Frei Wassertechnik AG;;Brunnenweg 80b;9450;St. Gallen;CH;;info@frei-wassertechnik.example;CH736276748;Z2;28;ZAE;HET;;55000;;18.10.2018;18.10.2018
+K-12690;BOSSHARDWASS;Bosshard Wassertechnik GmbH;;Uferstraße 13;5384;Winterthur;CH;;info@bosshard-wassertechnik.example;CH711202883;Z2;28;ZAE;ZAE;;110000;;05.05.2004;05.05.2004
+K-12698;BRIEVINGHPOM;Brievingh Pomptechniek B.V.;;Marktplatz 126;8532;Eindhoven;NL;;info@brievingh-pomptechniek-bv.example;NL842837270;Z1;28;HE1;HET;;58000;;29.01.2006;29.01.2006
+K-12706;PAILLETPOMPT;Paillet Pomptechniek B.V.;;Mühlenweg 127;2597;Groningen;NL;;info@paillet-pomptechniek-bv.example;NL733934881;Z4;28;HE1;HE1;;345000;;16.09.1997;16.09.1997
+K-12707;STINISPOMPTE;Stinis Pomptechniek B.V.;;Werkstraße 40;1202;Zwolle;NL;;info@stinis-pomptechniek-bv.example;NL467911488;Z1;28;HE1;HET;;422000;;25.02.2009;25.02.2009
+K-12712;BLOKLANDPOMP;Blokland Pomptechniek B.V.;;Kirchstraße 31;1895;Eindhoven;NL;;info@blokland-pomptechniek-bv.example;NL156943403;Z4;28;HE1;HE1;;133000;;24.12.1999;24.12.1999
+K-12713;VANHAGENPOMP;van Hagen Pomptechniek B.V.;;Rathausplatz 53;9265;Zwolle;NL;;info@van-hagen-pomptechniek-bv.example;NL605470663;Z4;28;HE1;HE1;;98000;;10.09.2013;10.09.2013
+K-12715;LATIERPOMPTE;Latier Pomptechniek B.V.;;Kanalstraße 23;7577;Groningen;NL;;info@latier-pomptechniek-bv.example;NL383501545;Z4;28;HE1;HE1;;139000;;20.03.2017;20.03.2017
+K-12719;DRIESPOMPTEC;Dries Pomptechniek B.V.;;Lindenallee 91;8867;Eindhoven;NL;;info@dries-pomptechniek-bv.example;NL976341707;Z4;28;HE1;HET;;18000;;20.06.2008;20.06.2008
+K-12722;KALLENPOMPTE;Kallen Pomptechniek B.V.;;Borsigstraße 68a;4821;Groningen;NL;;info@kallen-pomptechniek-bv.example;NL598921516;Z4;28;HE1;HE1;;37000;;17.06.2000;17.06.2000
+K-12727;SPRUITPOMPTE;Spruit Pomptechniek B.V.;;Carl-Benz-Straße 116b;3431;Enschede;NL;;info@spruit-pomptechniek-bv.example;NL906256971;Z4;28;HE1;HE1;;93000;;11.10.2012;17.05.2024
+K-12736;TILLMANNOPOM;Tillmanno Pomptechniek B.V.;;Carl-Benz-Straße 40;8516;Enschede;NL;;info@tillmanno-pomptechniek-bv.example;NL976840563;Z2;28;HE1;ZAE;;500000;;10.12.2014;10.12.2014
+K-12743;EERDENPOMPTE;Eerden Pomptechniek B.V.;;Hafenstraße 100;5632;Utrecht;NL;;info@eerden-pomptechniek-bv.example;NL220601630;Z4;28;HE1;ZAE;;376000;;06.11.2023;27.05.2024
+K-12747;MATERPOMPTEC;Mater Pomptechniek B.V.;;Brunnenweg 40b;5725;Enschede;NL;;info@mater-pomptechniek-bv.example;NL349201042;Z2;28;HE1;ZAE;;58000;;22.05.1998;22.05.1998
+K-12755;SCARDINOPOMP;Scardino Pomptechniek B.V.;;Siemensring 103;1017;Groningen;NL;;info@scardino-pomptechniek-bv.example;NL511907063;Z1;28;HE1;ZAE;;104000;;28.07.2006;28.05.2024
+K-12763;CHOTZENPOMPT;Chotzen Pomptechniek B.V.;;Am Wasserwerk 71a;3307;Eindhoven;NL;;info@chotzen-pomptechniek-bv.example;NL552708942;Z4;28;HE1;ZAE;;92000;;16.05.2011;16.05.2011
+K-12770;RAMAKERPOMPT;Ramaker Pomptechniek B.V.;;Kanalstraße 123a;1547;Arnhem;NL;;info@ramaker-pomptechniek-bv.example;NL922529450;Z4;28;HE1;HE1;;96000;;17.10.2020;17.10.2020
+K-12777;MATHOLPOMPTE;Mathol Pomptechniek B.V.;;Dieselstraße 28;1224;Enschede;NL;;info@mathol-pomptechniek-bv.example;NL996651544;Z4;28;HE1;HET;;103000;;23.02.2022;23.02.2022
+K-12783;?URAWIKTECHN;?urawik Technika Pompowa Sp. z; o.o.;Lindenallee 122;6000;Kraków;PL;;info@zurawik-technika-pompowa-sp-z-oo.example;PL710000895;Z1;28;HET;ZAE;;52000;;15.07.2019;15.07.2019
+K-12792;PODSIAD?ATEC;Podsiad?a Technika Pompowa Sp.; z o.o.;Hafenstraße 118a;2731;Pozna?;PL;;info@podsiada-technika-pompowa-sp-z-oo.example;PL942849556;Z2;28;HET;HET;;110000;;08.11.1996;22.05.2024
+K-12799;GEBAUERTECHN;Gebauer Technika Pompowa Sp. z; o.o.;Otto-Hahn-Straße 51a;1500;Kraków;PL;;info@gebauer-technika-pompowa-sp-z-oo.example;PL840486502;Z4;28;HET;HET;;45000;;12.10.2019;12.10.2019
+K-12810;DRO?DZIKTECH;Dro?dzik Technika Pompowa Sp. ;z o.o.;Zum Klärwerk 65;1365;Szczecin;PL;;info@drozdzik-technika-pompowa-sp-z-oo.example;PL468461694;Z4;28;HET;HE1;;157000;;11.04.2023;11.04.2023
+K-12816;OSIADACZTECH;Osiadacz Technika Pompowa Sp. ;z o.o.;Rathausplatz 39;8782;Kraków;PL;;info@osiadacz-technika-pompowa-sp-z-oo.example;PL842450635;Z1;28;HET;HE1;;79000;;20.05.2023;03.05.2024
+K-12818;BOBAKTECHNIK;Bobak Technika Pompowa Sp. z o;.o.;Zum Klärwerk 35b;9655;?ód?;PL;;info@bobak-technika-pompowa-sp-z-oo.example;PL467107077;Z4;28;HET;HE1;;255000;;20.01.2024;20.01.2024
+K-12819;REJEKTECHNIK;Rejek Technika Pompowa Sp. z o;.o.;Hafenstraße 137;8076;Pozna?;PL;;info@rejek-technika-pompowa-sp-z-oo.example;PL837435815;Z4;28;HET;ZAE;;387000;;18.07.2001;18.07.2001
+K-12827;JANKATECHNIK;Janka Technika Pompowa Sp. z o;.o.;Borsigstraße 18;6204;Kraków;PL;;info@janka-technika-pompowa-sp-z-oo.example;PL400636969;Z4;28;HET;ZAE;;168000;;28.09.2000;28.09.2000
+K-12833;S?YKTECHNIKA;S?yk Technika Pompowa Sp. z o.;o.;Hauptstraße 133;9004;Szczecin;PL;;info@syk-technika-pompowa-sp-z-oo.example;PL954906829;Z2;28;HET;HET;;49000;;09.06.2007;09.06.2007
+K-12847;GROSTECHNIKA;Gros Technika Pompowa Sp. z o.;o.;An der Pumpstation 18;6316;Pozna?;PL;;info@gros-technika-pompowa-sp-z-oo.example;PL241097814;Z4;28;HET;HET;;254000;;02.04.2022;02.04.2022
+K-12849;GAJCYTECHNIK;Gajcy Technika Pompowa Sp. z o;.o.;Werkstraße 26;6493;Szczecin;PL;;info@gajcy-technika-pompowa-sp-z-oo.example;PL949927419;Z2;28;HET;HE1;;38000;;12.05.2001;12.05.2001
+K-12858;ZASTAWNYTECH;Zastawny Technika Pompowa Sp. ;z o.o.;Lindenallee 28;4298;Kraków;PL;;info@zastawny-technika-pompowa-sp-z-oo.example;PL999068282;Z1;28;HET;HE1;;471000;;28.09.1999;28.09.1999
+K-12864;WAWRZYNTECHN;Wawrzyn Technika Pompowa Sp. z; o.o.;Feldweg 122;8578;Pozna?;PL;;info@wawrzyn-technika-pompowa-sp-z-oo.example;PL746135373;Z1;28;HET;HE1;;39000;;25.03.1994;25.03.1994
+K-12871;MLECZEKTECHN;Mleczek Technika Pompowa Sp. z; o.o.;Gewerbering 56;1200;Kraków;PL;;info@mleczek-technika-pompowa-sp-z-oo.example;PL551275771;Z4;28;HET;HET;;38000;;11.10.2019;11.10.2019
+K-12875;JOLYPOMPESET;Joly Pompes et Services SAS;;Dieselstraße 8a;3195;Strasbourg;FR;;info@joly-pompes-et-services.example;FR978344120;Z2;28;LAM;HET;;169000;;20.07.1996;20.07.1996
+K-12881;GIRAUDPOMPES;Giraud Pompes et Services SARL;;Uferstraße 15a;6631;Nancy;FR;;info@giraud-pompes-et-services.example;FR275330329;Z2;28;LAM;HE1;;198000;;04.09.1992;04.09.1992
+K-12887;MARIONPOMPES;Marion Pompes et Services SAS;;Schulstraße 23;3388;Mulhouse;FR;;info@marion-pompes-et-services.example;FR338516172;Z4;28;LAM;HE1;;86000;;18.06.1993;18.06.1993
+K-12890;MARIEPOMPESE;Marie Pompes et Services SARL;;Schulstraße 140;4994;Lille;FR;;info@marie-pompes-et-services.example;FR722045199;Z2;28;LAM;HE1;;50000;;20.08.2017;20.08.2017
+K-12899;COLINPOMPESE;Colin Pompes et Services SAS;;Zum Klärwerk 109b;7945;Strasbourg;FR;;info@colin-pompes-et-services.example;FR682353025;Z4;28;LAM;HE1;;139000;;02.10.1994;10.05.2024
+K-12906;GALLETPOMPES;Gallet Pompes et Services SAS;;Mühlenweg 62b;2157;Strasbourg;FR;;info@gallet-pompes-et-services.example;FR615760729;Z4;28;LAM;HET;;232000;;25.07.1992;23.05.2024
+K-12914;COSTAPOMPESE;Costa Pompes et Services SAS;;Gewerbering 15;5059;Lille;FR;;info@costa-pompes-et-services.example;FR129267186;Z2;28;LAM;ZAE;;180000;;22.06.2014;22.06.2014
+K-12920;CHAUVETPOMPE;Chauvet Pompes et Services SAS;;Robert-Bosch-Straße 93b;1427;Nancy;FR;;info@chauvet-pompes-et-services.example;FR127737479;Z4;28;LAM;HE1;;208000;;11.09.2000;11.09.2000
+K-12924;FLEURYPOMPES;Fleury Pompes et Services SAS;;Zum Klärwerk 19;7875;Lyon;FR;;info@fleury-pompes-et-services.example;FR180034378;Z4;28;LAM;ZAE;;120000;;03.03.2023;03.03.2023
+K-12926;TOUSSAINTPOM;Toussaint Pompes et Services S;ARL;Siemensring 123;2822;Lyon;FR;;info@toussaint-pompes-et-services.example;FR482013284;Z4;28;LAM;ZAE;;88000;;26.05.1997;26.05.1997
+K-12931;POTTIERPOMPE;Pottier Pompes et Services SAS;;Rathausplatz 78;5303;Lyon;FR;;info@pottier-pompes-et-services.example;FR925058214;Z1;28;LAM;HE1;;68000;;17.07.2002;17.07.2002
+K-12936;CHAUVEAUPOMP;Chauveau Pompes et Services SA;RL;Uferstraße 105;6909;Lyon;FR;;info@chauveau-pompes-et-services.example;FR698619090;Z2;28;LAM;HE1;;60000;;13.05.2011;13.05.2011
+K-12938;CHARLESPOMPE;Charles Pompes et Services SAS;;An der Pumpstation 93;1303;Strasbourg;FR;;info@charles-pompes-et-services.example;FR703173716;Z4;28;LAM;HE1;;286000;;20.05.1993;20.05.1993
+K-12945;LEDUCPOMPESE;Leduc Pompes et Services SAS;;Marktplatz 111;7390;Metz;FR;;info@leduc-pompes-et-services.example;FR536160056;Z4;28;LAM;ZAE;;51000;;23.05.2017;23.05.2017
+K-12946;NOËLPOMPESET;Noël Pompes et Services SAS;;Bahnhofstraße 76;6366;Strasbourg;FR;;info@noel-pompes-et-services.example;FR183559145;VK;28;LAM;HE1;;178000;;03.07.1996;16.05.2024
+K-12953;PINTOPOMPESE;Pinto Pompes et Services SAS;;Industriestraße 133;9332;Mulhouse;FR;;info@pinto-pompes-et-services.example;FR761903386;Z4;28;LAM;HET;;41000;;13.01.2003;27.05.2024
+K-12954;RAEYMAEKERSP;Raeymaekers Pomptechniek SRL;;Brunnenweg 30;5383;Eupen;BE;;info@raeymaekers-pomptechniek.example;BE362044276;Z4;28;LAM;HE1;;65000;;05.06.1993;05.06.1993
+K-12959;LUYTENPOMPTE;Luyten Pomptechniek BV;;Im Gewerbepark 31;8474;Eupen;BE;;info@luyten-pomptechniek.example;BE431843331;Z4;28;LAM;HET;;100000;;17.02.2002;17.02.2002
+K-12966;DECLERCQPOMP;De Clercq Pomptechniek BV;;An der Pumpstation 102;2246;Antwerpen;BE;;info@de-clercq-pomptechniek.example;BE115729575;Z1;28;LAM;ZAE;;219000;;09.04.1996;08.05.2024
+K-12967;JORISPOMPTEC;Joris Pomptechniek SRL;;Lindenallee 11b;1909;Gent;BE;;info@joris-pomptechniek.example;BE887242006;Z4;28;LAM;ZAE;;500000;;11.01.1996;11.01.1996
+K-12975;DEBAEREPOMPT;De Baere Pomptechniek BV;;Werkstraße 83;3336;Eupen;BE;;info@de-baere-pomptechniek.example;BE140958264;Z4;28;LAM;HE1;;500000;;06.02.2007;06.02.2007
+K-12976;VANDAMMEPOMP;Van Damme Pomptechniek SRL;;Schulstraße 2;7619;Eupen;BE;;info@van-damme-pomptechniek.example;BE560235574;Z4;28;LAM;HET;;134000;;07.08.2005;17.05.2024
+K-12978;LAUWERSPOMPT;Lauwers Pomptechniek BV;;Kirchstraße 127;2861;Liège;BE;;info@lauwers-pomptechniek.example;BE235128107;Z4;28;LAM;ZAE;;57000;;30.06.2002;30.06.2002
+K-12986;MEERTPOMPTEC;Meert Pomptechniek SRL;;Hauptstraße 7;3701;Liège;BE;;info@meert-pomptechniek.example;BE330929372;Z4;28;LAM;ZAE;;176000;;14.09.1994;14.09.1994
+K-12992;SÝKOROVÁ?ERP;Sýkorová ?erpací technika s.r.;o.;Hauptstraße 68;6103;Liberec;CZ;;info@sykorova-cerpaci-technika-sro.example;CZ556427665;Z2;28;HET;ZAE;;203000;;12.03.2009;12.03.2009
+K-12993;SOUKUPOVÁ?ER;Soukupová ?erpací technika s.r;.o.;Am Wasserwerk 26a;3317;Plze?;CZ;;info@soukupova-cerpaci-technika-sro.example;CZ737662569;VK;28;HET;HET;;13000;;20.11.2008;20.11.2008
+K-12998;HRUBÝ?ERPACÍ;Hrubý ?erpací technika s.r.o.;;Schulstraße 50;5181;Liberec;CZ;;info@hruby-cerpaci-technika-sro.example;CZ572754462;Z4;28;HET;HE1;;16000;;17.12.2021;17.12.2021
+K-13002;BERAN?ERPACÍ;Beran ?erpací technika s.r.o.;;Gewerbering 135b;5109;Brno;CZ;;info@beran-cerpaci-technika-sro.example;CZ694379801;Z4;28;HET;ZAE;;493000;;30.04.2021;16.05.2024
+K-13009;VACEK?ERPACÍ;Vacek ?erpací technika s.r.o.;;Industriestraße 105b;3969;Ústí nad Labem;CZ;;info@vacek-cerpaci-technika-sro.example;CZ157486235;Z2;28;HET;HET;;153000;;06.12.1992;06.12.1992
+K-13011;K?ÍŽ?ERPACÍT;K?íž ?erpací technika s.r.o.;;Siemensring 108;4368;Plze?;CZ;;info@kriz-cerpaci-technika-sro.example;CZ453837240;Z4;28;HET;ZAE;;39000;;19.02.2005;19.02.2005
+K-13013;TICHÁ?ERPACÍ;Tichá ?erpací technika s.r.o.;;Bahnhofstraße 6;1700;Ústí nad Labem;CZ;;info@ticha-cerpaci-technika-sro.example;CZ696224061;VK;28;HET;HET;;377000;;25.06.2000;25.06.2000
+K-11844;STADTWERKEHO;Stadtwerke Hollfurt (alt);;Feldweg 132;15868;Hollfurt;DE;+49 7722 292211;;;Z2;12;JUE;;;5000;;11.03.2019;11.03.2019
+K-11635;GEMEINDEWERK;Gemeindewerke Lindwede AöR;;Gewerbering 86;49609;Lindwede;DE;+49 9572 66647;;;Z2;12;SI1;;;5000;;11.03.2019;11.03.2019

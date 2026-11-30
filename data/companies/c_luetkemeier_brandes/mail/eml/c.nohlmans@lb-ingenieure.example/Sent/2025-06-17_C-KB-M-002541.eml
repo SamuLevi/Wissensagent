@@ -1,0 +1,40 @@
+Message-ID: <01fd0e23012e129a.c-kb-m-002541@lb-ingenieure.example>
+Date: Tue, 17 Jun 2025 10:56:00 +0200
+From: Christian Nohlmans <c.nohlmans@lb-ingenieure.example>
+To: Theo Wernecke <t.wernecke@lb-ingenieure.example>
+Subject: AW: Projektbesprechung Abteilung
+In-Reply-To: <195e44ce83aef502.c-kb-m-002540@lb-ingenieure.example>
+References: <a7212148b840288b.c-kb-m-002539@lb-ingenieure.example>
+ <195e44ce83aef502.c-kb-m-002540@lb-ingenieure.example>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hi Theo,
+
+ich habe die `deploy`-Rolle f=C3=BCr `ci_user` gerade erg=C3=A4nzt. Der Build=
+-Server l=C3=A4uft jetzt ohne Fehlermeldung =E2=80=93 das Log zeigt jetzt `IN=
+FO: Deployment succeeded`.
+
+Hier das aktualisierte Markdown-Board mit den neuen Status-Updates:
+
+```markdown
+- [x] Anforderungsspezifikation pr=C3=BCfen (=E2=9C=85 Theo)
+- [x] Datenbank-Schema entwerfen (=E2=9C=85 Theo)
+- [ ] API-Schnittstelle definieren (=E2=8F=B3 Christian)
+- [ ] Testumgebung aufsetzen (=E2=8F=B3 Christian)
+```
+
+Zu deinen Fragen:
+- Das Release-Datum ist momentan f=C3=BCr **15.07.2025** geplant. Wir sollten=
+ die Meilensteine so anpassen, dass wir bis zum 01.07. einen stabilen Build h=
+aben.
+- F=C3=BCr Monitoring empfehle ich **Prometheus** + **Grafana**. Ich habe ber=
+eits ein Basis-Dashboard angelegt, das die wichtigsten Metriken (CPU, Memory,=
+ DB-Latency) visualisiert. Das Dashboard-JSON liegt im Ticket `MON-2025-03`.
+
+Lass mich wissen, ob du das Dashboard testen m=C3=B6chtest oder ob du noch we=
+itere Infos zum Release-Plan brauchst.
+
+Cheers,
+Christian

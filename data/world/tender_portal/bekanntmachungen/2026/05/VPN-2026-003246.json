@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2026-003246",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "29",
+ "publication_date": "2026-05-11",
+ "language": "DEU",
+ "related_notice": "VPN-2026-001372",
+ "buyer": {
+  "org_id": "ORG-M-011",
+  "name": "Gemeinde Lindstadt",
+  "email": "anni.scholl@lindstadt.example"
+ },
+ "procedure": {
+  "id": "5ba0f331-5470-44f6-bea2-bc6ae3b0c769",
+  "internal_id": "WV-2026-230",
+  "type": "neg-w-call",
+  "type_label": "Verhandlungsverfahren mit Teilnahmewettbewerb"
+ },
+ "contract": {
+  "title": "Umgestaltung Ortsdurchfahrt Lindstadt – Entwurfsplanung (Vg-Nr. 2026-18)",
+  "main_cpv": {
+   "code": "71311200",
+   "label": "Beratung im Verkehrswesen"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2026-04-23",
+  "tenders_received": 3,
+  "winner": {
+   "org_id": "ORG-C_OPS-F-T1236",
+   "name": "Kröger Verkehrsplanung KG",
+   "city": "Lindstadt",
+   "sme": true
+  },
+  "contract_value": {
+   "amount": 179000,
+   "currency": "EUR"
+  }
+ }
+}

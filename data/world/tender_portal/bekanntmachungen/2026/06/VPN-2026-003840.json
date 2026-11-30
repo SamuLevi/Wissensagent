@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2026-003840",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "29",
+ "publication_date": "2026-06-01",
+ "language": "DEU",
+ "related_notice": "VPN-2026-000657",
+ "buyer": {
+  "org_id": "ORG-M-063",
+  "name": "Stadt Rahlbach",
+  "email": "hans-ulrich.schottin@rahlbach.example"
+ },
+ "procedure": {
+  "id": "1b4c4a2c-f0fe-41dd-c04a-4464b9c6e8e6",
+  "internal_id": "2026/159-V",
+  "type": "neg-w-call",
+  "type_label": "Verhandlungsverfahren mit Teilnahmewettbewerb"
+ },
+ "contract": {
+  "title": "HOAI 2026 – Grundschulsanierung Rahlbach – Los 2, VN 2026-02",
+  "main_cpv": {
+   "code": "71221000",
+   "label": "Dienstleistungen von Architekturbüros für Gebäude"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2026-05-24",
+  "tenders_received": 1,
+  "winner": {
+   "org_id": "ORG-C_OPS-F-T1193",
+   "name": "Ziemer Architekten GmbH",
+   "city": "Rahlbach",
+   "sme": true
+  },
+  "contract_value": {
+   "amount": 250000,
+   "currency": "EUR"
+  }
+ }
+}

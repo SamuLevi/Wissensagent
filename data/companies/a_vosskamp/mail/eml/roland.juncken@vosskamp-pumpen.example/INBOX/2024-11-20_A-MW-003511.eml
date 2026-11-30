@@ -1,0 +1,53 @@
+Message-ID: <ca1059af807a2e68.a-mw-003511@vosskamp-pumpen.example>
+Date: Wed, 20 Nov 2024 17:18:00 +0100
+From: Stanislaw Schmidtke <stanislaw.schmidtke@vosskamp-pumpen.example>
+To: Roland Juncken <roland.juncken@vosskamp-pumpen.example>
+Subject: AW: Tarifabschluss Metall- und Elektroindustrie =?utf-8?b?4oCT?=
+ Einmalzahlung & =?utf-8?q?Aufschl=C3=A4ge?=
+In-Reply-To: <bd8e78c720f71056.a-mw-003510@vosskamp-pumpen.example>
+References: <bd8e78c720f71056.a-mw-003510@vosskamp-pumpen.example>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hi Roland,
+
+- Einmalzahlung: 600 =E2=82=AC (Feb 2025)
+- Aufschlag +2,0 % (Apr 2025)
+- Aufschlag +3,1 % (Apr 2026)
+
+Alle Werte in `tarif.cfg` eingetragen, pr=C3=BCfen mit `tarif_check -v`.
+
+Technisch:
+- Version 1.2.3
+- Kompatibel: ISO 14001, DIN 912
+
+Gr=C3=BC=C3=9Fe,
+Stanislaw
+
+-----Urspr=C3=BCngliche Nachricht-----
+Von: Roland Juncken
+Gesendet: 20.11.2024
+Betreff: Tarifabschluss Metall- und Elektroindustrie =E2=80=93 Einmalzahlung =
+& Aufschl=C3=A4ge
+
+Hi Stanislaw,
+
+# Tarifdaten
+```
+Einmalzahlung: 600 =E2=82=AC (Feb 2025)
++2,0 % (Apr 2025)
++3,1 % (Apr 2026)
+```
+Bitte integriere diese Werte in die Konfigurationsdatei `tarif.cfg`.
+
+---
+Log:
+2024-11-20 14:32:07 INFO Tarifdaten geladen.
+2024-11-20 14:32:08 WARN Keine Konflikte.
+2024-11-20 14:32:09 INFO Update erfolgreich.
+
+Viele Gr=C3=BC=C3=9Fe,
+Roland
+Konstrukteur
+Vo=C3=9Fkamp Pumpenwerk GmbH & Co. KG

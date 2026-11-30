@@ -1,0 +1,25 @@
+Message-ID: <5445731774402db1.c-mw-001314@lb-ingenieure.example>
+Date: Mon, 06 Feb 2023 14:36:00 +0100
+From: Christian Nohlmans <c.nohlmans@lb-ingenieure.example>
+To: Claudia Meyerhoff <c.meyerhoff@lb-ingenieure.example>
+Subject: Fehlende Unterschrift im Angebot
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hi Claudia,
+
+ich habe das aktuelle Angebot gepr=C3=BCft und festgestellt, dass die Untersc=
+hrift des Kunden fehlt. Bitte f=C3=BCge sie nachtr=C3=A4glich ein, sonst k=C3=
+=B6nnen wir das Dokument nicht finalisieren.
+
+```bash
+# Beispiel f=C3=BCr das Einf=C3=BCgen der Signatur
+pdfsig --sign offer_20230206.pdf --output signed_offer.pdf
+```
+
+Falls du das Signatur-Tool nicht installiert hast, gib mir kurz Bescheid, dan=
+n richte ich dir den Zugriff ein.
+
+LG,
+Christian

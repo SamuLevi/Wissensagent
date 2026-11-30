@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2026-000477",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "29",
+ "publication_date": "2026-01-26",
+ "language": "DEU",
+ "related_notice": "VPN-2025-004875",
+ "buyer": {
+  "org_id": "ORG-M-048",
+  "name": "Stadt Elsstedt",
+  "email": "r.koch-ii@elsstedt.example"
+ },
+ "procedure": {
+  "id": "8bbe3854-2cc0-4c50-b340-5fc522f5a9b8",
+  "internal_id": "VgSt-2025-183",
+  "type": "neg-w-call",
+  "type_label": "Verhandlungsverfahren mit Teilnahmewettbewerb"
+ },
+ "contract": {
+  "title": "Vergabe 2025/009 – Kommunaltraktor Ersatzteile Elsstedt – Los 5",
+  "main_cpv": {
+   "code": "34144210",
+   "label": "Feuerwehrfahrzeuge"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2026-01-18",
+  "tenders_received": 11,
+  "winner": {
+   "org_id": "ORG-C_OPS-F-T1042",
+   "name": "Brinkmann Handel und Service GmbH & Co. KG",
+   "city": "Elsstedt",
+   "sme": true
+  },
+  "contract_value": {
+   "amount": 401000,
+   "currency": "EUR"
+  }
+ }
+}

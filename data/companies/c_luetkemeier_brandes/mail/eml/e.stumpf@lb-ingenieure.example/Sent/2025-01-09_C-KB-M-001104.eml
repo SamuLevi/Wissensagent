@@ -1,0 +1,35 @@
+Message-ID: <6c6e621758fdd5a3.c-kb-m-001104@lb-ingenieure.example>
+Date: Thu, 09 Jan 2025 15:14:00 +0100
+From: Emmy Stumpf <e.stumpf@lb-ingenieure.example>
+To: Malte Eckbauer <m.eckbauer@lb-ingenieure.example>
+Subject: AW: Anfrage =?utf-8?q?Leitungsausk=C3=BCnfte?= - Projekt LB-24-015
+In-Reply-To:
+ <8fbd20e69f540318.c-kb-m-001103@abwasserzweckverband-elsrode.example>
+References: <af4e2607a1680e15.c-kb-m-001102@lb-ingenieure.example>
+ <8fbd20e69f540318.c-kb-m-001103@abwasserzweckverband-elsrode.example>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hi Malte,
+
+Ich habe die Daten von Franz mal kurz strukturiert und in unser Projekt-Ticke=
+t eingespeist. Hier die relevante Auswertung f=C3=BCr die GfA-Planung:
+
+```
+db_query --project=3DLB-24-015 --feature=3Dunderground
+result:
+  - id: WW300
+    type: sewer
+    depth: 2.4m
+  - id: TW100
+    type: water
+    pressure: 6.0bar
+  - id: GAS50
+    type: gas
+```
+
+Passt das so f=C3=BCr die Sicherheitstechnik? Ich w=C3=BCrde die Distanzen ha=
+rt gegen die Mindestabst=C3=A4nde pr=C3=BCfen. Lohnt sich, das direkt in die =
+Sicherungsparameter zu =C3=BCbernehmen. Melde dich, wenn du noch was brauchst=
+. LG, Emmy

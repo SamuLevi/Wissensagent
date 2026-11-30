@@ -1,0 +1,31 @@
+Message-ID: <a5234938fd50b68f.b-mw-001394@wartio.example>
+Date: Thu, 28 Nov 2024 07:17:00 +0100
+From: Mira Okafor <mira.okafor@wartio.example>
+To: Jonas Albrecht <jonas.albrecht@wartio.example>
+Subject: Thanks for the Help
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hey Jonas,
+
+Thanks for stepping in on the DB migration issue earlier. Your insight on the=
+ `pg_dump` flags saved us a lot of time.
+
+```
+pg_dump -U wartio_user -h db-prod.wartio.internal -Fc -f backup.dump
+```
+
+Log snippet from the error we were seeing:
+```
+ERROR:  could not connect to server: Connection refused
+  Is the server running on host "db-prod.wartio.internal" and accepting TCP/I=
+P connections on port 5432?
+```
+
+Your quick turnaround helped us keep the release window.
+
+Appreciate it!
+
+--
+Mira

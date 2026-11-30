@@ -1,0 +1,29 @@
+Message-ID: <004cb71af271a414.c-kb-m-002332@lb-ingenieure.example>
+Date: Mon, 23 Dec 2024 13:07:00 +0100
+From: Leonie Schwertfeger <l.schwertfeger@lb-ingenieure.example>
+To: Jan-Philipp =?utf-8?q?Kr=C3=B6ger?= <j.kroeger@lb-ingenieure.example>
+Subject: AW: AW: =?utf-8?q?W=C3=A4rmeplanung=3A?= Statusupdate & Datenanalyse
+In-Reply-To: <0961266f5629377d.c-kb-m-002331@lb-ingenieure.example>
+References: <3b27ed83e939f40a.c-kb-m-002330@lb-ingenieure.example>
+ <0961266f5629377d.c-kb-m-002331@lb-ingenieure.example>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hi,
+
+der Log ist korrekt: `status=3D'won'` filtert nur Abschluss.=20
+
+Familie: Gut. Urlaub: Angemeldet f=C3=BCr Mai.
+
+Zur Antwort: **Ja**, neues Angebot machen, aber nur bei >90% Vollst=C3=A4ndig=
+keit der Antragsteller-Daten. Sonst Risiko.
+
+```json
+{
+  "action": "create_offer",
+  "condition": "data_completeness > 0.9"
+}
+```
+
+MfG Leonie

@@ -1,0 +1,56 @@
+Message-ID: <3028e47f562a4032.c-kb-m-002736@lb-ingenieure.example>
+Date: Fri, 14 Apr 2023 11:04:00 +0200
+From: Nick Krein <n.krein@lb-ingenieure.example>
+To: Matthias Tegeler <m.tegeler@lb-ingenieure.example>
+Subject: AW: Bielefeld: =?utf-8?q?Unterst=C3=BCtzung?= CAD gesucht
+In-Reply-To: <8f633aac2243d401.c-kb-m-002735@lb-ingenieure.example>
+References: <8f633aac2243d401.c-kb-m-002735@lb-ingenieure.example>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hallo Matthias,
+
+vielen Dank f=C3=BCr die =C3=9Cbersicht. Meine Einsch=C3=A4tzung:
+
+1. **Modellerstellung** =E2=80=93 ca. 120 h (nach DIN 18300)
+2. **GIS-Integration** =E2=80=93 30 h, inkl. Datenvalidierung nach =C2=A7 3 L=
+BO
+3. **Skripting** =E2=80=93 40 h, Python-Skripte f=C3=BCr St=C3=BCcklisten (CS=
+V-Export, Norm EN ISO 9001)
+
+Gesamtkalkulation: **190 Stunden**. Bei Vollauslastung w=C3=A4ren das etwa 4 =
+Wochen. Ich kann ab KW 18 starten und w=C3=BCrde vorschlagen, w=C3=B6chentlic=
+he Status-Updates per Teams-Meeting (30 min) zu planen.
+
+Bitte best=C3=A4tige, ob die Ressourcenplanung f=C3=BCr euch passt.
+
+Viele Gr=C3=BC=C3=9Fe,
+Nick
+
+-----Urspr=C3=BCngliche Nachricht-----
+Von: Matthias Tegeler <m.tegeler@lb-ingenieure.example>
+Gesendet: 12.04.2023 10:53
+
+> Hallo Nick,
+>=20
+> wir ben=C3=B6tigen in Bielefeld dringend Unterst=C3=BCtzung beim CAD-Workfl=
+ow f=C3=BCr das neue Projekt **=E2=80=9EStadtteilentwicklung West=E2=80=9C**.=
+ Konkret geht es um:
+>=20
+> - Erstellung von 3-D-Modellen f=C3=BCr Tiefbau- und Oberbauelemente
+> - Integration von GIS-Daten (EPSG:25832)
+> - Automatisierung von St=C3=BCcklisten-Exporten via **Python**
+>=20
+> Ich habe bereits ein Grundger=C3=BCst in *FreeCAD* vorbereitet (siehe Anhan=
+g). Bitte pr=C3=BCfe, ob du Kapazit=C3=A4ten hast, und gib mir ein kurzes Fee=
+dback inkl. m=C3=B6glicher Zeitplanung.
+>=20
+> ```python
+> import FreeCAD as App
+> import Part
+> # Beispiel: Grundriss generieren
+> ```=20
+>=20
+> Danke und viele Gr=C3=BC=C3=9Fe,
+> Matthias

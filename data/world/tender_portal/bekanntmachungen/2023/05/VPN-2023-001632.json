@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2023-001632",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "E4",
+ "publication_date": "2023-05-11",
+ "language": "DEU",
+ "related_notice": "VPN-2023-000790",
+ "buyer": {
+  "org_id": "ORG-M-003",
+  "name": "Stadt Wendelstedt",
+  "email": "erica.kambs@wendelstedt.example"
+ },
+ "procedure": {
+  "id": "843f79e2-4261-47a2-cb99-658f6ab4254a",
+  "internal_id": "Az. 60-173/2023",
+  "type": "verh-tw",
+  "type_label": "Verhandlungsvergabe mit Teilnahmewettbewerb"
+ },
+ "contract": {
+  "title": "2023-17/VA – Verkehrsanlagen – Ausbau Hauptverkehrsweg Wendelstedt",
+  "main_cpv": {
+   "code": "71311200",
+   "label": "Beratung im Verkehrswesen"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2023-04-21",
+  "tenders_received": 8,
+  "winner": {
+   "org_id": "ORG-CC-02",
+   "name": "Aquaplan Nord Ingenieure GmbH",
+   "city": "Dernlage",
+   "sme": true
+  },
+  "contract_value": {
+   "amount": 157000,
+   "currency": "EUR"
+  }
+ }
+}

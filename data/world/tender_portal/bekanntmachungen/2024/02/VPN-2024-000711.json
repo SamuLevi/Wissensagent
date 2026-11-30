@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2024-000711",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "E4",
+ "publication_date": "2024-02-13",
+ "language": "DEU",
+ "related_notice": "VPN-2023-004339",
+ "buyer": {
+  "org_id": "ORG-M-047",
+  "name": "Stadt Grevstedt",
+  "email": "bekir.troest@grevstedt.example"
+ },
+ "procedure": {
+  "id": "3cf8d444-45de-423a-919e-9ad9d3250f2e",
+  "internal_id": "V 225/2023",
+  "type": "oeff",
+  "type_label": "Öffentliche Ausschreibung"
+ },
+ "contract": {
+  "title": "Vergabe 2023-10: Beschaffung von Mess- und Regeltechnik für Kläranlage Grevstedt",
+  "main_cpv": {
+   "code": "45252100",
+   "label": "Bau von Abwasserbehandlungsanlagen"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2024-01-24",
+  "tenders_received": 7,
+  "winner": {
+   "org_id": "ORG-K-056",
+   "name": "Jockel Umwelttechnik GmbH",
+   "city": "Orbstedt",
+   "sme": true
+  },
+  "contract_value": {
+   "amount": 861000,
+   "currency": "EUR"
+  }
+ }
+}

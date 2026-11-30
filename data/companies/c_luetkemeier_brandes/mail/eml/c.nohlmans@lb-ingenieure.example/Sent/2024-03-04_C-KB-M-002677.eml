@@ -1,0 +1,32 @@
+Message-ID: <ef5c3e783e146c4d.c-kb-m-002677@lb-ingenieure.example>
+Date: Mon, 04 Mar 2024 08:51:00 +0100
+From: Christian Nohlmans <c.nohlmans@lb-ingenieure.example>
+To: Birgit Sander <b.sander@lb-ingenieure.example>
+Cc: Alexei Henck <a.henck@lb-ingenieure.example>
+Subject: AW: Fahrzeugbuchung Poolfahrzeug
+In-Reply-To: <46b15625add4c458.c-kb-m-002676@lb-ingenieure.example>
+References: <627f7b8c185c96fd.c-kb-m-002675@lb-ingenieure.example>
+ <46b15625add4c458.c-kb-m-002676@lb-ingenieure.example>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hey Birgit,
+
+Ich habe die Buchung in unser System eingepflegt. Sieht gut aus, aber wir sol=
+lten die **Tankf=C3=BCllung** vor der R=C3=BCckgabe pr=C3=BCfen.
+
+```shell
+# Check fuel level
+fuel_check --vehicle Poolauto-01 --date 2024-03-15
+```
+
+Log-Auszug:
+```
+2024-03-01 09:20:10 INFO Fuel level before booking: 75%
+2024-03-01 09:20:12 INFO Fuel level after booking scheduled check: pending
+```
+
+Lass mich wissen, falls noch etwas fehlt.
+
+Christian

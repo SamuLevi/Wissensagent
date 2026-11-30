@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2026-005016",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "29",
+ "publication_date": "2026-07-13",
+ "language": "DEU",
+ "related_notice": "VPN-2026-002830",
+ "buyer": {
+  "org_id": "ORG-M-081",
+  "name": "Stadt Fahrstadt",
+  "email": "e.harloff@fahrstadt.example"
+ },
+ "procedure": {
+  "id": "7d774f4c-5ff8-462a-a450-c4e4538233ac",
+  "internal_id": "ZV26241",
+  "type": "neg-w-call",
+  "type_label": "Verhandlungsverfahren mit Teilnahmewettbewerb"
+ },
+ "contract": {
+  "title": "Los 1 2026-011 – Objektplanung Feuerwehrhaus Süd, Hauptstraße, Fahrstadt",
+  "main_cpv": {
+   "code": "71221000",
+   "label": "Dienstleistungen von Architekturbüros für Gebäude"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2026-06-19",
+  "tenders_received": 10,
+  "winner": {
+   "org_id": "ORG-C_OPS-F-T1309",
+   "name": "Wessels Architekten GmbH",
+   "city": "Fahrstadt",
+   "sme": true
+  },
+  "contract_value": {
+   "amount": 479000,
+   "currency": "EUR"
+  }
+ }
+}

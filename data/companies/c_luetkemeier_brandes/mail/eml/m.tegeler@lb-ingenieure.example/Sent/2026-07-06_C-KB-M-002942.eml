@@ -1,0 +1,71 @@
+Message-ID: <85f3ac78579efe63.c-kb-m-002942@lb-ingenieure.example>
+Date: Mon, 06 Jul 2026 09:24:00 +0200
+From: Matthias Tegeler <m.tegeler@lb-ingenieure.example>
+To: Oliver Winter <o.winter@lb-ingenieure.example>
+Subject: AW: Server Bielefeld =?utf-8?b?4oCTIFBlcmZvcm1hbmNl4oCRRW5ncMOkc3Nl?=
+ und =?utf-8?q?VPN=E2=80=91Stabilit=C3=A4t?=
+In-Reply-To: <67f9f743fc88df7b.c-kb-m-002941@lb-ingenieure.example>
+References: <67f9f743fc88df7b.c-kb-m-002941@lb-ingenieure.example>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hey Oliver,
+
+danke f=C3=BCr die detaillierten Zahlen. Ich habe das Ticket in unserem Syste=
+m angelegt und die Infos als Markdown eingef=C3=BCgt:
+
+```markdown
+## Server-Performance Bielefeld
+- **CPU**: 92 % (Avg 85 %)
+- **RAM**: 78 % (Peak 94 %)
+- **Netz**: 850 Mbit/s / 1 Gbit/s
+- **VPN-Latenz**: 180 ms (Target <100 ms)
+```
+
+Log-Auszug vom VPN-Gateway (08:05 UTC):
+```
+[2026-06-29 08:05:12] WARN: High latency detected (184 ms)
+[2026-06-29 08:07:03] INFO: QoS re-applied, latency now 162 ms
+```
+
+Ich stimme deinen Ma=C3=9Fnahmen zu. Ich setze das Change-Request-Formular au=
+f **CR-2026-BIE-04** und plane das Rollout f=C3=BCr den 04.07.2026 (Nacht-Fen=
+ster). Bitte best=C3=A4tige, dass du die Firmware-Updates (2.4.0) testen kann=
+st, bevor wir live gehen.
+
+LG,
+Matthias
+
+--=20
+Dipl.-Ing. Matthias Tegeler
+Niederlassungsleiter Bielefeld
+L=C3=BCtkemeier + Brandes Ingenieurgesellschaft mbH
+Am Sparrenhang 4, 33602 Bielefeld
+Tel. +49 511 338620-14
+m.tegeler@lb-ingenieure.example
+www.lb-ingenieure.example
+
+-----Urspr=C3=BCngliche Nachricht-----
+Von: Oliver Winter <o.winter@lb-ingenieure.example>
+Gesendet: 29.06.2026 08:46
+
+> Hallo Matthias,
+>=20
+> ich habe die aktuellen Metriken des Bielefelder Servers ausgewertet (Stand =
+29.06.2026):
+>=20
+> - CPU-Auslastung: 92 % (Durchschnitt =3D 85 % =C3=BCber 24 h)
+> - RAM-Utilisation: 78 % (Peak 94 % bei Batch-Jobs)
+> - Netzwerk-Throughput: 850 Mbit/s (Link-Kapazit=C3=A4t 1 Gbit/s)
+> - VPN-Latenz: 180 ms (Soll < 100 ms, RFC 8949)
+>=20
+> Die erh=C3=B6hte Latenz korreliert mit den Spitzenzeiten der VPN-Clients (0=
+8:00-10:00, 16:00-18:00). Ich vermute, dass das aktuelle QoS-Profil nicht aus=
+reichend priorisiert. Vorschlag: 1. Anpassung der DSCP-Markierung auf EF f=C3=
+=BCr VPN-Traffic; 2. Einf=C3=BChrung eines zus=C3=A4tzlichen Load-Balancers f=
+=C3=BCr die VPN-Gateways; 3. Pr=C3=BCfung der Firmware-Version (derzeit 2.3.1=
+, neueste 2.4.0 verf=C3=BCgbar). Bitte um R=C3=BCckmeldung, ob du die =C3=84n=
+derungen im Change-Management einplanen kannst.
+>=20
+> Beste Gr=C3=BC=C3=9Fe,

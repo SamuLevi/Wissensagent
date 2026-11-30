@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2023-002384",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "29",
+ "publication_date": "2023-06-29",
+ "language": "DEU",
+ "related_notice": "VPN-2023-000998",
+ "buyer": {
+  "org_id": "ORG-V-104",
+  "name": "Trink- und Abwasserverband Lemholz",
+  "email": "info@trink--und-abwasserverband-lemholz.example"
+ },
+ "procedure": {
+  "id": "ac9ffeb8-c32f-4615-dec0-5043f4d16f8a",
+  "internal_id": "2023/168-V",
+  "type": "neg-w-call",
+  "type_label": "Verhandlungsverfahren mit Teilnahmewettbewerb"
+ },
+ "contract": {
+  "title": "Verbindungsleitung DN 500 zwischen Wasserwerk Lemholz und Hochbehälter Birkenkamp",
+  "main_cpv": {
+   "code": "71322000",
+   "label": "Planung von Ingenieurbauwerken (Tiefbau)"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2023-06-18",
+  "tenders_received": 6,
+  "winner": {
+   "org_id": "ORG-C_OPS-IB-T006",
+   "name": "Ingenieurbüro Lüdeke & Stuckenberg",
+   "city": "Lemholz",
+   "sme": true
+  },
+  "contract_value": {
+   "amount": 481000,
+   "currency": "EUR"
+  }
+ }
+}

@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2026-000148",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "E4",
+ "publication_date": "2026-01-08",
+ "language": "DEU",
+ "related_notice": "VPN-2025-005975",
+ "buyer": {
+  "org_id": "ORG-U-044",
+  "name": "Gemeindewerke Hammstedt AöR",
+  "email": "kordula.scholz@gemeindewerke-hammstedt-aoer.example"
+ },
+ "procedure": {
+  "id": "d9bdff19-b9d5-4569-a6f5-a5e9fd3af97d",
+  "internal_id": "V 126/2025",
+  "type": "oeff",
+  "type_label": "Öffentliche Ausschreibung"
+ },
+ "contract": {
+  "title": "Estricharbeiten Sporthalle Hammstedt, Vergabeschlüssel 2025/067, Los B",
+  "main_cpv": {
+   "code": "45210000",
+   "label": "Bauleistungen im Hochbau"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2025-12-31",
+  "tenders_received": 7,
+  "winner": {
+   "org_id": "ORG-C_OPS-F-T400",
+   "name": "Wessels Bau KG",
+   "city": "Wendelstedt",
+   "sme": true
+  },
+  "contract_value": {
+   "amount": 90700,
+   "currency": "EUR"
+  }
+ }
+}

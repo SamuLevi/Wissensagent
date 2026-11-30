@@ -1,0 +1,27 @@
+Message-ID: <0744e609f916c583.c-kb-m-002911@lb-ingenieure.example>
+Date: Mon, 14 Sep 2026 14:07:00 +0200
+From: Carolina =?utf-8?q?H=C3=A4nel?= <c.haenel@lb-ingenieure.example>
+To: Hanns Boucsein <h.boucsein@lb-ingenieure.example>
+Subject: AW: Magdeburg: Akquise Sachsen-Anhalt
+In-Reply-To: <9b07d7d1e55332d9.c-kb-m-002910@lb-ingenieure.example>
+References: <9b07d7d1e55332d9.c-kb-m-002910@lb-ingenieure.example>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hey Hanns,
+
+hab mir das JSON-Snippet angesehen =E2=80=93 alles sieht gut aus. Ich habe ge=
+rade die Verfahrens-Datenbank abgefragt und die fehlenden Felder erg=C3=A4nzt:
+
+```sql
+UPDATE projects SET soil_type=3D'Lehm', permit_stage=3D'pre-approval'
+WHERE city=3D'Magdeburg' AND region=3D'Sachsen-Anhalt';
+```
+
+Der Lead-Score wird jetzt automatisch mit 78 berechnet (siehe Log). Ich habe =
+das Dashboard neu geladen, die neue Zeile erscheint in der =C3=9Cbersicht. La=
+ss mich wissen, wenn du noch weitere Anpassungen brauchst.
+
+Viele Gr=C3=BC=C3=9Fe,
+Carolina

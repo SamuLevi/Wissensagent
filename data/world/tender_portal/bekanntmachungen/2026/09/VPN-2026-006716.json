@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2026-006716",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "29",
+ "publication_date": "2026-09-21",
+ "language": "DEU",
+ "related_notice": "VPN-2026-003357",
+ "buyer": {
+  "org_id": "ORG-M-127",
+  "name": "Stadt Lüthagen",
+  "email": "abbas.harloff@luethagen.example"
+ },
+ "procedure": {
+  "id": "fefb0fc0-c115-47e4-d38a-a91807aaf52c",
+  "internal_id": "VgSt-2026-005",
+  "type": "neg-w-call",
+  "type_label": "Verhandlungsverfahren mit Teilnahmewettbewerb"
+ },
+ "contract": {
+  "title": "Verkehrsgutachten für Neubau-Wohngebiet Lüthagen – Teil 1",
+  "main_cpv": {
+   "code": "71311200",
+   "label": "Beratung im Verkehrswesen"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2026-09-13",
+  "tenders_received": 2,
+  "winner": {
+   "org_id": "ORG-C_OPS-F-T1346",
+   "name": "Kröger Verkehrsplanung AG",
+   "city": "Lüthagen",
+   "sme": true
+  },
+  "contract_value": {
+   "amount": 302000,
+   "currency": "EUR"
+  }
+ }
+}

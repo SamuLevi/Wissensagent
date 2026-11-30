@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2024-002730",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "E4",
+ "publication_date": "2024-06-03",
+ "language": "DEU",
+ "related_notice": "VPN-2024-000791",
+ "buyer": {
+  "org_id": "ORG-U-096",
+  "name": "Gemeindewerke Gersloh AöR",
+  "email": "gesine.roemer@gemeindewerke-gersloh-aoer.example"
+ },
+ "procedure": {
+  "id": "740f4846-0aa5-48b1-8da5-c89bbd263f1e",
+  "internal_id": "ZV24102",
+  "type": "sekt-neg",
+  "type_label": "Verhandlungsverfahren mit Teilnahmewettbewerb (Sektorenauftraggeber, unterhalb EU-Schwellenwert)"
+ },
+ "contract": {
+  "title": "Ertüchtigung Wasserwerk Gersloh – Objektplanung und Technische Ausrüstung",
+  "main_cpv": {
+   "code": "71322000",
+   "label": "Planung von Ingenieurbauwerken (Tiefbau)"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2024-05-20",
+  "tenders_received": 7,
+  "winner": {
+   "org_id": "ORG-CC-04",
+   "name": "Kessel + Rohlfing Beratende Ingenieure PartGmbB",
+   "city": "Wesfeld",
+   "sme": false
+  },
+  "contract_value": {
+   "amount": 446000,
+   "currency": "EUR"
+  }
+ }
+}

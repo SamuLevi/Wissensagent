@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2025-004338",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "29",
+ "publication_date": "2025-08-11",
+ "language": "DEU",
+ "related_notice": "VPN-2025-002718",
+ "buyer": {
+  "org_id": "ORG-M-029",
+  "name": "Gemeinde Borrode",
+  "email": "h.bender@borrode.example"
+ },
+ "procedure": {
+  "id": "643851d0-0845-4585-daa1-46989f57fd32",
+  "internal_id": "ZV25095",
+  "type": "neg-w-call",
+  "type_label": "Verhandlungsverfahren mit Teilnahmewettbewerb"
+ },
+ "contract": {
+  "title": "Vergabe 2025/022 – LED-Umrüstung Ringstraße Ost Borrode",
+  "main_cpv": {
+   "code": "34928500",
+   "label": "Straßenbeleuchtungsausrüstung"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2025-08-01",
+  "tenders_received": 3,
+  "winner": {
+   "org_id": "ORG-C_OPS-F-T048",
+   "name": "Oltmann Handel und Service GmbH",
+   "city": "Elsborn",
+   "sme": true
+  },
+  "contract_value": {
+   "amount": 455000,
+   "currency": "EUR"
+  }
+ }
+}

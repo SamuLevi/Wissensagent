@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2025-002932",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "E4",
+ "publication_date": "2025-05-28",
+ "language": "DEU",
+ "related_notice": "VPN-2025-000803",
+ "buyer": {
+  "org_id": "ORG-M-071",
+  "name": "Stadt Grevheide",
+  "email": "leszek.linke@grevheide.example"
+ },
+ "procedure": {
+  "id": "b1b6d34a-8c5c-41ac-8904-5f59bef6628c",
+  "internal_id": "ZV25252",
+  "type": "interesse",
+  "type_label": "Verhandlungsvergabe – Aufforderung zur Interessenbekundung"
+ },
+ "contract": {
+  "title": "Sanierung Hochbehälter Am Bahnhof, Grevheide",
+  "main_cpv": {
+   "code": "71322000",
+   "label": "Planung von Ingenieurbauwerken (Tiefbau)"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2025-05-09",
+  "tenders_received": 8,
+  "winner": {
+   "org_id": "ORG-CC-10",
+   "name": "Bauer Kühn Partner Ingenieure",
+   "city": "Hammdorf",
+   "sme": true
+  },
+  "contract_value": {
+   "amount": 114000,
+   "currency": "EUR"
+  }
+ }
+}

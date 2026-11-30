@@ -1,0 +1,123 @@
+{
+ "notice_id": "VPN-2023-000817",
+ "notice_uuid": "d9c19969-e329-4e29-989a-cd6dfaec0001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "16",
+ "legal_basis": {
+  "code": "32014L0024",
+  "national": "VgV"
+ },
+ "publication_date": "2023-03-16",
+ "dispatch_date": "2023-03-13",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-U-058",
+  "name": "Stadtwerke Tannbrück GmbH",
+  "legal_type": "pub-undert",
+  "activity": "env",
+  "address": {
+   "street": "Uferstraße 12b",
+   "postal_code": "54655",
+   "city": "Tannbrück",
+   "nuts": "DEB2",
+   "country": "DEU"
+  },
+  "contact_point": "Einkauf",
+  "contact_name": "Sibel Niemeier",
+  "email": "s.niemeier@stadtwerke-tannbrueck.example",
+  "phone": "+49 7785 84844",
+  "url": "https://www.stadtwerke-tannbrueck.example"
+ },
+ "procedure": {
+  "id": "d9c19969-e329-4e29-989a-cd6dfaecbecc",
+  "internal_id": "Az. 60-226/2023",
+  "type": "open",
+  "type_label": "Offenes Verfahren",
+  "regime": "VgV",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Vergabenummer 2023-05 – Drucker und Verbrauchsmaterial für Schulverwaltung Tannbrück",
+  "description": "Lieferung von 50 Multifunktionsdruckern sowie Toner- und Papierpaketen für drei Jahre.",
+  "nature": "supplies",
+  "main_cpv": {
+   "code": "30213000",
+   "label": "Personalcomputer"
+  },
+  "additional_cpv": [
+   {
+    "code": "32420000",
+    "label": "Netzwerkausrüstung"
+   }
+  ],
+  "estimated_value": {
+   "amount": 359000,
+   "currency": "EUR"
+  },
+  "place_of_performance": {
+   "town": "Tannbrück",
+   "postal_code": "54655",
+   "nuts": "DEB2",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": {
+    "amount": 359000,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 60
+    },
+    {
+     "type": "quality",
+     "name": "Qualität des Konzepts",
+     "weight": 40
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Tannbrück",
+    "postal_code": "54655",
+    "nuts": "DEB2",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false
+  }
+ ],
+ "deadlines": {
+  "receipt_tenders": "2023-04-27T12:00",
+  "questions": "2023-04-18",
+  "tender_validity_days": 45
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/d9c19969-e329-4e29-989a-cd6dfaecbecc",
+  "languages": [
+   "DEU"
+  ],
+  "form": "elektronisch über die Vergabeplattform"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2023-000817",
+  "restricted": false
+ },
+ "review": {
+  "body": "Vergabekammer Rheinland-Pfalz, Mainz"
+ }
+}

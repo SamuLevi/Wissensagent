@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2023-003459",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "E4",
+ "publication_date": "2023-09-13",
+ "language": "DEU",
+ "related_notice": "VPN-2023-001735",
+ "buyer": {
+  "org_id": "ORG-U-134",
+  "name": "Stadtwerke Kaltrode GmbH",
+  "email": "ruben.wagenknecht@stadtwerke-kaltrode.example"
+ },
+ "procedure": {
+  "id": "1fb330b5-3eeb-48b8-9cbd-815a022317d0",
+  "internal_id": "WV-2023-253",
+  "type": "interesse",
+  "type_label": "Verhandlungsvergabe – Aufforderung zur Interessenbekundung"
+ },
+ "contract": {
+  "title": "Umstellung Misch- auf Trennsystem Gartenstraße – Planungsleistungen",
+  "main_cpv": {
+   "code": "71322000",
+   "label": "Planung von Ingenieurbauwerken (Tiefbau)"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2023-08-28",
+  "tenders_received": 7,
+  "winner": {
+   "org_id": "ORG-CC-04",
+   "name": "Kessel + Rohlfing Beratende Ingenieure PartGmbB",
+   "city": "Wesfeld",
+   "sme": false
+  },
+  "contract_value": {
+   "amount": 110000,
+   "currency": "EUR"
+  }
+ }
+}

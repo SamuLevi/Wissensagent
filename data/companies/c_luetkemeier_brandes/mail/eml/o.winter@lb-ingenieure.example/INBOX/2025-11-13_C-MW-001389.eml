@@ -1,0 +1,29 @@
+Message-ID: <91faa985caa61a92.c-mw-001389@lb-ingenieure.example>
+Date: Thu, 13 Nov 2025 12:26:00 +0100
+From: Birgit Sander <b.sander@lb-ingenieure.example>
+To: Oliver Winter <o.winter@lb-ingenieure.example>
+Subject: =?utf-8?q?R=C3=BCckfrage?= zum Log-File des Netzwerk-Protokolls
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hi Oliver,
+
+ich habe das Protokoll `netlog_20251113.log` aus dem Ticket #4523 gepr=C3=BCf=
+t.=20
+
+```
+2025-11-13 08:12:03 INFO  Interface eth0 up
+2025-11-13 08:12:05 WARN  DHCP lease time < 5 min
+2025-11-13 08:12:07 ERROR TLS handshake failed (code 0x80072F7D)
+```
+
+K=C3=B6nntest du bitte pr=C3=BCfen, ob die TLS-Version 1.2 gem=C3=A4=C3=9F **=
+EN TLS-1.2-2020** unterst=C3=BCtzt wird und ob das DHCP-Intervall auf **15 mi=
+n** gestellt werden muss? Ein kurzer Hinweis auf die entsprechenden Einstellu=
+ngen in *pfSense* w=C3=A4re super.
+
+Danke & LG,
+Birgit
+
+*Buchhaltung =E2=80=93 Reisekosten & Kreditoren*

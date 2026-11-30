@@ -1,0 +1,53 @@
+Message-ID: <849ac6c8426dd8ca.b-m-sup-01668@stadtwerke-grevstedt.example>
+Date: Fri, 26 Sep 2025 11:26:11 +0200
+From: =?utf-8?q?Dr=2E_Natascha_W=C3=A4hner?=
+ <n.waehner@stadtwerke-grevstedt.example>
+To: Wartio Support <support@wartio.example>
+Subject: Problem beim =?utf-8?q?L=C3=B6schen?= eines Anhangs
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Sehr geehrtes Wartio Support Team,
+
+wir haben ein Problem mit der Wartio-Applikation, das ich an Ihrer Aufmerksam=
+keit anbringen m=C3=B6chte. Beim Versuch, einen Anhang aus dem Ticket =E2=80=
+=9EBauvorhaben Grevstedt =E2=80=93 Rohwasserpr=C3=BCfung=E2=80=9C zu l=C3=B6s=
+chen, wird uns eine Fehlermeldung angezeigt und die Datei bleibt erhalten.
+
+Hier die Schritte, die ich reproduziere:
+1. Logge mich in die Wartio Web-App als Benutzer =E2=80=9EHydro-Admin=E2=80=
+=9C ein.
+2. Navigiere zum Ticket =E2=80=9EBauvorhaben Grevstedt =E2=80=93 Rohwasserpr=
+=C3=BCfung=E2=80=9C.
+3. Klicke auf den Reiter =E2=80=9EAnh=C3=A4nge=E2=80=9C.
+4. W=C3=A4hle die Datei =E2=80=9EMessdaten_20250925.pdf=E2=80=9C aus.
+5. Klicke auf das Papierkorb-Icon und best=C3=A4tige die L=C3=B6schung.
+6. Die Meldung =E2=80=9EFehler: Anhang konnte nicht gel=C3=B6scht werden=E2=
+=80=9C erscheint.
+
+Im Folgenden ein Log-Auszug aus den relevanten Zeilen:
+```
+2025-09-26 12:47:03 | INFO | user: hydro-admin | action: open_ticket | ticket=
+_id: 1478
+2025-09-26 12:47:12 | WARN | user: hydro-admin | action: delete_attachment | =
+attachment_id: 5321 | error: delete_failed
+2025-09-26 12:47:14 | ERROR | system | delete_attachment | ticket_id: 1478 | =
+attachment_id: 5321 | msg: "attachment not found in database"
+2025-09-26 12:47:16 | INFO | user: hydro-admin | action: attempt_retry | atta=
+chment_id: 5321
+2025-09-26 12:47:18 | WARN | user: hydro-admin | action: delete_attachment | =
+attachment_id: 5321 | error: delete_failed
+2025-09-26 12:47:20 | ERROR | system | delete_attachment | ticket_id: 1478 | =
+attachment_id: 5321 | msg: "file lock detected"
+```
+
+Ich bitte um schnelle Unterst=C3=BCtzung, da die Weiterverarbeitung der Daten=
+ an anderer Stelle vom weiteren Projektverlauf abh=C3=A4ngt.
+
+Mit freundlichen Gr=C3=BC=C3=9Fen,
+
+Dr. Natascha W=C3=A4hner
+Leitung Wasserversorgung
+Stadtwerke Grevstedt GmbH
+Telefon: +49 7003 288627

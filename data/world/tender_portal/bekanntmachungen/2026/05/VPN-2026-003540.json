@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2026-003540",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "29",
+ "publication_date": "2026-05-20",
+ "language": "DEU",
+ "related_notice": "VPN-2026-000906",
+ "buyer": {
+  "org_id": "ORG-M-078",
+  "name": "Stadt Schwarzdorf",
+  "email": "michaela.van-der-dussen@schwarzdorf.example"
+ },
+ "procedure": {
+  "id": "04b7c422-39d2-4da4-dd19-ae2b544e8fe0",
+  "internal_id": "Az. 60-039/2026",
+  "type": "open",
+  "type_label": "Offenes Verfahren"
+ },
+ "contract": {
+  "title": "Auftrag 2026-20 – Gebäudereinigung Oberschule Schwarzdorf – Los 5B",
+  "main_cpv": {
+   "code": "90911200",
+   "label": "Gebäudereinigung"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2026-05-06",
+  "tenders_received": 1,
+  "winner": {
+   "org_id": "ORG-C_OPS-F-T1209",
+   "name": "Uhde Gebäudeservice GmbH & Co. KG",
+   "city": "Schwarzdorf",
+   "sme": true
+  },
+  "contract_value": {
+   "amount": 314000,
+   "currency": "EUR"
+  }
+ }
+}

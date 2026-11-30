@@ -1,0 +1,60 @@
+Message-ID: <32e6327cd4432ab4.c-kb-m-002934@lb-ingenieure.example>
+Date: Mon, 21 Aug 2023 21:54:00 +0200
+From: Emmy Stumpf <e.stumpf@lb-ingenieure.example>
+To: Oliver Winter <o.winter@lb-ingenieure.example>
+Subject: AW: Server Bielefeld =?utf-8?q?=E2=80=93_Performance=E2=80=91Proble?=
+ =?utf-8?q?me_und_VPN=E2=80=91Verbindung?=
+In-Reply-To: <a91b7d934be7d8a2.c-kb-m-002933@lb-ingenieure.example>
+References: <a91b7d934be7d8a2.c-kb-m-002933@lb-ingenieure.example>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hey Oliver,
+
+ich habe die Logs vom VPN-Gateway und dem Server-Monitor angeh=C3=A4ngt. Sie =
+zeigen wiederholte TLS-Handshakes und mehrere Retransmissions:
+
+```
+2023-08-20 14:32:11 WARN  vpn-gw: TLS handshake timeout (client 10.0.0.23)
+2023-08-20 14:32:13 INFO  vpn-gw: Retransmission #1 for packet 0x3A7F
+2023-08-20 14:32:15 WARN  server-bielefeld: CPU load 85% (threshold 80%)
+2023-08-20 14:32:18 INFO  server-bielefeld: Mem usage 70% (8GB total)
+```
+
+Au=C3=9Ferdem habe ich im Monitoring-Dashboard einen Spike bei **VPN-Throughp=
+ut** um 14:32 Uhr entdeckt (12 Mbit/s =E2=86=92 5 Mbit/s). Das k=C3=B6nnte mi=
+t den zus=C3=A4tzlichen Baustellen-Clients zusammenh=C3=A4ngen, die seit gest=
+ern 09:00 Uhr aktiv sind.
+
+Lass uns bitte einen kurzen Call ansetzen, um die VPN-Konfiguration zu pr=C3=
+=BCfen und ggf. die Client-Limits anzupassen.
+
+Viele Gr=C3=BC=C3=9Fe,
+Emmy
+
+-----Urspr=C3=BCngliche Nachricht-----
+Von: Oliver Winter <o.winter@lb-ingenieure.example>
+Gesendet: 21.08.2023 14:33
+
+> Hallo Emmy,
+>=20
+> ich habe aktuelle Messungen am Server-Standort Bielefeld durchgef=C3=BChrt.=
+ Die wichtigsten Befunde:
+>=20
+> - CPU-Auslastung: 78 % (Durchschnitt =C3=BCber 15 min, Spike bis 95 % bei D=
+atenbank-Queries)
+> - RAM-Nutzung: 68 % (4,3 GB von 6,4 GB belegt)
+> - Netzwerk-Durchsatz: 12 Mbit/s inbound, 9 Mbit/s outbound (Soll-Wert laut =
+LAN-Standard 100BASE-TX =3D 100 Mbit/s)
+> - VPN-Latenz: 210 ms (gemessen mit ping-6 zu 10.0.0.5, Zielwert <100 ms)
+>=20
+> Die Kombination aus hoher CPU-Last und erh=C3=B6hten VPN-Latenzzeiten f=C3=
+=BChrt zu merklichen Verz=C3=B6gerungen bei Anwender-Zugriffen. Bitte pr=C3=
+=BCfe, ob auf deiner Seite zus=C3=A4tzliche VPN-Clients aktiv sind und ob eve=
+ntuell Bandbreiten-Limits in den Router-Einstellungen greifen. Ich plane, in =
+den n=C3=A4chsten 24 h ein Update des Kernel-Patches (v5.15.22) zu testen, da=
+s bekannterma=C3=9Fen die Netzwerk-Scheduler-Performance verbessert.
+>=20
+> Beste Gr=C3=BC=C3=9Fe,
+> Oliver

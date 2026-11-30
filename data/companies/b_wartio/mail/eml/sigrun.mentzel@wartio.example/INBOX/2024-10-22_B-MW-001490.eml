@@ -1,0 +1,45 @@
+Message-ID: <3dbf9a8ae505504f.b-mw-001490@wartio.example>
+Date: Tue, 22 Oct 2024 10:11:00 +0200
+From: Daniel Voigt <daniel.voigt@wartio.example>
+To: Sigrun Mentzel <sigrun.mentzel@wartio.example>
+Subject: Re: Football Betting Pool Setup
+In-Reply-To: <107629553b79c815.b-mw-001489@wartio.example>
+References: <107629553b79c815.b-mw-001489@wartio.example>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hi Sigrun,
+
+Danke f=C3=BCr das Update. Ich sehe das Markdown und die Logs =E2=80=93 alles=
+ klar. Ich werde das Team informieren und wir k=C3=B6nnen das Betting starten.
+
+Viele Gr=C3=BC=C3=9Fe,
+Daniel
+
+-----Original message-----
+Von: Sigrun Mentzel
+Gesendet: 22.10.2024
+Betreff: Football Betting Pool Setup
+
+Hey Daniel,
+
+I've set up the internal betting pool for the upcoming match. Below is the Ma=
+rkdown config and the initial log snippet:
+
+```markdown
+# Football Betting Pool
+- Entry fee: 10 =E2=82=AC
+- Deadline: 2024-10-30 18:00 CET
+- Winner takes all
+```
+
+```log
+2024-10-22 09:12:01 INFO Pool created =E2=80=93 ID: FB2024
+2024-10-22 09:12:03 INFO Entry fee set to 10=E2=82=AC
+```
+
+Let me know if any tweaks are needed.
+
+Best,
+Sigrun

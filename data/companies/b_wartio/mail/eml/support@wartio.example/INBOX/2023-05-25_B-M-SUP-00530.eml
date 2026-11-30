@@ -1,0 +1,51 @@
+Message-ID: <6689fd0ede505544.b-m-sup-00530@koester-anlagenbau.example>
+Date: Thu, 25 May 2023 08:56:07 +0200
+From:
+ Armin =?utf-8?q?Gei=C3=9Fler?= <armin.geissler@koester-anlagenbau.example>
+To: Wartio Support <support@wartio.example>
+Subject: Falsche Technikeranzeige im Dispatch Board
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Sehr geehrtes Wartio Support-Team,
+
+ich habe ein Problem mit dem Dispatch Board: Es werden Techniker von einem an=
+deren Standort angezeigt.
+
+Version: Wartio 3.2.2
+Anzahl betroffener Nutzer/Assets: 1
+
+Schritte zur Reproduktion:
+1. Im Web-App Dashboard den Reiter "Dispatch Board" =C3=B6ffnen.
+2. Auf den Filter "Standort" klicken und den eigenen Standort "K=C3=B6ster An=
+lagenbau" ausw=C3=A4hlen.
+3. Die angezeigte Technikerliste pr=C3=BCfen.
+
+Erwartetes Ergebnis:
+Es sollten ausschlie=C3=9Flich die Techniker unseres Standorts (K=C3=B6ster A=
+nlagenbau) angezeigt werden.
+
+Tats=C3=A4chliches Ergebnis:
+Die Liste enth=C3=A4lt mehrere Techniker vom Standort "M=C3=BCller Service Gm=
+bH".
+
+Log-Auszug:
+```
+2023-05-25 09:12:03 INFO  DispatchBoard: Load technicians for site 'KOESTER'
+2023-05-25 09:12:04 WARN  DispatchBoard: Unexpected technician ID 452 from si=
+te 'MULLER'
+2023-05-25 09:12:05 INFO  Dispatcher: Filter applied =E2=80=93 site=3DKOESTER
+2023-05-25 09:12:06 DEBUG TechnicianService: Returning 12 technicians (includ=
+ing 3 from other sites)
+2023-05-25 09:12:07 ERROR UI: Display mismatch detected
+```
+
+Bitte pr=C3=BCfen Sie das Problem und geben Sie uns eine R=C3=BCckmeldung, wa=
+nn ein Fix verf=C3=BCgbar sein wird.
+
+Vielen Dank und freundliche Gr=C3=BC=C3=9Fe,
+
+Armin Gei=C3=9Fler
+Disponent, K=C3=B6ster Anlagenbau KG
+phone +49 8155 118389

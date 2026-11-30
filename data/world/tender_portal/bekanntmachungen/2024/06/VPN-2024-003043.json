@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2024-003043",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "E4",
+ "publication_date": "2024-06-18",
+ "language": "DEU",
+ "related_notice": "VPN-2024-000499",
+ "buyer": {
+  "org_id": "ORG-M-093",
+  "name": "Gemeinde Falkstadt",
+  "email": "i.bloch@falkstadt.example"
+ },
+ "procedure": {
+  "id": "1f8a015f-a75f-461f-d6fc-a8a1ba2b16e4",
+  "internal_id": "ZV24030",
+  "type": "verh-tw",
+  "type_label": "Verhandlungsvergabe mit Teilnahmewettbewerb"
+ },
+ "contract": {
+  "title": "Kommunale Wärmeplanung für die Gemeinde Falkstadt",
+  "main_cpv": {
+   "code": "71314000",
+   "label": "Energie und zugehörige Leistungen"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2024-05-26",
+  "tenders_received": 2,
+  "winner": {
+   "org_id": "ORG-C_OPS-IB-T024",
+   "name": "Ingenieurbüro Kröger & Brandt",
+   "city": "Falkstadt",
+   "sme": true
+  },
+  "contract_value": {
+   "amount": 56400,
+   "currency": "EUR"
+  }
+ }
+}

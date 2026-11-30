@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2023-002419",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "29",
+ "publication_date": "2023-07-03",
+ "language": "DEU",
+ "related_notice": "VPN-2023-000523",
+ "buyer": {
+  "org_id": "ORG-M-017",
+  "name": "Gemeinde Elsborn",
+  "email": "h.kobelt@elsborn.example"
+ },
+ "procedure": {
+  "id": "b8b5fd12-46d7-4d79-bba1-731586f9fcff",
+  "internal_id": "VgSt-2023-136",
+  "type": "neg-w-call",
+  "type_label": "Verhandlungsverfahren mit Teilnahmewettbewerb"
+ },
+ "contract": {
+  "title": "Ausschreibung 2023-10 – Erdgas für kommunale Schwimmbäder in Elsborn",
+  "main_cpv": {
+   "code": "09310000",
+   "label": "Elektrizität"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2023-06-16",
+  "tenders_received": 4,
+  "winner": {
+   "org_id": "ORG-C_OPS-F-T048",
+   "name": "Oltmann Handel und Service GmbH",
+   "city": "Elsborn",
+   "sme": true
+  },
+  "contract_value": {
+   "amount": 2500000,
+   "currency": "EUR"
+  }
+ }
+}

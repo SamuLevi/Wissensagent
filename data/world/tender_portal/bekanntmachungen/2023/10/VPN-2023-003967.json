@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2023-003967",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "E4",
+ "publication_date": "2023-10-16",
+ "language": "DEU",
+ "related_notice": "VPN-2023-001826",
+ "buyer": {
+  "org_id": "ORG-U-115",
+  "name": "Stadtwerke Gershof GmbH",
+  "email": "miroslawa.drubin@stadtwerke-gershof.example"
+ },
+ "procedure": {
+  "id": "2a182cf4-44f8-4396-85c9-23e4cef4bb51",
+  "internal_id": "2023/120-V",
+  "type": "oeff",
+  "type_label": "Öffentliche Ausschreibung"
+ },
+ "contract": {
+  "title": "Sanitärinstallation Erweiterungsbau KITA Gershof – Vg-2023-12",
+  "main_cpv": {
+   "code": "45330000",
+   "label": "Klempner- und Installationsarbeiten"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2023-09-23",
+  "tenders_received": 1,
+  "winner": {
+   "org_id": "ORG-K-095",
+   "name": "Mans Elektro- und Anlagentechnik GmbH",
+   "city": "Hollstedt",
+   "sme": true
+  },
+  "contract_value": {
+   "amount": 1290000,
+   "currency": "EUR"
+  }
+ }
+}

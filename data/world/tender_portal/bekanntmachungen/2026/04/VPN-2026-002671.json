@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2026-002671",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "29",
+ "publication_date": "2026-04-20",
+ "language": "DEU",
+ "related_notice": "VPN-2026-000315",
+ "buyer": {
+  "org_id": "ORG-M-116",
+  "name": "Gemeinde Renlage",
+  "email": "reimund.ring@renlage.example"
+ },
+ "procedure": {
+  "id": "14e6aa29-ca0b-4407-93d7-1e600f27e8d1",
+  "internal_id": "V 257/2026",
+  "type": "neg-w-call",
+  "type_label": "Verhandlungsverfahren mit Teilnahmewettbewerb"
+ },
+ "contract": {
+  "title": "Vergabe 2026/023 – Los B Entwässerung – Waldstraße Renlage",
+  "main_cpv": {
+   "code": "71311200",
+   "label": "Beratung im Verkehrswesen"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2026-03-29",
+  "tenders_received": 3,
+  "winner": {
+   "org_id": "ORG-CC-01",
+   "name": "Ingenieurbüro Harms & Wedekind GmbH",
+   "city": "Lütstedt",
+   "sme": true
+  },
+  "contract_value": {
+   "amount": 415000,
+   "currency": "EUR"
+  }
+ }
+}

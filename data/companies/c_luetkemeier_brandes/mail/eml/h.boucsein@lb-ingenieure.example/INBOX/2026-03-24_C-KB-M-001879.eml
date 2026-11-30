@@ -1,0 +1,71 @@
+Message-ID:
+ <75d135ffe47376d5.c-kb-m-001879@abwasserzweckverband-brethagen.example>
+Date: Tue, 24 Mar 2026 18:07:00 +0100
+From: Metin Weihmann <m.weihmann@abwasserzweckverband-brethagen.example>
+To: Hanns Boucsein <h.boucsein@lb-ingenieure.example>
+Subject: AW: =?utf-8?q?Leitungsausk=C3=BCnfte?= zum Projekt LB-25-025
+In-Reply-To: <b9e472a11f2089c3.c-kb-m-001878@lb-ingenieure.example>
+References: <b9e472a11f2089c3.c-kb-m-001878@lb-ingenieure.example>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hallo Hanns,
+
+nach Durchsicht der Daten stelle ich folgende Punkte fest:
+
+- **Durchmesser**: 300 mm entspricht DIN 18381-5, zul=C3=A4ssige Druckbelastu=
+ng 1,6 MPa
+- **Material HDPE**: Pr=C3=BCfanforderung nach EN 12201, Mindesttemperatur-Be=
+st=C3=A4ndigkeit =E2=88=9230 =C2=B0C bis +60 =C2=B0C
+- **Druckverlust**: 2,3 m/100 m liegt innerhalb der zul=C3=A4ssigen Grenze vo=
+n 3,0 m/100 m f=C3=BCr Kanalb=C3=B6den mit 0 % Gef=C3=A4lle
+- **L=C3=A4nge**: 1 200 m erfordert Zwischendruckmessungen alle 250 m gem=C3=
+=A4=C3=9F =C2=A7 5 Abs. 2 der Abwasserverordnung BWV
+
+Bitte pr=C3=BCfe, ob die vorhandenen Drucksensoren (A1, B3) die geforderten M=
+essintervalle von 0,5 mbar Aufl=C3=B6sung unterst=C3=BCtzen. Zus=C3=A4tzlich =
+ben=C3=B6tigen wir einen Nachweis =C3=BCber die Verlegung gem=C3=A4=C3=9F =C2=
+=A7 3 Abs. 1 VOB C.
+
+Beste Gr=C3=BC=C3=9Fe
+
+Metin Weihmann
+Betriebsleiter/in
+Abwasserzweckverband Brethagen
+Dieselstra=C3=9Fe 139, 44285 Brethagen
+Tel. +49 4491 700207
+m.weihmann@abwasserzweckverband-brethagen.example
+
+-----Urspr=C3=BCngliche Nachricht-----
+Von: Hanns Boucsein <h.boucsein@lb-ingenieure.example>
+Gesendet: 19.03.2026 09:01
+
+> Hallo Metin,
+>=20
+> ich habe gerade das Monitoring-Dashboard des Kanalbaus (LB-25-025) aktualis=
+iert. Bitte pr=C3=BCfe die aktuellen Leitungsdaten und gib mir Bescheid, fall=
+s noch offene Fragen bestehen.
+>=20
+> ```json
+> {
+>   "Projekt": "LB-25-025",
+>   "Leitung": {
+>     "Durchmesser": "300 mm",
+>     "Material": "HDPE",
+>     "L=C3=A4nge": "1 200 m",
+>     "Druckverlust": "2,3 m/100 m"
+>   },
+>   "Status": "In-Bau"
+> }
+> ```
+>=20
+> Log-Auszug vom 18.03.2026:
+> ```
+> [18-03-2026 07:45] Sensor-A1: OK
+> [18-03-2026 08:12] Pump-B3: Druck 1.8 bar
+> [18-03-2026 09:03] Valve-C2: geschlossen
+> ```
+>=20
+> K=C3=B6nntest du mir die aktuellen Norm- und Pr=C3=BCfanforderungen (z. B. =
+DIN 18381) f=C3=BCr die Weiterverarbeitung senden? Danke!

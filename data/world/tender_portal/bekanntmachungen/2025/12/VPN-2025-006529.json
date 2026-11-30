@@ -1,0 +1,116 @@
+{
+ "notice_id": "VPN-2025-006529",
+ "notice_uuid": "4c16fcde-3430-4f67-8fa1-bd070cb20001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "VOB/A"
+ },
+ "publication_date": "2025-12-03",
+ "dispatch_date": "2025-11-30",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-049",
+  "name": "Gemeinde Grevburg",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Am Bauhof 55a",
+   "postal_code": "76833",
+   "city": "Grevburg",
+   "nuts": "DE12",
+   "country": "DEU"
+  },
+  "contact_point": "Bauamt, Sachgebiet Tiefbau",
+  "contact_name": "Bernd-Dieter Neuschäfer",
+  "email": "bernd-dieter.neuschaefer@grevburg.example",
+  "phone": "+49 9529 527234",
+  "url": "https://www.grevburg.example"
+ },
+ "procedure": {
+  "id": "4c16fcde-3430-4f67-8fa1-bd070cb29ba3",
+  "internal_id": "66.2-2025-0003",
+  "type": "oeff",
+  "type_label": "Öffentliche Ausschreibung",
+  "regime": "VOB/A",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Bauausführung 2025-14 – Hausanschlüsse Grevburg",
+  "description": "Herstellung von 65 Hausanschlüssen, Fertigstellung bis Ende November 2025, inklusive Prüfung.",
+  "nature": "works",
+  "main_cpv": {
+   "code": "45232410",
+   "label": "Kanalisationsarbeiten"
+  },
+  "additional_cpv": [
+   {
+    "code": "45232440",
+    "label": "Bau von Abwasserrohrleitungen"
+   },
+   {
+    "code": "45232411",
+    "label": "Abwasserleitungsbau"
+   }
+  ],
+  "estimated_value": null,
+  "place_of_performance": {
+   "town": "Grevburg",
+   "postal_code": "76833",
+   "nuts": "DE12",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": null,
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 100
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Grevburg",
+    "postal_code": "76833",
+    "nuts": "DE12",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false
+  }
+ ],
+ "deadlines": {
+  "receipt_tenders": "2025-12-16T12:30",
+  "questions": "2025-12-08",
+  "tender_validity_days": 30
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/4c16fcde-3430-4f67-8fa1-bd070cb29ba3",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2025-006529",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

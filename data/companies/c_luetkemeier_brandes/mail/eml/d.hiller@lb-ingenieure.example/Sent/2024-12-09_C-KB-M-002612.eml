@@ -1,0 +1,57 @@
+Message-ID: <f5ad9929f8156864.c-kb-m-002612@lb-ingenieure.example>
+Date: Mon, 09 Dec 2024 11:32:00 +0100
+From: Dennis Hiller <d.hiller@lb-ingenieure.example>
+To: Matthias Tegeler <m.tegeler@lb-ingenieure.example>
+Subject: AW: Telemetrie im Betriebskonzept (Wartio Connect)
+In-Reply-To: <28ce95a14ee41d04.c-kb-m-002611@lb-ingenieure.example>
+References: <28ce95a14ee41d04.c-kb-m-002611@lb-ingenieure.example>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hallo Matthias,
+
+vielen Dank f=C3=BCr die schnelle R=C3=BCckmeldung und die Log-Beispiele =E2=
+=80=93 das sieht schon mal sehr vielversprechend aus! Ich erinnere mich noch =
+daran, wie wir letztes Jahr im Sommer das Feld-Mapping f=C3=BCr die neuen Sen=
+soren gemacht haben; das war ein echtes Abenteuer, besonders als wir pl=C3=B6=
+tzlich von einer Schafherde =C3=BCberrannt wurden. =F0=9F=98=84
+
+Zu deiner Frage: Die Cloud-Alarmierung passt super in unseren GIS-Dashboard-W=
+orkflow. Wir k=C3=B6nnen die SNS-Nachrichten direkt in das Dashboard-Layer =
+=E2=80=9EAlarm-Events=E2=80=9C einspeisen und visualisieren. Noch eine Sache:=
+ Wie sieht es mit dem Datenvolumen aus? Ich habe im Urlaub in den Alpen (Ende=
+ Dezember) ein bisschen Zeit, um das genauer zu testen, aber brauche daf=C3=
+=BCr eine grobe Sch=C3=A4tzung der erwarteten Bytes pro Tag.
+
+=C3=9Cbrigens, wie geht es deiner Familie? Hoffe, ihr k=C3=B6nnt das Weihnach=
+tsfest bald zusammen verbringen.
+
+Viele Gr=C3=BC=C3=9Fe und bis bald,
+Dennis
+
+-----Urspr=C3=BCngliche Nachricht-----
+Von: Matthias Tegeler <m.tegeler@lb-ingenieure.example>
+Gesendet: 09.12.2024 11:53
+
+> Hey Dennis,
+>=20
+> wie besprochen, habe ich das aktuelle BG-AW-01 Dokument gepr=C3=BCft =E2=80=
+=93 es empfiehlt eindeutig die Einf=C3=BChrung von Telemetrie mit Cloud-Alarm=
+ierung f=C3=BCr unser Wartio-Connect-Projekt. Anbei ein kurzer Auszug aus den=
+ Log-Samples, die wir bereits im Test-Umfeld sammeln konnten:
+>=20
+> ```
+> 2024-11-30 14:02:17 INFO  TelemetryEngine - SensorID=3D12, Temp=3D23.5=C2=
+=B0C, Voltage=3D3.7V
+> 2024-11-30 14:02:18 WARN  TelemetryEngine - SensorID=3D7, BatteryLow=3DTrue
+> 2024-11-30 14:02:20 ERROR TelemetryEngine - ConnectionTimeout, retrying...
+> ```
+>=20
+> Die Cloud-Alarmierung l=C3=A4sst sich =C3=BCber das vorhandene AWS SNS Topi=
+c `wartio-alerts` anbinden. Ich habe bereits einen Terraform-Snippet vorberei=
+tet, den ich dir im Anhang schicke. Bitte pr=C3=BCfe, ob das in deinem GIS-Wo=
+rkflow passt und melde dich mit Feedback.
+>=20
+> LG,
+> Matthias

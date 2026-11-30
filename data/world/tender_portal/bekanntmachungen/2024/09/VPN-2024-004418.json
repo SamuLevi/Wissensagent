@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2024-004418",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "E4",
+ "publication_date": "2024-09-09",
+ "language": "DEU",
+ "related_notice": "VPN-2024-002656",
+ "buyer": {
+  "org_id": "ORG-M-089",
+  "name": "Stadt Grevstadt",
+  "email": "christel.binner@grevstadt.example"
+ },
+ "procedure": {
+  "id": "9fddc0f5-e93a-442f-a2ae-567ab86ca482",
+  "internal_id": "VgSt-2024-083",
+  "type": "oeff",
+  "type_label": "Öffentliche Ausschreibung"
+ },
+ "contract": {
+  "title": "Vg-Nr. 2024/015 – Hausanschluss-Los A, Hauptweg Grevstadt",
+  "main_cpv": {
+   "code": "45231300",
+   "label": "Bauarbeiten für Wasser- und Abwasserrohrleitungen"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2024-08-19",
+  "tenders_received": 9,
+  "winner": {
+   "org_id": "ORG-C_OPS-F-T538",
+   "name": "Brinkmann Rohrleitungsbau e.K.",
+   "city": "Grevstadt",
+   "sme": true
+  },
+  "contract_value": {
+   "amount": 111000,
+   "currency": "EUR"
+  }
+ }
+}

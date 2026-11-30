@@ -1,0 +1,38 @@
+Message-ID: <54075f1282de34b0.c-kb-m-002262@lb-ingenieure.example>
+Date: Mon, 04 Nov 2024 20:22:00 +0100
+From: Sebastian Trub <s.trub@lb-ingenieure.example>
+To: Vladimir Gehringer <v.gehringer@lb-ingenieure.example>
+Subject: AW: Urlaubsvertretung
+In-Reply-To: <fc24c1282c191335.c-kb-m-002261@lb-ingenieure.example>
+References: <fc24c1282c191335.c-kb-m-002261@lb-ingenieure.example>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hey Vladimir,
+
+danke f=C3=BCr deine schnelle R=C3=BCckmeldung! Ich habe gerade das SharePoin=
+t-Dashboard gecheckt und ein paar Zeilen in das Ticket #4521 eingef=C3=BCgt. =
+Hier ein kurzer Ausschnitt aus dem Log, den du dir anschauen kannst:
+
+```
+[2024-10-31 09:12] INFO: Ticket #4521 =E2=80=93 Status aktualisiert auf "In B=
+earbeitung"
+[2024-10-31 09:15] DEBUG: Datenbankverbindung zu "proj_db" hergestellt
+[2024-10-31 09:18] WARN: Unbekannte Feldzuweisung in Zeile 42 des Migration-S=
+cripts
+```
+
+Bitte teste das Migration-Script heute Abend noch einmal. Wenn du den Fehler =
+`WARN` siehst, kannst du die Zeile einfach auskommentieren =E2=80=93 das hat =
+beim letzten Durchlauf funktioniert.
+
+Ach, und noch ein kleiner Hinweis: Der neue Python-Automation-Kurs ist super =
+=E2=80=93 ich habe das Beispiel-Repo `automation-utils` bereits geklont. Scha=
+u dir die Datei `sync_projects.py` an, dort gibt es einen kleinen Helper, der=
+ das Upload-Verzeichnis automatisch synchronisiert.
+
+Melde dich, wenn du etwas brauchst oder wenn du beim Urlaub noch einen Tipp f=
+=C3=BCr die Datenmigration brauchst.
+
+Beste Gr=C3=BC=C3=9Fe

@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2024-004357",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "29",
+ "publication_date": "2024-09-05",
+ "language": "DEU",
+ "related_notice": "VPN-2024-001914",
+ "buyer": {
+  "org_id": "ORG-U-109",
+  "name": "Gemeindewerke Kettkamp AöR",
+  "email": "irmtraud.soeding@gemeindewerke-kettkamp-aoer.example"
+ },
+ "procedure": {
+  "id": "5d4167fe-eac0-47a4-bf71-cbb42f0ff0ed",
+  "internal_id": "WV-2024-13",
+  "type": "neg-w-call",
+  "type_label": "Verhandlungsverfahren mit Teilnahmewettbewerb"
+ },
+ "contract": {
+  "title": "Auftrag 2024-032: Unterhaltsreinigung Kitas Kettkamp",
+  "main_cpv": {
+   "code": "90911200",
+   "label": "Gebäudereinigung"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2024-08-18",
+  "tenders_received": 11,
+  "winner": {
+   "org_id": "ORG-C_OPS-F-T489",
+   "name": "Janssen Gebäudeservice GmbH",
+   "city": "Kettkamp",
+   "sme": true
+  },
+  "contract_value": {
+   "amount": 1460000,
+   "currency": "EUR"
+  }
+ }
+}

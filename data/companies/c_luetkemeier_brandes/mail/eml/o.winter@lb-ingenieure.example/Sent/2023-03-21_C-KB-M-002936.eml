@@ -1,0 +1,44 @@
+Message-ID: <c6a21e27f31a849e.c-kb-m-002936@lb-ingenieure.example>
+Date: Tue, 21 Mar 2023 12:40:00 +0100
+From: Oliver Winter <o.winter@lb-ingenieure.example>
+To: Liane Cichorius <l.cichorius@lb-ingenieure.example>
+Subject: Server Bielefeld langsam / VPN
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hallo Liane,
+
+ich habe die aktuelle Performance des Servers in Bielefeld analysiert (Stand =
+21.03.2023). Die wichtigsten Ergebnisse:
+- CPU-Auslastung: 92 % im Durchschnitt, Spitzen bis 98 % (Messintervall 5 s, =
+IEC 60950).=20
+- RAM-Nutzung: 78 % (16 GB/20,48 GB).=20
+- Netzwerkdurchsatz =C3=BCber VPN: 4,2 Mbit/s (max. 5,0 Mbit/s, gemessen mit =
+iPerf3, TCP, 1500 Byte MTU).
+- Latenzzeit: 135 ms (Ping, ICMP, 10 Pakete, SDN-Standard).
+
+Die Ursache liegt vermutlich in einer suboptimalen VPN-Konfiguration (AES-256=
+-CBC, 2048-Bit DH) und einer unzureichenden Load-Balancing-Strategie. Vorschl=
+ag:
+1. Reduzieren der Verschl=C3=BCsselungsstufe auf AES-128-GCM, um CPU-Last zu =
+senken.
+2. Aktivieren von LACP (IEEE 802.3ad) f=C3=BCr Port-Bundling.
+3. Implementieren eines Round-Robin-Load-Balancers f=C3=BCr eingehende Verbin=
+dungen.
+4. Monitoring-Intervalle auf 1 s anpassen, um Spitzen besser zu erfassen.
+
+Bitte pr=C3=BCfe die vorgeschlagenen Ma=C3=9Fnahmen und gib R=C3=BCckmeldung,=
+ ob wir mit der Umsetzung beginnen sollen.
+
+Gru=C3=9F
+Oliver
+
+--=20
+Oliver Winter
+IT-Administrator
+L=C3=BCtkemeier + Brandes Ingenieurgesellschaft mbH
+Am Leineufer 17, 30159 Hannover
+Tel. +49 511 338620-20
+o.winter@lb-ingenieure.example
+www.lb-ingenieure.example

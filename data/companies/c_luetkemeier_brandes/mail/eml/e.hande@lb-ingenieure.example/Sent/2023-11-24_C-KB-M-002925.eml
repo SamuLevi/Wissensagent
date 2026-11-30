@@ -1,0 +1,48 @@
+Message-ID: <38801be715ffed51.c-kb-m-002925@lb-ingenieure.example>
+Date: Fri, 24 Nov 2023 19:12:00 +0100
+From: Erdal Hande <e.hande@lb-ingenieure.example>
+To: Oliver Winter <o.winter@lb-ingenieure.example>
+Subject: AW: Server Bielefeld langsam / VPN
+In-Reply-To: <897c16f654837fcd.c-kb-m-002924@lb-ingenieure.example>
+References: <897c16f654837fcd.c-kb-m-002924@lb-ingenieure.example>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hi Oliver,
+
+danke f=C3=BCr die Aufstellung. Ich habe die VPN-Parameter auf dem Bielefelde=
+r Router =C3=BCberpr=C3=BCft:
+- Verschl=C3=BCsselungsalgorithmus: AES-256-CBC, korrekt
+- Schl=C3=BCsselgr=C3=B6=C3=9Fe: 2048 Bit DH, aktiv
+- MTU: 1400 Byte (empfohlen f=C3=BCr IPSec)
+
+Zus=C3=A4tzlich habe ich den Datenbank-Cache auf 8 GB erh=C3=B6ht, was die RA=
+M-Auslastung von 68 % auf 55 % gesenkt hat. Die Latenz bleibt jedoch bei ca. =
+300 ms, was auf Paketfragmentierung hindeutet. Ich schlage vor, den MTU-Wert =
+auf 1500 Byte zu testen und den VPN-Server-Load-Balancer zu aktivieren (Round=
+-Robin, RFC 2782).
+
+Lass mich wissen, ob du weitere Messungen ben=C3=B6tigst.
+
+Gru=C3=9F
+
+-----Urspr=C3=BCngliche Nachricht-----
+Von: Oliver Winter <o.winter@lb-ingenieure.example>
+Gesendet: 17.11.2023 10:07
+
+> Hallo Erdal,
+>=20
+> ich habe die Performance-Messungen des Bielefelder Anwendungsservers ausgew=
+ertet. Die wichtigsten Befunde:
+> - Durchschnittliche CPU-Auslastung: 78 % (Messintervall 5 min, IEC-60027)
+> - Netzwerkdurchsatz =C3=BCber VPN: 12 Mbit/s (max. 100 Mbit/s laut Vertrag)
+> - Latenzzeiten: 250 ms bis 430 ms (Ping, ICMP, RFC 792)
+> - Speicherauslastung: 68 % (RAM, 32 GB DDR4)
+>=20
+> Die Werte liegen deutlich =C3=BCber den definierten Grenzwerten (CPU < 70 %=
+, Latenz < 150 ms). Bitte pr=C3=BCfe, ob aktuelle VPN-Konfigurationen (AES-25=
+6, 2048-Bit-DH) korrekt angewendet werden und ob zus=C3=A4tzliche Tunnel-Over=
+head vorliegt.
+>=20
+> Viele Gr=C3=BC=C3=9Fe

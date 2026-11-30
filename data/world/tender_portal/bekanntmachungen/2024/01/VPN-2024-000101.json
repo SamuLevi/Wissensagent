@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2024-000101",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "29",
+ "publication_date": "2024-01-05",
+ "language": "DEU",
+ "related_notice": "VPN-2023-003113",
+ "buyer": {
+  "org_id": "ORG-M-130",
+  "name": "Stadt Langborn",
+  "email": "l.hettner@langborn.example"
+ },
+ "procedure": {
+  "id": "d4c7c5c8-d042-47d8-b37d-83e1511e3313",
+  "internal_id": "VgSt-2023-196",
+  "type": "neg-w-call",
+  "type_label": "Verhandlungsverfahren mit Teilnahmewettbewerb"
+ },
+ "contract": {
+  "title": "Los 3 – Schulverpflegung an Gymnasium Langborn (2024/021)",
+  "main_cpv": {
+   "code": "55524000",
+   "label": "Verpflegung von Schulen"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2023-12-19",
+  "tenders_received": 7,
+  "winner": {
+   "org_id": "ORG-C_OPS-F-T244",
+   "name": "Wolters Catering GmbH",
+   "city": "Langborn",
+   "sme": true
+  },
+  "contract_value": {
+   "amount": 1070000,
+   "currency": "EUR"
+  }
+ }
+}

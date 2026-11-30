@@ -1,0 +1,119 @@
+{
+ "notice_id": "VPN-2026-006804",
+ "notice_uuid": "f822d56e-753e-4827-916f-563e34720001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "VOB/A"
+ },
+ "publication_date": "2026-09-22",
+ "dispatch_date": "2026-09-20",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-U-067",
+  "name": "Gemeindewerke Ahnstadt AöR",
+  "legal_type": "pub-undert",
+  "activity": "water",
+  "address": {
+   "street": "Carl-Benz-Straße 59b",
+   "postal_code": "77813",
+   "city": "Ahnstadt",
+   "nuts": "DE13",
+   "country": "DEU"
+  },
+  "contact_point": "Einkauf",
+  "contact_name": "Stefan Gumprich",
+  "email": "stefan.gumprich@gemeindewerke-ahnstadt-aoer.example",
+  "phone": "+49 6122 730260",
+  "url": "https://www.gemeindewerke-ahnstadt-aoer.example"
+ },
+ "procedure": {
+  "id": "f822d56e-753e-4827-916f-563e34726199",
+  "internal_id": "ZV26062",
+  "type": "oeff",
+  "type_label": "Öffentliche Ausschreibung",
+  "regime": "VOB/A",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Vg-Nr. 2026/071 – Hausanschlüsse Gas, Rosenweg Ahnstadt – Los 6",
+  "description": "Installation von sieben Gas-Hausanschlüssen, Durchführung von Dichtigkeits- und Druckprüfungen, Ausführungszeitraum September–November 2026.",
+  "nature": "works",
+  "main_cpv": {
+   "code": "45231300",
+   "label": "Bauarbeiten für Wasser- und Abwasserrohrleitungen"
+  },
+  "additional_cpv": [
+   {
+    "code": "45232150",
+    "label": "Arbeiten an Wasserleitungen"
+   }
+  ],
+  "estimated_value": {
+   "amount": 1010000,
+   "currency": "EUR"
+  },
+  "place_of_performance": {
+   "town": "Ahnstadt",
+   "postal_code": "77813",
+   "nuts": "DE13",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": {
+    "amount": 1010000,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 100
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Ahnstadt",
+    "postal_code": "77813",
+    "nuts": "DE13",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false
+  }
+ ],
+ "deadlines": {
+  "receipt_tenders": "2026-10-16T11:00",
+  "questions": "2026-10-09",
+  "tender_validity_days": 30
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/f822d56e-753e-4827-916f-563e34726199",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2026-006804",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ },
+ "additional_information": "Es gelten die vergaberechtlichen Vorschriften in der Fassung des Vergabebeschleunigungsgesetzes (in Kraft seit 01.07.2026). Zur Eignung sind zunächst Eigenerklärungen vorzulegen; Nachweise werden nur von dem Bieter angefordert, der für den Zuschlag vorgesehen ist."
+}

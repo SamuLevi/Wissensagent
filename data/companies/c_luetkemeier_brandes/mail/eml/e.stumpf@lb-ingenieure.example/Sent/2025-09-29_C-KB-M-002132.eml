@@ -1,0 +1,27 @@
+Message-ID: <c8b44750ffc0d0da.c-kb-m-002132@lb-ingenieure.example>
+Date: Mon, 29 Sep 2025 16:22:00 +0200
+From: Emmy Stumpf <e.stumpf@lb-ingenieure.example>
+To: Oliver Winter <o.winter@lb-ingenieure.example>
+Subject: AW: DMS-Migration: Ordner fehlen nach Umzug
+In-Reply-To: <8feba10608b9ecf9.c-kb-m-002131@lb-ingenieure.example>
+References: <8feba10608b9ecf9.c-kb-m-002131@lb-ingenieure.example>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hi Oliver,
+
+ich habe das Ticket aufgenommen und die Logs aus dem Docuvault-Service angeh=
+=C3=A4ngt:
+```
+2025-09-16 08:12:33 INFO  MigrationJob - Start moving folder ID 1023
+2025-09-16 08:12:34 WARN  MigrationJob - Target path missing, fallback to _Mi=
+gration_Rest
+2025-09-16 08:12:35 INFO  MigrationJob - Completed with status=3Dpartial
+```
+Die Ordner sind noch nicht schreibgesch=C3=BCtzt (G). Ich setze die Rechte ma=
+nuell und teste den Verschiebe-Mechanismus erneut. Melde mich, sobald das erl=
+edigt ist.
+
+Viele Gr=C3=BC=C3=9Fe,
+Emmy

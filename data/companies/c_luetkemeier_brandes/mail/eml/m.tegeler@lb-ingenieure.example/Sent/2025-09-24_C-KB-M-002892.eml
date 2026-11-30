@@ -1,0 +1,45 @@
+Message-ID: <61d2e5726a1f0037.c-kb-m-002892@lb-ingenieure.example>
+Date: Wed, 24 Sep 2025 16:01:00 +0200
+From: Matthias Tegeler <m.tegeler@lb-ingenieure.example>
+To: Oliver Winter <o.winter@lb-ingenieure.example>
+Subject: Bielefeld: =?utf-8?q?Vo=C3=9Fkamp-Besuch?= in Verl
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hey Oliver,
+
+ich habe gerade die Planung f=C3=BCr den Vo=C3=9Fkamp-Besuch in Verl finalisi=
+ert. Anbei ein kurzer =C3=9Cberblick im Markdown-Format, damit du das direkt =
+in unser Ticket-System =C3=BCbernehmen kannst:
+
+```markdown
+# Vo=C3=9Fkamp-Besuch =E2=80=93 Verl
+- **Datum:** 05.10.2025
+- **Ort:** Vo=C3=9Fkamp-Werk, Verl
+- **Teilnehmer:**
+  - Matthias Tegeler (NL Bielefeld)
+  - Oliver Winter (IT-Admin)
+- **Agenda:**
+  1. Begr=C3=BC=C3=9Fung & Einf=C3=BChrung
+  2. Rundgang durch die Produktionslinien
+  3. Technische Diskussion zu Netzwerk- und Sicherheitsarchitektur
+  4. Abschluss-Q&A
+```
+
+Zus=C3=A4tzlich ein kurzer Log-Auszug aus unserem Netzwerk-Monitoring, der ze=
+igt, dass die Verbindung zum Verl-Standort seit letzter Woche stabil ist:
+
+```
+2025-09-20 12:34:56 INFO  VPN_Tunnel[Verl] =E2=80=93 Status: UP, Latency: 32m=
+s, PacketLoss: 0.02%
+2025-09-21 08:15:12 INFO  VPN_Tunnel[Verl] =E2=80=93 Status: UP, Latency: 30m=
+s, PacketLoss: 0.01%
+2025-09-22 14:47:03 INFO  VPN_Tunnel[Verl] =E2=80=93 Status: UP, Latency: 31m=
+s, PacketLoss: 0.00%
+```
+
+Lass mich wissen, ob du noch weitere Details brauchst oder ob wir noch etwas =
+anpassen sollen.
+
+Viele Gr=C3=BC=C3=9Fe

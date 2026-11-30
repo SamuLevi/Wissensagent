@@ -1,0 +1,54 @@
+Message-ID: <a79acaba1360a72d.c-kb-m-000231@lb-ingenieure.example>
+Date: Wed, 18 Oct 2023 10:11:00 +0200
+From: Carolina =?utf-8?q?H=C3=A4nel?= <c.haenel@lb-ingenieure.example>
+To: Istvan Henschel <i.henschel@trink--und-abwasserverband-fellwede.example>
+Subject: AW: Bauablauf und Termine
+In-Reply-To:
+ <3fcc8e307bb80b42.c-kb-m-000230@trink--und-abwasserverband-fellwede.example>
+References:
+ <3fcc8e307bb80b42.c-kb-m-000230@trink--und-abwasserverband-fellwede.example>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hi Istvan,
+
+danke f=C3=BCr die Auflistung. Ich habe die Daten in unser Tracking-System ei=
+ngepflegt. Hier ein kurzer =C3=9Cberblick im Markdown-Format, damit wir das i=
+m Ticket-Tool weiterverarbeiten k=C3=B6nnen:
+
+```markdown
+## Projekt LB-22-010 =E2=80=93 Zeitplan
+- **Erdarbeiten**: 02.11.2023 =E2=80=93 15.11.2023
+  - Norm: DIN 18300
+- **Fundamentierung**: 18.11.2023 =E2=80=93 30.11.2023
+  - Beton C30/37, Druckfestigkeit =E2=89=A530 MPa (EN 206)
+- **Aufbau Reinigungsstufe**: 05.12.2023 =E2=80=93 20.01.2024
+  - Rohr DN300 PN16, DVGW-W 551-1
+- **Meilensteine**
+  - Rohbau-Fertigstellung: 31.01.2024
+  - Prozessanlagen-Installation: 01.02.2024 =E2=80=93 28.02.2024
+  - Inbetriebnahme/Test: 05.03.2024 =E2=80=93 15.03.2024 (DIN 1999)
+```
+
+Log-Auszug aus dem System (nur zur Info):
+```
+[2023-10-16 09:12] INFO: Termine importiert
+[2023-10-16 09:13] WARN: =C3=9Cberschneidung bei Fundamentierung und Rohbau-P=
+uffer
+[2023-10-16 09:14] INFO: Pufferzeit von 2 Tagen eingeplant
+```
+
+Bitte pr=C3=BCfe die Pufferzeit und gib Bescheid, falls Anpassungen n=C3=B6ti=
+g sind.
+
+Beste Gr=C3=BC=C3=9Fe
+
+--=20
+Carolina H=C3=A4nel
+Verfahrenstechnikerin
+L=C3=BCtkemeier + Brandes Ingenieurgesellschaft mbH
+Am Leineufer 17, 30159 Hannover
+Tel. +49 511 338620-43
+c.haenel@lb-ingenieure.example
+www.lb-ingenieure.example

@@ -1,0 +1,29 @@
+{
+ "notice_id": "VPN-2026-000581",
+ "notice_type": "corr",
+ "form_type": "change",
+ "notice_subtype": "E3",
+ "publication_date": "2026-01-29",
+ "language": "DEU",
+ "changed_notice": "VPN-2026-000466",
+ "buyer": {
+  "org_id": "ORG-M-013",
+  "name": "Gemeinde Schwarzkamp",
+  "email": "henny.wulf@schwarzkamp.example"
+ },
+ "procedure": {
+  "id": "05172c4a-1ce1-4a14-bd65-7e2afc707142",
+  "internal_id": "2026/005-V"
+ },
+ "contract": {
+  "title": "Regenrückhaltung Heidesiedlung – Objektplanung LPH 2-8"
+ },
+ "change_reason": "Änderung der Eignungskriterien (Referenzen)",
+ "changes": [
+  {
+   "section": "lots.selection_criteria",
+   "old": "mindestens 2 Referenz(en), letzte 3 Jahre",
+   "new": "mindestens 1 Referenz(en), letzte 3 Jahre"
+  }
+ ]
+}

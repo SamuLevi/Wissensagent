@@ -1,0 +1,23 @@
+Message-ID: <3b27ed83e939f40a.c-kb-m-002330@lb-ingenieure.example>
+Date: Tue, 17 Dec 2024 10:42:00 +0100
+From: Leonie Schwertfeger <l.schwertfeger@lb-ingenieure.example>
+To: Jan-Philipp =?utf-8?q?Kr=C3=B6ger?= <j.kroeger@lb-ingenieure.example>
+Subject: =?utf-8?q?W=C3=A4rmeplanung=3A?= Statusupdate & Datenanalyse
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hi Jan-Philipp,
+
+kurz zu den aktuellen Zahlen: Die Zuschlagsquote ist nach wie vor **gering**.
+
+```log
+[2024-12-17 09:00] Query: SELECT count(*) FROM offers WHERE status=3D'won';
+Result: 3
+Total Offers: 25
+Ratio: 12%
+```
+
+Ich hab die Daten im Ticket #402 gespeichert. Wie stehst du zu einem neuen An=
+gebot f=C3=BCr den n=C3=A4chsten Kandidaten? Denk an die internen Richtlinien=
+. Mfg, Leonie

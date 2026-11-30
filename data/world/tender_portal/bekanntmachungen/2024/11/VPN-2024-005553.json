@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2024-005553",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "E4",
+ "publication_date": "2024-11-11",
+ "language": "DEU",
+ "related_notice": "VPN-2024-004099",
+ "buyer": {
+  "org_id": "ORG-U-121",
+  "name": "Stadtwerke Dernborn GmbH",
+  "email": "marco.putz@stadtwerke-dernborn.example"
+ },
+ "procedure": {
+  "id": "da49fa71-5ca7-4ac6-e1ac-789b4970f1e3",
+  "internal_id": "ZV24237",
+  "type": "verh-tw",
+  "type_label": "Verhandlungsvergabe mit Teilnahmewettbewerb"
+ },
+ "contract": {
+  "title": "HOAI-Leistungsphase 3 – Sanitärplanung Gesamtschule Dernborn – VK-2024-03",
+  "main_cpv": {
+   "code": "71321000",
+   "label": "Technische Planungsleistungen für maschinen- und elektrotechnische Gebäudeanlagen"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2024-10-21",
+  "tenders_received": 9,
+  "winner": {
+   "org_id": "ORG-C_OPS-F-T619",
+   "name": "Lüdeke Haustechnikplanung GmbH",
+   "city": "Dernborn",
+   "sme": true
+  },
+  "contract_value": {
+   "amount": 112000,
+   "currency": "EUR"
+  }
+ }
+}

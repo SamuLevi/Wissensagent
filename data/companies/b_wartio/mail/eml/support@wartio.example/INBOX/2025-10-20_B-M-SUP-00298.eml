@@ -1,0 +1,58 @@
+Message-ID: <3f13db229364c27c.b-m-sup-00298@stadtwerke-querborn.example>
+Date: Mon, 20 Oct 2025 14:22:27 +0200
+From: "Dr. Vera Gute" <vera.gute@stadtwerke-querborn.example>
+To: Wartio Support <support@wartio.example>
+Subject: App 3.6.0: Darstellungsfehler Dark Mode und Tablet-Layout
+ (sw-querborn.app.wartio.example)
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hallo Wartio Support,
+
+wir melden zwei Darstellungsfehler in der Wartio App (Version 3.6.0) auf folg=
+ender Instanz:
+https://sw-querborn.app.wartio.example
+
+Ger=C3=A4t: iPhone, Betriebssystem iOS 18.6.
+
+1. Dark Mode:
+   Erwartet: Alle Beschriftungen (Labels) in Arbeitsauftr=C3=A4gen und Maschi=
+nendetails sind lesbar (Kontrast gem=C3=A4=C3=9F WCAG 2.1, Level AA).
+   Tats=C3=A4chlich: Mehrere Labels (z. B. =E2=80=9EStatus=E2=80=9C, =E2=80=
+=9EF=C3=A4llig am=E2=80=9C, =E2=80=9EFachgebiet=E2=80=9C) sind im Dark Mode u=
+nsichtbar oder kaum erkennbar (Textfarbe =C3=A4hnelt Hintergrundfarbe #121212=
+).
+
+2. Tablet-Layout:
+   Erwartet: Die Liste der offenen Arbeitsauftr=C3=A4ge wird vollst=C3=A4ndig=
+ im sichtbaren Bereich dargestellt, ohne horizontale Abschnitte.
+   Tats=C3=A4chlich: Auf iPad-Ger=C3=A4ten wird die rechte Spalte der Auftrag=
+sliste abgeschnitten; die Button-Elemente f=C3=BCr Status=C3=A4nderung sind n=
+icht erreichbar.
+
+Log-Extrakt aus dem Ger=C3=A4teclient:
+
+```log
+2025-10-20T14:32:10.241Z [INFO] WorkOrderView: DarkMode=3Dtrue applied theme=
+=3Ddark
+2025-10-20T14:32:10.455Z [WARN] LabelRenderer: Color contrast ratio 1.12 belo=
+w threshold 4.50 for key=3Dstatus_label
+2025-10-20T14:32:10.456Z [WARN] LabelRenderer: Color contrast ratio 1.10 belo=
+w threshold 4.50 for key=3Ddue_date_label
+2025-10-20T14:35:22.108Z [INFO] LayoutEngine: Device=3DTablet, Orientation=3D=
+Portrait
+2025-10-20T14:35:22.310Z [ERROR] ListView: Overflow detected at column_index=
+=3D3, width_px=3D12.4
+2025-10-20T14:35:22.311Z [ERROR] ListView: Content clipped, visible_bounds_wi=
+dth=3D768px
+```
+
+Bitte um kurze Best=C3=A4tigung des Eingangs.
+
+Mit freundlichen Gr=C3=BC=C3=9Fen
+
+Dr. Vera Gute
+Leitung Wasserversorgung
+Stadtwerke Querborn GmbH
+Phone +49 5740 31089

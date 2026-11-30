@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2023-001191",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "E4",
+ "publication_date": "2023-04-14",
+ "language": "DEU",
+ "related_notice": "VPN-2023-000399",
+ "buyer": {
+  "org_id": "ORG-U-007",
+  "name": "Stadtwerke Brunstadt GmbH",
+  "email": "a.mielcarek@stadtwerke-brunstadt.example"
+ },
+ "procedure": {
+  "id": "54ba40f9-abcc-449b-bd3c-d9beb5bc4a5b",
+  "internal_id": "Az. 60-112/2023",
+  "type": "oeff",
+  "type_label": "Öffentliche Ausschreibung"
+ },
+ "contract": {
+  "title": "Sanitär- und Lüftungsmodernisierung Sporthalle Brunstadt – Vg-2023-24",
+  "main_cpv": {
+   "code": "45330000",
+   "label": "Klempner- und Installationsarbeiten"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2023-03-24",
+  "tenders_received": 4,
+  "winner": {
+   "org_id": "ORG-K-131",
+   "name": "Heß Haustechnik GmbH",
+   "city": "Merslage",
+   "sme": false
+  },
+  "contract_value": {
+   "amount": 111000,
+   "currency": "EUR"
+  }
+ }
+}

@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2026-006501",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "E4",
+ "publication_date": "2026-09-11",
+ "language": "DEU",
+ "related_notice": "VPN-2026-003326",
+ "buyer": {
+  "org_id": "ORG-U-105",
+  "name": "Stadtwerke Tiesen GmbH",
+  "email": "nico.wieloch@stadtwerke-tiesen.example"
+ },
+ "procedure": {
+  "id": "18d87855-be57-49a3-a04b-c5aa8c53806b",
+  "internal_id": "V 202/2026",
+  "type": "oeff",
+  "type_label": "Öffentliche Ausschreibung"
+ },
+ "contract": {
+  "title": "Auftrag 2026-11 – Netzwerkbetreuung – Sportamt Tiesen",
+  "main_cpv": {
+   "code": "72000000",
+   "label": "IT-Dienste"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2026-08-23",
+  "tenders_received": 6,
+  "winner": {
+   "org_id": "ORG-C_OPS-F-T1342",
+   "name": "Hagedorn IT-Service GmbH",
+   "city": "Tiesen",
+   "sme": true
+  },
+  "contract_value": {
+   "amount": 153000,
+   "currency": "EUR"
+  }
+ }
+}

@@ -1,0 +1,121 @@
+{
+ "notice_id": "VPN-2024-002909",
+ "notice_uuid": "4ae04a3e-8a91-455c-c078-a0e8bd5b0001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "UVgO"
+ },
+ "publication_date": "2024-06-10",
+ "dispatch_date": "2024-06-07",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-016",
+  "name": "Stadt Hagkamp",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Werkstraße 130a",
+   "postal_code": "39326",
+   "city": "Hagkamp",
+   "nuts": "DEE0",
+   "country": "DEU"
+  },
+  "contact_point": "Zentrale Vergabestelle",
+  "contact_name": "Edwin Pruschke",
+  "email": "edwin.pruschke@hagkamp.example",
+  "phone": "+49 2800 489188",
+  "url": "https://www.hagkamp.example"
+ },
+ "procedure": {
+  "id": "4ae04a3e-8a91-455c-c078-a0e8bd5bc540",
+  "internal_id": "WV-2024-34",
+  "type": "beschr-tw",
+  "type_label": "Beschränkte Ausschreibung mit Teilnahmewettbewerb",
+  "regime": "UVgO",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "VgV-Nr. 2024/20 – Beratung Organisationsuntersuchung – Qualitätsmanagement, Los N, Buchenweg – Hagkamp",
+  "description": "Untersuchung des bestehenden Qualitätsmanagementsystems, Erarbeitung eines Implementierungsplans, Abschlussbericht nach 8 Wochen.",
+  "nature": "services",
+  "main_cpv": {
+   "code": "79100000",
+   "label": "Rechtsberatung"
+  },
+  "additional_cpv": [
+   {
+    "code": "79411000",
+    "label": "Allgemeine Managementberatung"
+   }
+  ],
+  "estimated_value": null,
+  "place_of_performance": {
+   "town": "Hagkamp",
+   "postal_code": "39326",
+   "nuts": "DEE0",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": null,
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 50
+    },
+    {
+     "type": "quality",
+     "name": "Lieferzeit und Service",
+     "weight": 50
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Hagkamp",
+    "postal_code": "39326",
+    "nuts": "DEE0",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false,
+   "candidates": {
+    "min": 3,
+    "max": 6
+   }
+  }
+ ],
+ "deadlines": {
+  "receipt_requests": "2024-07-05T10:30",
+  "questions": "2024-06-28",
+  "tender_validity_days": 45
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/4ae04a3e-8a91-455c-c078-a0e8bd5bc540",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2024-002909",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

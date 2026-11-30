@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2023-003282",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "29",
+ "publication_date": "2023-09-04",
+ "language": "DEU",
+ "related_notice": "VPN-2023-001515",
+ "buyer": {
+  "org_id": "ORG-M-047",
+  "name": "Stadt Grevstedt",
+  "email": "bekir.troest@grevstedt.example"
+ },
+ "procedure": {
+  "id": "44fe2c06-5981-49b6-aa2a-6c22b8f5ab0d",
+  "internal_id": "V 82/2023",
+  "type": "neg-w-call",
+  "type_label": "Verhandlungsverfahren mit Teilnahmewettbewerb"
+ },
+ "contract": {
+  "title": "Neubau Schlammbehandlung / Faulung Kläranlage Grevstedt – Ingenieurleistungen",
+  "main_cpv": {
+   "code": "71322000",
+   "label": "Planung von Ingenieurbauwerken (Tiefbau)"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2023-08-20",
+  "tenders_received": 9,
+  "winner": {
+   "org_id": "ORG-CC-02",
+   "name": "Aquaplan Nord Ingenieure GmbH",
+   "city": "Dernlage",
+   "sme": true
+  },
+  "contract_value": {
+   "amount": 600000,
+   "currency": "EUR"
+  }
+ }
+}

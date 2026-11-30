@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2026-003040",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "E4",
+ "publication_date": "2026-05-04",
+ "language": "DEU",
+ "related_notice": "VPN-2026-000646",
+ "buyer": {
+  "org_id": "ORG-M-026",
+  "name": "Gemeinde Sonnsiek",
+  "email": "m.mans@sonnsiek.example"
+ },
+ "procedure": {
+  "id": "4786abfe-e90f-43ad-c481-60525af8a506",
+  "internal_id": "WV-2026-196",
+  "type": "oeff",
+  "type_label": "Öffentliche Ausschreibung"
+ },
+ "contract": {
+  "title": "Bauauftrag 2026-02 – Schlauchlinerverfahren Hauptstraße Sonnsiek",
+  "main_cpv": {
+   "code": "45232410",
+   "label": "Kanalisationsarbeiten"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2026-04-17",
+  "tenders_received": 11,
+  "winner": {
+   "org_id": "ORG-C_OPS-F-T1190",
+   "name": "Wessels Tiefbau GmbH",
+   "city": "Sonnsiek",
+   "sme": true
+  },
+  "contract_value": {
+   "amount": 4060000,
+   "currency": "EUR"
+  }
+ }
+}

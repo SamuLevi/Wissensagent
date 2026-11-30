@@ -1,0 +1,43 @@
+Message-ID: <dc7c8aff31a60aa9.c-kb-m-000153@lb-ingenieure.example>
+Date: Tue, 19 Sep 2023 14:20:00 +0200
+From: Emmy Stumpf <e.stumpf@lb-ingenieure.example>
+To: Armin =?utf-8?q?S=C3=A4uberlich?=
+ <armin.saeuberlich@mans-pumpenservice.example>
+Subject: =?utf-8?q?M=C3=A4ngelanzeige_LB-22-004_Aufbereitung_Enth=C3=A4rtung?=
+ Querborn
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hallo Armin,
+
+im Zuge der Abnahme des Projekts **LB-22-004** habe ich folgende M=C3=A4ngel =
+festgestellt:
+
+- **Durchflussrate**: 4,2 l/s statt 5,0 l/s (siehe Log-Auszug unten)
+- **Entkalkungs-Sensor** zeigt sporadisch `ERROR 0x1F` trotz Kalibrierung
+- **Druckschalter** l=C3=B6st bei 1,2 bar, Vorgabe 2,0 bar
+
+```log
+2023-09-18 08:14:32 INFO  PumpController - FlowRate=3D4.2 l/s
+2023-09-18 08:15:07 WARN  SensorModule - Code=3D0x1F, Message=3D'Calibration =
+mismatch'
+2023-09-18 08:16:45 ERROR PressureSwitch - Threshold=3D1.2 bar (expected 2.0)
+```
+
+Bitte pr=C3=BCfe die Einstellungen vor Ort und gib mir ein Update, ob ein Nac=
+hbesserungs-Termin m=C3=B6glich ist. Der Baubeginn war am 12.10.2022, daher s=
+ollte die Korrektur zeitnah erfolgen, um den Zeitplan der Stadt Querborn nich=
+t zu gef=C3=A4hrden.
+
+Danke und beste Gr=C3=BC=C3=9Fe,
+Emmy
+
+--=20
+Emmy Stumpf
+Bauleiterin
+L=C3=BCtkemeier + Brandes Ingenieurgesellschaft mbH
+Am Sparrenhang 4, 33602 Bielefeld
+Tel. +49 511 338620-55
+e.stumpf@lb-ingenieure.example
+www.lb-ingenieure.example

@@ -1,0 +1,127 @@
+{
+ "notice_id": "VPN-2025-000622",
+ "notice_uuid": "fc92d488-446b-4252-cff8-7987c2200001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "UVgO"
+ },
+ "publication_date": "2025-02-06",
+ "dispatch_date": "2025-02-05",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-027",
+  "name": "Stadt Immborn",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Am Wasserwerk 130",
+   "postal_code": "66802",
+   "city": "Immborn",
+   "nuts": "DEB3",
+   "country": "DEU"
+  },
+  "contact_point": "Bauamt, Sachgebiet Tiefbau",
+  "contact_name": "Juan Ruppert",
+  "email": "j.ruppert@immborn.example",
+  "phone": "+49 2166 162413",
+  "url": "https://www.immborn.example"
+ },
+ "procedure": {
+  "id": "fc92d488-446b-4252-cff8-7987c220d7c6",
+  "internal_id": "WV-2025-234",
+  "type": "oeff",
+  "type_label": "Öffentliche Ausschreibung",
+  "regime": "UVgO",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Vergabe 2025-06 – Monitore für Klassenräume, Los 4, Schulhof Immborn",
+  "description": "Lieferung von 300 24-Zoll-LCD-Monitoren, inkl. Montage und Kalibrierung, Bereitstellung bis Q3 2025.",
+  "nature": "supplies",
+  "main_cpv": {
+   "code": "30213000",
+   "label": "Personalcomputer"
+  },
+  "additional_cpv": [
+   {
+    "code": "30213200",
+    "label": "Tablet-Computer"
+   },
+   {
+    "code": "32420000",
+    "label": "Netzwerkausrüstung"
+   }
+  ],
+  "estimated_value": {
+   "amount": 47200,
+   "currency": "EUR"
+  },
+  "place_of_performance": {
+   "town": "Immborn",
+   "postal_code": "66802",
+   "nuts": "DEB3",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": {
+    "amount": 47200,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 60
+    },
+    {
+     "type": "quality",
+     "name": "Qualität des Konzepts",
+     "weight": 40
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Immborn",
+    "postal_code": "66802",
+    "nuts": "DEB3",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false
+  }
+ ],
+ "deadlines": {
+  "receipt_tenders": "2025-02-26T14:30",
+  "questions": "2025-02-19",
+  "tender_validity_days": 45
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/fc92d488-446b-4252-cff8-7987c220d7c6",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2025-000622",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

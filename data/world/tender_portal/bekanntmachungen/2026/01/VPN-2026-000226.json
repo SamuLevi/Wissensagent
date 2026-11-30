@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2026-000226",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "E4",
+ "publication_date": "2026-01-12",
+ "language": "DEU",
+ "related_notice": "VPN-2025-004982",
+ "buyer": {
+  "org_id": "ORG-U-048",
+  "name": "Stadtwerke Elsstedt GmbH",
+  "email": "jaroslaw.rohleder@stadtwerke-elsstedt.example"
+ },
+ "procedure": {
+  "id": "06f6d0d6-cc9d-4a83-916f-aaf79427e70c",
+  "internal_id": "ZV25017",
+  "type": "oeff",
+  "type_label": "Öffentliche Ausschreibung"
+ },
+ "contract": {
+  "title": "Los 6 – Rechenzentrumsbetrieb – Cloud-Integration Elsstedt",
+  "main_cpv": {
+   "code": "72000000",
+   "label": "IT-Dienste"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2025-12-30",
+  "tenders_received": 1,
+  "winner": {
+   "org_id": "ORG-C_OPS-F-T226",
+   "name": "Ziemer IT-Service GmbH",
+   "city": "Hammstedt",
+   "sme": true
+  },
+  "contract_value": {
+   "amount": 27300,
+   "currency": "EUR"
+  }
+ }
+}

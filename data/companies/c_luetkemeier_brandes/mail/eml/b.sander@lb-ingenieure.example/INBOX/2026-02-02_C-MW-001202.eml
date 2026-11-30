@@ -1,0 +1,55 @@
+Message-ID: <0eb6e1620785ffd6.c-mw-001202@lb-ingenieure.example>
+Date: Mon, 02 Feb 2026 14:23:00 +0100
+From: Claudia Meyerhoff <c.meyerhoff@lb-ingenieure.example>
+To: Birgit Sander <b.sander@lb-ingenieure.example>
+Subject: AW: DMS Nachgehen-GO-LIVE: Statusbericht & Offene Punkte
+In-Reply-To: <6bea18a29679c062.c-mw-001200@lb-ingenieure.example>
+References: <6bea18a29679c062.c-mw-001200@lb-ingenieure.example>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Sehr geehrte Frau Sander,
+
+danke f=C3=BCr die Information. Ich werde das Thema in der kommenden Akquise-=
+Sitzung ansprechen und die Kollegen darauf hinweisen, die alten Speicherpfade=
+ nicht l=C3=A4nger zu nutzen.
+
+Bitte lassen Sie mich wissen, ob weitere technische Einstellungen von Ihrer S=
+eite n=C3=B6tig sind.
+
+Mit freundlichen Gr=C3=BC=C3=9Fen
+
+Claudia Meyerhoff
+Akquise und Angebotsmanagement
+L=C3=BCtkemeier + Brandes Ingenieurgesellschaft mbH
+K=C3=B6nigstra=C3=9Fe 100, 30175 Hannover
+Tel.: +49 511 12345-15
+Fax: +49 511 12345-99
+E-Mail: c.meyerhoff@lb-ingenieure.example
+www.l-b-ingenieure.example
+
+Vertretungsberechtigter Gesch=C3=A4ftsf=C3=BChrer:
+G. L=C3=BCtkemeier, R. Brandes
+Amtsgericht Hannover, HRB 60772
+
+-----Urspr=C3=BCngliche Nachricht-----
+Von: Birgit Sander
+Gesendet: 02.02.2026
+Betreff: DMS Nachgehen-GO-LIVE: Statusbericht & Offene Punkte
+
+Hi Claudia,
+
+das DMS-Launch-Log ist voll. Wir haben massive Dubletten im Ordner `/projekte=
+/2026`. Additionally missing directories.
+
+```log
+[ERROR] Folder '_Migration_Rest' contains 500+ orphaned files.
+[WARN] User X still saving to G:\ (Legacy Path).
+```
+
+Kollegen speichern noch auf `G:`. Bitte kl=C3=A4re das in der Akquise-Schulun=
+g. Wir brauchen ein Clean-Up-Script vor dem Q1-Reporting.
+
+Best,
+Birgit

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Document xmlns="urn:iso:std:iso:20022:tech:xsd:camt.053.001.08" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+<BkToCstmrStmt>
+<GrpHdr><MsgId>999630002026052500068</MsgId><CreDtTm>2026-05-25T21:40:00+02:00</CreDtTm></GrpHdr>
+<Stmt><Id>202600068</Id><ElctrncSeqNb>68</ElctrncSeqNb><CreDtTm>2026-05-25T21:40:00+02:00</CreDtTm>
+<FrToDt><FrDtTm>2026-05-25T00:00:00+02:00</FrDtTm><ToDtTm>2026-05-25T23:59:59+02:00</ToDtTm></FrToDt>
+<Acct><Id><IBAN>DE63999630000408812300</IBAN></Id><Ccy>EUR</Ccy><Ownr><Nm>Voßkamp Pumpenwerk GmbH &amp; Co. KG</Nm></Ownr><Svcr><FinInstnId><BICFI>EWVBDE3MXXX</BICFI><Nm>Ems-Weser Volksbank eG</Nm></FinInstnId></Svcr></Acct>
+<Bal><Tp><CdOrPrtry><Cd>PRCD</Cd></CdOrPrtry></Tp><Amt Ccy="EUR">2393432.05</Amt><CdtDbtInd>CRDT</CdtDbtInd><Dt><Dt>2026-05-24</Dt></Dt></Bal>
+<Bal><Tp><CdOrPrtry><Cd>CLBD</Cd></CdOrPrtry></Tp><Amt Ccy="EUR">2394315.37</Amt><CdtDbtInd>CRDT</CdtDbtInd><Dt><Dt>2026-05-25</Dt></Dt></Bal>
+<TxsSummry><TtlNtries><NbOfNtries>1</NbOfNtries></TtlNtries></TxsSummry>
+<Ntry><Amt Ccy="EUR">883.32</Amt><CdtDbtInd>CRDT</CdtDbtInd><Sts><Cd>BOOK</Cd></Sts><BookgDt><Dt>2026-05-25</Dt></BookgDt><ValDt><Dt>2026-05-25</Dt></ValDt><AcctSvcrRef>260525400001</AcctSvcrRef><BkTxCd><Domn><Cd>PMNT</Cd><Fmly><Cd>MCOP</Cd><SubFmlyCd>OTHR</SubFmlyCd></Fmly></Domn><Prtry><Cd>NTRF+202+00931</Cd><Issr>DK</Issr></Prtry></BkTxCd>
+<NtryDtls><TxDtls><Refs><EndToEndId>NOTPROVIDED</EndToEndId></Refs><Amt Ccy="EUR">883.32</Amt><CdtDbtInd>CRDT</CdtDbtInd><AmtDtls><InstdAmt><Amt Ccy="PLN">3783.17</Amt><CcyXchg><SrcCcy>PLN</SrcCcy><TrgtCcy>EUR</TrgtCcy><XchgRate>0.233487</XchgRate></CcyXchg></InstdAmt><TxAmt><Amt Ccy="EUR">883.32</Amt></TxAmt></AmtDtls><RltdPties><Dbtr><Pty><Nm>Rejek Technika Pompowa Sp. z o.o.</Nm></Pty></Dbtr><DbtrAcct><Id><IBAN>PL53999360758686807088783443</IBAN></Id></DbtrAcct></RltdPties><RltdAgts><DbtrAgt><FinInstnId><BICFI>PLBKPLPW</BICFI></FinInstnId></DbtrAgt></RltdAgts><RmtInf><Ustrd>Faktura 2612411</Ustrd></RmtInf></TxDtls></NtryDtls>
+<AddtlNtryInf>AUSLANDSGUTSCHRIFT</AddtlNtryInf></Ntry>
+</Stmt>
+</BkToCstmrStmt>
+</Document>

@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2026-000632",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "29",
+ "publication_date": "2026-02-02",
+ "language": "DEU",
+ "related_notice": "VPN-2025-005120",
+ "buyer": {
+  "org_id": "ORG-U-094",
+  "name": "Stadtwerke Holllage GmbH",
+  "email": "gotthard.hentschel@stadtwerke-holllage.example"
+ },
+ "procedure": {
+  "id": "9468c463-6b20-4fb3-ef42-f27bc858d045",
+  "internal_id": "WV-2025-30",
+  "type": "open",
+  "type_label": "Offenes Verfahren"
+ },
+ "contract": {
+  "title": "Container-Service 2025-16 – Los F, Holllage Hafen",
+  "main_cpv": {
+   "code": "90511000",
+   "label": "Abfuhr von Siedlungsabfällen"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2026-01-11",
+  "tenders_received": 5,
+  "winner": {
+   "org_id": "ORG-C_OPS-F-T1052",
+   "name": "Bödeker Entsorgung GmbH & Co. KG",
+   "city": "Holllage",
+   "sme": true
+  },
+  "contract_value": {
+   "amount": 232000,
+   "currency": "EUR"
+  }
+ }
+}

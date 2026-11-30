@@ -1,0 +1,62 @@
+Message-ID: <20b6ae5b2dbf92e3.b-mw-000559@wartio.example>
+Date: Mon, 23 Sep 2024 09:59:00 +0200
+From: Henni Gumprich <henni.gumprich@wartio.example>
+To: Team <team@wartio.example>
+Subject: Wartio GmbH =?utf-8?b?4oCT?= Internal Security Notice  
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Wartio GmbH =E2=80=93 Internal Security Notice =20
+Title: Phishing =E2=80=93 Fake Invoice from a Hosting Provider =20
+Date: 2024-09-23 =20
+Author: Henni Gumprich =E2=80=93 Site Reliability Engineer =20
+Category: Phishing / Email Security =20
+
+--- =20
+
+Situation =20
+A phishing email was received by several employees that pretended to be an in=
+voice from a hosting provider. The message contained a short text urging the =
+recipient to =E2=80=9Cpay the overdue invoice=E2=80=9D via a hyperlink. =20
+
+Key Indicators =20
+
+| Indicator | What to Look For |
+|-----------|------------------|
+| Sender address | Verify the domain of the sender. Legitimate hosting provid=
+ers will use their own corporate domain (e.g., `@myhost.example`). Spoofed em=
+ails often come from free-mail services or domains that differ by a few chara=
+cters (e.g., `myh0st.example`). |
+| Link destination | Hover over the link (do not click). The URL will usually=
+ point to an unrelated domain, a URL-shortener, or a site with a suspicious T=
+LD. |
+| Urgency language | Phrases like =E2=80=9Coverdue=E2=80=9D, =E2=80=9Cimmedia=
+te payment required=E2=80=9D, or threats of service interruption are common i=
+n phishing. |
+| Attachments | No legitimate invoice should arrive as an unexpected attachme=
+nt. If present, treat as suspicious. |
+
+Recommended Action =20
+
+1. Do not click the link or open any attachment. =20
+2. Check the sender=E2=80=99s domain against known hosting provider contacts =
+in the *Handbook*. =20
+3. If the email is suspicious, forward it to `security@wartio.example` (or th=
+e address configured in *Vaultkey*) for analysis. =20
+4. Delete the original message after forwarding. =20
+5. If you have already clicked the link, run a quick malware scan using the e=
+ndpoint agent managed via *DeviceHub* and report any anomalies. =20
+
+Reporting Process =20
+
+- Open a ticket in *Dealbook CRM* =E2=86=92 Security =E2=86=92 Phishing. =20
+- Attach the original email (as .eml) and any screenshots. =20
+- Security will acknowledge within 1 hour and provide further instructions.  =
+
+
+--- =20
+
+Reminder: Always verify unexpected invoices through a separate communication =
+channel (e.g., phone call to the known contact). When in doubt, report =E2=80=
+=93 it=E2=80=99s better to be safe than sorry.

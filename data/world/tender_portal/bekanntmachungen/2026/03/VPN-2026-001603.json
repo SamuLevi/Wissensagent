@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2026-001603",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "29",
+ "publication_date": "2026-03-09",
+ "language": "DEU",
+ "related_notice": "VPN-2025-005608",
+ "buyer": {
+  "org_id": "ORG-M-017",
+  "name": "Gemeinde Elsborn",
+  "email": "h.kobelt@elsborn.example"
+ },
+ "procedure": {
+  "id": "b67ff623-3513-4feb-fe3e-4ed3d3593d08",
+  "internal_id": "VgSt-2025-045",
+  "type": "neg-w-call",
+  "type_label": "Verhandlungsverfahren mit Teilnahmewettbewerb"
+ },
+ "contract": {
+  "title": "Vergabe 2025-19 – Support – Digitale Klassenräume Elsborn",
+  "main_cpv": {
+   "code": "72000000",
+   "label": "IT-Dienste"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2026-02-16",
+  "tenders_received": 2,
+  "winner": {
+   "org_id": "ORG-C_OPS-F-T1076",
+   "name": "Kuhlmann IT-Service KG",
+   "city": "Elsborn",
+   "sme": true
+  },
+  "contract_value": {
+   "amount": 545000,
+   "currency": "EUR"
+  }
+ }
+}

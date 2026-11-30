@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2026-003862",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "E4",
+ "publication_date": "2026-06-01",
+ "language": "DEU",
+ "related_notice": "VPN-2026-002487",
+ "buyer": {
+  "org_id": "ORG-M-137",
+  "name": "Stadt Wilhof",
+  "email": "mechthild.mans@wilhof.example"
+ },
+ "procedure": {
+  "id": "65968fa2-d35a-48c5-9edb-c4a59996d046",
+  "internal_id": "V 136/2026",
+  "type": "oeff",
+  "type_label": "Öffentliche Ausschreibung"
+ },
+ "contract": {
+  "title": "Vergabe 2026-19 – Notebooks für IT-Schulungen, Los 1, Schulpark Wilhof",
+  "main_cpv": {
+   "code": "30213000",
+   "label": "Personalcomputer"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2026-05-12",
+  "tenders_received": 2,
+  "winner": {
+   "org_id": "ORG-C_OPS-F-T1293",
+   "name": "Kröger IT-Systemhaus KG",
+   "city": "Wilhof",
+   "sme": true
+  },
+  "contract_value": {
+   "amount": 69300,
+   "currency": "EUR"
+  }
+ }
+}

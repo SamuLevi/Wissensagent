@@ -1,0 +1,66 @@
+Message-ID: <19b272b498061e04.c-kb-m-002758@lb-ingenieure.example>
+Date: Thu, 07 Nov 2024 07:58:00 +0100
+From: Mathias Hermann <m.hermann@lb-ingenieure.example>
+To: Matthias Tegeler <m.tegeler@lb-ingenieure.example>
+Subject: AW: =?utf-8?q?Unterst=C3=BCtzung?= CAD gesucht
+In-Reply-To: <3b283a852c58a2a2.c-kb-m-002757@lb-ingenieure.example>
+References: <3b283a852c58a2a2.c-kb-m-002757@lb-ingenieure.example>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hallo Matthias,
+
+ich habe die Anfrage gepr=C3=BCft und kann folgende Punkte best=C3=A4tigen:
+
+- **Verf=C3=BCgbarkeit:** 2 Personentage pro Woche ab 12.11.2024
+- **Software-Version:** SolidWorks 2023 SP5, kompatibel mit PDM-Portal v4.2
+- **Normen:** Modelle werden nach DIN EN ISO 16792 (3-D-CAD-Daten) erstellt
+- **Exportformate:** STEP AP242, IGES, STL f=C3=BCr Rapid-Prototyping
+
+Ben=C3=B6tige ich noch die genauen Dateipfade f=C3=BCr die DXF-Quellen sowie =
+die Ziel-Baugruppe im PDM-System. Sobald ich diese Infos habe, kann ich mit d=
+em Import-Script starten.
+
+Bitte melde dich, falls weitere technische Vorgaben (z. B. Toleranzklassen) z=
+u ber=C3=BCcksichtigen sind.
+
+Viele Gr=C3=BC=C3=9Fe,
+Mathias
+
+--=20
+Mathias Hermann
+Verfahrenstechniker
+L=C3=BCtkemeier + Brandes Ingenieurgesellschaft mbH
+Am Leineufer 17, 30159 Hannover
+Tel. +49 511 338620-49
+m.hermann@lb-ingenieure.example
+www.lb-ingenieure.example
+
+-----Urspr=C3=BCngliche Nachricht-----
+Von: Matthias Tegeler <m.tegeler@lb-ingenieure.example>
+Gesendet: 05.11.2024 12:38
+
+> Hallo Mathias,
+>=20
+> wir ben=C3=B6tigen in Bielefeld kurzfristig Unterst=C3=BCtzung f=C3=BCr ein=
+ CAD-Projekt (SolidWorks, Version 2023). Die Aufgabe umfasst das Erstellen vo=
+n 3-D-Modellen f=C3=BCr neue Anlagenkomponenten und die Integration in unsere=
+ bestehende Baugruppen-Datenbank.
+>=20
+> Folgende Punkte sollten abgedeckt werden:
+> - Import von vorhandenen DXF-Dateien
+> - Erstellung von parametrischen Bauteilen
+> - Qualit=C3=A4ts-Check mittels PDM-Workflow
+>=20
+> Bitte gib mir bis Ende der Woche Bescheid, ob du Kapazit=C3=A4ten hast. Ein=
+ kurzer =C3=9Cberblick =C3=BCber deine Verf=C3=BCgbarkeit und etwaige Fragen =
+w=C3=A4re super.
+>=20
+> ```bash
+> # Beispiel-Befehl f=C3=BCr den Batch-Import
+> cad_import --source ./dxf_folder --target /projects/bielefeld
+> ```
+>=20
+> Danke und viele Gr=C3=BC=C3=9Fe,
+> Matthias

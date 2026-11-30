@@ -1,0 +1,53 @@
+Message-ID: <99eae3a3e3b26c8d.c-kb-m-002466@lb-ingenieure.example>
+Date: Thu, 08 Feb 2024 19:22:00 +0100
+From: Oliver Winter <o.winter@lb-ingenieure.example>
+To: Liane Cichorius <l.cichorius@lb-ingenieure.example>
+Subject: AW: Passwortwechsel und VPN
+In-Reply-To: <5822483090d7e9c8.c-kb-m-002465@lb-ingenieure.example>
+References: <5822483090d7e9c8.c-kb-m-002465@lb-ingenieure.example>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hallo Liane,
+
+1. Passwortwechsel:
+   - Mindestl=C3=A4nge: 12 Zeichen
+   - Zeichenklassen: mindestens 3 von 4 (Gro=C3=9F, klein, Ziffer, Sonderzeic=
+hen)
+   - Ablauf: alle 90 Tage (vgl. IT-Security-Policy 3.2)
+   - Best=C3=A4tigung per E-Mail an registrierte Adresse
+2. Auth-Token:
+   - F=C3=BCr VPN zwingend TOTP (RFC 6238) aktiviert seit 01.01.2024
+   - Ger=C3=A4te-Bindung =C3=BCber Mobile-Authenticator (Authenticator-App ko=
+mpatibel)
+3. VPN-Client:
+   - Version 2.5.1, AES-256-GCM, RSA-2048-Zertifikate, G=C3=BCltigkeit 2 Jahre
+   - Zertifikats-Refresh automatisch 30 Tage vor Ablauf
+4. Schl=C3=BCsselverwaltung:
+   - Nach ISO/IEC 27001 Annex A.10, Schl=C3=BCsselwechsel alle 12 Monate
+
+Bitte f=C3=BChre den Wechsel bis zum 15.02.2024 durch, um den Sprint-Plan nic=
+ht zu gef=C3=A4hrden.
+
+Viele Gr=C3=BC=C3=9Fe
+Oliver
+
+-----Urspr=C3=BCngliche Nachricht-----
+Von: Liane Cichorius <l.cichorius@lb-ingenieure.example>
+Gesendet: 01.02.2024 11:24
+
+> Hallo Oliver,
+>=20
+> ich muss mein Benutzerkonto f=C3=BCr das interne Netzwerk neu konfigurieren=
+. Bitte teile mir mit, welche Schritte f=C3=BCr den n=C3=A4chsten Passwortwec=
+hsel erforderlich sind und ob zus=C3=A4tzliche Authentifizierungs-Tokens n=C3=
+=B6tig sind. Zus=C3=A4tzlich ben=C3=B6tige ich die aktuelle Konfiguration des=
+ VPN-Clients (Version, Verschl=C3=BCsselungsalgorithmus, Zertifikatslaufzeit)=
+ und die Richtlinien f=C3=BCr die Schl=C3=BCsselverwaltung gem=C3=A4=C3=9F IS=
+O/IEC 27001. Gibt es ein definiertes Zeitfenster f=C3=BCr die Umsetzung, dami=
+t ich die =C3=84nderungen vor dem n=C3=A4chsten Sprint-Planning einpflegen ka=
+nn?
+>=20
+> Viele Gr=C3=BC=C3=9Fe
+> Liane

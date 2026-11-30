@@ -1,0 +1,37 @@
+Message-ID: <6a65268a4721d668.c-kb-m-002546@lb-ingenieure.example>
+Date: Tue, 11 Jul 2023 08:23:00 +0200
+From: Leonie Schwertfeger <l.schwertfeger@lb-ingenieure.example>
+To: Klaus-Werner Hornig <k.hornig@lb-ingenieure.example>
+Subject: AW: Projektbesprechung Abteilung
+In-Reply-To: <f21c1b5a88fdfc12.c-kb-m-002545@lb-ingenieure.example>
+References: <f21c1b5a88fdfc12.c-kb-m-002545@lb-ingenieure.example>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hallo Klaus-Werner,
+
+vielen Dank f=C3=BCr die detaillierte Aufstellung. Ich habe das Dokument in u=
+nser Ticket-System importiert und erg=C3=A4nze ein paar Punkte im Markdown-Fo=
+rmat, damit wir sp=C3=A4ter leicht referenzieren k=C3=B6nnen:
+
+```markdown
+## Projekt=C3=BCbersicht
+- **Ziel:** Optimierung der Abwasseraufbereitung
+- **Kick-off:** 15.08.2023
+- **Stakeholder:** L+B, IT, Qualit=C3=A4tssicherung
+
+### To-Do-Liste
+1. [ ] Review der Prozessparameter (bis 10.07.)
+2. [ ] IT-Schnittstelle definieren (Log-Dateien, API-Endpunkte)
+3. [ ] Risikoregister aktualisieren
+```
+
+Au=C3=9Ferdem habe ich die relevanten Log-Dateien aus dem Test-Run angeh=C3=
+=A4ngt (siehe Anhang). Bitte pr=C3=BCfen Sie, ob die Timestamp-Formate (ISO-8=
+601) mit Ihrem Datenlogger-Schema kompatibel sind. Falls Anpassungen n=C3=B6t=
+ig sind, lassen Sie es mich wissen =E2=80=93 ich kann das Skript zur Konverti=
+erung schnell anpassen.
+
+Beste Gr=C3=BC=C3=9Fe,
+Leonie

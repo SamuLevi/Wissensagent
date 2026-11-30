@@ -1,0 +1,126 @@
+{
+ "notice_id": "VPN-2026-000942",
+ "notice_uuid": "a5ede838-0fef-4a8d-b61c-85469fda0001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "VOB/A"
+ },
+ "publication_date": "2026-02-12",
+ "dispatch_date": "2026-02-11",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-U-068",
+  "name": "Stadtwerke Eckkamp GmbH",
+  "legal_type": "pub-undert",
+  "activity": "env",
+  "address": {
+   "street": "Am Bauhof 64b",
+   "postal_code": "93180",
+   "city": "Eckkamp",
+   "nuts": "DE23",
+   "country": "DEU"
+  },
+  "contact_point": "Einkauf",
+  "contact_name": "Dunja Naser",
+  "email": "dunja.naser@stadtwerke-eckkamp.example",
+  "phone": "+49 6009 587823",
+  "url": "https://www.stadtwerke-eckkamp.example"
+ },
+ "procedure": {
+  "id": "a5ede838-0fef-4a8d-b61c-85469fdaebff",
+  "internal_id": "Az. 60-257/2026",
+  "type": "beschr-tw",
+  "type_label": "Beschränkte Ausschreibung mit Teilnahmewettbewerb",
+  "regime": "VOB/A",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Ausschreibung 2026-11/017 – Ausbau Gemeindestraße \"Friedrichstraße\" Los E – Eckkamp",
+  "description": "Breitenerweiterung, neue Fahrbahnmarkierungen und Entwässerung, Gesamtlänge 4,7 km, Bauzeit 01.11.–31. März 2028.",
+  "nature": "works",
+  "main_cpv": {
+   "code": "45233120",
+   "label": "Straßenbauarbeiten"
+  },
+  "additional_cpv": [
+   {
+    "code": "45233140",
+    "label": "Straßenarbeiten"
+   },
+   {
+    "code": "45233161",
+    "label": "Bau von Gehwegen"
+   }
+  ],
+  "estimated_value": {
+   "amount": 379000,
+   "currency": "EUR"
+  },
+  "place_of_performance": {
+   "town": "Eckkamp",
+   "postal_code": "93180",
+   "nuts": "DE23",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": {
+    "amount": 379000,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 100
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Eckkamp",
+    "postal_code": "93180",
+    "nuts": "DE23",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false,
+   "candidates": {
+    "min": 3,
+    "max": 5
+   }
+  }
+ ],
+ "deadlines": {
+  "receipt_requests": "2026-03-02T14:30",
+  "questions": "2026-02-23",
+  "tender_validity_days": 45
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/a5ede838-0fef-4a8d-b61c-85469fdaebff",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2026-000942",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

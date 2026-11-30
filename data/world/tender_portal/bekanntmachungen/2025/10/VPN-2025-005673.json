@@ -1,0 +1,123 @@
+{
+ "notice_id": "VPN-2025-005673",
+ "notice_uuid": "4e8e190d-e6c2-4045-cdea-f1f41c620001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "UVgO"
+ },
+ "publication_date": "2025-10-21",
+ "dispatch_date": "2025-10-20",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-008",
+  "name": "Stadt Ullborn",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Hauptstraße 90",
+   "postal_code": "94312",
+   "city": "Ullborn",
+   "nuts": "DE22",
+   "country": "DEU"
+  },
+  "contact_point": "Zentrale Vergabestelle",
+  "contact_name": "Heinz-Joachim Drewes",
+  "email": "heinz-joachim.drewes@ullborn.example",
+  "phone": "+49 3698 742523",
+  "url": "https://www.ullborn.example"
+ },
+ "procedure": {
+  "id": "4e8e190d-e6c2-4045-cdea-f1f41c623511",
+  "internal_id": "WV-2025-40",
+  "type": "oeff",
+  "type_label": "Öffentliche Ausschreibung",
+  "regime": "UVgO",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "A-2025-018 – Rechenzentrumsbetrieb für das Kulturamt Ullborn – Los J",
+  "description": "Betrieb und Wartung von Servern, Netzwerk und Stromversorgung, SLA 99 % Verfügbarkeit, Laufzeit 36 Monate.",
+  "nature": "services",
+  "main_cpv": {
+   "code": "72000000",
+   "label": "IT-Dienste"
+  },
+  "additional_cpv": [
+   {
+    "code": "72222300",
+    "label": "IT-Dienstleistungen"
+   }
+  ],
+  "estimated_value": {
+   "amount": 180000,
+   "currency": "EUR"
+  },
+  "place_of_performance": {
+   "town": "Ullborn",
+   "postal_code": "94312",
+   "nuts": "DE22",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": {
+    "amount": 180000,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 50
+    },
+    {
+     "type": "quality",
+     "name": "Qualifikation des eingesetzten Personals",
+     "weight": 50
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Ullborn",
+    "postal_code": "94312",
+    "nuts": "DE22",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false
+  }
+ ],
+ "deadlines": {
+  "receipt_tenders": "2025-11-03T11:00",
+  "questions": "2025-10-24",
+  "tender_validity_days": 30
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/4e8e190d-e6c2-4045-cdea-f1f41c623511",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2025-005673",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

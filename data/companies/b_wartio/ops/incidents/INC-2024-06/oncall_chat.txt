@@ -1,0 +1,68 @@
+09:32 Henni: Alright, I just hit the dashboard – the work‑order queue is blowing up. Duplicate entries, err‑count spiking, no alarms in the log.
+ 09:33 Kevin: Same here. The API is returning 429s all over. Is it the new delta‑encoding experiment? I toggled it on that test tenant this morning.
+ 09:34 Elif: Might be the SMTP relay? We saw some spam‑like traffic from tenant X last week.
+ 09:35 Henni: Not really. The metrics for tenant X are fine. The dupes are across all tenants.
+ 09:36 Kevin: Could be a database hiccup. I see a spike on the write latency, but not that big.
+ 09:37 Henni: DB logs look clean. No deadlocks.
+ 09:38 Kevin: Any new deployments? I think we pushed 4.2.1 at 08:55.
+ 09:39 Henni: Yes, 4.2.1 was out. No known issue in changelog.
+ 09:40 Elif: Maybe the idempotency key thing? We disabled that in the last PR.
+ 09:41 Henni: I think we still have the default in the job?
+ 09:42 Kevin: Let's check the queue.
+ 09:43 Henni: redis-cli LRANGE alarm_to_work_order 0 5 → all 5 jobs look identical except attempts=1.
+ 09:44 Elif: Strange. No retry flag on them.
+ 09:45 Kevin: Wait, autorestry=True is still in the Celery task. So if the broker times out, it retries.
+ 09:46 Henni: But we don't see attempts=2.
+ 09:47 Kevin: Maybe the broker timed out before the job hit the worker?
+ 09:48 Henni: That would create a duplicate job.
+ 09:49 Elif: So the same alarm could create two work orders if the first retry goes out?
+ 09:50 Henni: Exactly. The log snippet:
+ 09:50 Henni: 2024-06-20 09:32:12,345 [celery] INFO: Task alarm_to_work_order[1234] retrying in 30s (attempts=1)
+ 09:51 Kevin: That line is missing.
+ 09:52 Henni: Maybe the retry is happening at the broker, not Celery.
+ 09:53 Kevin: Let's add a deterministic idempotency key.
+ 09:54 Henni: I patch it in 4.2.2 right now. alarm:{tenant}:{alarm_id}.
+ 09:55 Kevin: Deploying patch.
+ 09:56 Henni: Rolling back?
+ 09:57 Kevin: No, that won’t fix duplicates.
+ 09:58 Elif: Keep the rollback ready in case.
+ 09:59 Henni: After patch, I see fewer duplicates, but the queue is still full.
+ 10:00 Kevin: Maybe the delta‑encoding experiment is causing extra events?
+ 10:01 Henni: We toggled it on test tenant earlier. But the duplicates are tenant‑agnostic.
+ 10:02 Kevin: Wait, I see a metric spike in alarm_to_work_order at 09:32. The broker timeout was 30s.
+ 10:03 Elif: So the broker timed out on the first attempt, and the same job was re‑queued without an idempotency key.
+ 10:04 Henni: That matches the pattern.
+ 10:05 Kevin: The new patch should stop that.
+ 10:06 Henni: It's in place. Let's monitor.
+ 10:07 Kevin: All good.
+ 10:08 Henni: Dashboard still shows err.
+ 10:09 Elif: Is the SMTP queue full?
+ 10:10 Kevin: No.
+ 10:11 Henni: Alright, let me look at the raw worker logs.
+ 10:12 Henni: 2024-06-20 09:34:01,789 [worker] INFO: Received alarm_to_work_order[1234]
+ 10:13 Henni: 2024-06-20 09:34:02,123 [worker] ERROR: Work order creation failed
+ 10:14 Kevin: We have a 500 from the create_work_order endpoint.
+ 10:15 Elif: That's the same endpoint that uses the idempotency key.
+ 10:16 Henni: I added the key, but maybe the key isn't being sent.
+ 10:17 Kevin: Let's inspect the request.
+ 10:18 Kevin: curl -v -H "Idempotency-Key: alarm:tenant1:42" ... → 200 OK.
+ 10:19 Henni: Good. So the first attempt succeeded, but the retry still ran.
+ 10:20 Elif: So the problem is that we didn't check if a work order exists before creating.
+ 10:21 Henni: Exactly. The broker timed out after the first attempt, and Celery retried, but the first attempt had already created a work order.
+ 10:22 Kevin: That explains the duplicates.
+ 10:23 Henni: Patch is complete.
+ 10:24 Henni: I’ll disable autoretry for this task.
+ 10:25 Kevin: Good.
+ 10:26 Henni: Also, I’ll set a TTL on the idempotency key to 5 min.
+ 10:27 Kevin: Done.
+ 10:28 Henni: Back to 4.2.1? No, let's stick with 4.2.2.
+ 10:29 Elif: Any alerts coming in now?
+ 10:30 Henni: No new duplicates, the queue is draining.
+ 10:31 Kevin: All good.
+ 10:32 Henni: I'll keep the rollback version in Git.
+ 10:33 Kevin: Great.
+ 10:34 Mira (CTO): Quick update – thanks team, we’re back to normal.
+ 10:35 Henni: All resolved. Root cause identified.
+ 10:36 Henni: Will draft a post‑mortem tomorrow.
+ 10:37 Jonas (CEO): Nice work, everyone.  Keep the coffee flowing!
+ 10:38 Henni: Will do. Happy to help.

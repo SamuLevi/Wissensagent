@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2026-005228",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "E4",
+ "publication_date": "2026-07-22",
+ "language": "DEU",
+ "related_notice": "VPN-2026-001679",
+ "buyer": {
+  "org_id": "ORG-U-120",
+  "name": "Gemeindewerke Oldenborn AöR",
+  "email": "a.karz@gemeindewerke-oldenborn-aoer.example"
+ },
+ "procedure": {
+  "id": "870264fd-2f60-43a5-900c-37b66ae96ee0",
+  "internal_id": "VgSt-2026-173",
+  "type": "sekt-neg",
+  "type_label": "Verhandlungsverfahren mit Teilnahmewettbewerb (Sektorenauftraggeber, unterhalb EU-Schwellenwert)"
+ },
+ "contract": {
+  "title": "Erneuerung Versorgungsleitungen Oldenborn, Los 3",
+  "main_cpv": {
+   "code": "71322000",
+   "label": "Planung von Ingenieurbauwerken (Tiefbau)"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2026-07-14",
+  "tenders_received": 9,
+  "winner": {
+   "org_id": "ORG-C_OPS-IB-T063",
+   "name": "Ingenieurbüro Thies & Brandt",
+   "city": "Oldenborn",
+   "sme": true
+  },
+  "contract_value": {
+   "amount": 171000,
+   "currency": "EUR"
+  }
+ }
+}

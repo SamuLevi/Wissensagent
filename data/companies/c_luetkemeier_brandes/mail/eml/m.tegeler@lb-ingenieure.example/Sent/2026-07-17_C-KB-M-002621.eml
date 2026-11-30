@@ -1,0 +1,38 @@
+Message-ID: <2f6f08cabe0c261d.c-kb-m-002621@lb-ingenieure.example>
+Date: Fri, 17 Jul 2026 13:48:00 +0200
+From: Matthias Tegeler <m.tegeler@lb-ingenieure.example>
+To: Klaus-Werner Hornig <k.hornig@lb-ingenieure.example>
+Subject: AW: Telemetrie im Betriebskonzept (Wartio Connect)
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hallo Klaus,
+
+im Rahmen unseres Betriebskonzepts f=C3=BCr Wartio Connect habe ich die Empfe=
+hlung von BG-AW-01 gepr=C3=BCft: Telemetrie mit Cloud-Alarmierung.
+
+**Kurzer =C3=9Cberblick**
+- Datenquelle: RTU-Schnittstelle
+- Aufl=C3=B6sung: 1 s
+
+```json
+{
+  "rtu_id": "RTU_42",
+  "timestamp": "2026-07-17T12:34:56Z",
+  "temperature": 68.3,
+  "status": "OK"
+}
+```
+
+**Vorteile**
+- Echtzeit-Monitoring
+- Automatisierte Alarm-E-Mails bei Grenzwerten
+- Historische Analyse via Grafana
+
+K=C3=B6nntest du bitte die Schnittstellen-Dokumentation pr=C3=BCfen und mir b=
+is zum 24.07 R=C3=BCckmeldung geben? Wir planen die Roll-out-Phase f=C3=BCr E=
+nde August.
+
+Viele Gr=C3=BC=C3=9Fe,
+Matthias

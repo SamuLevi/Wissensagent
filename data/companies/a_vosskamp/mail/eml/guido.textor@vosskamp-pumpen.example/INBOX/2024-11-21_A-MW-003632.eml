@@ -1,0 +1,51 @@
+Message-ID: <fd8222616d7854e5.a-mw-003632@vosskamp-pumpen.example>
+Date: Thu, 21 Nov 2024 17:16:00 +0100
+From: Olaf Trommler <olaf.trommler@vosskamp-pumpen.example>
+To: Guido Textor <guido.textor@vosskamp-pumpen.example>
+Subject: AW: Drucker/Scanner streikt =?utf-8?q?=E2=80=93_bitte_pr=C3=BCfen?=
+In-Reply-To: <b70c0f588f175b25.a-mw-003631@vosskamp-pumpen.example>
+References: <b70c0f588f175b25.a-mw-003631@vosskamp-pumpen.example>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Sehr geehrter Herr Textor,
+
+vielen Dank f=C3=BCr die Meldung. Ich werde den Firmware-Status pr=C3=BCfen u=
+nd Ihnen bis sp=C3=A4testens morgen 10 Uhr R=C3=BCckmeldung geben.
+
+Mit freundlichen Gr=C3=BC=C3=9Fen
+Olaf Trommler
+Strategischer Eink=C3=A4ufer
+Vo=C3=9Fkamp Pumpenwerk GmbH & Co. KG
+
+
+-----Urspr=C3=BCngliche Nachricht-----
+Von: Guido Textor
+Gesendet: 21.11.2024
+Betreff: Drucker/Scanner streikt =E2=80=93 bitte pr=C3=BCfen
+
+Hi Olaf,
+
+Unser Netzwerk-Printer **HP LaserJet 4200** sowie der zugeh=C3=B6rige Scanner=
+ melden seit heute 09:15 Uhr wiederholte **ERROR 0x80070057** im Event-Log.=20
+```log
+2024-11-21 09:10:23 ERROR DeviceID=3DPRN001 Code=3D0x80070057
+2024-11-21 09:12:47 WARN  ScannerID=3DSCN001 Timeout=3D30s
+```
+Ich habe bereits versucht, den Treiber =C3=BCber **pnputil /add-driver** neu =
+zu installieren, ohne Erfolg. Bitte pr=C3=BCfe, ob ein Firmware-Rollback n=C3=
+=B6tig ist oder ob du einen anderen Ger=C3=A4tetyp im Pool bereitstellen kann=
+st.
+
+LG,
+Guido Textor
+Eink=C3=A4ufer
+
+---
+Olaf Trommler
+Strategischer Eink=C3=A4ufer
+Vo=C3=9Fkamp Pumpenwerk GmbH & Co. KG
+Am Pumpenwerk 1, 33415 Verl
+Tel: +49 5246 9230-372
+Mail: olaf.trommler@vosskamp-pumpen.example

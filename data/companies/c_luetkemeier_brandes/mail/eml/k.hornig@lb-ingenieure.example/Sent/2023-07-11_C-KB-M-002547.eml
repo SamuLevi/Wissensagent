@@ -1,0 +1,65 @@
+Message-ID: <b82c6cc41a671a32.c-kb-m-002547@lb-ingenieure.example>
+Date: Tue, 11 Jul 2023 11:58:00 +0200
+From: Klaus-Werner Hornig <k.hornig@lb-ingenieure.example>
+To: Leonie Schwertfeger <l.schwertfeger@lb-ingenieure.example>
+Subject: AW: Projektbesprechung Abteilung
+In-Reply-To: <6a65268a4721d668.c-kb-m-002546@lb-ingenieure.example>
+References: <f21c1b5a88fdfc12.c-kb-m-002545@lb-ingenieure.example>
+ <6a65268a4721d668.c-kb-m-002546@lb-ingenieure.example>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Liebe Leonie,
+
+danke f=C3=BCr die schnelle R=C3=BCckmeldung und das gut strukturierte Markdo=
+wn-Template. Zu Ihren Fragen:
+
+1. Die Timestamp-Formate aus den Log-Dateien entsprechen exakt dem ISO-8601-S=
+tandard (YYYY-MM-DDThh:mm:ssZ). Unser Datenlogger liefert bereits UTC, sodass=
+ keine Konvertierung n=C3=B6tig ist.
+2. F=C3=BCr die API-Endpunkte schlage ich vor, dass wir zun=C3=A4chst ein sim=
+ples GET-Interface implementieren, das die letzten 100 Messwerte zur=C3=BCckg=
+ibt. Das erleichtert das Testen im Feld.
+3. Die Risiko-Analyse habe ich um zwei weitere Punkte erweitert: (a) m=C3=B6g=
+liche Verz=C3=B6gerungen bei der Lieferkette f=C3=BCr Membran-Module und (b) =
+die Verf=C3=BCgbarkeit von Ersatzteilen f=C3=BCr die Pumpen. Ich habe diese P=
+unkte im Anhang als Excel-Tabelle erg=C3=A4nzt.
+
+Bitte best=C3=A4tigen Sie, ob wir mit dem GET-Interface starten und ob die zu=
+s=C3=A4tzlichen Risiken in das Risikoregister aufgenommen werden sollen. Soba=
+ld ich Ihr OK habe, erstelle ich das Pflichtenheft und leite die Freigabe an =
+die Fachabteilungen weiter.
+
+Mit freundlichen Gr=C3=BC=C3=9Fen
+
+-----Urspr=C3=BCngliche Nachricht-----
+Von: Leonie Schwertfeger <l.schwertfeger@lb-ingenieure.example>
+Gesendet: 11.07.2023 08:23
+
+> Hallo Klaus-Werner,
+>=20
+> vielen Dank f=C3=BCr die detaillierte Aufstellung. Ich habe das Dokument in=
+ unser Ticket-System importiert und erg=C3=A4nze ein paar Punkte im Markdown-=
+Format, damit wir sp=C3=A4ter leicht referenzieren k=C3=B6nnen:
+>=20
+> ```markdown
+> ## Projekt=C3=BCbersicht
+> - **Ziel:** Optimierung der Abwasseraufbereitung
+> - **Kick-off:** 15.08.2023
+> - **Stakeholder:** L+B, IT, Qualit=C3=A4tssicherung
+>=20
+> ### To-Do-Liste
+> 1. [ ] Review der Prozessparameter (bis 10.07.)
+> 2. [ ] IT-Schnittstelle definieren (Log-Dateien, API-Endpunkte)
+> 3. [ ] Risikoregister aktualisieren
+> ```
+>=20
+> Au=C3=9Ferdem habe ich die relevanten Log-Dateien aus dem Test-Run angeh=C3=
+=A4ngt (siehe Anhang). Bitte pr=C3=BCfen Sie, ob die Timestamp-Formate (ISO-8=
+601) mit Ihrem Datenlogger-Schema kompatibel sind. Falls Anpassungen n=C3=B6t=
+ig sind, lassen Sie es mich wissen =E2=80=93 ich kann das Skript zur Konverti=
+erung schnell anpassen.
+>=20
+> Beste Gr=C3=BC=C3=9Fe,
+> Leonie

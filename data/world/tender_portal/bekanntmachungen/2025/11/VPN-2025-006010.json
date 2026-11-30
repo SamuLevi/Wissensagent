@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2025-006010",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "29",
+ "publication_date": "2025-11-10",
+ "language": "DEU",
+ "related_notice": "VPN-2025-003937",
+ "buyer": {
+  "org_id": "ORG-M-001",
+  "name": "Stadt Brunsmühlen",
+  "email": "a.soelzer@brunsmuehlen.example"
+ },
+ "procedure": {
+  "id": "c151245c-0855-4636-8d88-1c0cddee3e0a",
+  "internal_id": "VgSt-2025-016",
+  "type": "neg-w-call",
+  "type_label": "Verhandlungsverfahren mit Teilnahmewettbewerb"
+ },
+ "contract": {
+  "title": "HOAI 2025 – Los 1: Neubau Kita am Brunsmühlen – VN 2025-09",
+  "main_cpv": {
+   "code": "71221000",
+   "label": "Dienstleistungen von Architekturbüros für Gebäude"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2025-10-23",
+  "tenders_received": 8,
+  "winner": {
+   "org_id": "ORG-C_OPS-F-T980",
+   "name": "Hilmer Architekten GmbH",
+   "city": "Brunsmühlen",
+   "sme": true
+  },
+  "contract_value": {
+   "amount": 1450000,
+   "currency": "EUR"
+  }
+ }
+}

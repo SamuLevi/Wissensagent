@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2023-004967",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "29",
+ "publication_date": "2023-12-19",
+ "language": "DEU",
+ "related_notice": "VPN-2023-002984",
+ "buyer": {
+  "org_id": "ORG-M-013",
+  "name": "Gemeinde Schwarzkamp",
+  "email": "henny.wulf@schwarzkamp.example"
+ },
+ "procedure": {
+  "id": "57e7b007-f583-49e4-eb72-ab8b612005ae",
+  "internal_id": "2023/051-V",
+  "type": "neg-w-call",
+  "type_label": "Verhandlungsverfahren mit Teilnahmewettbewerb"
+ },
+ "contract": {
+  "title": "Aufstellung eines Abwasserbeseitigungskonzepts Schwarzkamp",
+  "main_cpv": {
+   "code": "71800000",
+   "label": "Beratung im Bereich Wasserversorgung und Abfallentsorgung"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2023-11-24",
+  "tenders_received": 2,
+  "winner": {
+   "org_id": "ORG-C_OPS-IB-T013",
+   "name": "Ingenieurbüro Brinkmann",
+   "city": "Schwarzkamp",
+   "sme": true
+  },
+  "contract_value": {
+   "amount": 264000,
+   "currency": "EUR"
+  }
+ }
+}

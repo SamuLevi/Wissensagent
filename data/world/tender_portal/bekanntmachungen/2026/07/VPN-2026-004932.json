@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2026-004932",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "E4",
+ "publication_date": "2026-07-09",
+ "language": "DEU",
+ "related_notice": "VPN-2026-003223",
+ "buyer": {
+  "org_id": "ORG-M-011",
+  "name": "Gemeinde Lindstadt",
+  "email": "anni.scholl@lindstadt.example"
+ },
+ "procedure": {
+  "id": "3be51a06-075a-4e8e-ed19-7752ddcc98c4",
+  "internal_id": "WV-2026-162",
+  "type": "verh-tw",
+  "type_label": "Verhandlungsvergabe mit Teilnahmewettbewerb"
+ },
+ "contract": {
+  "title": "Instandsetzung der Wasserkammern Hochbehälter Hauptstraße",
+  "main_cpv": {
+   "code": "71322000",
+   "label": "Planung von Ingenieurbauwerken (Tiefbau)"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2026-07-01",
+  "tenders_received": 9,
+  "winner": {
+   "org_id": "ORG-CC-09",
+   "name": "Siedlungswasser Consult Ost GmbH",
+   "city": "Hagheide",
+   "sme": false
+  },
+  "contract_value": {
+   "amount": 54400,
+   "currency": "EUR"
+  }
+ }
+}

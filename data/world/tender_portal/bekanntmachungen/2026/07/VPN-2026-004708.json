@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2026-004708",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "E4",
+ "publication_date": "2026-07-01",
+ "language": "DEU",
+ "related_notice": "VPN-2026-001737",
+ "buyer": {
+  "org_id": "ORG-U-021",
+  "name": "Stadtwerke Lütfeld GmbH",
+  "email": "alfred.ebert@stadtwerke-luetfeld.example"
+ },
+ "procedure": {
+  "id": "0f274497-ff63-4cb5-e009-16ec3ca8080e",
+  "internal_id": "66.4-2026-0248",
+  "type": "interesse",
+  "type_label": "Verhandlungsvergabe – Aufforderung zur Interessenbekundung"
+ },
+ "contract": {
+  "title": "Kanalsanierungskonzept Lütfeld auf Basis der TV-Inspektion",
+  "main_cpv": {
+   "code": "71800000",
+   "label": "Beratung im Bereich Wasserversorgung und Abfallentsorgung"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2026-06-11",
+  "tenders_received": 6,
+  "winner": {
+   "org_id": "ORG-CC-07",
+   "name": "Dr. Pahlke Ingenieure GmbH",
+   "city": "Oldenheide",
+   "sme": true
+  },
+  "contract_value": {
+   "amount": 149000,
+   "currency": "EUR"
+  }
+ }
+}

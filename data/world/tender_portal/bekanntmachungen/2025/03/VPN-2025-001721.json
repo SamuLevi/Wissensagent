@@ -1,0 +1,118 @@
+{
+ "notice_id": "VPN-2025-001721",
+ "notice_uuid": "716af583-03b4-4b2a-e035-2a9e3ff90001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "16",
+ "legal_basis": {
+  "code": "32014L0024",
+  "national": "VgV"
+ },
+ "publication_date": "2025-03-31",
+ "dispatch_date": "2025-03-30",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-153",
+  "name": "Gemeinde Kaltborn",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Am Bauhof 44",
+   "postal_code": "08547",
+   "city": "Kaltborn",
+   "nuts": "DED4",
+   "country": "DEU"
+  },
+  "contact_point": "Bauamt, Sachgebiet Tiefbau",
+  "contact_name": "Gerta Junken",
+  "email": "g.junken@kaltborn.example",
+  "phone": "+49 6523 687969",
+  "url": "https://www.kaltborn.example"
+ },
+ "procedure": {
+  "id": "716af583-03b4-4b2a-e035-2a9e3ff94083",
+  "internal_id": "Az. 60-053/2025",
+  "type": "open",
+  "type_label": "Offenes Verfahren",
+  "regime": "VgV",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Ausschreibung 2025/011 – LED-Leuchten für Einkaufszentrum Kaltborn",
+  "description": "Lieferung und Montage von 75 LED-Leuchten im Außenbereich, Ausführungszeitraum: 01.04.–30.06.2025.",
+  "nature": "supplies",
+  "main_cpv": {
+   "code": "34928500",
+   "label": "Straßenbeleuchtungsausrüstung"
+  },
+  "additional_cpv": [
+   {
+    "code": "45316110",
+    "label": "Installation von Straßenbeleuchtung"
+   }
+  ],
+  "estimated_value": {
+   "amount": 515000,
+   "currency": "EUR"
+  },
+  "place_of_performance": {
+   "town": "Kaltborn",
+   "postal_code": "08547",
+   "nuts": "DED4",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": {
+    "amount": 515000,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 100
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Kaltborn",
+    "postal_code": "08547",
+    "nuts": "DED4",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false
+  }
+ ],
+ "deadlines": {
+  "receipt_tenders": "2025-05-06T12:00",
+  "questions": "2025-04-30",
+  "tender_validity_days": 30
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/716af583-03b4-4b2a-e035-2a9e3ff94083",
+  "languages": [
+   "DEU"
+  ],
+  "form": "elektronisch über die Vergabeplattform"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2025-001721",
+  "restricted": false
+ },
+ "review": {
+  "body": "Vergabekammer des Freistaates Sachsen, Leipzig"
+ }
+}

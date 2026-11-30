@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2026-005645",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "E4",
+ "publication_date": "2026-08-07",
+ "language": "DEU",
+ "related_notice": "VPN-2026-002752",
+ "buyer": {
+  "org_id": "ORG-U-128",
+  "name": "Stadtwerke Korshof GmbH",
+  "email": "roberto.ehlert@stadtwerke-korshof.example"
+ },
+ "procedure": {
+  "id": "aad07372-3f3e-47e7-fb13-cf2e435b75da",
+  "internal_id": "ZV26091",
+  "type": "beschr-tw",
+  "type_label": "Beschränkte Ausschreibung mit Teilnahmewettbewerb"
+ },
+ "contract": {
+  "title": "Bauausführung Rührwerke, Vg-Nr. 2026-88, Korshof",
+  "main_cpv": {
+   "code": "45252100",
+   "label": "Bau von Abwasserbehandlungsanlagen"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2026-07-20",
+  "tenders_received": 5,
+  "winner": {
+   "org_id": "ORG-K-242",
+   "name": "Geisel Kanalbau GmbH",
+   "city": "Tannfurt",
+   "sme": true
+  },
+  "contract_value": {
+   "amount": 1630000,
+   "currency": "EUR"
+  }
+ }
+}

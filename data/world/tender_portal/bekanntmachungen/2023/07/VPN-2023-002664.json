@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2023-002664",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "29",
+ "publication_date": "2023-07-18",
+ "language": "DEU",
+ "related_notice": "VPN-2023-000956",
+ "buyer": {
+  "org_id": "ORG-M-107",
+  "name": "Gemeinde Brethagen",
+  "email": "i.margraf@brethagen.example"
+ },
+ "procedure": {
+  "id": "f42c6876-dca3-4d59-bb3c-c00f16f3094e",
+  "internal_id": "VgSt-2023-232",
+  "type": "neg-w-call",
+  "type_label": "Verhandlungsverfahren mit Teilnahmewettbewerb"
+ },
+ "contract": {
+  "title": "Ertüchtigung der Kläranlage Brethagen (Ausbaugröße 12.000 EW) – Objektplanung und TA",
+  "main_cpv": {
+   "code": "71322000",
+   "label": "Planung von Ingenieurbauwerken (Tiefbau)"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2023-06-23",
+  "tenders_received": 4,
+  "winner": {
+   "org_id": "ORG-CC-06",
+   "name": "Hydrotec Consult GmbH",
+   "city": "Woltkamp",
+   "sme": true
+  },
+  "contract_value": {
+   "amount": 318000,
+   "currency": "EUR"
+  }
+ }
+}

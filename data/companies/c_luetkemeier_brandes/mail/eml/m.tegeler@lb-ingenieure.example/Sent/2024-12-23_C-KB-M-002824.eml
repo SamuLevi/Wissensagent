@@ -1,0 +1,28 @@
+Message-ID: <891a0c5bc4397356.c-kb-m-002824@lb-ingenieure.example>
+Date: Mon, 23 Dec 2024 13:43:00 +0100
+From: Matthias Tegeler <m.tegeler@lb-ingenieure.example>
+To: Alexei Henck <a.henck@lb-ingenieure.example>
+Subject: AW: =?utf-8?q?Projekt=C3=BCbergabe_Bielefeld_=E2=80=93_n=C3=A4chste?=
+ Schritte
+In-Reply-To: <91a1c1bbd3bad4aa.c-kb-m-002823@lb-ingenieure.example>
+References: <91a1c1bbd3bad4aa.c-kb-m-002823@lb-ingenieure.example>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Super, danke Alexei.
+
+Bitte achte besonders darauf, dass die letzten zwei Issues (BIE-2024-158 und =
+BIE-2024-162) den Status *Done* erreichen, da sie kritische Datenbank-Migrati=
+onsschritte enthalten. Sobald du das best=C3=A4tigt hast, erstelle ich das fi=
+nalen Release-Tag:
+
+```bash
+git tag -a v1.2.0 -m "Release Bielefeld 2024"
+git push origin v1.2.0
+```
+
+Lass mich wissen, falls du beim Tag-Push Unterst=C3=BCtzung brauchst.
+
+Viele Gr=C3=BC=C3=9Fe
+Matthias

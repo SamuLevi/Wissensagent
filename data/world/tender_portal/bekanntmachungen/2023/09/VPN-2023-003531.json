@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2023-003531",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "E4",
+ "publication_date": "2023-09-18",
+ "language": "DEU",
+ "related_notice": "VPN-2023-001463",
+ "buyer": {
+  "org_id": "ORG-M-099",
+  "name": "Stadt Eschburg",
+  "email": "marisa.neuschaefer@eschburg.example"
+ },
+ "procedure": {
+  "id": "1eadab4f-df7a-4f3b-bbe9-9b49c96f36c8",
+  "internal_id": "66.3-2023-0039",
+  "type": "oeff",
+  "type_label": "Öffentliche Ausschreibung"
+ },
+ "contract": {
+  "title": "Rahmenvertrag 2023/0222 – Ersatzpumpen, Los 1, Marktplatz – Eschburg",
+  "main_cpv": {
+   "code": "42122000",
+   "label": "Pumpen"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2023-09-03",
+  "tenders_received": 3,
+  "winner": {
+   "org_id": "ORG-C_OPS-F-T127",
+   "name": "Brinkmann Handel und Service GmbH",
+   "city": "Eschburg",
+   "sme": true
+  },
+  "contract_value": {
+   "amount": 110000,
+   "currency": "EUR"
+  }
+ }
+}

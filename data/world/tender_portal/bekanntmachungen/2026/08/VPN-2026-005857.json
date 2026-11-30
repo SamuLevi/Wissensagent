@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2026-005857",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "E4",
+ "publication_date": "2026-08-17",
+ "language": "DEU",
+ "related_notice": "VPN-2026-004324",
+ "buyer": {
+  "org_id": "ORG-M-097",
+  "name": "Gemeinde Hagborn",
+  "email": "heinrich.schacht@hagborn.example"
+ },
+ "procedure": {
+  "id": "59ece4a0-be6e-41cb-f60b-25bc42ab2a6d",
+  "internal_id": "Az. 60-196/2026",
+  "type": "interesse",
+  "type_label": "Verhandlungsvergabe – Aufforderung zur Interessenbekundung"
+ },
+ "contract": {
+  "title": "Neubau Schlammbehandlung / Faulung Kläranlage Hagborn – Ingenieurleistungen",
+  "main_cpv": {
+   "code": "71322000",
+   "label": "Planung von Ingenieurbauwerken (Tiefbau)"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2026-07-31",
+  "tenders_received": 5,
+  "winner": {
+   "org_id": "ORG-CC-02",
+   "name": "Aquaplan Nord Ingenieure GmbH",
+   "city": "Dernlage",
+   "sme": true
+  },
+  "contract_value": {
+   "amount": 140000,
+   "currency": "EUR"
+  }
+ }
+}

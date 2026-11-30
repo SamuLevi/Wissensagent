@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2024-000682",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "29",
+ "publication_date": "2024-02-12",
+ "language": "DEU",
+ "related_notice": "VPN-2023-004390",
+ "buyer": {
+  "org_id": "ORG-M-013",
+  "name": "Gemeinde Schwarzkamp",
+  "email": "henny.wulf@schwarzkamp.example"
+ },
+ "procedure": {
+  "id": "5bb03753-3c1a-4d79-e956-c08ec40f1e38",
+  "internal_id": "2023/106-V",
+  "type": "neg-w-call",
+  "type_label": "Verhandlungsverfahren mit Teilnahmewettbewerb"
+ },
+ "contract": {
+  "title": "Los 3 – Glasreinigung Sporthalle Schwarzkamp – Vergabe 2023-03",
+  "main_cpv": {
+   "code": "90911200",
+   "label": "Gebäudereinigung"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2024-02-02",
+  "tenders_received": 5,
+  "winner": {
+   "org_id": "ORG-C_OPS-F-T335",
+   "name": "Ziemer Gebäudeservice e.K.",
+   "city": "Schwarzkamp",
+   "sme": true
+  },
+  "contract_value": {
+   "amount": 391000,
+   "currency": "EUR"
+  }
+ }
+}

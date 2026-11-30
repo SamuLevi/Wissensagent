@@ -1,0 +1,28 @@
+Message-ID: <9fcbb7ea2e53fc29.b-mw-001537@wartio.example>
+Date: Mon, 29 Jan 2024 07:15:00 +0100
+From: Mira Okafor <mira.okafor@wartio.example>
+To: Kevin Lorenz <kevin.lorenz@wartio.example>
+Subject: Timesheet Question
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hi Kevin,
+
+```
+# timesheet report
+# user_id, date, hours
+1234, 2024-01-28, 8
+1234, 2024-01-29, 6
+```
+
+Can you add a field for *project* in the schema? Also, how to automate the im=
+port? Please send me the updated code.
+
+Thanks,
+Mira
+
+---
+Logs:
+[2024-01-29 10:15] INFO: Timesheet endpoint hit
+[2024-01-29 10:16] ERROR: Missing project field

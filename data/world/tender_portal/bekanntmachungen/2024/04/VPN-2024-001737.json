@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2024-001737",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "E4",
+ "publication_date": "2024-04-09",
+ "language": "DEU",
+ "related_notice": "VPN-2024-000783",
+ "buyer": {
+  "org_id": "ORG-M-116",
+  "name": "Gemeinde Renlage",
+  "email": "reimund.ring@renlage.example"
+ },
+ "procedure": {
+  "id": "99a1f5f1-5939-4af4-cfea-543118b86712",
+  "internal_id": "V 188/2024",
+  "type": "verh-tw",
+  "type_label": "Verhandlungsvergabe mit Teilnahmewettbewerb"
+ },
+ "contract": {
+  "title": "Wärmeplanung Renlage (Konvoiverfahren mit Nachbarkommunen)",
+  "main_cpv": {
+   "code": "71314000",
+   "label": "Energie und zugehörige Leistungen"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2024-03-15",
+  "tenders_received": 6,
+  "winner": {
+   "org_id": "ORG-C_OPS-IB-T025",
+   "name": "Ingenieurbüro Ebeling + Partner",
+   "city": "Renlage",
+   "sme": true
+  },
+  "contract_value": {
+   "amount": 72300,
+   "currency": "EUR"
+  }
+ }
+}

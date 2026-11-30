@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2023-003124",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "29",
+ "publication_date": "2023-08-21",
+ "language": "DEU",
+ "related_notice": "VPN-2023-000988",
+ "buyer": {
+  "org_id": "ORG-U-103",
+  "name": "Stadtwerke Uttrode GmbH",
+  "email": "sabine.kramer@stadtwerke-uttrode.example"
+ },
+ "procedure": {
+  "id": "0a33d964-5301-407f-9823-354b960ac5af",
+  "internal_id": "ZV23077",
+  "type": "neg-w-call",
+  "type_label": "Verhandlungsverfahren mit Teilnahmewettbewerb"
+ },
+ "contract": {
+  "title": "Los 3 – Glasreinigung Kindergarten Uttrode – Vg-2023-22",
+  "main_cpv": {
+   "code": "90911200",
+   "label": "Gebäudereinigung"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2023-08-01",
+  "tenders_received": 6,
+  "winner": {
+   "org_id": "ORG-C_OPS-F-T091",
+   "name": "Kröger Gebäudeservice AG",
+   "city": "Uttrode",
+   "sme": true
+  },
+  "contract_value": {
+   "amount": 275000,
+   "currency": "EUR"
+  }
+ }
+}

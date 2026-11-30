@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2023-002968",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "E4",
+ "publication_date": "2023-08-07",
+ "language": "DEU",
+ "related_notice": "VPN-2023-002057",
+ "buyer": {
+  "org_id": "ORG-U-106",
+  "name": "Stadtwerke Nieingen GmbH",
+  "email": "soenke.karge@stadtwerke-nieingen.example"
+ },
+ "procedure": {
+  "id": "979d70ee-1bd9-4c1d-af3f-a5cdd3bb1693",
+  "internal_id": "2023/220-V",
+  "type": "oeff",
+  "type_label": "Öffentliche Ausschreibung"
+ },
+ "contract": {
+  "title": "Sperrmüll-Abholplan – Los D – Schulgelände",
+  "main_cpv": {
+   "code": "90511000",
+   "label": "Abfuhr von Siedlungsabfällen"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2023-07-20",
+  "tenders_received": 11,
+  "winner": {
+   "org_id": "ORG-C_OPS-F-T181",
+   "name": "Wolters Entsorgung e.K.",
+   "city": "Nieingen",
+   "sme": true
+  },
+  "contract_value": {
+   "amount": 175000,
+   "currency": "EUR"
+  }
+ }
+}

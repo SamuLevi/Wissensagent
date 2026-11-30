@@ -1,0 +1,43 @@
+Message-ID:
+ <9a96f0b9d7c73494.b-m-sup-00609@steuer-landtechnik-service.example>
+Date: Thu, 10 Aug 2023 13:49:18 +0200
+From: "Dipl.-Ing. Rudolf Bloch" <r.bloch@steuer-landtechnik-service.example>
+To: Wartio Support <support@wartio.example>
+Subject: Steuer Landtechnik: Techniker Zuordnung geht nicht
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hallo Support,
+
+wir haben ein Problem in Wartio. Wir k=C3=B6nnen keine Techniker mehr Auftr=
+=C3=A4gen zuordnen. Der Button ist grau.
+
+Instance: https://steuer-landtechnik.app.wartio.example
+Betroffen: 20 Techniker
+
+So geht man vor:
+1. Auf"Auftrag" tippen
+2. "Techniker zuordnen" tippen
+3. Techniker ausw=C3=A4hlen
+4. Auf "Speichern" tippen
+
+Was wir wollten: Der Techniker sollte dem Auftrag zugeordnet werden.
+Was passiert: Es passiert nichts. Button ist grau.
+
+Log-Auszug aus dem Browser:
+```
+2023-08-10 14:02:11 [ERROR] Assignment failed (Permission)
+2023-08-10 14:02:12 [DEBUG] User role check failed
+2023-08-10 14:03:05 [ERROR] Assignment failed (Permission)
+2023-08-10 14:03:06 [DEBUG] User role check failed
+```
+
+Bitte helfen Sie.
+
+Mit freundlichen Gr=C3=BC=C3=9Fen
+
+Dipl.-Ing. Rudolf Bloch
+Servicetechniker
+Steuer Landtechnik-Service AG
++49 4641 686280

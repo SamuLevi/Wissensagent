@@ -1,0 +1,47 @@
+Message-ID: <212fbf3e7ecdfb64.b-mw-001471@wartio.example>
+Date: Fri, 24 Jan 2025 18:33:00 +0100
+From: Hans-Uwe =?utf-8?q?Bl=C3=BCmel?= <hans-uwe.bluemel@wartio.example>
+To: Tobias Lang <tobias.lang@wartio.example>
+Subject: Re: Release 4.6 =?utf-8?b?4oCT?= offline sync v2 & mobile app 3.4
+In-Reply-To: <369c196ca9b84892.b-mw-001470@wartio.example>
+References: <369c196ca9b84892.b-mw-001470@wartio.example>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+MIME-Version: 1.0
+
+Hi Tobias,
+
+Got it. I’ve created a ticket with the details:
+
+```
+# Ticket: QA-4623
+- Feature: Offline sync v2 (queue + retries)
+- Target release: 4.6
+- QA steps:
+  1. Simulate network drop
+  2. Verify retry count = 3
+  3. Check persistence after app restart
+```
+
+Running the test suite now; will update the ticket with logs by EOD.
+
+---
+*Hans-Uwe Blümel*
+QA Engineer
+
+-----Original message-----
+Von: Tobias Lang
+Gesendet: 24.01.2025
+Betreff: Release 4.6 – offline sync v2 & mobile app 3.4
+
+Hi Hans-Uwe,
+
+- Offline sync v2 (queue with retries) is slated for the 4.6 release.
+- Mobile app 3.4 will ship the same week.
+- Need your QA sign-off on the retry logic by Friday.
+
+Please prioritize and get back asap.
+
+Thanks,
+Tobias Lang
+Engineering Manager

@@ -1,0 +1,118 @@
+{
+ "notice_id": "VPN-2024-004736",
+ "notice_uuid": "f54644b4-9448-4b0c-8ba1-ae83c8090001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "UVgO"
+ },
+ "publication_date": "2024-09-24",
+ "dispatch_date": "2024-09-22",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-U-106",
+  "name": "Stadtwerke Nieingen GmbH",
+  "legal_type": "pub-undert",
+  "activity": "env",
+  "address": {
+   "street": "Gewerbering 78b",
+   "postal_code": "06537",
+   "city": "Nieingen",
+   "nuts": "DEE0",
+   "country": "DEU"
+  },
+  "contact_point": "Einkauf",
+  "contact_name": "Sönke Karge",
+  "email": "soenke.karge@stadtwerke-nieingen.example",
+  "phone": "+49 7506 952519",
+  "url": "https://www.stadtwerke-nieingen.example"
+ },
+ "procedure": {
+  "id": "f54644b4-9448-4b0c-8ba1-ae83c80988c9",
+  "internal_id": "2024/217-V",
+  "type": "oeff",
+  "type_label": "Öffentliche Ausschreibung",
+  "regime": "UVgO",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Kantinenbewirtschaftung – Objekt Nieingen Hauptgebäude (Vergabe 2024/007)",
+  "description": "Betrieb einer Kantine für 800 Beschäftigte, 5-Wochentage, 12-Monatsvertrag, inkl. Inventar, Personal und Wartung.",
+  "nature": "services",
+  "main_cpv": {
+   "code": "55524000",
+   "label": "Verpflegung von Schulen"
+  },
+  "additional_cpv": [],
+  "estimated_value": {
+   "amount": 81500,
+   "currency": "EUR"
+  },
+  "place_of_performance": {
+   "town": "Nieingen",
+   "postal_code": "06537",
+   "nuts": "DEE0",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": {
+    "amount": 81500,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 50
+    },
+    {
+     "type": "quality",
+     "name": "Qualifikation des eingesetzten Personals",
+     "weight": 50
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Nieingen",
+    "postal_code": "06537",
+    "nuts": "DEE0",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false
+  }
+ ],
+ "deadlines": {
+  "receipt_tenders": "2024-10-17T10:00",
+  "questions": "2024-10-08",
+  "tender_validity_days": 45
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/f54644b4-9448-4b0c-8ba1-ae83c80988c9",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2024-004736",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Document xmlns="urn:iso:std:iso:20022:tech:xsd:camt.053.001.08" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+<BkToCstmrStmt>
+<GrpHdr><MsgId>999630002025123000182</MsgId><CreDtTm>2025-12-30T21:34:00+01:00</CreDtTm></GrpHdr>
+<Stmt><Id>202500182</Id><ElctrncSeqNb>182</ElctrncSeqNb><CreDtTm>2025-12-30T21:34:00+01:00</CreDtTm>
+<FrToDt><FrDtTm>2025-12-30T00:00:00+01:00</FrDtTm><ToDtTm>2025-12-30T23:59:59+01:00</ToDtTm></FrToDt>
+<Acct><Id><IBAN>DE63999630000408812300</IBAN></Id><Ccy>EUR</Ccy><Ownr><Nm>Voßkamp Pumpenwerk GmbH &amp; Co. KG</Nm></Ownr><Svcr><FinInstnId><BICFI>EWVBDE3MXXX</BICFI><Nm>Ems-Weser Volksbank eG</Nm></FinInstnId></Svcr></Acct>
+<Bal><Tp><CdOrPrtry><Cd>PRCD</Cd></CdOrPrtry></Tp><Amt Ccy="EUR">1656234.40</Amt><CdtDbtInd>CRDT</CdtDbtInd><Dt><Dt>2025-12-29</Dt></Dt></Bal>
+<Bal><Tp><CdOrPrtry><Cd>CLBD</Cd></CdOrPrtry></Tp><Amt Ccy="EUR">704415.56</Amt><CdtDbtInd>CRDT</CdtDbtInd><Dt><Dt>2025-12-30</Dt></Dt></Bal>
+<TxsSummry><TtlNtries><NbOfNtries>1</NbOfNtries></TtlNtries></TxsSummry>
+<Ntry><Amt Ccy="EUR">951818.84</Amt><CdtDbtInd>DBIT</CdtDbtInd><Sts><Cd>BOOK</Cd></Sts><BookgDt><Dt>2025-12-30</Dt></BookgDt><ValDt><Dt>2025-12-30</Dt></ValDt><AcctSvcrRef>251230400001</AcctSvcrRef><BkTxCd><Domn><Cd>PMNT</Cd><Fmly><Cd>ICDT</Cd><SubFmlyCd>ESCT</SubFmlyCd></Fmly></Domn><Prtry><Cd>NTRF+191+00931</Cd><Issr>DK</Issr></Prtry></BkTxCd>
+<NtryDtls><TxDtls><Refs><EndToEndId>NOTPROVIDED</EndToEndId></Refs><Amt Ccy="EUR">951818.84</Amt><CdtDbtInd>DBIT</CdtDbtInd><RmtInf><Ustrd>LOHN/GEHALT 12/2025 SAMMLER 265 POSTEN</Ustrd></RmtInf></TxDtls></NtryDtls>
+<AddtlNtryInf>SEPA-SAMMLER-UEBERWEISUNG</AddtlNtryInf></Ntry>
+</Stmt>
+</BkToCstmrStmt>
+</Document>

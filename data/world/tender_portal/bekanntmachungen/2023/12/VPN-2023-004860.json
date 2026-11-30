@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2023-004860",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "E4",
+ "publication_date": "2023-12-11",
+ "language": "DEU",
+ "related_notice": "VPN-2023-003345",
+ "buyer": {
+  "org_id": "ORG-U-121",
+  "name": "Stadtwerke Dernborn GmbH",
+  "email": "marco.putz@stadtwerke-dernborn.example"
+ },
+ "procedure": {
+  "id": "7ce839d1-ca05-4196-c53c-002a2d9ef2b4",
+  "internal_id": "ZV23046",
+  "type": "oeff",
+  "type_label": "Öffentliche Ausschreibung"
+ },
+ "contract": {
+  "title": "Ausschreibung 2024-02/008 – Teilabschnitt Straßenentwässerung \"Nordring\" – Dernborn",
+  "main_cpv": {
+   "code": "45233120",
+   "label": "Straßenbauarbeiten"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2023-12-02",
+  "tenders_received": 12,
+  "winner": {
+   "org_id": "ORG-C_OPS-F-T255",
+   "name": "Nolte Straßenbau GmbH",
+   "city": "Dernborn",
+   "sme": true
+  },
+  "contract_value": {
+   "amount": 443000,
+   "currency": "EUR"
+  }
+ }
+}

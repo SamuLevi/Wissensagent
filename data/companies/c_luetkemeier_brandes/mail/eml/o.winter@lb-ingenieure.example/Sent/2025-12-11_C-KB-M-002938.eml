@@ -1,0 +1,30 @@
+Message-ID: <3d547df866702db6.c-kb-m-002938@lb-ingenieure.example>
+Date: Thu, 11 Dec 2025 21:25:00 +0100
+From: Oliver Winter <o.winter@lb-ingenieure.example>
+To: Erdal Hande <e.hande@lb-ingenieure.example>
+Subject: Server Bielefeld =?utf-8?b?4oCTIFBlcmZvcm1hbmNl4oCRRWluYnLDvGNo?=
+ =?utf-8?q?e_beim_VPN=E2=80=91Tunnel?=
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hallo Erdal,
+
+seit dem 09.12.2025 verzeichnen wir auf dem Bielefelder Produktionsserver (IP=
+ 10.0.12.4) eine durchschnittliche Antwortzeit von 350 ms bei gleichzeitiger =
+Nutzung des IPsec-VPNs (AES-256, SHA-2). Die Netzwerk-Throughput-Messungen ze=
+igen 45 Mbit/s im Up- und 38 Mbit/s im Down-Direction, was 30 % unter der ver=
+traglich vereinbarten Bandbreite von 65 Mbit/s liegt (vgl. RFC 7915). Folgend=
+e Punkte sind bereits gepr=C3=BCft:
+1. CPU-Auslastung: 78 % (Intel Xeon E5-2620 v4, 2,10 GHz, 8 Kerndefinitionen)
+2. RAM-Nutzung: 64 GB belegt von 128 GB (Linux-Kernel 5.15, SELinux enforced)
+3. Netzwerk-Interface-Fehler: 0 % CRC-Fehler, 0 % Collisions
+4. VPN-Konfiguration: IKEv2, Phase-1-Lifetime 86400 s, Phase-2-Lifetime 3600 s
+Bitte pr=C3=BCfe, ob auf deiner Seite zus=C3=A4tzliche Tunnel-Instanzen laufe=
+n oder ob QoS-Regeln im Switch-Stack (Cisco Catalyst 9500) die Bandbreite lim=
+itieren. Wir ben=C3=B6tigen eine Gegen=C3=BCberstellung der Messwerte bis zum=
+ 14.12.2025, damit wir ggf. eine Firmware-Aktualisierung (v2.3.1) planen k=C3=
+=B6nnen.
+
+Gru=C3=9F
+Oliver

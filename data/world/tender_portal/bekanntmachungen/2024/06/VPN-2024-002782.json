@@ -1,0 +1,127 @@
+{
+ "notice_id": "VPN-2024-002782",
+ "notice_uuid": "1f3e7354-083d-4c20-e6b8-754ee04d0001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "UVgO"
+ },
+ "publication_date": "2024-06-04",
+ "dispatch_date": "2024-06-02",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-049",
+  "name": "Gemeinde Grevburg",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Am Bauhof 55a",
+   "postal_code": "76833",
+   "city": "Grevburg",
+   "nuts": "DE12",
+   "country": "DEU"
+  },
+  "contact_point": "Bauamt, Sachgebiet Tiefbau",
+  "contact_name": "Bernd-Dieter Neuschäfer",
+  "email": "bernd-dieter.neuschaefer@grevburg.example",
+  "phone": "+49 9529 527234",
+  "url": "https://www.grevburg.example"
+ },
+ "procedure": {
+  "id": "1f3e7354-083d-4c20-e6b8-754ee04d8310",
+  "internal_id": "66.4-2024-0036",
+  "type": "beschr-tw",
+  "type_label": "Beschränkte Ausschreibung mit Teilnahmewettbewerb",
+  "regime": "UVgO",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "2024/19 – Netzwerkkomponenten für Schulcampus Grevburg – Los C",
+  "description": "Bereitstellung von 120 Access Points und zugehöriger Management-Software, Installation bis Ende 2024.",
+  "nature": "supplies",
+  "main_cpv": {
+   "code": "30213000",
+   "label": "Personalcomputer"
+  },
+  "additional_cpv": [
+   {
+    "code": "32420000",
+    "label": "Netzwerkausrüstung"
+   }
+  ],
+  "estimated_value": {
+   "amount": 116000,
+   "currency": "EUR"
+  },
+  "place_of_performance": {
+   "town": "Grevburg",
+   "postal_code": "76833",
+   "nuts": "DE12",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": {
+    "amount": 116000,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 80
+    },
+    {
+     "type": "quality",
+     "name": "Nachhaltigkeit",
+     "weight": 20
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Grevburg",
+    "postal_code": "76833",
+    "nuts": "DE12",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false,
+   "candidates": {
+    "min": 3,
+    "max": 5
+   }
+  }
+ ],
+ "deadlines": {
+  "receipt_requests": "2024-07-01T11:00",
+  "questions": "2024-06-24",
+  "tender_validity_days": 90
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/1f3e7354-083d-4c20-e6b8-754ee04d8310",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2024-002782",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

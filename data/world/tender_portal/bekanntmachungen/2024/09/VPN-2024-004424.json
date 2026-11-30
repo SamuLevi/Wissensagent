@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2024-004424",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "E4",
+ "publication_date": "2024-09-09",
+ "language": "DEU",
+ "related_notice": "VPN-2024-002778",
+ "buyer": {
+  "org_id": "ORG-U-002",
+  "name": "Stadtwerke Hollensiek GmbH",
+  "email": "p.hethur@stadtwerke-hollensiek.example"
+ },
+ "procedure": {
+  "id": "4e302ab4-6cb3-4bb3-c929-5d1d6bff2461",
+  "internal_id": "2024/029-V",
+  "type": "beschr-tw",
+  "type_label": "Beschränkte Ausschreibung mit Teilnahmewettbewerb"
+ },
+ "contract": {
+  "title": "Kommunale Wärmeplanung Hollensiek",
+  "main_cpv": {
+   "code": "71314000",
+   "label": "Energie und zugehörige Leistungen"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2024-08-25",
+  "tenders_received": 9,
+  "winner": {
+   "org_id": "ORG-C",
+   "name": "Lütkemeier + Brandes Ingenieurgesellschaft mbH",
+   "city": "Hannover",
+   "sme": true
+  },
+  "contract_value": {
+   "amount": 135500.0,
+   "currency": "EUR"
+  }
+ }
+}

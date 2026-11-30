@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2026-002852",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "E4",
+ "publication_date": "2026-04-27",
+ "language": "DEU",
+ "related_notice": "VPN-2025-007031",
+ "buyer": {
+  "org_id": "ORG-M-057",
+  "name": "Stadt Zelllage",
+  "email": "a.huhn@zelllage.example"
+ },
+ "procedure": {
+  "id": "b2e31206-ff98-4f66-8e8d-c8d204fbf87b",
+  "internal_id": "66.1-2025-0055",
+  "type": "interesse",
+  "type_label": "Verhandlungsvergabe – Aufforderung zur Interessenbekundung"
+ },
+ "contract": {
+  "title": "Erneuerung Hauptpumpwerk Zelllage – Planungsleistungen LPH 1-9",
+  "main_cpv": {
+   "code": "71322000",
+   "label": "Planung von Ingenieurbauwerken (Tiefbau)"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2026-04-04",
+  "tenders_received": 9,
+  "winner": {
+   "org_id": "ORG-C_OPS-IB-T055",
+   "name": "Ingenieurbüro Nolte + Partner",
+   "city": "Zelllage",
+   "sme": true
+  },
+  "contract_value": {
+   "amount": 76500,
+   "currency": "EUR"
+  }
+ }
+}

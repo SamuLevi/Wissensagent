@@ -1,0 +1,113 @@
+{
+ "notice_id": "VPN-2025-004397",
+ "notice_uuid": "87f9260a-8cbc-4083-f9e9-5aa78cd00001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "VOB/A"
+ },
+ "publication_date": "2025-08-12",
+ "dispatch_date": "2025-08-11",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-U-136",
+  "name": "Gemeindewerke Immfurt AöR",
+  "legal_type": "pub-undert",
+  "activity": "env",
+  "address": {
+   "street": "Borsigstraße 16",
+   "postal_code": "87432",
+   "city": "Immfurt",
+   "nuts": "DE27",
+   "country": "DEU"
+  },
+  "contact_point": "Einkauf",
+  "contact_name": "Geza Eimer",
+  "email": "g.eimer@gemeindewerke-immfurt-aoer.example",
+  "phone": "+49 3869 168183",
+  "url": "https://www.gemeindewerke-immfurt-aoer.example"
+ },
+ "procedure": {
+  "id": "87f9260a-8cbc-4083-f9e9-5aa78cd09f82",
+  "internal_id": "66.4-2025-0145",
+  "type": "oeff",
+  "type_label": "Öffentliche Ausschreibung",
+  "regime": "VOB/A",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Malerarbeiten am Bürgeramt Immfurt, VN 2025/045, Los 3",
+  "description": "Erneuerung aller Innen- und Außenanstriche, inkl. Vorbereitung, Grundierung und Endbeschichtung, ca. 3 500 m², Ausführungszeitraum 5 Wochen.",
+  "nature": "works",
+  "main_cpv": {
+   "code": "45210000",
+   "label": "Bauleistungen im Hochbau"
+  },
+  "additional_cpv": [],
+  "estimated_value": {
+   "amount": 105000,
+   "currency": "EUR"
+  },
+  "place_of_performance": {
+   "town": "Immfurt",
+   "postal_code": "87432",
+   "nuts": "DE27",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": {
+    "amount": 105000,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 100
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Immfurt",
+    "postal_code": "87432",
+    "nuts": "DE27",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false
+  }
+ ],
+ "deadlines": {
+  "receipt_tenders": "2025-09-10T12:00",
+  "questions": "2025-09-04",
+  "tender_validity_days": 60
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/87f9260a-8cbc-4083-f9e9-5aa78cd09f82",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2025-004397",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

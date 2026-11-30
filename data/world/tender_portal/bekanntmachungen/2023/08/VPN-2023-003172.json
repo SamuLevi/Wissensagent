@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2023-003172",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "E4",
+ "publication_date": "2023-08-25",
+ "language": "DEU",
+ "related_notice": "VPN-2023-001179",
+ "buyer": {
+  "org_id": "ORG-M-115",
+  "name": "Stadt Gershof",
+  "email": "hellmut.heintze@gershof.example"
+ },
+ "procedure": {
+  "id": "fb0c279c-f01c-4c5c-f6f2-651b35605802",
+  "internal_id": "V 185/2023",
+  "type": "oeff",
+  "type_label": "Öffentliche Ausschreibung"
+ },
+ "contract": {
+  "title": "Regenwasserbewirtschaftung Baugebiet Schützenwiese, Gershof",
+  "main_cpv": {
+   "code": "71322000",
+   "label": "Planung von Ingenieurbauwerken (Tiefbau)"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2023-08-01",
+  "tenders_received": 5,
+  "winner": {
+   "org_id": "ORG-CC-01",
+   "name": "Ingenieurbüro Harms & Wedekind GmbH",
+   "city": "Lütstedt",
+   "sme": true
+  },
+  "contract_value": {
+   "amount": 139000,
+   "currency": "EUR"
+  }
+ }
+}

@@ -1,0 +1,116 @@
+{
+ "notice_id": "VPN-2023-004346",
+ "notice_uuid": "d6ec09f7-e247-402b-e260-e09b34370001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "UVgO"
+ },
+ "publication_date": "2023-11-07",
+ "dispatch_date": "2023-11-05",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-144",
+  "name": "Stadt Ahnbach",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Uferstraße 69",
+   "postal_code": "91355",
+   "city": "Ahnbach",
+   "nuts": "DE25",
+   "country": "DEU"
+  },
+  "contact_point": "Zentrale Vergabestelle",
+  "contact_name": "Meinhard Thies",
+  "email": "meinhard.thies@ahnbach.example",
+  "phone": "+49 5080 537054",
+  "url": "https://www.ahnbach.example"
+ },
+ "procedure": {
+  "id": "d6ec09f7-e247-402b-e260-e09b3437830a",
+  "internal_id": "66.2-2023-0105",
+  "type": "beschr-tw",
+  "type_label": "Beschränkte Ausschreibung mit Teilnahmewettbewerb",
+  "regime": "UVgO",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Ratsinformationssystem – Los 6 – Vergabe 2023/135 – Ahnbach",
+  "description": "Implementierung eines barrierefreien Ratsinformationssystems inklusive Mehrsprachigkeit. Servicevertrag über 5 Jahre.",
+  "nature": "services",
+  "main_cpv": {
+   "code": "48000000",
+   "label": "Softwarepaket und Informationssysteme"
+  },
+  "additional_cpv": [
+   {
+    "code": "48311000",
+    "label": "Dokumentenverwaltungssoftware"
+   }
+  ],
+  "estimated_value": null,
+  "place_of_performance": {
+   "town": "Ahnbach",
+   "postal_code": "91355",
+   "nuts": "DE25",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": null,
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 100
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Ahnbach",
+    "postal_code": "91355",
+    "nuts": "DE25",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false,
+   "candidates": {
+    "min": 3,
+    "max": 5
+   }
+  }
+ ],
+ "deadlines": {
+  "receipt_requests": "2023-11-13T10:30",
+  "questions": "2023-11-03",
+  "tender_validity_days": 45
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/d6ec09f7-e247-402b-e260-e09b3437830a",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2023-004346",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

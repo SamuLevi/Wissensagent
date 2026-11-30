@@ -1,0 +1,33 @@
+Message-ID: <897c16f654837fcd.c-kb-m-002924@lb-ingenieure.example>
+Date: Fri, 17 Nov 2023 10:07:00 +0100
+From: Oliver Winter <o.winter@lb-ingenieure.example>
+To: Erdal Hande <e.hande@lb-ingenieure.example>
+Subject: Server Bielefeld langsam / VPN
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hallo Erdal,
+
+ich habe die Performance-Messungen des Bielefelder Anwendungsservers ausgewer=
+tet. Die wichtigsten Befunde:
+- Durchschnittliche CPU-Auslastung: 78 % (Messintervall 5 min, IEC-60027)
+- Netzwerkdurchsatz =C3=BCber VPN: 12 Mbit/s (max. 100 Mbit/s laut Vertrag)
+- Latenzzeiten: 250 ms bis 430 ms (Ping, ICMP, RFC 792)
+- Speicherauslastung: 68 % (RAM, 32 GB DDR4)
+
+Die Werte liegen deutlich =C3=BCber den definierten Grenzwerten (CPU < 70 %, =
+Latenz < 150 ms). Bitte pr=C3=BCfe, ob aktuelle VPN-Konfigurationen (AES-256,=
+ 2048-Bit-DH) korrekt angewendet werden und ob zus=C3=A4tzliche Tunnel-Overhe=
+ad vorliegt.
+
+Viele Gr=C3=BC=C3=9Fe
+
+--=20
+Oliver Winter
+IT-Administrator
+L=C3=BCtkemeier + Brandes Ingenieurgesellschaft mbH
+Am Leineufer 17, 30159 Hannover
+Tel. +49 511 338620-20
+o.winter@lb-ingenieure.example
+www.lb-ingenieure.example

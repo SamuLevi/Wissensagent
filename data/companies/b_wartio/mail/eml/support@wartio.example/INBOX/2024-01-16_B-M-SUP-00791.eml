@@ -1,0 +1,26 @@
+Message-ID: <3024637c577197a3.b-m-sup-00791@stadtwerke-birkrode.example>
+Date: Tue, 16 Jan 2024 20:00:42 +0100
+From: Marit Keudel <marit.keudel@stadtwerke-birkrode.example>
+To: Wartio Support <support@wartio.example>
+Subject: Problem mit API v2 pagination
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+guten tag liebes wartio team
+ich hab ein problem mit der api v2 pagination
+wenn ich die endpoint /assets?page=3D1&size=3D50 aufrufe
+erhalte ich seite 1 korrekt
+wenn ich dann seite 2 anfrage
+erhalte ich wieder die gleichen daten wie auf seite 1
+schritte zum reproduzieren:
+1. login in das wartio web portal
+2. rufe die assets endpoint mit parameter page=3D1 size=3D50 auf
+3. pr=C3=BCfe die zur=C3=BCckgelieferten eintr=C3=A4ge
+4. rufe dieselbe endpoint mit parameter page=3D2 size=3D50 auf
+5. stelle fest das die eintr=C3=A4ge identisch sind zu schritt 3
+screenshot folgt
+vielen dank f=C3=BCr eure hilfe
+mit freundlichen gr=C3=BC=C3=9Fen
+marit keudel, wartio-administratorin, stadtwerke birkrode gmbh, phone +49 277=
+1 305181

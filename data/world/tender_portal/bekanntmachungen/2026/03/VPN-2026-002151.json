@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2026-002151",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "29",
+ "publication_date": "2026-03-30",
+ "language": "DEU",
+ "related_notice": "VPN-2025-006984",
+ "buyer": {
+  "org_id": "ORG-U-048",
+  "name": "Stadtwerke Elsstedt GmbH",
+  "email": "jaroslaw.rohleder@stadtwerke-elsstedt.example"
+ },
+ "procedure": {
+  "id": "f5800992-3587-41ff-f2d1-fbe6692309f0",
+  "internal_id": "ZV25003",
+  "type": "neg-w-call",
+  "type_label": "Verhandlungsverfahren mit Teilnahmewettbewerb"
+ },
+ "contract": {
+  "title": "Los 1 – Generalplaner – Neubau Betriebsgebäude – Am See Elsstedt",
+  "main_cpv": {
+   "code": "71240000",
+   "label": "Architektur-, Ingenieur- und Planungsleistungen"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2026-03-08",
+  "tenders_received": 3,
+  "winner": {
+   "org_id": "ORG-C_OPS-IB-T054",
+   "name": "Ingenieurbüro Albers + Partner",
+   "city": "Elsstedt",
+   "sme": true
+  },
+  "contract_value": {
+   "amount": 355000,
+   "currency": "EUR"
+  }
+ }
+}

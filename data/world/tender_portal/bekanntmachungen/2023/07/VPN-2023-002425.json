@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2023-002425",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "29",
+ "publication_date": "2023-07-03",
+ "language": "DEU",
+ "related_notice": "VPN-2023-000803",
+ "buyer": {
+  "org_id": "ORG-M-017",
+  "name": "Gemeinde Elsborn",
+  "email": "h.kobelt@elsborn.example"
+ },
+ "procedure": {
+  "id": "610fbec7-5dce-44d9-f378-d41000e88e14",
+  "internal_id": "VgSt-2023-008",
+  "type": "neg-w-call",
+  "type_label": "Verhandlungsverfahren mit Teilnahmewettbewerb"
+ },
+ "contract": {
+  "title": "Los 6 2023-021 – Objektplanung Kita „Himmelblau“, Waldweg, Elsborn",
+  "main_cpv": {
+   "code": "71221000",
+   "label": "Dienstleistungen von Architekturbüros für Gebäude"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2023-06-11",
+  "tenders_received": 4,
+  "winner": {
+   "org_id": "ORG-C_OPS-F-T071",
+   "name": "Meinert Architekten GmbH & Co. KG",
+   "city": "Elsborn",
+   "sme": true
+  },
+  "contract_value": {
+   "amount": 374000,
+   "currency": "EUR"
+  }
+ }
+}

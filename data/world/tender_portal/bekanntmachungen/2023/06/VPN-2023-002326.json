@@ -1,0 +1,29 @@
+{
+ "notice_id": "VPN-2023-002326",
+ "notice_type": "corr",
+ "form_type": "change",
+ "notice_subtype": "E3",
+ "publication_date": "2023-06-26",
+ "language": "DEU",
+ "changed_notice": "VPN-2023-002271",
+ "buyer": {
+  "org_id": "ORG-M-115",
+  "name": "Stadt Gershof",
+  "email": "hellmut.heintze@gershof.example"
+ },
+ "procedure": {
+  "id": "7729639d-3196-43fa-f5c0-7e861497096d",
+  "internal_id": "V 202/2023"
+ },
+ "contract": {
+  "title": "Starkregenvorsorge – Gefährdungs- und Risikoanalyse Gershof"
+ },
+ "change_reason": "Änderung der Eignungskriterien (Berufshaftpflichtversicherung)",
+ "changes": [
+  {
+   "section": "lots.selection_criteria",
+   "old": "nur bestehende Versicherung",
+   "new": "Erklärung des Versicherers zur Erhöhung im Auftragsfall ausreichend"
+  }
+ ]
+}

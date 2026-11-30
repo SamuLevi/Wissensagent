@@ -1,0 +1,47 @@
+Message-ID: <141c87842896e6db.b-m-sup-00374@junken-kaeltetechnik.example>
+Date: Tue, 10 Mar 2026 15:19:48 +0100
+From: Silja Trapp <silja.trapp@junken-kaeltetechnik.example>
+To: Wartio Support <support@wartio.example>
+Subject: Forgot Password Issue for Customer Portal
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+To: support@wartio.example
+Subject: Forgot Password Issue for Customer Portal
+
+Hello Wartio Support Team,
+
+We have a customer who cannot use the 'Forgot Password' function on our porta=
+l. Details are as follows:
+
+- Instance URL / tenant: https://junken-kaelte.app.wartio.example
+- Version: Wartio 5.2.1
+
+Steps to reproduce:
+1. Customer navigates to https://junken-kaelte.app.wartio.example/login.
+2. Clicks "Forgot Password?".
+3. Enters their registered email address and submits.
+4. Receives no email and sees an error message on the screen.
+
+Expected: The system should send a password reset email and display a confirm=
+ation message.
+Actual: No email is sent and an error "Unable to process request" is shown.
+
+Log excerpt:
+```
+2026-03-10T15:42:01.123Z INFO  AuthService - ForgotPassword request received =
+for user@example.example
+2026-03-10T15:42:01.456Z ERROR EmailProvider - SMTP connection failed: timeout
+2026-03-10T15:42:01.789Z WARN  AuthService - Password reset email not sent fo=
+r user@example.example
+```
+
+Could you please investigate this ASAP?
+
+Thank you,
+
+Silja Trapp
+Disponentin
+Junken K=C3=A4ltetechnik GmbH
+phone +49 7629 449186

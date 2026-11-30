@@ -1,0 +1,40 @@
+Message-ID: <2947a4fdcfe9a688.c-kb-m-001407@lb-ingenieure.example>
+Date: Tue, 17 Feb 2026 10:43:00 +0100
+From: Hanns Boucsein <h.boucsein@lb-ingenieure.example>
+To: Rupert Schulz <rupert.schulz@langern-pumpenservice.example>
+Subject: Leitungsfund im Baufeld
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hallo Rupert,
+
+ich habe gerade im Baufeld einen Leitungsfund entdeckt (siehe Log-Auszug unte=
+n). Die betroffene Stelle liegt bei **Koordinate X: 512345, Y: 678901** und d=
+ie gemessenen Werte weichen stark vom geplanten Bemessungszufluss von 19,3 l/=
+s ab.
+
+```
+[2026-02-17 09:12] INFO  =E2=80=93 Detektion: Leitung gefunden
+[2026-02-17 09:12] DATA =E2=80=93 Durchmesser: 120 mm
+[2026-02-17 09:12] DATA =E2=80=93 Aktueller Flow: 7,8 l/s
+[2026-02-17 09:13] WARN  =E2=80=93 Abweichung > 50 %
+```
+
+Die Pumpe **Vo=C3=9Fkamp VTK080-22** ist bereits im Einsatz, jedoch k=C3=B6nn=
+te die aktuelle Lage die Leistungsf=C3=A4higkeit beeintr=C3=A4chtigen. Bitte =
+pr=C3=BCfe, ob wir die Leitung umleiten oder die Pumpenparameter anpassen m=
+=C3=BCssen. Ich habe das Feld in unserem Ticket-System markiert (Ticket #LB-2=
+4-028-FUND).
+
+Danke und beste Gr=C3=BC=C3=9Fe,
+Hanns
+
+--=20
+Hanns Boucsein
+Bauleiter
+L=C3=BCtkemeier + Brandes Ingenieurgesellschaft mbH
+Elbuferweg 21, 39104 Magdeburg
+Tel. +49 511 338620-58
+h.boucsein@lb-ingenieure.example
+www.lb-ingenieure.example

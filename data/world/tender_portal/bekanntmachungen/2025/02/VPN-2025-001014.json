@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2025-001014",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "29",
+ "publication_date": "2025-02-26",
+ "language": "DEU",
+ "related_notice": "VPN-2024-004949",
+ "buyer": {
+  "org_id": "ORG-M-005",
+  "name": "Stadt Elsingen",
+  "email": "b.patberg@elsingen.example"
+ },
+ "procedure": {
+  "id": "7a42631c-6a88-4405-bd92-0a4cd26bbe59",
+  "internal_id": "VgSt-2024-236",
+  "type": "neg-w-call",
+  "type_label": "Verhandlungsverfahren mit Teilnahmewettbewerb"
+ },
+ "contract": {
+  "title": "Auftragsnummer 2024-002 – IT-Sicherheitsaudit für die Stadtverwaltung Elsingen – Los 2",
+  "main_cpv": {
+   "code": "72000000",
+   "label": "IT-Dienste"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2025-02-15",
+  "tenders_received": 9,
+  "winner": {
+   "org_id": "ORG-C_OPS-F-T668",
+   "name": "Hilmer IT-Service e.K.",
+   "city": "Elsingen",
+   "sme": true
+  },
+  "contract_value": {
+   "amount": 333000,
+   "currency": "EUR"
+  }
+ }
+}

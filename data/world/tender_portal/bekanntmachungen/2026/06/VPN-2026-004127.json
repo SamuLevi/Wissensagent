@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2026-004127",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "E4",
+ "publication_date": "2026-06-09",
+ "language": "DEU",
+ "related_notice": "VPN-2026-001502",
+ "buyer": {
+  "org_id": "ORG-U-096",
+  "name": "Gemeindewerke Gersloh AöR",
+  "email": "gesine.roemer@gemeindewerke-gersloh-aoer.example"
+ },
+ "procedure": {
+  "id": "d7cbde04-6036-462e-ef8f-3bdbc5fdd85d",
+  "internal_id": "ZV26130",
+  "type": "oeff",
+  "type_label": "Öffentliche Ausschreibung"
+ },
+ "contract": {
+  "title": "Ratsinformationssystem – Vg 2026-173, Los 2, Rosenweg",
+  "main_cpv": {
+   "code": "48000000",
+   "label": "Softwarepaket und Informationssysteme"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2026-05-25",
+  "tenders_received": 5,
+  "winner": {
+   "org_id": "ORG-C_OPS-F-T1245",
+   "name": "Meinert Software e.K.",
+   "city": "Gersloh",
+   "sme": true
+  },
+  "contract_value": {
+   "amount": 32000,
+   "currency": "EUR"
+  }
+ }
+}

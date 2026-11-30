@@ -1,0 +1,54 @@
+Message-ID: <70a63715f8a91d9d.c-kb-m-002686@lb-ingenieure.example>
+Date: Fri, 28 Apr 2023 16:04:00 +0200
+From: Sven Oltrogge <s.oltrogge@lb-ingenieure.example>
+To: Birgit Sander <b.sander@lb-ingenieure.example>
+Subject: AW: Offene Rechnungen Wendelstedt
+In-Reply-To: <12fd77bf9a2f0181.c-kb-m-002685@lb-ingenieure.example>
+References: <12fd77bf9a2f0181.c-kb-m-002685@lb-ingenieure.example>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hi Birgit,
+
+danke f=C3=BCr das Update. Ich habe gerade das Log unseres Buchhaltungssystem=
+s gecheckt =E2=80=93 die Zahlungen von Wendelstedt werden tats=C3=A4chlich er=
+st nach rund 65 Tagen gebucht.
+
+```log
+2023-05-10 INFO Zahlungseingang: 0 =E2=82=AC (Wendelstedt)
+2023-05-20 INFO Zahlungserwartung: +=E2=82=AC12.400 (nach 65 Tagen)
+```
+
+Ich setze mich heute mit dem Ansprechpartner dort in Verbindung und schlage e=
+in Zahlungsziel von 45 Tagen vor. Sollte das klappen, melde ich mich sofort z=
+ur=C3=BCck.
+
+Beste Gr=C3=BC=C3=9Fe,
+Sven
+
+-----Urspr=C3=BCngliche Nachricht-----
+Von: Birgit Sander <b.sander@lb-ingenieure.example>
+Gesendet: 28.04.2023 13:47
+
+> Hey Sven,
+>=20
+> ich habe gerade die aktuelle Rechnungsliste f=C3=BCr Wendelstedt durchgeseh=
+en. Die Stadt zahlt laut Vertrag erst nach 60-70 Tagen, was uns aktuell einen=
+ Liquidit=C3=A4tsengpass von **ca. =E2=82=AC12.400** verursacht.
+>=20
+> ```text
+> Rechnung 2023-001  Betrag =E2=82=AC4.200  F=C3=A4llig 28.03.2023  Status of=
+fen
+> Rechnung 2023-002  Betrag =E2=82=AC3.800  F=C3=A4llig 15.04.2023  Status of=
+fen
+> Rechnung 2023-003  Betrag =E2=82=AC4.400  F=C3=A4llig 30.04.2023  Status of=
+fen
+> ```
+>=20
+> K=C3=B6nntest du bitte pr=C3=BCfen, ob wir bei Wendelstedt eine Teilzahlung=
+ oder ein fr=C3=BChzeitiges Zahlungsziel aushandeln k=C3=B6nnen? Ein kurzer H=
+inweis im n=C3=A4chsten Projekt-Kick-off w=C3=A4re ebenfalls hilfreich.
+>=20
+> LG,
+> Birgit

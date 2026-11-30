@@ -1,0 +1,34 @@
+Message-ID: <c4d938279e2a884e.b-m-sup-00594@ring-maschinenbau.example>
+Date: Tue, 11 Jul 2023 07:39:07 +0200
+From: "Dr. Nicolas Gutknecht" <nicolas.gutknecht@ring-maschinenbau.example>
+To: Wartio Support <support@wartio.example>
+Subject: Wartio 3.4 Dispatch Board Error - Wrong Site Technicians Displayed
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+MIME-Version: 1.0
+
+Hi Wartio Support,
+
+I’m experiencing a critical issue with the dispatch board in Wartio 3.4.
+
+- 3 technicians from a different site appear in our dispatch board.
+- Expected: Only our site’s technicians should be listed.
+- Actual: Technicians from Site B are shown.
+- Impact: Scheduling conflicts and lost time.
+
+Log excerpt:
+```
+2023-07-17 08:02:13 [DispatchBoard] Fetching technicians for site A
+2023-07-17 08:02:14 [DispatchBoard] Received 12 technicians
+2023-07-17 08:02:15 [DispatchBoard] Filtering by site ID
+2023-07-17 08:02:16 [DispatchBoard] Error: Received 3 technicians from site B
+2023-07-17 08:02:17 [DispatchBoard] Showing technicians list
+``` 
+
+ASAP resolution needed.
+
+Thanks,
+
+Dr. Nicolas Gutknecht
+Servicetechniker, Ring Maschinenbau GmbH
++49 4555 327334

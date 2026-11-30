@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2026-005165",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "E4",
+ "publication_date": "2026-07-20",
+ "language": "DEU",
+ "related_notice": "VPN-2026-001547",
+ "buyer": {
+  "org_id": "ORG-U-105",
+  "name": "Stadtwerke Tiesen GmbH",
+  "email": "nico.wieloch@stadtwerke-tiesen.example"
+ },
+ "procedure": {
+  "id": "534be0b4-3717-4f72-9aeb-a472aed3c901",
+  "internal_id": "V 224/2026",
+  "type": "beschr-tw",
+  "type_label": "Beschränkte Ausschreibung mit Teilnahmewettbewerb"
+ },
+ "contract": {
+  "title": "Vergabe Nr. 2026-01 – Lieferung von Notebooks für Grundschulen, Los 1, Hauptstraße Tiesen",
+  "main_cpv": {
+   "code": "30213000",
+   "label": "Personalcomputer"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2026-07-07",
+  "tenders_received": 8,
+  "winner": {
+   "org_id": "ORG-C_OPS-F-T1247",
+   "name": "Wolters IT-Systemhaus GmbH & Co. KG",
+   "city": "Tiesen",
+   "sme": true
+  },
+  "contract_value": {
+   "amount": 157000,
+   "currency": "EUR"
+  }
+ }
+}

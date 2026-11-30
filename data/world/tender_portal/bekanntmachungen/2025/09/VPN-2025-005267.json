@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2025-005267",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "29",
+ "publication_date": "2025-09-29",
+ "language": "DEU",
+ "related_notice": "VPN-2025-003091",
+ "buyer": {
+  "org_id": "ORG-M-110",
+  "name": "Stadt Woltsen",
+  "email": "n.scheel@woltsen.example"
+ },
+ "procedure": {
+  "id": "7be7ae48-5573-4764-f2ad-a72b85b275d2",
+  "internal_id": "ZV25188",
+  "type": "neg-w-call",
+  "type_label": "Verhandlungsverfahren mit Teilnahmewettbewerb"
+ },
+ "contract": {
+  "title": "Tragwerksplanung Rathaus-Erweiterungsbau, Los 4, Auftrags-Nr. 2025/089",
+  "main_cpv": {
+   "code": "71327000",
+   "label": "Tragwerksplanung"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2025-09-12",
+  "tenders_received": 2,
+  "winner": {
+   "org_id": "ORG-C_OPS-F-T938",
+   "name": "Kröger Tragwerksplanung KG",
+   "city": "Woltsen",
+   "sme": true
+  },
+  "contract_value": {
+   "amount": 278000,
+   "currency": "EUR"
+  }
+ }
+}

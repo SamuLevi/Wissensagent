@@ -1,0 +1,31 @@
+Message-ID: <846683912d0f24ed.c-kb-m-002176@lb-ingenieure.example>
+Date: Tue, 08 Sep 2026 16:13:00 +0200
+From: Nick Krein <n.krein@lb-ingenieure.example>
+To: Oliver Winter <o.winter@lb-ingenieure.example>
+Subject: AW: Docuvault Suche findet nichts
+In-Reply-To: <8e3d86102a7722cf.c-kb-m-002175@lb-ingenieure.example>
+References: <8e3d86102a7722cf.c-kb-m-002175@lb-ingenieure.example>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hi Oliver,
+
+danke f=C3=BCr die schnelle Analyse. Ich habe die Punkte wie folgt zusammenge=
+fasst:
+
+1. Volltextsuche =3D nur migrierte Dokumente (ab 01.03.2025)
+2. Alte Memos =3D verbleiben auf H: und sind nicht indiziert
+3. Suchsyntax =3D exakte Begriffe nach ISO 9001-5.3, keine Wildcards
+
+Ma=C3=9Fnahmen:
+- Ich erstelle ein Ticket f=C3=BCr den Import der betroffenen Memos (ca. 12 G=
+B) gem=C3=A4=C3=9F DIN ISO 14721.
+- Parallel pr=C3=BCfe ich, ob wir tempor=C3=A4r eine lokale Volltextsuche auf=
+ H: per Windows-Search einrichten k=C3=B6nnen (Indexgr=C3=B6=C3=9Fe < 15 GB).
+
+Bitte gib mir Bescheid, falls zus=C3=A4tzliche Metadaten f=C3=BCr den Import =
+n=C3=B6tig sind.
+
+Viele Gr=C3=BC=C3=9Fe,
+Nick

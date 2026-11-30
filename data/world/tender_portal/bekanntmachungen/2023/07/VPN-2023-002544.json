@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2023-002544",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "29",
+ "publication_date": "2023-07-10",
+ "language": "DEU",
+ "related_notice": "VPN-2023-000919",
+ "buyer": {
+  "org_id": "ORG-U-116",
+  "name": "Gemeindewerke Renlage AöR",
+  "email": "swantje.schuster@gemeindewerke-renlage-aoer.example"
+ },
+ "procedure": {
+  "id": "decf7c35-aa17-463e-8805-006e2cb2fe67",
+  "internal_id": "Az. 60-238/2023",
+  "type": "neg-w-call",
+  "type_label": "Verhandlungsverfahren mit Teilnahmewettbewerb"
+ },
+ "contract": {
+  "title": "Ausschreibung 2023-09 – Projektsteuerung Kläranlage Renlage Ost",
+  "main_cpv": {
+   "code": "71541000",
+   "label": "Bauprojektmanagement"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2023-06-20",
+  "tenders_received": 3,
+  "winner": {
+   "org_id": "ORG-C_OPS-IB-T005",
+   "name": "Ingenieurbüro Sievers",
+   "city": "Renlage",
+   "sme": true
+  },
+  "contract_value": {
+   "amount": 454000,
+   "currency": "EUR"
+  }
+ }
+}

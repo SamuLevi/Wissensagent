@@ -1,0 +1,118 @@
+{
+ "notice_id": "VPN-2025-001796",
+ "notice_uuid": "6f810fd0-4c8c-41b4-a168-50981cb00001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "UVgO"
+ },
+ "publication_date": "2025-04-03",
+ "dispatch_date": "2025-04-01",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-150",
+  "name": "Gemeinde Kaltwede",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Hauptstraße 39a",
+   "postal_code": "09481",
+   "city": "Kaltwede",
+   "nuts": "DED4",
+   "country": "DEU"
+  },
+  "contact_point": "Zentrale Vergabestelle",
+  "contact_name": "Adalbert Pölitz",
+  "email": "adalbert.poelitz@kaltwede.example",
+  "phone": "+49 6826 40056",
+  "url": "https://www.kaltwede.example"
+ },
+ "procedure": {
+  "id": "6f810fd0-4c8c-41b4-a168-50981cb0592a",
+  "internal_id": "66.1-2025-0144",
+  "type": "oeff",
+  "type_label": "Öffentliche Ausschreibung",
+  "regime": "UVgO",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Los 6 – Schneeräumung Fußwege Innenstadt Kaltwede (Vg-Nr. 2025-06)",
+  "description": "Räumung von Gehwegen und Radwegen im Innenstadtbereich Kaltwede von November 2025 bis März 2025.",
+  "nature": "supplies",
+  "main_cpv": {
+   "code": "34927100",
+   "label": "Streusalz"
+  },
+  "additional_cpv": [
+   {
+    "code": "90620000",
+    "label": "Schneeräumung"
+   }
+  ],
+  "estimated_value": {
+   "amount": 35000,
+   "currency": "EUR"
+  },
+  "place_of_performance": {
+   "town": "Kaltwede",
+   "postal_code": "09481",
+   "nuts": "DED4",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": {
+    "amount": 35000,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 100
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Kaltwede",
+    "postal_code": "09481",
+    "nuts": "DED4",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false
+  }
+ ],
+ "deadlines": {
+  "receipt_tenders": "2025-04-23T11:00",
+  "questions": "2025-04-11",
+  "tender_validity_days": 30
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/6f810fd0-4c8c-41b4-a168-50981cb0592a",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2025-001796",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

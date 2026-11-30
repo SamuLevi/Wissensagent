@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2024-004127",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "E4",
+ "publication_date": "2024-08-22",
+ "language": "DEU",
+ "related_notice": "VPN-2024-003268",
+ "buyer": {
+  "org_id": "ORG-M-108",
+  "name": "Stadt Frieberg",
+  "email": "ole.warmer@frieberg.example"
+ },
+ "procedure": {
+  "id": "092b47ec-d81e-4bce-dd72-2af835a33679",
+  "internal_id": "VgSt-2024-212",
+  "type": "verh-tw",
+  "type_label": "Verhandlungsvergabe mit Teilnahmewettbewerb"
+ },
+ "contract": {
+  "title": "Dienstleistung Kommunale Wärmeplanung Stadt Frieberg",
+  "main_cpv": {
+   "code": "71314000",
+   "label": "Energie und zugehörige Leistungen"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2024-08-06",
+  "tenders_received": 4,
+  "winner": {
+   "org_id": "ORG-CC-01",
+   "name": "Ingenieurbüro Harms & Wedekind GmbH",
+   "city": "Lütstedt",
+   "sme": true
+  },
+  "contract_value": {
+   "amount": 42600,
+   "currency": "EUR"
+  }
+ }
+}

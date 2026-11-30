@@ -1,0 +1,51 @@
+Message-ID: <9170831bb6581196.c-aq-000169@lb-ingenieure.example>
+Date: Thu, 08 Feb 2024 17:47:00 +0100
+From: Leonie Schwertfeger <l.schwertfeger@lb-ingenieure.example>
+To: Jan-Philipp =?utf-8?q?Kr=C3=B6ger?= <j.kroeger@lb-ingenieure.example>
+Subject: AW: AW: Ausschreibung =?utf-8?q?Niem=C3=BCnde=3A?= Erstellung eines
+ kommunalen =?utf-8?q?W=C3=A4rmeplans_nach_WPG_=E2=80=93_Niem=C3=BCnde?=
+In-Reply-To: <d1970b1624fee845.c-aq-000168@lb-ingenieure.example>
+References: <ca132aa90b5ef17f.c-aq-000166@lb-ingenieure.example>
+ <3883517dda3d3190.c-aq-000167@lb-ingenieure.example>
+ <d1970b1624fee845.c-aq-000168@lb-ingenieure.example>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hi Jan-Philipp,
+
+wie besprochen, hier das Memo in Markdown:
+
+---
+## Ausschreibung VPN-2024-000574 =E2=80=93 Kommunaler W=C3=A4rmeplan Niem=C3=
+=BCnde
+- **Frist**: 20.02.2024 (9 Arbeitstage)
+- **Entfernung**: 25=E2=80=AFkm von Hannover
+- **Auslastung WP=E2=80=91Team**: 25=E2=80=AF% (Prognose)
+- **Preisgewicht**: 50=E2=80=AF%
+- **Strategische Relevanz**: Hoch (Aufbau W=C3=A4rmeplanung)
+
+### Erf=C3=BCllungsgrad
+- **Referenzen**: 0=E2=80=AF/=E2=80=AF2 =E2=86=92 *nicht erf=C3=BCllt*
+- **Projektleitung Erfahrung**: 2=E2=80=AFJahre=E2=80=AF/=E2=80=AF3=E2=80=AFJ=
+ahre =E2=86=92 *nicht erf=C3=BCllt*
+- **Abgeschlossene W=C3=A4rmepl=C3=A4ne**: 0=E2=80=AF/=E2=80=AF1 =E2=86=92 *n=
+icht erf=C3=BCllt*
+
+### Entscheidung
+**Bid: Nein** =E2=80=93 formale Kriterien nicht erf=C3=BCllt.
+---
+
+Falls du das Memo in unser internes System einpflegen willst, hier der passen=
+de API=E2=80=91Call (Beispiel):
+```
+POST /api/memos
+{
+  "title": "Ausschreibung VPN-2024-000574 =E2=80=93 Entscheidung",
+  "content": "[Markdown oben]",
+  "tags": ["W=C3=A4rmeplanung", "Ausschreibung"]
+}
+```
+
+Beste Gr=C3=BC=C3=9Fe,
+Leonie

@@ -1,0 +1,35 @@
+Message-ID: <24912a39426ed41d.c-mw-001536@lb-ingenieure.example>
+Date: Wed, 22 Mar 2023 08:49:00 +0100
+From: =?utf-8?q?J=C3=B6rg-Peter?= Wirth <j.wirth@lb-ingenieure.example>
+To: Elizabeth =?utf-8?q?R=C3=A4del?= <e.raedel@lb-ingenieure.example>
+Subject: Re: Crew Load / Hiring Sprints (Abwasser & Wasserversorgung)
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hallo Elizabeth,
+
+kurzer Ping zu den Kapazit=C3=A4ten im Q2.
+
+```json
+{
+  "status": "critical",
+  "departments": ["abwasser", "wasserversorgung"],
+  "utilization_pct": 115
+}
+```
+
+Die Teams sind am Limit. Wir brauchen frische Instanzen f=C3=BCr die Projekt =
+pipelines.
+
+```bash
+$ cat hiring_status.log
+ERROR: No available resources for "Senior Civil Engineer"
+WARN: Search timeout exceeded for MAGDEBURG office
+```
+
+Kannst du kurz checken, ob wir intern nicht jemanden umschichten k=C3=B6nnen,=
+ oder soll ich die Vakanzen im Portal updaten?
+
+LG
+J=C3=B6rg-Peter

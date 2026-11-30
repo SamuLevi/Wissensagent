@@ -1,0 +1,47 @@
+Message-ID: <6ed32b7261e60697.b-mw-001487@wartio.example>
+Date: Thu, 24 Apr 2025 14:17:00 +0200
+From: Marta Kowalczyk <marta.kowalczyk@wartio.example>
+To: Eberhardt Stey <eberhardt.stey@wartio.example>
+Subject: Re: Bike room key access needed asap
+In-Reply-To: <4669a5b1535d4104.b-mw-001486@wartio.example>
+References: <4669a5b1535d4104.b-mw-001486@wartio.example>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+MIME-Version: 1.0
+
+Hey Eberhardt,
+
+Here’s the current config:
+```
+[access]
+room = "bike"
+code = "8429"
+status = "active"
+last_used = "2025-04-23T18:45:00Z"
+```
+
+Log snippet:
+```
+2025-04-23T18:45:00Z INFO access: code 8429 used by user m.kowalczyk
+```
+
+All set.
+
+Best,
+Marta
+
+-----Original message-----
+Von: Eberhardt Stey
+Gesendet: 24.04.2025
+Betreff: Bike room key access needed asap
+
+Hey Marta,
+
+- I need the bike room key code for tomorrow morning.
+- Could you check the latest access config and share the pin?
+- Please confirm it’s active and any recent logs.
+
+Thanks,
+Eberhardt
+
+asap

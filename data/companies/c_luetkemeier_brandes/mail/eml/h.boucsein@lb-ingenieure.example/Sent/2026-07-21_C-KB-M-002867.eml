@@ -1,0 +1,59 @@
+Message-ID: <dc858d5b70493d89.c-kb-m-002867@lb-ingenieure.example>
+Date: Tue, 21 Jul 2026 11:23:00 +0200
+From: Hanns Boucsein <h.boucsein@lb-ingenieure.example>
+To: Carolina =?utf-8?q?H=C3=A4nel?= <c.haenel@lb-ingenieure.example>
+Cc: Matthias Tegeler <m.tegeler@lb-ingenieure.example>
+Subject: AW: =?utf-8?q?Standort=C3=BCbergreifende_Teamrunde_=E2=80=93?=
+ Terminfindung
+In-Reply-To: <8484656a699d5184.c-kb-m-002866@lb-ingenieure.example>
+References: <8484656a699d5184.c-kb-m-002866@lb-ingenieure.example>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hallo Carolina,
+
+danke f=C3=BCr das Script, sieht gut aus. Ich habe gerade den CSV-Export aus =
+meinem Kalender gezogen (siehe Anhang). Die relevanten Spalten sind *Start*, =
+*End* und *Subject*.
+
+```csv
+Start,End,Subject
+2026-07-28 09:00,2026-07-28 10:00,Teammeeting
+2026-07-31 14:00,2026-07-31 15:00,Projekt-Review
+2026-08-02 11:00,2026-08-02 12:00,Standort-Sync
+```
+
+K=C3=B6nntest du das in dein Skript einbinden und mir die gemeinsamen Slots z=
+ur=C3=BCckschicken? Dann k=C3=B6nnen wir den finalen Termin festlegen.
+
+Viele Gr=C3=BC=C3=9Fe
+Hanns
+
+-----Urspr=C3=BCngliche Nachricht-----
+Von: Matthias Tegeler <m.tegeler@lb-ingenieure.example>
+Gesendet: 21.07.2026 10:46
+
+> Hi Hanns,
+>=20
+> wir planen die n=C3=A4chste standort=C3=BCbergreifende Teamrunde und m=C3=
+=B6chten einen Termin finden, der f=C3=BCr Bielefeld und die anderen Standort=
+e passt. Ich habe ein kurzes Skript vorbereitet, das die Verf=C3=BCgbarkeiten=
+ aus Outlook ausliest und die Schnittmenge berechnet:
+>=20
+> ```python
+> import pandas as pd
+>=20
+> # Beispiel-Daten
+> bielefeld =3D pd.Series(["2026-07-28", "2026-07-30", "2026-08-02"])
+> other =3D pd.Series(["2026-07-28", "2026-07-31", "2026-08-02"])
+>=20
+> common =3D bielefeld[bielefeld.isin(other)]
+> print("Gemeinsame Termine:", common.tolist())
+> ```
+>=20
+> L=C3=A4uft das bei dir? Wenn ja, schick mir bitte deine Outlook-Export-CSV,=
+ dann kann ich das Script mit den echten Daten f=C3=BCttern.
+>=20
+> LG
+> Matthias

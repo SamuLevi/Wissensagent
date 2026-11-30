@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2024-006172",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "29",
+ "publication_date": "2024-12-16",
+ "language": "DEU",
+ "related_notice": "VPN-2024-004569",
+ "buyer": {
+  "org_id": "ORG-M-108",
+  "name": "Stadt Frieberg",
+  "email": "ole.warmer@frieberg.example"
+ },
+ "procedure": {
+  "id": "7f53ebb8-5e71-43e3-811a-19027b3c059e",
+  "internal_id": "VgSt-2024-089",
+  "type": "neg-w-call",
+  "type_label": "Verhandlungsverfahren mit Teilnahmewettbewerb"
+ },
+ "contract": {
+  "title": "Kläranlage Erweiterung Frieberg (Objektplanung)",
+  "main_cpv": {
+   "code": "71322000",
+   "label": "Planung von Ingenieurbauwerken (Tiefbau)"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2024-11-27",
+  "tenders_received": 4,
+  "winner": {
+   "org_id": "ORG-C",
+   "name": "Lütkemeier + Brandes Ingenieurgesellschaft mbH",
+   "city": "Hannover",
+   "sme": true
+  },
+  "contract_value": {
+   "amount": 994400.0,
+   "currency": "EUR"
+  }
+ }
+}

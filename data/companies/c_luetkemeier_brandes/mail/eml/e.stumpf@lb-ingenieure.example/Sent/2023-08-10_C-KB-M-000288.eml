@@ -1,0 +1,63 @@
+Message-ID: <2d1e7082dc2fe638.c-kb-m-000288@lb-ingenieure.example>
+Date: Thu, 10 Aug 2023 14:23:00 +0200
+From: Emmy Stumpf <e.stumpf@lb-ingenieure.example>
+To: Agata =?utf-8?q?R=C3=A4del?= <a.raedel@gutknecht-pumpenservice-ek.example>
+Subject: AW: Lieferverzug Material =?utf-8?b?4oCT?= Projekt LB-22-014
+In-Reply-To:
+ <fd9aba141e46d22a.c-kb-m-000287@gutknecht-pumpenservice-ek.example>
+References:
+ <fd9aba141e46d22a.c-kb-m-000287@gutknecht-pumpenservice-ek.example>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hi Agata,
+
+danke f=C3=BCr das Update. Bitte erg=C3=A4nze das neue Lieferdatum in unser *=
+*Project-Control-System** (PCS) und setze einen Reminder f=C3=BCr den 13.08.,=
+ damit wir rechtzeitig den Puffer einplanen k=C3=B6nnen.
+
+Hier ein kleiner Patch-Snippet, das du einfach in die PCS-Konfiguration einf=
+=C3=BCgen kannst:
+
+```json
+{
+  "project":"LB-22-014",
+  "material":"Betonstahl",
+  "expectedArrival":"2023-08-15",
+  "reminder":"2023-08-13"
+}
+```
+
+Falls es weitere =C3=84nderungen gibt, sag Bescheid =E2=80=93 wir wollen den =
+Zeitplan f=C3=BCr die Hochbeh=C3=A4lter-Sanierung nicht gef=C3=A4hrden.
+
+Beste Gr=C3=BC=C3=9Fe,
+Emmy
+
+--=20
+Emmy Stumpf
+Bauleiterin
+L=C3=BCtkemeier + Brandes Ingenieurgesellschaft mbH
+Am Sparrenhang 4, 33602 Bielefeld
+Tel. +49 511 338620-55
+e.stumpf@lb-ingenieure.example
+www.lb-ingenieure.example
+
+-----Urspr=C3=BCngliche Nachricht-----
+Von: Agata R=C3=A4del <a.raedel@gutknecht-pumpenservice-ek.example>
+Gesendet: 10.08.2023 13:02
+
+> Hey Emmy,
+>=20
+> danke f=C3=BCr den Hinweis! =F0=9F=99=8F Ich hab gerade mit unserem Liefera=
+nten telefoniert =E2=80=93 das Verz=C3=B6gern liegt an einer Engpass-Situatio=
+n bei der Stahlproduktion. Sie geben uns ein neues Lieferdatum am **15.08.202=
+3**.
+>=20
+> Wir versuchen, die Anlieferung zu beschleunigen, und pr=C3=BCfen, ob wir ei=
+nen Teil des Materials bereits vorgelagert bekommen k=C3=B6nnen. Ich melde mi=
+ch, sobald ich konkretere Infos habe.
+>=20
+> LG,
+> Agata

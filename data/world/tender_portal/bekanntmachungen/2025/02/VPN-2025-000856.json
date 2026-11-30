@@ -1,0 +1,116 @@
+{
+ "notice_id": "VPN-2025-000856",
+ "notice_uuid": "5ee64c6c-bb93-4a73-e823-dcaf97130001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "UVgO"
+ },
+ "publication_date": "2025-02-17",
+ "dispatch_date": "2025-02-14",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-006",
+  "name": "Stadt Schwarzborn",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Borsigstraße 88b",
+   "postal_code": "93089",
+   "city": "Schwarzborn",
+   "nuts": "DE23",
+   "country": "DEU"
+  },
+  "contact_point": "Bauamt, Sachgebiet Tiefbau",
+  "contact_name": "Paolo Preiß",
+  "email": "p.preiss@schwarzborn.example",
+  "phone": "+49 9221 837714",
+  "url": "https://www.schwarzborn.example"
+ },
+ "procedure": {
+  "id": "5ee64c6c-bb93-4a73-e823-dcaf9713c8f6",
+  "internal_id": "2025/239-V",
+  "type": "beschr-tw",
+  "type_label": "Beschränkte Ausschreibung mit Teilnahmewettbewerb",
+  "regime": "UVgO",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "V-2025-013 – Rechenzentrumsbetrieb für die Universität Schwarzborn – Los G",
+  "description": "Betrieb von Server- und Speicherinfrastruktur, Backup-Management und Notfallbetrieb, Vertragsdauer 5 Jahre.",
+  "nature": "services",
+  "main_cpv": {
+   "code": "72000000",
+   "label": "IT-Dienste"
+  },
+  "additional_cpv": [],
+  "estimated_value": null,
+  "place_of_performance": {
+   "town": "Schwarzborn",
+   "postal_code": "93089",
+   "nuts": "DE23",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": null,
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 50
+    },
+    {
+     "type": "quality",
+     "name": "Lieferzeit und Service",
+     "weight": 50
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Schwarzborn",
+    "postal_code": "93089",
+    "nuts": "DE23",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false,
+   "candidates": {
+    "min": 3,
+    "max": 3
+   }
+  }
+ ],
+ "deadlines": {
+  "receipt_requests": "2025-03-10T14:00",
+  "questions": "2025-02-28",
+  "tender_validity_days": 60
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/5ee64c6c-bb93-4a73-e823-dcaf9713c8f6",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2025-000856",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

@@ -1,0 +1,33 @@
+Message-ID: <ccf3d2dbebb69f44.c-mw-001378@lb-ingenieure.example>
+Date: Tue, 09 Apr 2024 14:28:00 +0200
+From: Matthias Tegeler <m.tegeler@lb-ingenieure.example>
+To: Rosa Gertz <r.gertz@lb-ingenieure.example>
+Subject: Urlaubsvertretung abstimmen
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hey Rosa,
+
+ich habe in den n=C3=A4chsten Wochen Urlaub von **12.04. bis 19.04.**. Bitte =
+=C3=BCbernimm die Vertretung f=C3=BCr die Bielefeld-Niederlassung. Hier ein k=
+urzer =C3=9Cberblick der zu betreuenden Tickets:
+
+```
+#open tickets
+- T12345: Netzwerk-Switch-Upgrade (prio: high)
+- T12378: CAD-Export Fehler (prio: medium)
+- T12401: Server-Backup fehlgeschlagen (prio: low)
+```
+
+Logs der betroffenen Systeme:
+```
+2024-04-09 08:15:32 INFO  Switch-01 rebooted
+2024-04-09 08:16:07 WARN  Backup job #7 failed
+```
+
+Bitte pr=C3=BCfe die Logs und setze die Priorit=C3=A4ten im Ticket-System. Fa=
+lls du Fragen hast, meld dich einfach via Teams.
+
+Viele Gr=C3=BC=C3=9Fe
+Matthias

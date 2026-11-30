@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2023-004857",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "E4",
+ "publication_date": "2023-12-11",
+ "language": "DEU",
+ "related_notice": "VPN-2023-003157",
+ "buyer": {
+  "org_id": "ORG-U-116",
+  "name": "Gemeindewerke Renlage AöR",
+  "email": "swantje.schuster@gemeindewerke-renlage-aoer.example"
+ },
+ "procedure": {
+  "id": "c06373c4-d757-4494-f3a0-a1ce3a0d621f",
+  "internal_id": "Az. 60-220/2023",
+  "type": "verh-tw",
+  "type_label": "Verhandlungsvergabe mit Teilnahmewettbewerb"
+ },
+ "contract": {
+  "title": "Generalentwässerungsplan Renlage",
+  "main_cpv": {
+   "code": "71800000",
+   "label": "Beratung im Bereich Wasserversorgung und Abfallentsorgung"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2023-11-18",
+  "tenders_received": 7,
+  "winner": {
+   "org_id": "ORG-C",
+   "name": "Lütkemeier + Brandes Ingenieurgesellschaft mbH",
+   "city": "Hannover",
+   "sme": true
+  },
+  "contract_value": {
+   "amount": 92400.0,
+   "currency": "EUR"
+  }
+ }
+}

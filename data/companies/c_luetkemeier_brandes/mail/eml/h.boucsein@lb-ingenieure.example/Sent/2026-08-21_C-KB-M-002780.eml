@@ -1,0 +1,36 @@
+Message-ID: <1deeb8068cb289ba.c-kb-m-002780@lb-ingenieure.example>
+Date: Fri, 21 Aug 2026 19:43:00 +0200
+From: Hanns Boucsein <h.boucsein@lb-ingenieure.example>
+To: Wibke Trupp <w.trupp@lb-ingenieure.example>
+Subject: Magdeburg: =?utf-8?q?Bau=C3=BCberwachung?= Vertretung
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hey Wibke,
+
+ich habe gerade das Monitoring-Dashboard f=C3=BCr die Magdeburg-Stelle aktual=
+isiert. Bitte pr=C3=BCfe, ob die Vertretungs-Logs korrekt erfasst werden.
+
+```json
+{
+  "site": "Magdeburg",
+  "role": "Bau=C3=BCberwachung",
+  "status": "active",
+  "lastCheck": "2026-08-21T10:15:00Z"
+}
+```
+
+Log-Auszug (letzte 5 Zeilen):
+```
+2026-08-21 09:58:32 INFO  Vertretung: Hans M=C3=BCller -> Anna Schmidt
+2026-08-21 09:59:10 WARN  fehlende Unterschrift bei Bericht #1123
+2026-08-21 10:02:45 INFO  Bericht #1124 erstellt
+2026-08-21 10:05:12 INFO  Daten an L+B gesendet
+2026-08-21 10:14:58 DEBUG Check abgeschlossen
+```
+
+Lass mich wissen, ob noch Anpassungen n=C3=B6tig sind.
+
+Viele Gr=C3=BC=C3=9Fe
+Hanns

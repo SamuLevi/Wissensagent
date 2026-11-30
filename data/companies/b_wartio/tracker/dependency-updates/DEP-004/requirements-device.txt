@@ -1,0 +1,16 @@
+# Python packages as shipped in wg-os (Yocto dunfell, Python 3.8).
+# These pins MUST match the recipes in yocto/meta-wartio (or the dunfell layers we use). CI tests
+# against exactly these versions. Do not bump here without bumping the recipe.
+paho-mqtt==1.6.1
+PyYAML==5.3.1
+pyserial==3.4
+requests==2.23.0
+urllib3==1.26.20
+chardet==3.0.4
+idna==2.9
+certifi==2019.11.28
+# 3.4+ needs a Rust toolchain in the Yocto build, stay on 3.3.x for now (see meta-wartio README)
+cryptography==3.3.2
+cffi==1.14.0
+pycparser==2.20
+six==1.14.0

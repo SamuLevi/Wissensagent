@@ -1,0 +1,69 @@
+Message-ID: <0e3ed1aa40fb060a.c-kb-m-000464@lb-ingenieure.example>
+Date: Tue, 09 Jan 2024 09:50:00 +0100
+From: =?utf-8?q?J=C3=B6rg-Peter?= Wirth <j.wirth@lb-ingenieure.example>
+To: Gesa Flantz <gesa.flantz@wasserverband-fellmuende.example>
+Subject: AW: Entwurfsplanung =?utf-8?b?4oCT?= Abstimmung Details
+In-Reply-To: <8b23b2288bb66561.c-kb-m-000463@wasserverband-fellmuende.example>
+References: <aa6cadc88143f08f.c-kb-m-000462@lb-ingenieure.example>
+ <8b23b2288bb66561.c-kb-m-000463@wasserverband-fellmuende.example>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hi Gesa,
+
+danke f=C3=BCr das detaillierte Feedback. Ich habe die Punkte sofort umgesetz=
+t:
+```diff
+- "Korrosionsschutz": "Zinkbeschichtung"
++ "Korrosionsschutz": "Zinkbeschichtung + Epoxidharz"
+```
+- Die Wandst=C3=A4rke auf 8 mm angepasst (siehe Anhang `wall_thickness.xlsx`).
+- Druckmessung nach VDI 6022-2 wird im n=C3=A4chsten Schritt integriert.
+- Schallschutz-Berechnung erg=C3=A4nzt (Resultat: 52 dB(A) bei 10 m Abstand).
+- Temperatur-Profil f=C3=BCr Sommer (25 =C2=B0C) und Winter (5 =C2=B0C) einge=
+f=C3=BCgt.
+
+Der aktualisierte Entwurf liegt im SharePoint-Ordner **/Projekte/LB-23-007/En=
+twurf_v2**. Bitte pr=C3=BCfe das neue Excel-Sheet und die PDF-Berechnung bis =
+zum 10.01., damit wir im Meeting am 12.01. finalisieren k=C3=B6nnen.
+
+Falls du das Telefonat am 09.01. um 10:00 Uhr best=C3=A4tigen kannst, richte =
+ich den Call-Link ein.
+
+Viele Gr=C3=BC=C3=9Fe
+
+--=20
+J=C3=B6rg-Peter Wirth
+Projektingenieur
+L=C3=BCtkemeier + Brandes Ingenieurgesellschaft mbH
+Am Leineufer 17, 30159 Hannover
+Tel. +49 511 338620-31
+j.wirth@lb-ingenieure.example
+www.lb-ingenieure.example
+
+-----Urspr=C3=BCngliche Nachricht-----
+Von: Gesa Flantz <gesa.flantz@wasserverband-fellmuende.example>
+Gesendet: 05.01.2024 18:30
+
+> Hallo J=C3=B6rg-Peter,
+>=20
+> nach Durchsicht der Unterlagen habe ich folgende Punkte:
+> - **Volumen**: 1200 m=C2=B3 entspricht den Vorgaben (vgl. Wasserverband-Pla=
+n 2023, S. 14).
+> - **Material**: S355 ist zul=C3=A4ssig, jedoch muss die Mindestdicke 8 mm b=
+etragen (DIN EN 1993-1-1).
+> - **Druck**: 1,5 bar liegt innerhalb des zul=C3=A4ssigen Bereichs, aber die=
+ Druckmessung muss nach VDI 6022-2 erfolgen.
+> - **Korrosionsschutz**: Zinkbeschichtung ist ok, jedoch ist ein zus=C3=A4tz=
+licher Anstrich mit Epoxidharz nach DIN 16700 empfohlen.
+>=20
+> Bitte erg=C3=A4nze die Berechnungen f=C3=BCr die Schallschutz-Komponente (G=
+renzwert 55 dB(A) im Umfeld). Die Heizleistung von 150 kW ist ausreichend, je=
+doch sollte ein Temperatur-Profil f=C3=BCr die Sommer- und Winterbedingungen =
+beigef=C3=BCgt werden.
+>=20
+> Ich stehe f=C3=BCr ein kurzes Telefonat am 09.01.2024, 10:00 Uhr zur Verf=
+=C3=BCgung, falls du R=C3=BCckfragen hast.
+>=20
+> Beste Gr=C3=BC=C3=9Fe

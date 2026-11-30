@@ -1,0 +1,53 @@
+Message-ID: <fc410e9956f7e359.c-mw-001390@lb-ingenieure.example>
+Date: Thu, 13 Nov 2025 12:01:00 +0100
+From: Oliver Winter <o.winter@lb-ingenieure.example>
+To: Birgit Sander <b.sander@lb-ingenieure.example>
+Subject: AW: =?utf-8?q?R=C3=BCckfrage?= zum Log-File des Netzwerk-Protokolls
+In-Reply-To: <91faa985caa61a92.c-mw-001389@lb-ingenieure.example>
+References: <91faa985caa61a92.c-mw-001389@lb-ingenieure.example>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hallo Birgit,
+
+nach Pr=C3=BCfung des Log-Files:
+- TLS-Handshake: Fehlermeldung 0x80072F7D =E2=86=92 Ursache ist ein veraltete=
+s Cipher-Suite-Set. In **pfSense** unter *System =E2=86=92 Advanced =E2=86=92=
+ SSL/TLS* die Option **TLSv1.2** aktivieren (RFC 5246).
+- DHCP-Lease: Aktuell 300 s (5 min). Auf **900 s** (15 min) erh=C3=B6hen unte=
+r *Services =E2=86=92 DHCP Server =E2=86=92 General Settings*.
+- Schnittstelle eth0: Status OK, keine Paketverluste.
+
+Bitte das Update durchf=C3=BChren und das Log erneut pr=C3=BCfen.
+
+Gru=C3=9F,
+Oliver
+
+IT-Administrator
+
+-----Urspr=C3=BCngliche Nachricht-----
+Von: Birgit Sander
+Gesendet: 13.11.2025
+Betreff: R=C3=BCckfrage zum Log-File des Netzwerk-Protokolls
+
+Hi Oliver,
+
+ich habe das Protokoll `netlog_20251113.log` aus dem Ticket #4523 gepr=C3=BCf=
+t.=20
+
+```
+2025-11-13 08:12:03 INFO  Interface eth0 up
+2025-11-13 08:12:05 WARN  DHCP lease time < 5 min
+2025-11-13 08:12:07 ERROR TLS handshake failed (code 0x80072F7D)
+```
+
+K=C3=B6nntest du bitte pr=C3=BCfen, ob die TLS-Version 1.2 gem=C3=A4=C3=9F **=
+EN TLS-1.2-2020** unterst=C3=BCtzt wird und ob das DHCP-Intervall auf **15 mi=
+n** gestellt werden muss? Ein kurzer Hinweis auf die entsprechenden Einstellu=
+ngen in *pfSense* w=C3=A4re super.
+
+Danke & LG,
+Birgit
+
+*Buchhaltung =E2=80=93 Reisekosten & Kreditoren*

@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2026-004264",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "29",
+ "publication_date": "2026-06-15",
+ "language": "DEU",
+ "related_notice": "VPN-2026-001205",
+ "buyer": {
+  "org_id": "ORG-M-048",
+  "name": "Stadt Elsstedt",
+  "email": "r.koch-ii@elsstedt.example"
+ },
+ "procedure": {
+  "id": "5f9a8c50-2faf-41fd-8288-b4c03a720d86",
+  "internal_id": "VgSt-2026-085",
+  "type": "neg-w-call",
+  "type_label": "Verhandlungsverfahren mit Teilnahmewettbewerb"
+ },
+ "contract": {
+  "title": "Vergabe 2026-015 – Feuerwehrhaus Ausbau, Los 2, Ringstraße, Elsstedt",
+  "main_cpv": {
+   "code": "71221000",
+   "label": "Dienstleistungen von Architekturbüros für Gebäude"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2026-05-31",
+  "tenders_received": 1,
+  "winner": {
+   "org_id": "ORG-C_OPS-F-T1225",
+   "name": "Bödeker Architekten e.K.",
+   "city": "Elsstedt",
+   "sme": true
+  },
+  "contract_value": {
+   "amount": 1600000,
+   "currency": "EUR"
+  }
+ }
+}

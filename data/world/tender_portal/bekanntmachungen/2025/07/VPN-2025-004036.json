@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2025-004036",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "E4",
+ "publication_date": "2025-07-23",
+ "language": "DEU",
+ "related_notice": "VPN-2025-002278",
+ "buyer": {
+  "org_id": "ORG-M-093",
+  "name": "Gemeinde Falkstadt",
+  "email": "i.bloch@falkstadt.example"
+ },
+ "procedure": {
+  "id": "6a8a6eb6-d9b0-4982-de6f-80550494ccca",
+  "internal_id": "ZV25190",
+  "type": "verh-tw",
+  "type_label": "Verhandlungsvergabe mit Teilnahmewettbewerb"
+ },
+ "contract": {
+  "title": "Starkregenrisikomanagement Falkstadt (Objektplanung)",
+  "main_cpv": {
+   "code": "71800000",
+   "label": "Beratung im Bereich Wasserversorgung und Abfallentsorgung"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2025-06-28",
+  "tenders_received": 7,
+  "winner": {
+   "org_id": "ORG-C",
+   "name": "Lütkemeier + Brandes Ingenieurgesellschaft mbH",
+   "city": "Hannover",
+   "sme": true
+  },
+  "contract_value": {
+   "amount": 91500.0,
+   "currency": "EUR"
+  }
+ }
+}

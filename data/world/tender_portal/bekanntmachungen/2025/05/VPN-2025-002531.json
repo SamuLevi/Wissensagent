@@ -1,0 +1,123 @@
+{
+ "notice_id": "VPN-2025-002531",
+ "notice_uuid": "dcec668f-5cb5-4c46-db2e-7e2cd4d30001",
+ "notice_type": "cn-standard",
+ "form_type": "competition",
+ "notice_subtype": "E3",
+ "legal_basis": {
+  "code": "other",
+  "national": "UVgO"
+ },
+ "publication_date": "2025-05-08",
+ "dispatch_date": "2025-05-05",
+ "language": "DEU",
+ "buyer": {
+  "org_id": "ORG-M-045",
+  "name": "Gemeinde Quersen",
+  "legal_type": "la",
+  "activity": "gen-pub",
+  "address": {
+   "street": "Werkstraße 94",
+   "postal_code": "19243",
+   "city": "Quersen",
+   "nuts": "DE40",
+   "country": "DEU"
+  },
+  "contact_point": "Bauamt, Sachgebiet Tiefbau",
+  "contact_name": "Francesca Schuster",
+  "email": "f.schuster@quersen.example",
+  "phone": "+49 5242 747642",
+  "url": "https://www.quersen.example"
+ },
+ "procedure": {
+  "id": "dcec668f-5cb5-4c46-db2e-7e2cd4d3871c",
+  "internal_id": "VgSt-2025-105",
+  "type": "oeff",
+  "type_label": "Öffentliche Ausschreibung",
+  "regime": "UVgO",
+  "accelerated": false,
+  "framework_agreement": false
+ },
+ "contract": {
+  "title": "Vergabe 2025/091 – Winterdienst Hauptbahnhof Quersen",
+  "description": "Räum- und Streuarbeiten am Hauptbahnhof Quersen inkl. Gleisanlagen, von 01.11.2025 bis 31.03.2026.",
+  "nature": "supplies",
+  "main_cpv": {
+   "code": "34927100",
+   "label": "Streusalz"
+  },
+  "additional_cpv": [
+   {
+    "code": "90620000",
+    "label": "Schneeräumung"
+   }
+  ],
+  "estimated_value": {
+   "amount": 200000,
+   "currency": "EUR"
+  },
+  "place_of_performance": {
+   "town": "Quersen",
+   "postal_code": "19243",
+   "nuts": "DE40",
+   "country": "DEU"
+  },
+  "duration": null
+ },
+ "lots": [
+  {
+   "lot_id": "LOT-0001",
+   "title": "Gesamtleistung",
+   "estimated_value": {
+    "amount": 200000,
+    "currency": "EUR"
+   },
+   "award_criteria": [
+    {
+     "type": "price",
+     "name": "Preis",
+     "weight": 50
+    },
+    {
+     "type": "quality",
+     "name": "Qualität des Konzepts",
+     "weight": 50
+    }
+   ],
+   "selection_criteria": [
+    {
+     "type": "sui-act",
+     "description": "Eigenerklärung zur Eignung; Nachweise gemäß Vergabeunterlagen"
+    }
+   ],
+   "place_of_performance": {
+    "town": "Quersen",
+    "postal_code": "19243",
+    "nuts": "DE40",
+    "country": "DEU"
+   },
+   "eu_funds": false,
+   "variants_allowed": false
+  }
+ ],
+ "deadlines": {
+  "receipt_tenders": "2025-05-30T12:30",
+  "questions": "2025-05-21",
+  "tender_validity_days": 60
+ },
+ "submission": {
+  "electronic": true,
+  "url": "https://www.vergabeportal-nord.example/verfahren/dcec668f-5cb5-4c46-db2e-7e2cd4d3871c",
+  "languages": [
+   "DEU"
+  ],
+  "form": "Textform (§ 126b BGB)"
+ },
+ "documents": {
+  "url": "https://www.vergabeportal-nord.example/unterlagen/VPN-2025-002531",
+  "restricted": false
+ },
+ "review": {
+  "body": "Nachprüfungsstelle/Kommunalaufsicht (unterschwellig: kein Primärrechtsschutz)"
+ }
+}

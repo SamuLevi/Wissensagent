@@ -1,0 +1,36 @@
+Message-ID: <79929e88549259e1.b-m-sup-00791-r@wartio.example>
+Date: Wed, 17 Jan 2024 08:10:33 +0100
+From: Wartio Support <support@wartio.example>
+To: Marit Keudel <marit.keudel@stadtwerke-birkrode.example>
+Subject: AW: Problem mit API v2 pagination
+In-Reply-To: <3024637c577197a3.b-m-sup-00791@stadtwerke-birkrode.example>
+References: <3024637c577197a3.b-m-sup-00791@stadtwerke-birkrode.example>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hallo Marit,
+
+vielen Dank f=C3=BCr Ihre Nachricht. Wir haben dazu ein Ticket angelegt: http=
+s://support.wartio.example/wartio/support/issues/440
+
+Viele Gr=C3=BC=C3=9Fe
+Dennis
+Wartio Support
+
+> guten tag liebes wartio team
+> ich hab ein problem mit der api v2 pagination
+> wenn ich die endpoint /assets?page=3D1&size=3D50 aufrufe
+> erhalte ich seite 1 korrekt
+> wenn ich dann seite 2 anfrage
+> erhalte ich wieder die gleichen daten wie auf seite 1
+> schritte zum reproduzieren:
+> 1. login in das wartio web portal
+> 2. rufe die assets endpoint mit parameter page=3D1 size=3D50 auf
+> 3. pr=C3=BCfe die zur=C3=BCckgelieferten eintr=C3=A4ge
+> 4. rufe dieselbe endpoint mit parameter page=3D2 size=3D50 auf
+> 5. stelle fest das die eintr=C3=A4ge identisch sind zu schritt 3
+> screenshot folgt
+> vielen dank f=C3=BCr eure hilfe
+> mit freundlichen gr=C3=BC=C3=9Fen
+> marit keud

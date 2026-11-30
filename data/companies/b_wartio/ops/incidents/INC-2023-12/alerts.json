@@ -1,0 +1,43 @@
+{
+ "alerts": [
+  {
+   "labels": {
+    "alertname": "AuthProxyUpstreamErrors",
+    "severity": "page",
+    "namespace": "wartio-prod"
+   },
+   "annotations": {
+    "summary": "AuthProxyUpstreamErrors firing during INC-2023-12"
+   },
+   "state": "firing",
+   "activeAt": "2023-12-12T08:07:00.000Z",
+   "resolvedAt": "2023-12-12T09:15:00.000Z"
+  },
+  {
+   "labels": {
+    "alertname": "ApiHighErrorRate",
+    "severity": "page",
+    "namespace": "wartio-prod"
+   },
+   "annotations": {
+    "summary": "ApiHighErrorRate firing during INC-2023-12"
+   },
+   "state": "firing",
+   "activeAt": "2023-12-12T08:07:00.000Z",
+   "resolvedAt": "2023-12-12T09:15:00.000Z"
+  },
+  {
+   "labels": {
+    "alertname": "ApiLatencyHigh",
+    "severity": "page",
+    "namespace": "wartio-prod"
+   },
+   "annotations": {
+    "summary": "ApiLatencyHigh firing during INC-2023-12"
+   },
+   "state": "firing",
+   "activeAt": "2023-12-12T08:07:00.000Z",
+   "resolvedAt": "2023-12-12T09:15:00.000Z"
+  }
+ ]
+}

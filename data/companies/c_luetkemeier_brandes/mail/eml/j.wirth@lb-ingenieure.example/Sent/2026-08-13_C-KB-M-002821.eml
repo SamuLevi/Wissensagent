@@ -1,0 +1,33 @@
+Message-ID: <77bff93e8be264a3.c-kb-m-002821@lb-ingenieure.example>
+Date: Thu, 13 Aug 2026 12:22:00 +0200
+From: =?utf-8?q?J=C3=B6rg-Peter?= Wirth <j.wirth@lb-ingenieure.example>
+To: Matthias Tegeler <m.tegeler@lb-ingenieure.example>
+Subject: AW: =?utf-8?q?Projekt=C3=BCbergabe_Bielefeld_=E2=80=93_n=C3=A4chste?=
+ Schritte
+In-Reply-To: <25a49718d8dfee6a.c-kb-m-002820@lb-ingenieure.example>
+References: <25a49718d8dfee6a.c-kb-m-002820@lb-ingenieure.example>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hi Matthias,
+
+danke f=C3=BCr das Paket, ich habe das ZIP bereits entpackt und die `README.m=
+d` durchgesehen. Die Deploy-Schritte laufen sauber, allerdings gibt es im `De=
+ployment_Script.sh` einen kleinen Bug bei der Log-Rotation:
+
+```bash
+# Aktueller Code
+logrotate -f /etc/logrotate.d/bielefeld.conf
+# Fehlermeldung: permission denied
+```
+
+Ich habe einen Patch `logrotate_fix.patch` erstellt und im `patches/`-Ordner =
+abgelegt. Sobald du das best=C3=A4tigt hast, kann ich das Skript mit dem Fix =
+ausf=C3=BChren.
+
+Lass mich wissen, ob du den Patch =C3=BCbernehmen willst. Ansonsten setze ich=
+ den Testlauf mit den bestehenden Settings fort.
+
+Beste Gr=C3=BC=C3=9Fe
+J=C3=B6rg-Peter

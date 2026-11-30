@@ -1,0 +1,38 @@
+Message-ID: <68579cbf89b57394.b-m-sup-02151-r@wartio.example>
+Date: Tue, 02 Jun 2026 18:38:15 +0200
+From: Wartio Support <support@wartio.example>
+To: Antonietta Buchholz <antonietta.buchholz@trupp-aufzugsservice.example>
+Subject: AW: QR Code Scan =?utf-8?q?f=C3=BChrt?= zu falschem Asset
+In-Reply-To: <a67a0e8e0f5f20d9.b-m-sup-02151@trupp-aufzugsservice.example>
+References: <a67a0e8e0f5f20d9.b-m-sup-02151@trupp-aufzugsservice.example>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hallo Antonietta,
+
+vielen Dank f=C3=BCr Ihre Nachricht. Wir haben dazu ein Ticket angelegt: http=
+s://support.wartio.example/wartio/support/issues/2151
+
+Viele Gr=C3=BC=C3=9Fe
+Hannah
+Wartio Support
+
+> Sehr geehrtes Wartio Support Team,
+>=20
+> Ich melde ein Problem im Wartio App 4.0.1 bei der Nutzung auf einem iPhone =
+mit iOS 18.5. Zwei Benutzer (UserID 1023, 1045) erhalten bei Scan eines QR-Co=
+des das falsche Asset.
+>=20
+> **Tenant**: trupp-aufzug.app.wartio.example
+>=20
+> **Reproduktionsschritte**:
+> 1. =C3=96ffnen der Wartio Mobile App.
+> 2. Ausw=C3=A4hlen von "Asset scannen".
+> 3. Scannen des QR-Codes, der dem Asset "Pumpensteuerung 5" zugeordnet ist.
+> 4. App =C3=B6ffnet Asset-Detailseite "Pumpensteuerung 3".
+>=20
+> **Erwartetes Ergebnis**: =C3=96ffnung der Asset-Detailseite f=C3=BCr "Pumpe=
+nsteuerung 5".
+>=20
+> **Tats=C3=A4chliches Ergebnis**: =C3=96ffnung der

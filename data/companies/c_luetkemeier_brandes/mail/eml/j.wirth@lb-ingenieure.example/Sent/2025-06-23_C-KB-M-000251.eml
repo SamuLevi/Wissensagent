@@ -1,0 +1,49 @@
+Message-ID: <58fe80804c3f1e40.c-kb-m-000251@lb-ingenieure.example>
+Date: Mon, 23 Jun 2025 13:06:00 +0200
+From: =?utf-8?q?J=C3=B6rg-Peter?= Wirth <j.wirth@lb-ingenieure.example>
+To: Gesa Flantz <gesa.flantz@wasserverband-fellmuende.example>
+Subject: AW: Variantenvergleich =?utf-8?b?4oCTIFLDvGNrZnJhZ2Vu?= des Bauamts
+In-Reply-To: <559b70bea4cebf60.c-kb-m-000250@lb-ingenieure.example>
+References: <c04c4cd96b55a669.c-kb-m-000249@wasserverband-fellmuende.example>
+ <559b70bea4cebf60.c-kb-m-000250@lb-ingenieure.example>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hi Gesa,
+
+hier die technischen Details als Markdown-Snippet und ein kurzer Log-Auszug, =
+damit du sie direkt ins Ticket kopieren kannst:
+
+```markdown
+## Variante A =E2=80=93 Tragf=C3=A4higkeit (DIN 1045-1)
+- Sicherheitsfaktor: 1.75 (>=3D 1.5 gefordert)
+- Bemessungswert: 35 kN/m=C2=B2
+- Ergebnisdatei: `Tragfaehigkeit_VarA.xlsx`
+
+## Variante B =E2=80=93 Druckdifferenz (VDI 2078)
+- Simulierte Max-Diff: 0.58 bar
+- Grenzwert: 0.60 bar
+- Log-File: `HydroLog_VarB.txt`
+```
+
+```log
+2025-06-19 14:32:07 Simulation start
+... pressure diff =3D 0.58 bar ...
+2025-06-19 14:33:12 Simulation end =E2=80=93 within limits
+```
+
+Damit sollten alle offenen Punkte des Bauamts abgedeckt sein. Gib Bescheid, f=
+alls du noch etwas brauchst.
+
+Viele Gr=C3=BC=C3=9Fe
+J=C3=B6rg-Peter Wirth
+
+--=20
+J=C3=B6rg-Peter Wirth
+Projektingenieur
+L=C3=BCtkemeier + Brandes Ingenieurgesellschaft mbH
+Am Leineufer 17, 30159 Hannover
+Tel. +49 511 338620-31
+j.wirth@lb-ingenieure.example
+www.lb-ingenieure.example

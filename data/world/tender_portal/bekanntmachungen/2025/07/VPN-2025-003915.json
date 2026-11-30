@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2025-003915",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "E4",
+ "publication_date": "2025-07-16",
+ "language": "DEU",
+ "related_notice": "VPN-2025-001788",
+ "buyer": {
+  "org_id": "ORG-M-005",
+  "name": "Stadt Elsingen",
+  "email": "b.patberg@elsingen.example"
+ },
+ "procedure": {
+  "id": "54cf549c-a0da-4498-e93e-1323a9a27bac",
+  "internal_id": "VgSt-2025-051",
+  "type": "verh-tw",
+  "type_label": "Verhandlungsvergabe mit Teilnahmewettbewerb"
+ },
+ "contract": {
+  "title": "Softwarelizenz für Dokumentenarchiv – Vg 2025-041, Los C, Nebenweg – Elsingen",
+  "main_cpv": {
+   "code": "48000000",
+   "label": "Softwarepaket und Informationssysteme"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2025-06-27",
+  "tenders_received": 4,
+  "winner": {
+   "org_id": "ORG-C_OPS-F-T745",
+   "name": "Bödeker Software GmbH",
+   "city": "Dernborn",
+   "sme": true
+  },
+  "contract_value": {
+   "amount": 85300,
+   "currency": "EUR"
+  }
+ }
+}

@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2025-004197",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "E4",
+ "publication_date": "2025-08-01",
+ "language": "DEU",
+ "related_notice": "VPN-2025-002377",
+ "buyer": {
+  "org_id": "ORG-M-112",
+  "name": "Gemeinde Eschsen",
+  "email": "aribert.zaenker@eschsen.example"
+ },
+ "procedure": {
+  "id": "248a6bce-09eb-4d81-e7d8-055e7c637fce",
+  "internal_id": "ZV25259",
+  "type": "verh-tw",
+  "type_label": "Verhandlungsvergabe mit Teilnahmewettbewerb"
+ },
+ "contract": {
+  "title": "Softwarelizenz – Schulverwaltung – Los 2 – Vergabe 2025/022 – Marktstraße",
+  "main_cpv": {
+   "code": "48000000",
+   "label": "Softwarepaket und Informationssysteme"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2025-07-21",
+  "tenders_received": 9,
+  "winner": {
+   "org_id": "ORG-C_OPS-F-T898",
+   "name": "Nolte Software GmbH",
+   "city": "Eschsen",
+   "sme": true
+  },
+  "contract_value": {
+   "amount": 24200,
+   "currency": "EUR"
+  }
+ }
+}

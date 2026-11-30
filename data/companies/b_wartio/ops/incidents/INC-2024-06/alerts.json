@@ -1,0 +1,17 @@
+{
+ "alerts": [
+  {
+   "labels": {
+    "alertname": "CeleryQueueBacklog",
+    "severity": "warning",
+    "namespace": "wartio-prod"
+   },
+   "annotations": {
+    "summary": "CeleryQueueBacklog firing during INC-2024-06"
+   },
+   "state": "firing",
+   "activeAt": "2024-06-20T09:25:00.000Z",
+   "resolvedAt": "2024-06-20T14:10:00.000Z"
+  }
+ ]
+}

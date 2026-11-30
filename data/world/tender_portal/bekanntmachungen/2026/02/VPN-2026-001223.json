@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2026-001223",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "29",
+ "publication_date": "2026-02-23",
+ "language": "DEU",
+ "related_notice": "VPN-2025-005911",
+ "buyer": {
+  "org_id": "ORG-M-004",
+  "name": "Gemeinde Trebstedt",
+  "email": "k.froehlich@trebstedt.example"
+ },
+ "procedure": {
+  "id": "4becc8e6-ab2d-435d-94cf-94d78e5b9b81",
+  "internal_id": "66.3-2025-0113",
+  "type": "open",
+  "type_label": "Offenes Verfahren"
+ },
+ "contract": {
+  "title": "Abfallreinigung – Vergabe 2025-05 – Ringstraße",
+  "main_cpv": {
+   "code": "90511000",
+   "label": "Abfuhr von Siedlungsabfällen"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2026-01-30",
+  "tenders_received": 1,
+  "winner": {
+   "org_id": "ORG-C_OPS-F-T1091",
+   "name": "Dreyer Entsorgung GmbH",
+   "city": "Trebstedt",
+   "sme": true
+  },
+  "contract_value": {
+   "amount": 600000,
+   "currency": "EUR"
+  }
+ }
+}

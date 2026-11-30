@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2026-002814",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "E4",
+ "publication_date": "2026-04-24",
+ "language": "DEU",
+ "related_notice": "VPN-2025-006886",
+ "buyer": {
+  "org_id": "ORG-M-117",
+  "name": "Gemeinde Brethof",
+  "email": "diethelm.gotthard@brethof.example"
+ },
+ "procedure": {
+  "id": "c469d271-1a4f-4edd-dcb0-7a9bc04278dd",
+  "internal_id": "ZV25147",
+  "type": "interesse",
+  "type_label": "Verhandlungsvergabe – Aufforderung zur Interessenbekundung"
+ },
+ "contract": {
+  "title": "Ingenieurleistungen Erneuerung Mischwasserkanal Bahnhofstraße, Brethof",
+  "main_cpv": {
+   "code": "71322000",
+   "label": "Planung von Ingenieurbauwerken (Tiefbau)"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2026-04-15",
+  "tenders_received": 3,
+  "winner": {
+   "org_id": "ORG-C_OPS-IB-T005",
+   "name": "Ingenieurbüro Sievers",
+   "city": "Renlage",
+   "sme": true
+  },
+  "contract_value": {
+   "amount": 63400,
+   "currency": "EUR"
+  }
+ }
+}

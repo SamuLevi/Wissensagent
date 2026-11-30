@@ -1,0 +1,36 @@
+Message-ID: <68a4866eec852de6.c-mw-001300@lb-ingenieure.example>
+Date: Wed, 11 Jun 2025 11:15:00 +0200
+From: Hanns Boucsein <h.boucsein@lb-ingenieure.example>
+To: Malte Eckbauer <m.eckbauer@lb-ingenieure.example>
+Subject: Neuer Auftrag LB-25-002: Starkregenrisikomanagement Nieburg
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+**Ticket:** LB-25-002
+**Projekt:** Starkregenrisikomanagement Nieburg
+**Kunde:** Stadt Nieburg
+**Projektleitung:** Thomas Heydrich
+
+```
+# Anforderungen
+- Analyse historischer Niederschlagsdaten (10-Jahre-Datensatz, 1-h-Aufl=C3=B6=
+sung)
+- Modellierung von R=C3=BCckhaltevolumen nach DIN 18195-5
+- Entwicklung eines Fr=C3=BChwarnsystems (SMS/Email-Alert, API-Schnittstelle)
+- Erstellung eines Risiko-Berichts (PDF, inkl. Kartenmaterial im EPSG:25832)
+```
+
+**Aufgaben f=C3=BCr Malte Eckbauer:**
+1. Bereitstellung der GIS-Layer (Hydrographie, Bodenbeschaffenheit) im GeoPac=
+kage-Format.
+2. Einrichtung eines Jenkins-Jobs f=C3=BCr die automatisierte Daten-Ingestion.
+3. Review der Python-Scripts (`rainfall_model.py`, `alert_dispatcher.py`).
+4. Koordination mit der IT-Abteilung f=C3=BCr Server-Provisioning (VM-Spec: 8=
+ vCPU, 32 GB RAM, 500 GB SSD).
+
+Bitte best=C3=A4tige den Erhalt und gib ein erstes Timing f=C3=BCr die Datenl=
+ieferung an.
+
+*---
+*Gesendet =C3=BCber das interne Markdown-Ticket-System*

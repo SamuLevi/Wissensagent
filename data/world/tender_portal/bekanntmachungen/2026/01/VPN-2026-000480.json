@@ -1,0 +1,42 @@
+{
+ "notice_id": "VPN-2026-000480",
+ "notice_type": "can-standard",
+ "form_type": "result",
+ "notice_subtype": "29",
+ "publication_date": "2026-01-26",
+ "language": "DEU",
+ "related_notice": "VPN-2025-004929",
+ "buyer": {
+  "org_id": "ORG-M-141",
+  "name": "Gemeinde Tierode",
+  "email": "selim.gutknecht@tierode.example"
+ },
+ "procedure": {
+  "id": "fc14636c-ff86-4964-f1e3-a2fbbd44d48c",
+  "internal_id": "Az. 60-030/2025",
+  "type": "neg-w-call",
+  "type_label": "Verhandlungsverfahren mit Teilnahmewettbewerb"
+ },
+ "contract": {
+  "title": "Ingenieurleistungen Erweiterung und Ertüchtigung der Kläranlage Tierode",
+  "main_cpv": {
+   "code": "71322000",
+   "label": "Planung von Ingenieurbauwerken (Tiefbau)"
+  }
+ },
+ "result": {
+  "status": "awarded",
+  "award_date": "2026-01-13",
+  "tenders_received": 4,
+  "winner": {
+   "org_id": "ORG-CC-04",
+   "name": "Kessel + Rohlfing Beratende Ingenieure PartGmbB",
+   "city": "Wesfeld",
+   "sme": false
+  },
+  "contract_value": {
+   "amount": 749000,
+   "currency": "EUR"
+  }
+ }
+}

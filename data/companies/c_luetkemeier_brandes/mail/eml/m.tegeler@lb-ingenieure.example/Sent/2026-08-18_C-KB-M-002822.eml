@@ -1,0 +1,32 @@
+Message-ID: <1f9b6b7602711bb2.c-kb-m-002822@lb-ingenieure.example>
+Date: Tue, 18 Aug 2026 16:46:00 +0200
+From: Matthias Tegeler <m.tegeler@lb-ingenieure.example>
+To: =?utf-8?q?J=C3=B6rg-Peter?= Wirth <j.wirth@lb-ingenieure.example>
+Subject: AW: =?utf-8?q?Projekt=C3=BCbergabe_Bielefeld_=E2=80=93_n=C3=A4chste?=
+ Schritte
+In-Reply-To: <77bff93e8be264a3.c-kb-m-002821@lb-ingenieure.example>
+References: <25a49718d8dfee6a.c-kb-m-002820@lb-ingenieure.example>
+ <77bff93e8be264a3.c-kb-m-002821@lb-ingenieure.example>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hey J=C3=B6rg-Peter,
+
+super, dass du den Bug schon gefunden hast. Der Patch sieht gut aus =E2=80=93=
+ bitte merge ihn in den Branch `main` und f=C3=BChre das Script erneut aus. H=
+ier ein kurzer Git-Befehl zum Anwenden:
+
+```bash
+git apply patches/logrotate_fix.patch
+./Deployment_Script.sh --env prod
+```
+
+Ich habe den Status im JIRA-Ticket `BIE-2026` aktualisiert (Status: **In Revi=
+ew**). Sobald das Deployment erfolgreich durchl=C3=A4uft, setze ich den Cut-o=
+ver-Termin auf den 05.09.2026 fest.
+
+Danke f=C3=BCr das schnelle Feedback!
+
+Viele Gr=C3=BC=C3=9Fe
+Matthias
