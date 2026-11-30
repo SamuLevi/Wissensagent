@@ -6,8 +6,9 @@ import uuid
 from collections import Counter
 from .core import inventory,parse,chunks,heuristic_type,SENSITIVE,file_digest
 from .state import company_root,rows,execute,claim_job
-from .models import MODE,PROFILE,extract
-from .stores import Stores
+from .models import MODE,PROFILE,STORE_MODE,extract
+from .stores import open_stores
+import os
 
 def enqueue(company, mode="inventory", max_files=None):
     company_root(company)
@@ -15,6 +16,10 @@ def enqueue(company, mode="inventory", max_files=None):
         raise ValueError("Invalid mode")
     if mode!="inventory" and MODE not in {"local","openai"}:
         raise ValueError("Select MODEL_MODE before indexing")
+    if mode!="inventory" and STORE_MODE=="sqlite" and MODE!="local":
+        raise ValueError("SQLite preview needs MODEL_MODE=local")
+    if mode!="inventory" and MODE=="openai" and (not os.getenv("OPENAI_API_KEY") or os.getenv("ALLOW_EXTERNAL_DATA","false").lower()!="true"):
+        raise ValueError("Enable external processing and configure OPENAI_API_KEY first")
     if max_files is not None and not 1<=max_files<=100000:
         raise ValueError("Invalid file limit")
     job = uuid.uuid4().hex
@@ -48,13 +53,16 @@ def run(job):
         if job["mode"]=="inventory":
             execute("UPDATE jobs SET total=?,done=?,stage='inventory complete',status='completed',finished=? WHERE id=?",(len(docs),len(docs),time.time(),jid))
             return
-        store = Stores(company)
+        store = open_stores(company)
         active = {r["document_id"]:r for r in rows("SELECT * FROM documents WHERE company=?",(company,))}
         # Purge non-queryable records from the current store where possible.
         for old in active.values():
             if old["status"] in {"deleted","restricted","unsupported"}:
                 store.purge(old["document_id"])
         todo = [d for d in docs if d["supported"] and not d["restricted"] and (job["mode"]=="full" or active[d["document_id"]]["status"]!="ready" or active[d["document_id"]]["profile"]!=PROFILE)]
+        prefix=os.getenv("INGEST_PREFIX","").strip().strip("/")
+        if prefix:
+            todo=[d for d in todo if d["path"]==prefix or d["path"].startswith(prefix+"/")]
         if job["max_files"]:
             todo=todo[:job["max_files"]]
         execute("UPDATE jobs SET total=?,stage='processing' WHERE id=?",(len(todo),jid))

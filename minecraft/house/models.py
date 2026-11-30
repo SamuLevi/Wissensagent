@@ -10,7 +10,8 @@ from .state import usage
 MODE = os.getenv("MODEL_MODE", "off")
 LLM = os.getenv("LLM_MODEL", "gpt-4.1-mini")
 EMBED = os.getenv("EMBED_MODEL", "text-embedding-3-small")
-PROFILE = "v1:"+MODE+":"+LLM+":"+EMBED
+STORE_MODE = os.getenv("STORE_MODE", "dual")
+PROFILE = "v2:"+MODE+":"+LLM+":"+EMBED+":"+STORE_MODE
 TYPES = {"policy","faq","procedure","contract","organization","minutes","interview","report","template","email","technical","unknown"}
 CLAIM_TYPES = {"rule","fact","experience","opinion","decision","definition","instruction","measurement","unknown"}
 

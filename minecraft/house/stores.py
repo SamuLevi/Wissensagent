@@ -95,3 +95,14 @@ class Stores:
         """,company=self.company,ids=ids)
         ready = self.ready()
         return [dict(r) for r in result if ready.get(r["document_id"])==r["version"]]
+
+def open_stores(company):
+    from .models import MODE, STORE_MODE
+    if STORE_MODE=="sqlite":
+        if MODE!="local":
+            raise ValueError("SQLite preview is local-only; use STORE_MODE=dual for real knowledge graph")
+        from .preview import PreviewStores
+        return PreviewStores(company)
+    if STORE_MODE!="dual":
+        raise ValueError("Unknown STORE_MODE")
+    return Stores(company)

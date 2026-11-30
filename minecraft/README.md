@@ -28,4 +28,19 @@ Default DATA_ROOT ist data/companies, nicht data/cases oder data/world. Keine Ve
 ## Sicherheit und Grenzen
 Dieses Portal ist ausschließlich für lokalen Einzelbenutzerbetrieb mit fiktiven/freigegebenen Testdaten bestimmt. Keine Authentifizierung, keine echten ACLs. Pfad- und Inhaltsfilter sind konservative Quarantäneheuristiken und kein Datenschutz-Nachweis; falsch abgelegte vertrauliche Daten können unentdeckt bleiben. Kein Versand an externe Modelle ohne opt-in. E-Mails/Originaldateien vor externen Modellaufrufen prüfen. Das Repository ist öffentlich; keine realen Unternehmensdaten oder Schlüssel committen.
 Dokument-IDs sind mandant+pfad, Version ist SHA256; doppelte Dateien bleiben als separate Quellen erhalten, noch kein Cross-File-Embedding-Cache. Chunks werden nur nach vollständiger Verarbeitung eines Dokuments in der API sichtbar. Änderungen/Entfernungen werden beim nächsten Scan erkannt. Keine atomare Transaktion über zwei Datenbanken, kein historischer Versionsvergleich; verwaiste Daten anderer Modellprofile erfordern Wartung. Bei Worker-Abbruch bleibt ein running-Job stehen und muss nach Verifikation, dass kein Worker mehr aktiv ist, manuell zurückgesetzt werden. Kein automatischer Retry oder Budgetlimit. Vor größerem Import Stichprobe und tatsächliche Preise prüfen. Kostenwerte sind modellbasiert in USD, keine Infrastrukturkosten; unbekannte Preise bleiben null.
-SRW: siehe agents/README.md. Ohne Bridge zeigt der Chat ausschließlich Retrieval-Belege, keine erfundene KI-Antwort. Die Agentenimplementierung, SRW-Live-Test, produktive Authentifizierung und Ende-zu-Ende-Lasttests stehen aus.
+SRW: siehe agents/README.md. Ohne Bridge arbeitet Steve eigenständig: im lokalen Modus als extraktive Vorschau, im OpenAI-Modus mit Retrieval, Graph-Erweiterung und belegter LLM-Antwort. Die Agentenimplementierung, SRW-Live-Test, produktive Authentifizierung und Ende-zu-Ende-Lasttests stehen aus.
+
+## Schnellstart ohne SRW, Docker oder API-Key
+```bash
+cd minecraft
+bash start-preview.sh --sample
+```
+Portal: http://127.0.0.1:8080. Frage z.B. "Welche Hotelkosten gelten in kleinen Städten?" Für den echten L+B-Test: `bash start-preview.sh c_luetkemeier_brandes` (30 Dateien aus share/Docuvault/Unternehmen, sämtliche Dateien inventarisiert). SQLite-Vorschau ist ausschließlich für lexikalische Suche und Zitate, kein Neo4j/Chroma/semantisches LLM. Die Demo-Daten sind fiktiv und getrennt. Wähle im Portal den korrekten Mandanten. Stoppen mit Ctrl+C.
+## Echter eigenständiger Wissensagent
+1. Python 3.11/3.12, Docker Desktop, .env (siehe oben).
+2. In .env: MODEL_MODE=openai, STORE_MODE=dual, ALLOW_EXTERNAL_DATA=true, OPENAI_API_KEY und lokales NEO4J_PASSWORD setzen. SRW_BRIDGE_URL leer lassen. Preise optional eintragen, keine Schlüssel committen.
+3. INGEST_PREFIX=share/Docuvault/Unternehmen für die erste Stichprobe; später leer lassen. `docker compose up -d`; `python -m house.worker --enqueue c_luetkemeier_brandes --mode incremental --limit 30 --once`; dann API und optional den dauerhaften Worker starten.
+4. Steve sucht Chunks, holt Claims und begrenzte verbundene Quellen, erzeugt eine Antwort mit überprüften Quellen-IDs und protokolliert Modellnutzung. Das ist noch kein SRW-Multiagentensystem. Quellen-ID-Validierung beweist nicht automatisch semantische Korrektheit.
+5. Für den Umstieg von der Vorschau: eigene State-Verzeichnisse verwenden. Die Modellprofile unterscheiden sich. Für große Datenmengen und echten Betrieb ausschließlich dual verwenden.
+## SRW
+SRW ist separat zu deployen (siehe https://superhuman-remote-worker.com/architecture). Die Konfigurationsseite stellt keine laufende Installation bereit. Hochschulinfrastruktur prüfen; keine externe Freigabe des lokalen, nicht authentifizierten Portals. SRW später über die vereinbarte Bridge anbinden.

@@ -8,8 +8,9 @@ from fastapi.responses import FileResponse
 from pydantic import BaseModel, Field
 from .state import ROOT, company_root, rows, usage
 from .worker import enqueue
-from .models import MODE
-from .stores import Stores
+from .models import MODE, STORE_MODE
+from .stores import open_stores
+from .answer import answer_question
 app=FastAPI(title="Minecraft Knowledge API")
 class Job(BaseModel):
     company:str
@@ -29,7 +30,7 @@ def root(company):
 def stores(company):
     root(company)
     if MODE not in {"local","openai"}:raise HTTPException(409,"Indexing disabled: configure MODEL_MODE")
-    return Stores(company)
+    return open_stores(company)
 @app.get("/")
 def home():
     return FileResponse(Path(__file__).parent/"portal.html")
@@ -39,7 +40,7 @@ def companies():
 @app.get("/api/overview/{company}")
 def overview(company:str):
     root(company)
-    return {"mode":MODE,"documents":rows("SELECT status,count(*) AS count FROM documents WHERE company=? GROUP BY status",(company,)),
+    return {"mode":MODE,"store_mode":STORE_MODE,"documents":rows("SELECT status,count(*) AS count FROM documents WHERE company=? GROUP BY status",(company,)),
             "formats":rows("SELECT format,count(*) AS count FROM documents WHERE company=? AND status!='deleted' GROUP BY format",(company,)),
             "jobs":rows("SELECT * FROM jobs WHERE company=? ORDER BY created DESC LIMIT 20",(company,)),
             "usage":rows("SELECT component,model,count(*) AS calls,sum(input_tokens) AS input_tokens,sum(output_tokens) AS output_tokens,sum(cost_usd) AS cost_usd,sum(CASE WHEN cost_usd IS NULL THEN 1 ELSE 0 END) AS unpriced FROM usage WHERE company=? GROUP BY component,model",(company,))}
@@ -129,6 +130,7 @@ def chat(req:Query):
             raise HTTPException(502,"SRW bridge failed or returned invalid data")
     s=stores(req.company)
     try:
-        found=s.search(req.question,request_id,req.limit)
-        return {"request_id":request_id,"mode":"retrieval_only","answer":"Steve ist noch nicht angebunden. Hier sind gefundene Textstellen; dies ist keine generierte Antwort.","sources":found,"claims":s.claims([c["chunk_id"] for c in found])}
+        return {"request_id":request_id,**answer_question(s,req.question,req.company,request_id,req.limit)}
+    except Exception:
+        raise HTTPException(502,"Standalone chat failed. Check model configuration and local services.")
     finally:s.close()
