@@ -16,7 +16,11 @@ python -m pip install -r requirements.txt
 python -m house.setup_local
 docker compose up -d
 python -m house.check_services
-python -m house.worker --enqueue "$company" --mode incremental --limit 20 --prefix share/Docuvault/Unternehmen --queue-only
+echo "Du kannst jetzt bis zu 20 weitere Dokumente mit KI verarbeiten."
+read -r -p "Stichprobe starten? Tippe JA (sonst nur Dashboard): " choice
+if [ "$choice" = JA ]; then
+  python -m house.worker --enqueue "$company" --mode incremental --limit 20 --prefix share/Docuvault/Unternehmen --queue-only
+fi
 python -m house.worker &
 worker=$!
 trap 'kill "$worker" 2>/dev/null || true' EXIT

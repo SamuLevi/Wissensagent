@@ -26,3 +26,28 @@ jobs:
           MODEL_MODE: local
           STORE_MODE: sqlite
           ALLOW_EXTERNAL_DATA: 'false'
+
+  dual:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: minecraft
+    env:
+      NEO4J_PASSWORD: local-ci-password
+      MODEL_MODE: local
+      STORE_MODE: dual
+      ALLOW_EXTERNAL_DATA: 'false'
+      RUN_DUAL_TEST: '1'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: minecraft
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install -r requirements.txt
+      - run: docker compose up -d
+      - run: python -m house.check_services
+      - run: python -m pytest -q tests/test_dual_integration.py
+      - if: always()
+        run: docker compose down -v
