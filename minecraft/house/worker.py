@@ -16,7 +16,7 @@ def enqueue(company, mode="inventory", max_files=None, prefix=None):
     company_root(company)
     if mode not in {"inventory","incremental","full"}:
         raise ValueError("Invalid mode")
-    if mode!="inventory" and MODE not in {"local","openai"}:
+    if mode!="inventory" and MODE not in {"local","openai","ollama"}:
         raise ValueError("Select MODEL_MODE before indexing")
     if mode!="inventory" and STORE_MODE=="sqlite" and MODE!="local":
         raise ValueError("SQLite preview needs MODEL_MODE=local")
@@ -92,7 +92,7 @@ def run(job):
                 parts=list(chunks(d,sections))
                 if len(parts)>max_chunks:
                     raise ValueError("document exceeds chunk limit")
-                if MODE=="openai":
+                if MODE in {"openai","ollama"}:
                     used=rows("SELECT count(*) AS n FROM usage WHERE request_id=?",(jid,))[0]["n"]
                     if used+2*len(parts)>max_calls:
                         save(d,"inventoried","model call limit reached; resume with incremental job")

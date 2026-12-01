@@ -30,7 +30,7 @@ def root(company):
     except ValueError as e:raise HTTPException(404,str(e))
 def stores(company):
     root(company)
-    if MODE not in {"local","openai"}:raise HTTPException(409,"Indexing disabled: configure MODEL_MODE")
+    if MODE not in {"local","openai","ollama"}:raise HTTPException(409,"Indexing disabled: configure MODEL_MODE")
     return open_stores(company)
 @app.get("/")
 def home():
@@ -109,7 +109,7 @@ def chat(req:Query):
     root(req.company)
     request_id=uuid.uuid4().hex
     bridge=os.getenv("SRW_BRIDGE_URL")
-    if bridge:
+    if bridge and MODE!="ollama":
         if os.getenv("ALLOW_EXTERNAL_DATA","false").lower()!="true":
             raise HTTPException(409,"External bridge not enabled")
         import httpx
