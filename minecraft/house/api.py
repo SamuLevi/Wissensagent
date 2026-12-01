@@ -16,6 +16,7 @@ class Job(BaseModel):
     company:str
     mode:str="inventory"
     max_files:int|None=Field(default=None,ge=1,le=100000)
+    prefix:str|None=Field(default=None,max_length=500)
 class Query(BaseModel):
     company:str
     question:str=Field(min_length=1,max_length=4000)
@@ -42,7 +43,7 @@ def overview(company:str):
     root(company)
     return {"mode":MODE,"store_mode":STORE_MODE,"documents":rows("SELECT status,count(*) AS count FROM documents WHERE company=? GROUP BY status",(company,)),
             "formats":rows("SELECT format,count(*) AS count FROM documents WHERE company=? AND status!='deleted' GROUP BY format",(company,)),
-            "jobs":rows("SELECT * FROM jobs WHERE company=? ORDER BY created DESC LIMIT 20",(company,)),
+            "jobs":rows("SELECT j.*, (SELECT count(*) FROM usage u WHERE u.request_id=j.id) AS calls, (SELECT sum(input_tokens) FROM usage u WHERE u.request_id=j.id) AS input_tokens, (SELECT sum(output_tokens) FROM usage u WHERE u.request_id=j.id) AS output_tokens, (SELECT sum(cost_usd) FROM usage u WHERE u.request_id=j.id) AS cost_usd, (SELECT count(*) FROM usage u WHERE u.request_id=j.id AND cost_usd IS NULL) AS unpriced FROM jobs j WHERE j.company=? ORDER BY j.created DESC LIMIT 20",(company,)),
             "usage":rows("SELECT component,model,count(*) AS calls,sum(input_tokens) AS input_tokens,sum(output_tokens) AS output_tokens,sum(cost_usd) AS cost_usd,sum(CASE WHEN cost_usd IS NULL THEN 1 ELSE 0 END) AS unpriced FROM usage WHERE company=? GROUP BY component,model",(company,))}
 @app.get("/api/documents/{company}")
 def documents(company:str,offset:int=0):
@@ -54,7 +55,7 @@ def usage_detail(company:str,request_id:str|None=None):
     return rows("SELECT * FROM usage WHERE company=? AND (? IS NULL OR request_id=?) ORDER BY id DESC LIMIT 500",(company,request_id,request_id))
 @app.post("/api/jobs",status_code=202)
 def job(req:Job):
-    try:return {"job_id":enqueue(req.company,req.mode,req.max_files)}
+    try:return {"job_id":enqueue(req.company,req.mode,req.max_files,req.prefix)}
     except ValueError as e:raise HTTPException(400,str(e))
 @app.post("/api/upload/{company}")
 async def upload(company:str,files:list[UploadFile]=File(...)):
@@ -78,7 +79,8 @@ async def upload(company:str,files:list[UploadFile]=File(...)):
             raise
         finally:await f.close()
         names.append(target.name)
-    return {"files":names,"next":"Create incremental job"}
+    jid=enqueue(company,"inventory" if MODE=="off" else "incremental",prefix="uploads")
+    return {"files":names,"job_id":jid}
 @app.post("/api/tools/search_chunks")
 def search(req:Query):
     s=stores(req.company)

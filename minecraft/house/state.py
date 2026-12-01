@@ -28,6 +28,11 @@ def db():
           id INTEGER PRIMARY KEY, company TEXT, request_id TEXT, component TEXT, model TEXT,
           input_tokens INTEGER, output_tokens INTEGER, cost_usd REAL, duration REAL, created REAL);
         """)
+        cols={r[1] for r in con.execute("PRAGMA table_info(jobs)")}
+        if "prefix" not in cols:
+            try:con.execute("ALTER TABLE jobs ADD COLUMN prefix TEXT")
+            except sqlite3.OperationalError:
+                if "prefix" not in {r[1] for r in con.execute("PRAGMA table_info(jobs)")}:raise
         yield con
         con.commit()
     except Exception:

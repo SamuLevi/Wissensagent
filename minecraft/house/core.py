@@ -37,7 +37,7 @@ def inventory(root, company):
         rel = p.relative_to(root).as_posix()
         st = p.stat()
         yield dict(company=company, document_id=digest(company+"|"+rel), path=rel,
-                   source_system=rel.split("/")[0], format=p.suffix.lower(), size=st.st_size,
+                   source_system="/".join(rel.split("/")[:2]) if rel.startswith("share/") and rel.count("/")>=2 else rel.split("/")[0], format=p.suffix.lower(), size=st.st_size,
                    modified=st.st_mtime, sha=file_digest(p),
                    supported=p.suffix.lower() in FORMATS, restricted=bool(SENSITIVE.search(rel)))
 

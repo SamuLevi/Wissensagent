@@ -51,7 +51,7 @@ def extract(chunk, meta, kind, job):
 Return JSON object with document_type (policy,faq,procedure,contract,organization,minutes,interview,report,template,email,technical,unknown), sensitive (boolean), claims (array).
 Each claim: subject, predicate, object, claim_type (rule,fact,experience,opinion,decision,definition,instruction,measurement,unknown), context, valid_from, valid_to, authority, exception, evidence (exact verbatim substring). Use null for unknown optional fields; never infer approval from a title or a folder. Extract explicit useful claims only. Include organizational relations where stated. Mark sensitive=true for personal/private/HR/payroll/credentials data. Do not invent facts."""
     start = time.monotonic()
-    res = client().chat.completions.create(model=LLM, messages=[{"role":"system","content":prompt},{"role":"user","content":json.dumps({"metadata":meta,"type_hint":kind,"excerpt":chunk["text"]},ensure_ascii=False)}], response_format={"type":"json_object"})
+    res = client().chat.completions.create(model=LLM, messages=[{"role":"system","content":prompt},{"role":"user","content":json.dumps({"metadata":meta,"type_hint":kind,"excerpt":chunk["text"]},ensure_ascii=False)}], response_format={"type":"json_object"},max_completion_tokens=1800)
     u = res.usage
     usage(chunk["company"],job,"classification_extraction",LLM,u.prompt_tokens,u.completion_tokens,
           cost(u.prompt_tokens,u.completion_tokens,"INPUT_RATE","OUTPUT_RATE"),time.monotonic()-start)

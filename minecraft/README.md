@@ -44,3 +44,9 @@ Portal: http://127.0.0.1:8080. Frage z.B. "Welche Hotelkosten gelten in kleinen 
 5. Für den Umstieg von der Vorschau: eigene State-Verzeichnisse verwenden. Die Modellprofile unterscheiden sich. Für große Datenmengen und echten Betrieb ausschließlich dual verwenden.
 ## SRW
 SRW ist separat zu deployen (siehe https://superhuman-remote-worker.com/architecture). Die Konfigurationsseite stellt keine laufende Installation bereit. Hochschulinfrastruktur prüfen; keine externe Freigabe des lokalen, nicht authentifizierten Portals. SRW später über die vereinbarte Bridge anbinden.
+
+## Einfacher Start des echten KI-Prototyps
+Python 3.11/3.12 und laufendes Docker Desktop erforderlich. Aus minecraft/: `bash start.sh`.
+Das Skript installiert Bibliotheken, fragt den OpenAI-Schlüssel verdeckt ab, erzeugt ein lokales Neo4j-Passwort, bittet um Freigabe externer Modellverarbeitung, startet die Datenbanken, prüft deren Verbindung und startet Portal + Worker. Der erste Auftrag ist auf 20 L+B-Dokumente im Ordner share/Docuvault/Unternehmen begrenzt. Weitere Dateien können im Portal hochgeladen oder per Pipeline-Auftrag eingelesen werden. Neue Uploads werden automatisch in die Warteschlange gestellt.
+Standardmäßig maximal 400 protokollierte Modellaufrufe pro Auftrag, maximal 80 Chunks pro Dokument. Bei Erreichen der Aufrufgrenze pausiert der Job; ein weiterer inkrementeller Auftrag setzt fort. Keine garantierte Geldgrenze; fehlgeschlagene API-Aufrufe können Kosten verursachen. Die tatsächlichen Preise sind in .env konfigurierbar. Ein einziger Worker hält eine lokale OS-Dateisperre und setzt unterbrochene Verarbeitungen beim Neustart zurück. Verarbeitungsjobs zeigen Tokens und bekannte Kosten separat.
+`docker compose stop` hält nur die Datenbanken an, nicht deren Datenvolumes. SRW ist optional. Nicht im Internet freigeben.
